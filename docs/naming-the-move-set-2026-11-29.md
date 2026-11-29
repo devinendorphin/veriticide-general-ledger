@@ -219,15 +219,47 @@ The operator's framing: the move-set is "usually tied to folks with cluster B ar
 
 1. **The criteria don't contain most of these behaviors.** The closest overlaps are NPD's "interpersonally
    exploitative" and ASPD's "deceitfulness… conning." Gaslighting, triangulation, and smear campaigns are
-   not criteria. BPD is the poorest fit: splitting is an internal defense, not a tactic aimed at another
-   person, and people with BPD are disproportionately victims of abuse. (gen.)
-2. **The behavior is selective.** Abusers control themselves around authorities, which points to strategy
-   and entitlement (Bancroft 2002; Stark 2007). (gen.; *not re-checked this session; see §7*)
+   not criteria. (gen.) *Corrected (§3b):* the chat version called BPD "the poorest fit." Perpetrator
+   typology research recurrently identifies a **dysphoric/borderline** subtype, so that claim is withdrawn.
+   The separate point that splitting in BPD is an internal defense stands (gen.).
+2. **The behavior is selective, but only in part.** Bancroft documents, from practice, that abusers keep
+   their conscience at work and on the street while entitlement governs at home. Stark frames control as
+   purposive strategy, but **does not supply the selectivity evidence**. The typology research shows
+   selectivity fits one subtype (family-only) and not another (generally violent/antisocial). See §3b.
 3. **Institutions run the same move-set with no personality** (`README.md:11`).
 
-**Reading consistent with all three:** the move-set is a **strategy** that appears wherever there is a power
-imbalance, an incentive to avoid accountability, and room for denial. A Cluster B architecture is one
-reliable producer of it, and an incentive architecture is another. "Architecture" should cover both.
+**Reading consistent with all three, revised after §3b:** perpetrators of the move-set are **heterogeneous**.
+- In court-mandated samples, a large minority show personality-disorder profiles. Gondolf (1999) found
+  "less than half"; Dutton disputes that figure as too low.
+- A borderline/dysphoric subtype recurs across typology studies.
+- A low-pathology, home-only subtype fits the strategy and entitlement account.
+- Institutions show the move-set with no personality at all.
+
+So a Cluster B architecture is a **real producer for a subset**, which supports the operator's framing more
+than the chat version allowed. An incentive architecture is a producer for others. Neither account covers
+the whole population, and "architecture" has to cover both.
+
+### 3b. Bancroft and Stark, checked to the same standard as Vaknin (R3)
+
+| Claim as carried in chat | Record | Grade |
+|---|---|---|
+| Bancroft, *Why Does He Do That?* (2002) | G. P. Putnam's Sons, 2002; Berkley paperback 2003. Bancroft is a former co-director of **Emerge**, described as the first US program for abusive men. The book draws on about 15 years of that practice. | S1-sec |
+| Bancroft: abusers control themselves around bosses and police; entitlement, not anger or loss of control | **Confirmed as his claim.** Abusers "have a conscience outside the family" and answer for their actions at work and on the street, while entitlement governs at home. "He isn't abusive because he's angry; he's angry because he's abusive." Located only through reader notes and summaries, not the book's text. | S1-sec |
+| Status of Bancroft's claim | **Practitioner observation from batterer-intervention work, not a controlled finding.** Its genre matches Vaknin's insider observation (§4), with the vantage reversed. The same discount applies. | — |
+| Stark, *Coercive Control* (2007) | Oxford University Press, 2007. Abuse reframed as a **liberty crime**: "neither primarily domestic nor necessarily violent." Strategies of control include micromanaging dress, speech, sexual activity, and work; the analogy is hostage-taking. | S1-sec |
+| Stark: abusers control themselves around authorities | **Not found in Stark.** He supports the *strategic* framing, but the selectivity observation is Bancroft's. Attributing it to "both" was an overstatement. | — |
+| Stark's own account of the evidence base | Stark & Hester (2019, *Violence Against Women* 25(1)): "advocacy-driven public law making based on coercive control… has spun far ahead of evidence-based research building or testing the model." The 2009 *VAW* special issue critics questioned whether coercive control is a distinct behavioral pattern. | S1-sec |
+| Coercive control criminalized in the UK in 2015 | **Confirmed.** Serious Crime Act 2015 s.76, "controlling or coercive behaviour in an intimate or family relationship," in force **29 December 2015** (SI 2015/1976). "Personally connected" redefined by the Domestic Abuse Act 2021 from 5 April 2023. | S1 |
+
+**Counter-evidence the chat version did not weigh:**
+
+| Source | Finding | Bearing | Grade |
+|---|---|---|---|
+| Holtzworth-Munroe & Stuart 1994, *Psychol. Bull.* 116(3) | Three subtypes: **family-only** (low pathology, violent at home only), **dysphoric/borderline** (psychological symptoms, moderate violence inside and outside the home), **generally violent/antisocial** (most violent, inside and outside). Replications are broadly supportive but mixed; individual men's subtype placement is **not stable over time**. | Selectivity fits family-only. Personality pathology fits the other two. | S1-sec |
+| Gondolf 1999, *J. Fam. Violence* (N = 840, four cities) | "Less 'pathological' than expected": **under half** showed personality-disorder evidence on the MCMI-III, about 25% showed severe mental disorder, and 60% of repeat reassaulters had no serious dysfunction (11% psychopathic profiles). | Pathology present in a large minority, absent in the majority | S1-sec |
+| Dutton, *The Abusive Personality* (borderline personality organization) | Argues abuse is rooted in a personality configuration (BPO, attachment, trauma). Disputes Gondolf's figures as deflated by social-desirability responding; Gondolf disputes the method in turn. **Both sides are partisan** in the Duluth-model dispute. | Supports the personality reading; contested | S1-sec |
+| Gottman & Jacobson (1995/1998), "cobras" (heart rate drops during conflict) | **Failed to replicate**: Meehan, Holtzworth-Munroe & Herron 2001, *J. Fam. Psychol.* 15(3) (N = 58); the only consistent finding concerned dependent personality. | The "cold, calculating" physiological marker is not established | S1-sec |
+| Johnson 1995 ("patriarchal terrorism"), later "intimate terrorism" vs. situational couple violence | Coercive control characterizes **one type** of intimate partner violence. Situational couple violence arises from escalating conflicts, not general control. | The move-set is not the whole of IPV | S1-sec |
 
 ## 4. Vaknin in the timeline
 
@@ -301,9 +333,11 @@ measure their size.
 
 **A structural observation about the model, not about Vaknin's motives.** "Nobody home" combined with
 "compulsive and incurable" yields an account in which the agent who could be held responsible disappears
-into a mechanism. The selectivity evidence (§3a.2) points instead to strategy and entitlement, which keep
-the agent accountable. Rows 2 and 5 are where his model is most at odds with the coercive-control framework
-this repo rests on.
+into a mechanism. The selectivity evidence (§3a.2, §3b) points instead to strategy and entitlement, which
+keep the agent accountable, but that evidence is a practitioner observation and fits one perpetrator subtype,
+not all of them. Rows 2 and 5 are where his model is most at odds with the coercive-control framework this
+repo rests on. The counter-evidence in §3b means that framework's own "strategy, not pathology" reading
+cannot be applied to every perpetrator either.
 
 **On provenance.** Where a claim comes from doesn't settle whether it's true, in either direction. A fraud
 conviction and an unaccredited degree don't falsify the playbook, and an insider's vantage doesn't validate
@@ -328,6 +362,9 @@ signature claims are the weakest.
 | Wetzel 2020: "traits decline with age" | Mean-level decline **with stable rank order** | Qualified |
 | Brummelman 2015: overvaluation, not low warmth | Confirmed, in normal-range narcissism in children | Qualified |
 | Ritter 2011: cognitive empathy "relatively intact" | "Dysfunctional rather than deficient" (Baskin-Sommers 2014) | Refined |
+| Bancroft **and Stark** both observe that abusers control themselves around authorities | The observation is Bancroft's; Stark supplies the strategic framing, not this evidence | Attribution narrowed to Bancroft |
+| Selectivity "points to strategy and entitlement, not personality structure" | Selectivity fits the family-only subtype; dysphoric/borderline and antisocial subtypes recur; under half of a court-mandated sample showed personality-disorder profiles | Restated as heterogeneity (§3a, §3b) |
+| BPD is "the poorest fit" for the move-set | A dysphoric/borderline perpetrator subtype recurs in typology research | Withdrawn |
 
 **Confirmed without change:**
 - Vaknin's birth date and place; 1995 conviction; *I, Psychopath*; Cold Therapy; cerebral/somatic and
@@ -343,11 +380,17 @@ signature claims are the weakest.
 A provenance discount was applied to Vaknin (credentials, conviction, self-claims of coinage). The mirror
 standard requires checking the thesis-friendly sources with the same strictness.
 
+**Met, at the operator's request in a follow-up turn:** Bancroft and Stark were checked to the same standard
+(§3b). The result cut against the framework-friendly reading in two places:
+- Stark does not supply the selectivity evidence, and he states that law has outrun the research.
+- The perpetrator-typology and prevalence literature finds personality pathology in a large minority and a
+  recurrent borderline subtype.
+
+The check moved the conclusion toward the operator's Cluster B framing and away from the analyst's "strategy,
+not pathology" framing. The analyst's own framing had been carried from memory, unchecked, while Vaknin's was
+checked line by line.
+
 **Not met this session:**
-- **Bancroft (2002) and Stark (2007):** the selectivity evidence in §3a.2 that cuts *for* this repo's
-  framework was carried from memory and not re-checked. Stark is graded elsewhere in the repo
-  (`docs/coercive-control-foundation-2026-10-03.md`). Bancroft's selectivity claim is a practitioner
-  observation from batterer-intervention work, not a controlled finding (gen.).
 - **The "restoring vs. dissolving the boundary" test** proposed in chat for the "gaslighting just means
   lying" discourse has not been run on any sample. Until it is, it remains a proposal.
 
@@ -375,3 +418,14 @@ intent.
 - afriprov.tangaza.ac.ke (Haya proverb); Wired Humanities Nahuatl dictionary and UNAM sources (*ixtli*,
   *yollotl*); DBNL (Dutch idiom); ads-l archive and barrypopik.com (Josey Wales line)
 - Wikipedia, "Narcissistic supply" (Fenichel 1938)
+- Penguin Random House and Goodreads reader notes, Bancroft *Why Does He Do That?*; Safe Space Radio
+  (Emerge role)
+- MIT Press Bookstore and OUP blog (Stark 2007); OJP abstracts of the 2009 *VAW* special issue; Stark &
+  Hester 2019, accepted manuscript (University of Bristol repository)
+- legislation.gov.uk, Serious Crime Act 2015 s.76 and SI 2015/1976
+- KrimDok and PMC1810341 (Holtzworth-Munroe & Stuart 1994 and replications)
+- KrimDok and OJP (Gondolf 1999, MCMI-III four-city study); Guilford (Dutton, *The Abusive Personality*);
+  Gondolf's reply to Dutton (IUP)
+- Library catalog abstract, Meehan, Holtzworth-Munroe & Herron 2001 (DOI 10.1037/0893-3200.15.3.394);
+  University of Washington 1998 release (Jacobson & Gottman)
+- OJP and Wikipedia (Johnson 1995/2008 typology)
