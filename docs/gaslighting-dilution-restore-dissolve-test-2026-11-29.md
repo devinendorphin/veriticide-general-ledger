@@ -4,8 +4,13 @@
 
 **Parent:** `docs/naming-the-move-set-2026-11-29.md` §7. That section proposed the test and listed it as not yet run.
 
-**The claim under test, in the operator's words (R1):** people "joking that gas lighting just means someone's
-lying" — "I think this belies yet more of that type of abuse."
+**The claim under test, in the operator's words (R1):** people who say **offhandedly** that gaslighting is just
+another term for lying — "I think this belies yet more of that type of abuse."
+
+*Operator clarification (same day):* "No what I meant by that phrase is that people say [offhandedly] that
+gaslighting is just another term for lying." The turn-1 dictation read "joking." The analyst took that
+literally and framed the target as jokes; the operator has corrected it. The target is an **offhand,
+dismissive remark**, not a joke.
 
 **The test as proposed in chat:** a critique that **restores** the term's boundary ("that's Y, not X") is
 sincere and protects the term. A critique that **dissolves** it ("it's all just lying, the word means nothing")
@@ -68,7 +73,7 @@ Failed units are **not coded from search summaries**.
 ### 1.3 Prediction (working notes, not posted)
 
 This frame captures published journalism and explainers. That genre defines its terms, so the prediction was
-that it would skew toward RESTORE. The frame does not capture the casual jokes the operator described (§4).
+that it would skew toward RESTORE. The frame does not capture the offhand remarks the operator described (§4).
 
 ## 2. Results
 
@@ -110,13 +115,23 @@ that it would skew toward RESTORE. The frame does not capture the casual jokes t
    confirmed in advance.
 2. **The "just means lying" line appears in the sample as a description of misuse, not as a thesis.** Ogren
    ("essentially the new 'sexy' term for lying") and Clairmont ("garden-variety lying") both name the
-   lying-sense *in order to reject it*. Rival explanations for the joke the operator heard, and how to tell
-   them apart:
-   - **(a)** The joke is a dissolving move.
-   - **(b)** The joke is a compressed echo of restoring critiques like these.
-   - **What distinguishes them:** whether the person joking, when asked, can say what gaslighting is beyond
-     lying. Restating the boundary supports (b). Dismissing the term supports (a). This was not tested
-     here (§4).
+   lying-sense *in order to reject it*. Rival explanations for the offhand remark the operator heard, and
+   how to tell them apart:
+   - **(a)** The remark is a dissolving move.
+   - **(b)** The remark is a compressed echo of restoring critiques like these. "People use it to mean
+     lying" shrinks to "it's just another word for lying."
+   - **(c)** The remark accurately reports a dictionary sense. Merriam-Webster's 2022 Word of the Year
+     announcement defined gaslighting as "the act or practice of grossly misleading someone especially for
+     one's own advantage." Dictionary.com records the broadened "deceptive or dishonest behavior" sense and
+     notes that people object to it (both located this session, parent doc §1 searches). On this reading,
+     the speaker is right about current usage and is not making a move at all. Note, though, that the
+     dictionary's lying-adjacent sense is itself an instance of the flattening the operator describes,
+     written down.
+   - **What distinguishes them:** ask the speaker what gaslighting is, beyond lying.
+     - Restating the boundary supports (b).
+     - Citing usage ("that's what people mean by it now") supports (c).
+     - Dismissing the term ("it's a made-up word for lying") supports (a).
+   - This was not tested here (§4).
 3. **The MIXED cases are where the operator's concern applies in this sample.** Business Insider supplies a
    sharp boundary and then recommends retiring the word. In effect, that keeps the concept and removes the
    only cross-language name for it (parent doc §1). This is a claim about effect, not about the author's
@@ -133,10 +148,11 @@ that it would skew toward RESTORE. The frame does not capture the casual jokes t
 
 Each limit below names the claim it bounds.
 
-- **The operator's target is not in the frame.** The claim under test concerns people *joking* that
-  gaslighting just means lying, which is casual speech on social media. The frame contains published
-  pieces only and **0 jokes**. These results bound the claim "the published overuse critique dissolves the
-  term" (not supported: 0 of 10). They say nothing yet about the jokes.
+- **The operator's target is not in the frame.** The claim under test concerns people who say
+  *offhandedly* that gaslighting is just another term for lying, in casual conversation, comment threads,
+  and replies. The frame contains published pieces only, which are deliberate rather than offhand, and
+  **0 offhand remarks**. These results bound the claim "the published overuse critique dissolves the term"
+  (not supported: 0 of 10). They say nothing yet about the offhand remarks.
 - **The sample is small and selected by a search engine.** n = 10, drawn from US English search rankings
   that favor high-authority outlets. A third of the frame (5 of 15) failed to fetch. The failed set includes
   the NPR piece, which quotes Abramson, and a CNN opinion piece that search summaries describe as calling
@@ -146,9 +162,11 @@ Each limit below names the claim it bounds.
 
 ## 5. What would test the operator's actual claim
 
-A sample of the jokes themselves:
-- **Source:** Reddit, Bluesky, X, or TikTok comments containing "gaslighting" together with "just means" or
-  "lying," over a fixed date window.
+A sample of the offhand remarks themselves:
+- **Source:** Reddit, Bluesky, X, or TikTok comments matching phrases such as "gaslighting is just
+  [another word / a fancy word] for lying" or "just means lying," over a fixed date window.
+- **Context per remark:** code the surrounding thread. Was the remark a reply to someone naming a harm?
+  That is where a dissolving effect would land.
 - **Codes:** the same three, plus RE-BOUND.
 - **Coding:** blind second coder.
 - **Optional:** reply-chain analysis (does anyone restore the boundary in reply, and how is that received?).

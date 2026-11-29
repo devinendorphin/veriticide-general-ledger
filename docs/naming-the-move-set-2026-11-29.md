@@ -392,7 +392,10 @@ checked line by line.
 
 **Run on published critiques:** `docs/gaslighting-dilution-restore-dissolve-test-2026-11-29.md`.
 - Published critiques, n = 10 read: RESTORE 7, MIXED 2, DISSOLVE 0, scheme gap 1.
-- The frame contains no jokes, so the operator's actual target remains untested (that file, §4–5).
+- The frame contains no offhand remarks, so the operator's actual target remains untested (that file,
+  §4–5).
+- *Operator clarification:* turn 1's "joking" meant people saying **offhandedly** that gaslighting is just
+  another term for lying.
 
 **Before that run:**
 - **The "restoring vs. dissolving the boundary" test** proposed in chat for the "gaslighting just means
