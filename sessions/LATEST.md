@@ -245,4 +245,4 @@ instruction.)*
   (`RULES.md` R5).]* Earned by the "fixed below" error. Commit or send the codes, the inclusion rule, and any
   prediction before fetching the sample.
 - **The developer-symmetry check was skipped again** (four commits, 2026-11-29). The existing note stands
-  unchanged. This entry records that it did not hold for a third session running.
+  unchanged. This entry records that it did not hold for the second consecutive logged session (after 2026-11-22/23).
