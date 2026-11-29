@@ -390,7 +390,11 @@ The check moved the conclusion toward the operator's Cluster B framing and away 
 not pathology" framing. The analyst's own framing had been carried from memory, unchecked, while Vaknin's was
 checked line by line.
 
-**Not met this session:**
+**Run on published critiques:** `docs/gaslighting-dilution-restore-dissolve-test-2026-11-29.md`.
+- Published critiques, n = 10 read: RESTORE 7, MIXED 2, DISSOLVE 0, scheme gap 1.
+- The frame contains no jokes, so the operator's actual target remains untested (that file, §4–5).
+
+**Before that run:**
 - **The "restoring vs. dissolving the boundary" test** proposed in chat for the "gaslighting just means
   lying" discourse has not been run on any sample. Until it is, it remains a proposal.
 
