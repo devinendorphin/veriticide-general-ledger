@@ -978,3 +978,20 @@ passed, but the separate load for printing hit the challenge, and its 817 charac
 DOGE capture and the test runs:
 - passed: all 65 real pages and the real Cato and PMC PDFs;
 - failed: the three non-content HTML pages, the three blank PMC renders, and both leaked Imperva PDFs.
+
+---
+
+## 2026-11-30 — Convention v0.2.2: Article IV-ter (Historical Offset) and Article VI(7)
+
+**Additive.** Inserted Article IV-ter, Historical Offset, between Article IV-bis and Article V, and added
+item 7 (Regime record) to Article VI. No existing article text was changed; the version line in the
+header now notes v0.2.2.
+
+**Why.** Endorphin objected that symmetric, conduct-triggered evidence rules assume a legal order
+"starting from day one," and asked for an offset for "5 century 6 centuries of a colonizer impunity."
+IV-ter keys every presumption to a noticed prior exclusionary regime and to benefit still held, never to
+a party's identity (IV-ter (9)), and creates no criminal liability (IV-ter (10)).
+
+**Open.** Precedent citations in the IV-ter Commentary are LOCATOR-ONLY (primary texts not captured).
+The contested beams — no cutoff date, archive debt without intent, restitution across generations — are
+stated in the Commentary.
