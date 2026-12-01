@@ -1161,3 +1161,17 @@ supplies the U.S. federal civil default of production only; the Convention state
 The claimant still bears the burden of showing that the transfer falls within (4) and, for restitution under
 (7), of tracing the benefit retained; (10) keeps the burden off an accused. The Commentary's FRE 301 paragraph
 and the Amendment Note are updated, and the open item in the PR #70 description is closed.
+
+---
+
+## 2026-12-01 — Drive second custodian for the IV-ter precedent captures (partial)
+
+The `original/` files of the eight IV-ter precedent captures were uploaded to the operator's Drive at
+`the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/` through the Google Drive connector,
+one call per file. 33 of 36 files are in Drive, and Drive's reported size matched the local size for all 33.
+Three files were **not sent** because they exceed the connector's 4.2 MB per-call limit: the Law No. 59
+Gazette PDF, and the Act 22 Gazette PDF and its WARC. This connector does not expose Drive's md5, and a direct
+Drive v3 call from this session was refused (401), so unlike the 2026-11-18 DOGE receipt there is no
+post-upload hash comparison. Local md5s are recorded for a later check. Receipt:
+`docs/evidence/custody-receipt-drive-2026-12-01.{md,json}`. **No item was promoted**; all eight remain
+`HASHED-PENDING-BACKUP`.
