@@ -1175,3 +1175,23 @@ Drive v3 call from this session was refused (401), so unlike the 2026-11-18 DOGE
 post-upload hash comparison. Local md5s are recorded for a later check. Receipt:
 `docs/evidence/custody-receipt-drive-2026-12-01.{md,json}`. **No item was promoted**; all eight remain
 `HASHED-PENDING-BACKUP`.
+
+---
+
+## 2026-12-01 — Drive second custodian for the IV-ter precedent captures: complete and read back
+
+Endorphin uploaded the three originals that the connector could not carry (the Law No. 59 Gazette PDF, and the
+Act 22 Gazette PDF and WARC) to their existing item folders, retrieving them from the pinned repository commit
+and checking them against the receipt first. All 36 files were then downloaded from Drive by file ID, and
+SHA-256, MD5, and byte count were computed from the downloaded bytes. **Every file matched the original
+receipt (36/36).** Readback receipt: `docs/evidence/custody-receipt-drive-2026-12-01-readback.json` (commit
+`3b5c515`), with an identical copy in the Drive capture folder. This closes the verification gap recorded in
+the entry above (sizes only, no post-upload hash comparison).
+
+Checked in this session against the record: all 36 readback entries match the original receipt's digests and
+sizes; the 33 connector uploads keep their original Drive file ids; the three new files are in the correct item
+folders with the expected sizes; the Drive copy of the readback receipt has the same size as the committed one.
+The first receipt now carries a note pointing to the readback.
+
+**No item was promoted.** All eight remain `HASHED-PENDING-BACKUP`. Promotion to `VERIFIED` is a separate,
+logged decision.

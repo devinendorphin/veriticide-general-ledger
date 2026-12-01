@@ -1,5 +1,10 @@
 # CUSTODY RECEIPT — Article IV-ter precedents · Drive second custodian · 2026-12-01
 
+> **Superseded in part by `custody-receipt-drive-2026-12-01-readback.json` (commit `3b5c515`).** The three files
+> listed below as not sent were later uploaded to their item folders, and all 36 files were downloaded from Drive
+> and checked: SHA-256, MD5, and byte count match this receipt for every file. The readback closes the
+> verification gap described below. This receipt is kept as the record of the first upload.
+
 *Off-platform copy of the `original/` files of the eight IV-ter precedent captures. Per-file sha256, md5, local
 and Drive-reported sizes, and Drive file ids are in `custody-receipt-drive-2026-12-01.json`.*
 

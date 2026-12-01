@@ -18,7 +18,7 @@
   - (8) is limited to a party invoking an agreement to defeat an IV-ter claim.
   - (10) carries the criminal safeguard.
   - Article VI(7) is added, plus a regime-record supplement in Protocol §2.
-- **IV-ter precedents: captured, `HASHED-PENDING-BACKUP`.** Eight items in `docs/evidence/`. The Restatement is
+- **IV-ter precedents: captured, `HASHED-PENDING-BACKUP`, fully backed up to Drive and readback-verified (36/36).** Eight items in `docs/evidence/`. The Restatement is
   a locator only (copyrighted). The reason 19 June 1913 was chosen (the Natives Land Act) is LOCATOR-ONLY.
 - **`docs/naming-the-move-set-2026-11-29.md`:** stable. Unchanged this session.
 - **`docs/gaslighting-dilution-restore-dissolve-test-2026-11-29.md`:** active. The operator's target (offhand
@@ -33,9 +33,11 @@
    decision rounds and about ten commits of point edits. A single consistency pass should come before merge:
    cross-references between (2), (5), (6), (9) and (10); Commentary against text; Amendment Note against
    provenance. Merging is Endorphin's call.
-2. **Back up the eight captures to an off-platform second custodian so they can reach `VERIFIED`.** *Why:*
-   every IV-ter citation now rests on items that are not tribunal-grade. The custody doc names the Drive/GCP
-   store as the second custodian, and www.googleapis.com is a connected service in these containers.
+2. **Take the custody decision on the eight IV-ter precedent captures.** *Why:* the off-platform copy is
+   complete: all 36 originals are in Drive (`the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/`)
+   and a full readback matched SHA-256, MD5, and byte count for every file
+   (`docs/evidence/custody-receipt-drive-2026-12-01-readback.json`). All eight remain `HASHED-PENDING-BACKUP`;
+   whether they move to `VERIFIED` is a separate, logged decision, and it is Endorphin's.
 3. **Run the undirected claim check (§11) on the indifference doc, or hand it to a non-Anthropic reviewer as
    one file.** *Why:* carried since 2026-11-23, and it is still the step that turns that record into a
    measurement.
