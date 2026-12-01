@@ -1057,3 +1057,24 @@ Government Gazette, Issue G, 10 November 1947). Repository capture pending.
 Commentary credited Endorphin personally with checking the Gazette, and the two entries and the Amendment
 Note credited the review to Endorphin alone. 6.2 Astra checked the Gazette during the review; the drafter
 did not check it. Both entries and the Amendment Note now name both reviewers and who did which work.
+
+---
+
+## 2026-12-01 — Capture: Military Government Law No. 59 (U.S. zone, Gazette Issue G, 10 November 1947)
+
+**Captured.** `docs/evidence/mg-law-59-us-zone-1947/`. Source: the Deutsche Nationale Bibliothek scan of
+the Gazette issue, hosted by Archivportal-D. `wget` WARC record (HTTP 200, `application/pdf`) and the PDF
+body are hashed in `original/manifest.json` and `original/sha256sums.txt`. The scan's title page reads
+"Law No. 59 / Restitution of Identifiable Property"; its back cover reads "Military Government Gazette …
+Issue G … 10 November 1947". Custody: `HASHED-PENDING-BACKUP` (no off-platform second custodian yet).
+
+**Transcript.** The English text of Articles 3, 4, and 15 was transcribed from page images rendered from the
+captured PDF, because the PDF's OCR layer is garbled in places. The German column is not transcribed.
+
+**Effect on the Convention.** The capture closes "repository capture pending" for Law No. 59 in the IV-ter
+Commentary. The transcript matches the Commentary's account of Articles 3, 4, and 15(2). Two paraphrases
+were replaced with the Gazette's own words: Article 4(1)(b) says "in an unusual manner and with substantial
+success" (the Commentary had "exceptional"), and Article 15(2) makes an adjudication effective "for and
+against" participants and duly served persons (the Commentary had "against"). Article 4(1) is now quoted as
+making a transaction avoidable "by a claimant" rather than described as a right of class members. The
+other IV-ter precedents remain LOCATOR-ONLY.

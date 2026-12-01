@@ -1,0 +1,2 @@
+767c7d78da64cb7488e76c31a9f3420c7d46facb83032a54a374bfecd1f54cd4  ./cms-q1.archivportal-d.de_1947-11-10_US_MRG_Nr_59_USREG_Ausgabe_G_DNB.pdf
+0979a8a11d7375029b773a1e3adf5ddbf654d4e373bea7ea547cd1ab0c3ff876  ./cms-q1.archivportal-d.de_1947-11-10_US_MRG_Nr_59_USREG_Ausgabe_G_DNB.warc.gz
