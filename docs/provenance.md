@@ -995,3 +995,39 @@ a party's identity (IV-ter (9)), and creates no criminal liability (IV-ter (10))
 **Open.** Precedent citations in the IV-ter Commentary are LOCATOR-ONLY (primary texts not captured).
 The contested beams — no cutoff date, archive debt without intent, restitution across generations — are
 stated in the Commentary.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): revision of Article IV-ter after review of PR #70
+
+**Decisions (Endorphin, review of PR #70).** IV-ter (7) is kept as an independent restitution rule. The
+deciding case: a present holder who inherited land, makes no claim that the old title was just, deploys no
+justificatory instrument, and still holds the land would defeat a restitution claim that required a fresh
+Article II act by saying nothing. The spine paragraph of the Convention's opening Note now says that
+Articles II and IV govern the criminal accusation and that IV-ter (7) is an independent basis for
+restitution; IV-ter (2) to (6) are available in either proceeding where relevant. (8) is limited to a party
+invoking an agreement to defeat a claim under IV-ter.
+
+**Text changes.** (1): the sentence equating a prior exclusionary regime with the II(2)(d) act is deleted.
+(2): an initial hearing on any evidence, including community testimony, where a regime is not established
+by official text or is contested; the finding gets the same protection from repeat proof as notice.
+(3), (4), (5), (6), (9): each rule's trigger is stated; membership in (4) and (5) is the regime's own
+classification; present enrichment is a condition of (7) only; (5) uses one practical-access test to stop
+and restart the clock. (10): availability of (2) to (6) in either proceeding. The Amendment Note's
+attribution no longer uses a pronoun. Article VI(7) now covers a finding under IV-ter(2).
+`docs/documentation-standing-protocol-v0.1.md` §2 gains a conditional regime-record supplement (not a
+seventh track, so the six-track structure AHC Module 5 imports is unchanged). `README.md` updated.
+
+**Correction.** The IV-ter Commentary said Law No. 59 presumed duress for transfers "after 1935." Articles 3
+and 4 of Law No. 59, as read by Endorphin against the Military Government Gazette, Issue G (10 November
+1947): Article 3 presumed confiscation from 30 January 1933, rebuttable by a fair price unless persecution
+denied free use of the proceeds; Article 4 gave an additional right from 15 September 1935 with stricter
+defences. The review that preceded this revision inferred that IV-ter (4) copied Article 3's weaker test;
+it copies neither article. The Commentary now calls Law No. 59 a precedent for shifting the burden and
+identifies IV-ter (4)'s rebuttal standard as the Convention's own.
+
+**Open.** The Gazette text is not captured (capture owed). An attempted capture found only the British-zone
+Law No. 59 of 1949 (Wikimedia Commons, `MilRegG59.pdf`, scanned without a text layer), which is a
+different law and was not used. Two new contested beams are named in the Commentary: whether a finding
+under IV-ter(2) binds a later party absent from the initial hearing, and how the burden-shifting rules
+operate against an accused in a criminal proceeding.
