@@ -46,6 +46,7 @@ political viability as either "just politics" or as unknowable.
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
+| 07 | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) | [07-present-holder.md](07-present-holder.md) |
 | 07 | Step-one demand (preservation · disclosure · audit · restraint) | `07-demand.md` |
 | — | Evidence store + runbook | `evidence/` · `evidence/CAPTURE-RUNBOOK.md` |
 
