@@ -37,7 +37,7 @@
    *Why:* the White Paper (captured 2026-12-01, `za-white-paper-land-policy-1997`) gives the government's reasons
    against a no-cutoff rule: ethnic politics, scattered and multiplied descendants, and overlapping claims by
    populations that held the same land in succession. The Commentary now names them as the objections (4) has to
-   meet; it does not yet answer them. Back up the two new captures to Drive before any promotion.
+   meet; it does not yet answer them. The two new captures are in Drive (sizes match, 8/8); a hash readback is owed before any promotion.
 3. **Run the undirected claim check (§11) on the indifference doc, or hand it to a non-Anthropic reviewer as
    one file.** *Why:* carried since 2026-11-23, and it is still the step that turns that record into a
    measurement.

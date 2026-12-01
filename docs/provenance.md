@@ -1241,3 +1241,14 @@ behind the date, replacing the LOCATOR-ONLY marker. It also quotes the White Pap
 as the objections IV-ter (4) has to meet. The beam's list of open difficulties gains "overlapping claims by
 populations that held the same land in succession." This is a drafter's addition, recording counter-evidence
 under R3; Endorphin has not yet ruled on how (4) answers it.
+
+---
+
+## 2026-12-01 — Drive second custodian for the two cut-off-date captures
+
+The `original/` files of `za-white-paper-land-policy-1997` and `za-natives-land-act-centenary-govza-2013` (8
+files) were uploaded through the Google Drive connector to item subfolders of
+`the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/`. All 8 are in Drive, and Drive's
+reported size matched the local size for all 8. No post-upload hash comparison was possible through the connector;
+local md5s are recorded. Receipt: `docs/evidence/custody-receipt-drive-2026-12-01-cutoff-date.{md,json}`. **No item
+was promoted**; both remain `HASHED-PENDING-BACKUP`.

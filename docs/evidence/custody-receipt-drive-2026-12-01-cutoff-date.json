@@ -1,0 +1,106 @@
+{
+  "receipt": "custody-receipt-drive-2026-12-01-cutoff-date",
+  "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/",
+  "drive_folder_id": "1XP_GekV-h58ofo3LKmf4gJWNufT_Su7e",
+  "uploaded_at": "2026-12-01T03:56Z",
+  "method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
+  "verification": "Drive-reported fileSize compared with local size. The connector does not expose Drive's md5Checksum, so no post-upload hash comparison was possible.",
+  "files": [
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "manifest.json",
+      "local_bytes": 544,
+      "sha256": "474fd966428c839c57133d2dcc79ad543fa4035f600d1d81f8f249a7423ef56a",
+      "md5": "c5b119efb7aba979dc4ac0959cfd481f",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1O9DoSiozg9Krw73yzHAVz1ihcWb-av5F",
+      "drive_bytes": 544,
+      "size_match": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "sha256sums.txt",
+      "local_bytes": 212,
+      "sha256": "b0e15abefb7344ac3e7fdf748955afc247e8bde4eaef7e55859cfcd21d1b66e0",
+      "md5": "b9187cfddee134feaa9deaf564706ec4",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1O_DWzbSrzeUaJ987yFhDroxf6eOXNQ9Y",
+      "drive_bytes": 212,
+      "size_match": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "www.gov.za_whitepaperlandreform.pdf",
+      "local_bytes": 769016,
+      "sha256": "578a5c363b87ba00bebdb20a509beca1ccb04ce77c20f1d7e900900bc4e96d86",
+      "md5": "8a8d94a32826c961f066bc26174ba9e1",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "status": "IN-DRIVE",
+      "drive_file_id": "10r2jUdVQd35QPYgLC8beYpZWGUqk-88b",
+      "drive_bytes": 769016,
+      "size_match": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "www.gov.za_whitepaperlandreform.warc.gz",
+      "local_bytes": 724758,
+      "sha256": "934aa572fa33bef05be7c113cfaf28b41aa26e572f67797a3f1cef23eb79cc9d",
+      "md5": "ae84c9695d5c79200266723e64fad452",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1hYHq8Tckww9NiWlqPDx-JpOrcFELepGH",
+      "drive_bytes": 724758,
+      "size_match": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "manifest.json",
+      "local_bytes": 534,
+      "sha256": "4890e4def9e463424cc7d8a5525c298b660fc1aafe9c3b1981f549be3c4ee1dc",
+      "md5": "81c6812894ddb2a2d5c15afde0a1c1c6",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1GohZzI45l5xKpZGThuKTHJQo7SwAQo5p",
+      "drive_bytes": 534,
+      "size_match": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "sha256sums.txt",
+      "local_bytes": 195,
+      "sha256": "7d45c3d8c75f0bc8795c8d6e6e6862dc3944d3611b9688ffff2ad741477ae9a7",
+      "md5": "51bc6321f3a7fb0f83efbe6a628bfb38",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1WYb1pUKU1cI2RSJj1YlXYVXTLU90whKj",
+      "drive_bytes": 195,
+      "size_match": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "www.gov.za_node_625965.html",
+      "local_bytes": 34483,
+      "sha256": "10f4c7391ff742fbf65d82b2f9ae2ecea0381ad2b3f5307bf0eddb938665944c",
+      "md5": "802b2edff5508582fe98d26b51a48545",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1Jjo2LUurev55lZ_128DEWVK6haEeUuwY",
+      "drive_bytes": 34483,
+      "size_match": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "www.gov.za_node_625965.warc.gz",
+      "local_bytes": 14326,
+      "sha256": "7cc5e5110f71a7b8162d44686a9cf0494450b58a0d89953d77b6addbd8f09d28",
+      "md5": "3d32cabd3b27ecaac79e6c68780664a2",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "status": "IN-DRIVE",
+      "drive_file_id": "1KwAmPzWn_R5KJypqZWzmzkD9_vmx3xSL",
+      "drive_bytes": 14326,
+      "size_match": true
+    }
+  ]
+}
