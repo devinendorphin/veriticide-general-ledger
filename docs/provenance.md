@@ -1180,12 +1180,12 @@ post-upload hash comparison. Local md5s are recorded for a later check. Receipt:
 
 ## 2026-12-01 — Drive second custodian for the IV-ter precedent captures: complete and read back
 
-During the review of PR #70, the three originals that the connector could not carry (the Law No. 59 Gazette PDF,
-and the Act 22 Gazette PDF and WARC) were uploaded to their existing item folders, retrieved from the pinned
-repository commit and checked against the receipt first. *(Attribution corrected 2026-12-01: an earlier version
-of this entry said Endorphin uploaded them. The person who did the uploads and the readback reported them in this
-session and said it was not Endorphin. Endorphin's act in this sequence is the promotion decision recorded in the
-next entry.)* All 36 files were then downloaded from Drive by file ID, and
+6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED.
+
+The three originals that the connector could not carry (the Law No. 59 Gazette PDF, and the Act 22 Gazette PDF and
+WARC) were uploaded to their existing item folders, retrieved from the pinned repository commit and checked against
+the receipt first. *(Attribution corrected 2026-12-01: an earlier version of this entry said Endorphin uploaded
+them.)* All 36 files were then downloaded from Drive by file ID, and
 SHA-256, MD5, and byte count were computed from the downloaded bytes. **Every file matched the original
 receipt (36/36).** Readback receipt: `docs/evidence/custody-receipt-drive-2026-12-01-readback.json` (commit
 `3b5c515`), with an identical copy in the Drive capture folder. This closes the verification gap recorded in
@@ -1275,6 +1275,7 @@ corrected here:
 - **"Every capture."** The Commentary said every capture was read back with matching hashes. Only the first eight
   were; the two cut-off-date captures have sizes matched and await a hash readback. It now says "Those first eight
   captures."
-- **Readback attribution.** The readback entry above said Endorphin uploaded the three large originals. The person
-  who did the uploads and the readback reported them in this session and said it was not Endorphin. The entry is
-  corrected in place with a marked note; the separate promotion decision remains Endorphin's.
+- **Readback attribution.** The readback entry above said Endorphin uploaded the three large originals. It now
+  reads: "6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED." The entry is corrected in place with a marked note.
+- **(4) and (5) summary.** The Commentary's "Paragraphs (4) and (5) do turn on membership" is replaced: "Paragraph
+  (4) uses the regime's classification. Paragraph (5) uses it when a claim descends through an excluded population."

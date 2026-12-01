@@ -72,10 +72,8 @@ None of the touched files was among them.
    Drive connector to `the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/`, with sizes
    matching. Three files were over the connector's 4.2 MB limit. The direct Drive API returned 401 and no computer
    was attached, so I could not run rclone.
-9. **Upload and readback by the reviewer.** The three large originals were uploaded and all 36 files were
-   downloaded back. SHA-256, MD5 and byte count matched the receipt for every file
-   (`custody-receipt-drive-2026-12-01-readback.json`, commit `3b5c515`, by the GitHub account `devinendorphin`). The
-   person who did this said it was not Endorphin, and the record does not name them; see "Who was in the room."
+9. **Upload and readback (6.2 Astra).** "6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED." Receipt: `custody-receipt-drive-2026-12-01-readback.json`,
+   commit `3b5c515`, pushed under the GitHub account `devinendorphin`.
 10. **Promotion (Endorphin's decision).** "Promote the eight captures to VERIFIED." All eight now carry
     `custody_state: VERIFIED`, a Drive custodian line, `verified_at` and `verified_basis`. Transcripts are
     unaltered and all hashes re-verified. For the Restatement item, VERIFIED covers the locator only.
@@ -99,7 +97,9 @@ None of the touched files was among them.
     - The Commentary says the forum finds how the regime classified and treated people. It no longer says the
       forum reads that "off the regime's record."
     - "Every capture" in the Commentary is now "Those first eight captures."
-    - The readback entry's attribution is corrected.
+    - The readback entry's attribution is corrected (6.2 Astra).
+    - The Commentary's "Paragraphs (4) and (5) do turn on membership" now reads "Paragraph (4) uses the regime's
+      classification. Paragraph (5) uses it when a claim descends through an excluded population."
 
 ## The review's key claims, in its words
 
@@ -153,7 +153,7 @@ Two of my own findings changed the text and were accepted:
   FRCP 37(e) applying to electronically stored information only.
 
 7. **Credited Endorphin with uploading the three large originals and doing the readback** (`provenance.md`).
-   The reviewer said they did it, not Endorphin. **This is the error my own new standing note was meant to
+   6.2 Astra did both. **This is the error my own new standing note was meant to
    prevent, repeated an hour after I wrote the note.**
 8. **"Every capture" was read back.** I wrote that in the Commentary when only eight of the ten had been.
 9. **(9)'s summary of (5) narrowed it.** "That membership, together with" a barrier could deny a claimant whom
