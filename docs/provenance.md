@@ -1112,3 +1112,37 @@ statements were corrected against the captured text:
 
 Act 34, s. 20(1)(c) ("the applicant has made a full disclosure of all relevant facts") is now quoted for
 IV-ter (8). FRE 201(b) matches the Commentary as written.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (5) discovery ground; Commentary corrections
+
+**Review.** Endorphin and 6.2 Astra reviewed the precedent captures. The discovery ground for (5), its
+threshold ("enough to bring the claim"), and the parcel example are from that review.
+
+**Text change.** IV-ter (5) keeps its first sentence. Its final sentence is replaced: the period also does not
+run while the regime's handling of records, or a later controller's, prevented the claimant from reasonably
+discovering facts necessary to bring the claim, judged on all sources available in practice, including
+community testimony and oral history; (6) applies where records are missing; the period begins or resumes
+when a competent forum is available in law and in practice and those facts are reasonably discoverable.
+IV-ter (9) states (5)'s triggers accordingly.
+
+**Correction (Alexander).** The Commentary, the earlier capture entry above, and the item's transcript said
+the courts held that the tolling circumstances "had dissipated by the 1960s." That was the District Court's
+finding. The Tenth Circuit declined to "pinpoint an exact date," pointed to 1960s civil-rights legislation for
+access and to evidence available in the massacre's immediate aftermath and at the latest in 1982 for
+information, and held that the District Court could find both sufficiently available before February 2001.
+Checked against the captured opinion before the change. The Commentary and transcript now say this; the
+transcript adds the passage verbatim and is rehashed.
+
+**Commentary additions.** FRE 201(e)–(f) cited as parallels to the later-party hearing in (2) and the
+criminal safeguard in (10). Against FRE 301, the effect of each burden rule is stated separately: (3)
+expressly places the burden of showing on the proponent, on that issue; (4)'s text does not say whether its
+rebuttal burden is one of production or persuasion; (6) is a rule of weight and does not by itself allocate
+the risk of non-persuasion on the underlying claim.
+
+**Capture.** `docs/evidence/za-interim-constitution-1993-s121/`: s. 121(1)–(3) of the 1993 interim
+Constitution (Department of Justice compiled text, justice.gov.za), `HASHED-PENDING-BACKUP`. Section 121(2)(a)
+("at any time after a date to be fixed by the Act") read with s. 2(3) of Act 22 ("19 June 1913") establishes
+the cutoff; the Commentary now cites both. The historical reason for the date (the Natives Land Act of 1913)
+remains a separate claim, LOCATOR-ONLY. The Act 22 transcript now points to the s. 121 capture and is rehashed.

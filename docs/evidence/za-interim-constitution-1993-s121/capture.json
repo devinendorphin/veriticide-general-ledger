@@ -1,0 +1,20 @@
+{
+  "item_id": "za-interim-constitution-1993-s121",
+  "source_url": "https://www.justice.gov.za/legislation/constitution/history/INTERIM/INTERIM.PDF",
+  "source_urls": [
+    "https://www.justice.gov.za/legislation/constitution/history/INTERIM/INTERIM.PDF"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Section 121(1)-(3) copied from the PDF text layer.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:34:48Z",
+  "bears_date": "1993 (Act 200 of 1993; compiled text with amendment notes; repealed by the 1996 Constitution)",
+  "grade": "P1 (Department of Justice compiled text; justice.gov.za)",
+  "track": "reference",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "sha256_transcript": "96617c44c4306ba2f509febd093116ed2dd27d769e193960f66d7157794c545c",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git)"
+  ],
+  "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). WARC response HTTP 200 application/pdf; text layer checked 2026-12-01 (s. 121). VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary with Act 22 of 1994, s. 2(3), for the 19 June 1913 cutoff."
+}

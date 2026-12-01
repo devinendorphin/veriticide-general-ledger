@@ -34,8 +34,8 @@
 ## What this text does and does not establish
 
 - **Establishes:** the Act as enacted fixes 19 June 1913 as the date contemplated in section 121(2)(a) of the Constitution (the 1993 interim Constitution, Act 200 of 1993).
-- **Does not itself state:** that restitution reaches only dispossession *after* that date. That limit is in section 121(2)(a) of the 1993 Constitution, which is not captured here. The Act was later amended (including by Act 63 of 1997); the amended text is not captured here.
-- **Does not state:** that 19 June 1913 is the date of the Natives Land Act. That identification is not in this text.
+- **Does not itself state:** that restitution reaches only dispossession *after* that date. That limit is in section 121(2)(a) of the 1993 Constitution ("at any time after a date to be fixed by the Act"), captured separately as `za-interim-constitution-1993-s121`. Read together, the two texts set the cutoff. The Act was later amended (including by Act 63 of 1997); the amended text is not captured here.
+- **Does not state:** why 19 June 1913 was chosen. The historical explanation (the Natives Land Act of 1913) is a separate claim, not established by this text or by s. 121.
 
 ## Custody
 
