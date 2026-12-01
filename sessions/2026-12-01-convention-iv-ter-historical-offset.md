@@ -1,7 +1,7 @@
 # Session 2026-12-01: Convention Article IV-ter (Historical Offset), review of PR #70, precedent captures
 
 **Branches:** `ccr-9cc53bb5-g7sfrk` (session branch) and `claude/convention-iv-ter-historical-offset` (PR #70's head).
-Both branches carry this log and `LATEST.md`, which reach main when PR #70 merges. The log was first written after the decision rounds and brought current at the end of the session (see "After the first log"). **PR #70 is open, in draft, not merged.**
+The log was first written after the decision rounds and brought current at the end of the session (see "After the first log"). **PR #70 was squash-merged into main on 2026-12-01 as `c8b590d`**, at Endorphin's instruction, after the read-through and the final attribution and Commentary edits (`f50e097`).
 
 **Files touched:**
 - `docs/convention-on-veriticide-v0.2.md`: spine note, Article IV-ter (revised throughout), Commentary, Amendment Note, Article VI(7)
