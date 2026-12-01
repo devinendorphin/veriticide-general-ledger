@@ -1019,8 +1019,8 @@ attribution no longer uses a pronoun. Article VI(7) now covers a finding under I
 seventh track, so the six-track structure AHC Module 5 imports is unchanged). `README.md` updated.
 
 **Correction.** The IV-ter Commentary said Law No. 59 presumed duress for transfers "after 1935." Articles 3
-and 4 of Law No. 59, as read by Endorphin against the Military Government Gazette, Issue G (10 November
-1947): Article 3 presumed confiscation from 30 January 1933, rebuttable by a fair price unless persecution
+and 4 of Law No. 59, verified against the 1947 U.S.-zone Gazette (Military Government Gazette, Issue G,
+10 November 1947): Article 3 presumed confiscation from 30 January 1933, rebuttable by a fair price unless persecution
 denied free use of the proceeds; Article 4 gave an additional right from 15 September 1935 with stricter
 defences. The review that preceded this revision inferred that IV-ter (4) copied Article 3's weaker test;
 it copies neither article. The Commentary now calls Law No. 59 a precedent for shifting the burden and
@@ -1046,6 +1046,9 @@ the Convention's opening note and in `README.md` by one sentence: "Articles II a
 accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains
 enriched."
 
-**Provenance.** Endorphin checked Articles 3, 4, and 15(2) of Law No. 59 against the 1947 U.S.-zone text
-(Military Government Gazette, Issue G, 10 November 1947). Status: primary text verified, repository capture
-pending.
+**Provenance.** Articles 3, 4, and 15(2) of Law No. 59 verified against the 1947 U.S.-zone Gazette (Military
+Government Gazette, Issue G, 10 November 1947). Repository capture pending.
+
+**Attribution corrected.** Earlier drafts of this entry, the 2026-12-01 entry above, and the IV-ter
+Commentary credited Endorphin personally with checking the Gazette. The scan was verified in the PR #70
+review; nothing in the record shows Endorphin checked it personally, and the drafter did not check it.
