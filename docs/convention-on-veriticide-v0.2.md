@@ -233,7 +233,7 @@ Endorphin dictated the objection on 30 November 2026: symmetric rules "would be 
 
 The drafting conversation first proposed only symmetric, conduct-triggered weight rules. Endorphin's objection was that symmetric rules starting from day one preserve whatever the earlier rules produced. The objection was accepted, and this Article is the change.
 
-**Draft revision (2026-12-01), Endorphin's review of PR #70.**
+**Draft revision (2026-12-01), review of PR #70.** Endorphin and 6.2 Astra reviewed PR #70. Endorphin raised the objection that opening a fair forum today leaves intact what centuries of exclusion produced. During the review, 6.2 Astra checked Articles 3, 4, and 15(2) against the 1947 U.S.-zone Gazette.
 
 - (7) is kept as an independent restitution rule, for the deciding case set out in the Commentary. The spine note now says that Articles II and IV govern the criminal accusation and that IV-ter (7) is an independent basis for restitution; (2) to (6) are available in either proceeding where relevant (IV-ter (10)).
 - (8) is limited to a party invoking an agreement to defeat a claim under this Article. As first drafted, it required a forum to refuse recognition to any covered agreement lacking the disclosure condition, even where nobody sought restitution.

@@ -1000,7 +1000,9 @@ stated in the Commentary.
 
 ## 2026-12-01 — Convention v0.2.2 (draft): revision of Article IV-ter after review of PR #70
 
-**Decisions (Endorphin, review of PR #70).** IV-ter (7) is kept as an independent restitution rule. The
+**Review.** Endorphin and 6.2 Astra reviewed PR #70. Endorphin raised the objection that opening a fair forum today leaves intact what centuries of exclusion produced. During the review, 6.2 Astra checked Articles 3, 4, and 15(2) against the 1947 U.S.-zone Gazette.
+
+**Decisions.** IV-ter (7) is kept as an independent restitution rule. The
 deciding case: a present holder who inherited land, makes no claim that the old title was just, deploys no
 justificatory instrument, and still holds the land would defeat a restitution claim that required a fresh
 Article II act by saying nothing. The spine paragraph of the Convention's opening Note now says that
@@ -1022,7 +1024,7 @@ seventh track, so the six-track structure AHC Module 5 imports is unchanged). `R
 and 4 of Law No. 59, verified against the 1947 U.S.-zone Gazette (Military Government Gazette, Issue G,
 10 November 1947): Article 3 presumed confiscation from 30 January 1933, rebuttable by a fair price unless persecution
 denied free use of the proceeds; Article 4 gave an additional right from 15 September 1935 with stricter
-defences. The review that preceded this revision inferred that IV-ter (4) copied Article 3's weaker test;
+defences. The drafter's analysis of PR #70 inferred that IV-ter (4) copied Article 3's weaker test;
 it copies neither article. The Commentary now calls Law No. 59 a precedent for shifting the burden and
 identifies IV-ter (4)'s rebuttal standard as the Convention's own.
 
@@ -1036,7 +1038,9 @@ operate against an accused in a criminal proceeding.
 
 ## 2026-12-01 (later) — Convention v0.2.2 (draft): three pre-merge edits to Article IV-ter
 
-**Decisions (Endorphin).** (1) IV-ter (2): a finding is carried forward with its evidence; a later party who
+**Review.** Endorphin and 6.2 Astra reviewed PR #70. Endorphin raised the objection that opening a fair forum today leaves intact what centuries of exclusion produced. During the review, 6.2 Astra checked Articles 3, 4, and 15(2) against the 1947 U.S.-zone Gazette.
+
+**Decisions.** (1) IV-ter (2): a finding is carried forward with its evidence; a later party who
 lacked a meaningful opportunity to contest it may identify the points disputed and be heard on them.
 Precedent cited: Law No. 59, Article 15(2). (2) IV-ter (10): in a criminal proceeding the forum may consider
 evidence of a regime's operation, the prosecution must prove every Article II element beyond reasonable
@@ -1050,5 +1054,6 @@ enriched."
 Government Gazette, Issue G, 10 November 1947). Repository capture pending.
 
 **Attribution corrected.** Earlier drafts of this entry, the 2026-12-01 entry above, and the IV-ter
-Commentary credited Endorphin personally with checking the Gazette. The scan was verified in the PR #70
-review; nothing in the record shows Endorphin checked it personally, and the drafter did not check it.
+Commentary credited Endorphin personally with checking the Gazette, and the two entries and the Amendment
+Note credited the review to Endorphin alone. 6.2 Astra checked the Gazette during the review; the drafter
+did not check it. Both entries and the Amendment Note now name both reviewers and who did which work.
