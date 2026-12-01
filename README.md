@@ -94,7 +94,7 @@ The domains the ledger covers — the organs through which the one mechanism (ab
 
 ## Framework documents
 
-The framework operates in **three registers**, all in `docs/`. The load-bearing spine is **Convention Article II (definition) and Article IV (pattern evidence)**, which govern the criminal accusation. **Article IV-ter (7)** (draft, v0.2.2) is a second, independent basis for restitution, to the extent a present holder remains enriched by what a prior exclusionary regime produced. Everything else cites into these and carries no independent authority (see the Convention's "The spine, and what is annex to it").
+The framework operates in **three registers**, all in `docs/`. **Articles II and IV govern the criminal accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains enriched.** (Convention; Art. IV-ter is draft v0.2.2.) Everything else cites into these and carries no independent authority (see the Convention's "The spine, and what is annex to it").
 
 **Hot register — the naming that does not sand down**
 
@@ -106,7 +106,7 @@ The framework operates in **three registers**, all in `docs/`. The load-bearing 
 
 | Document | Path | Purpose |
 |---|---|---|
-| Draft Convention on Veriticide v0.2 | `docs/convention-on-veriticide-v0.2.md` | Elements of the crime (Art. II), pattern evidence (Art. IV), **interested dismissal (Art. IV-bis)**, historical offset and restitution (Art. IV-ter, draft v0.2.2), standing (Art. V). Art. II/IV is the spine of the whole framework |
+| Draft Convention on Veriticide v0.2 | `docs/convention-on-veriticide-v0.2.md` | Elements of the crime (Art. II), pattern evidence (Art. IV), **interested dismissal (Art. IV-bis)**, historical offset and restitution (Art. IV-ter, draft v0.2.2), standing (Art. V). Articles II and IV govern the criminal accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains enriched. |
 | ↳ Reflexivity Clause (annex) v0.1 | `docs/reflexivity-clause-v0.1.md` | Working-register **annex to Convention Art. IV-bis**: the field discriminator + the corpus-level-deference evidentiary account. The operative clause now lives in the Convention |
 
 **Working register — how to document in the field, and how to classify**

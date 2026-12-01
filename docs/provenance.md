@@ -1031,3 +1031,21 @@ Law No. 59 of 1949 (Wikimedia Commons, `MilRegG59.pdf`, scanned without a text l
 different law and was not used. Two new contested beams are named in the Commentary: whether a finding
 under IV-ter(2) binds a later party absent from the initial hearing, and how the burden-shifting rules
 operate against an accused in a criminal proceeding.
+
+---
+
+## 2026-12-01 (later) — Convention v0.2.2 (draft): three pre-merge edits to Article IV-ter
+
+**Decisions (Endorphin).** (1) IV-ter (2): a finding is carried forward with its evidence; a later party who
+lacked a meaningful opportunity to contest it may identify the points disputed and be heard on them.
+Precedent cited: Law No. 59, Article 15(2). (2) IV-ter (10): in a criminal proceeding the forum may consider
+evidence of a regime's operation, the prosecution must prove every Article II element beyond reasonable
+doubt, and the accused bears no presumption or burden under (3), (4), or (6). The contested beam on this
+point is removed from the Commentary. (3) The "spine of the entire/whole framework" wording is replaced in
+the Convention's opening note and in `README.md` by one sentence: "Articles II and IV govern the criminal
+accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains
+enriched."
+
+**Provenance.** Endorphin checked Articles 3, 4, and 15(2) of Law No. 59 against the 1947 U.S.-zone text
+(Military Government Gazette, Issue G, 10 November 1947). Status: primary text verified, repository capture
+pending.
