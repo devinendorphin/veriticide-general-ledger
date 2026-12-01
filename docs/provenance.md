@@ -1279,3 +1279,47 @@ corrected here:
   reads: "6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED." The entry is corrected in place with a marked note.
 - **(4) and (5) summary.** The Commentary's "Paragraphs (4) and (5) do turn on membership" is replaced: "Paragraph
   (4) uses the regime's classification. Paragraph (5) uses it when a claim descends through an excluded population."
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (1-bis), (2-bis), host holder under (7), captured forum, VI(7)
+
+**Source.** Endorphin supplied the text as a unified diff against `e61da19`, pasted without comment. Applied
+verbatim; the paste's last hunk was one trailing context line short and was applied with `git apply
+--recount`. No wording is the drafter's.
+
+**Changed.** New IV-ter (1-bis) (scale: household to state; a rule may single out one person) and (2-bis)
+(temporary protection pending a determination under (2), ancillary to a claim under (7); 48-hour expiry
+without notice; 14-day lapse). (2): "official record of an official practice" → "official record of a
+practice"; private directions and institutional records may be proved, not noticed on their author's
+authority. (7): a host institution may be the present holder, on tracing; hosting, record-keeping, or
+non-intervention alone does not establish receipt or retention. (9) adds the (2-bis) trigger. (10) and the
+spine note enumerate (2), (3), (4), (5), (6); (10) bars reliance on a (2-bis) application or disposition in a
+criminal proceeding and makes a carried-forward finding non-binding on the accused and the criminal
+factfinder. Commentary adds "Where the forum is captured." VI(7) adds a restricted (2-bis) supplement.
+
+**Open (raised by the drafter at application, not yet decided).** Listed in the session reply of this date:
+(1)'s text vs (1-bis); "(2) to (6)" ranges left in the Commentary; the Protocol §2 supplement no longer
+matching VI(7); the version header's "No existing article text is changed."
+
+---
+
+## 2026-12-01 — Convention v0.2.3: five follow-up corrections to the IV-ter amendments
+
+**Source.** Endorphin decided the text of all five corrections after the drafter raised them on applying the
+preceding entry's diff. The drafter's own wording is limited to the v0.2.3 Amendment Note, the header
+version line, the Protocol §2 checklist's arrangement, and the README version label.
+
+**Changed.** (1) IV-ter (1) now carries the definition: a body of law, a rule, or a settled practice that
+subjected a population or a person singled out under (1-bis) to (a)–(d). (1-bis) loses "A rule qualifies only
+if it produced at least one of the effects in (1)" and "A rule may single out one person," and gains, before
+its Article II sentence, a rule reading references to the affected population and its members to include a
+singled-out person, for IV-ter alone. (2) The Commentary's discovery-ground paragraph and restitution bullet
+list (2), (3), (4), (5), and (6); the v0.2.2 Amendment Note keeps "(2) to (6)." (3) Protocol §2 supplement
+uses VI(7)'s wording and gains the (2-bis) checklist, with the 48-hour and 14-day deadlines recorded
+separately and the operative clauses quoted from (2-bis). Custody stays under Track F. (4) Title "Working
+Text v0.2.3"; introductory prose "version 0.2.3"; the v0.2.2 header line is in the past tense; a dated v0.2.3
+Amendment Note is added after the v0.2.2 note, which is unchanged. (5) IV-ter (9)'s (2-bis) trigger states
+the reasonable-grounds standard for both the rule's operation and the risk from delay.
+
+**Resolves.** The four open items in the preceding entry.

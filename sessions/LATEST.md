@@ -1,67 +1,58 @@
-# LATEST: continuity seed (2026-12-01)
+# LATEST: continuity seed (2026-12-01, later)
 
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
-**Last session:** `sessions/2026-12-01-convention-iv-ter-historical-offset.md`. Its branches are
-`ccr-9cc53bb5-g7sfrk` and PR #70's head `claude/convention-iv-ter-historical-offset`. **PR #70 was squash-merged
-into main on 2026-12-01 as `c8b590d`.** The 2026-11-29 session merged via PR #68
-(`sessions/2026-11-29-naming-the-move-set.md`). Its priorities are carried below.
+**Last session:** `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md`, branch
+`ccr-792ade65-jmp25e`, PR #75 (draft opened by Endorphin; merged into main at session end on Endorphin's
+instruction). The session before it: `sessions/2026-12-01-convention-iv-ter-historical-offset.md` (PR #70,
+squash-merged as `c8b590d`).
 
 ## Project state
 
-- **Convention v0.2.2, Article IV-ter (Historical Offset): active, in draft on PR #70.**
-  - Spine sentence: "Articles II and IV govern the criminal accusation. Article IV-ter(7) independently governs
-    restitution to the extent the present holder remains enriched."
-  - (2) adds an initial hearing and a later party's right to be heard.
-  - (4) puts the burden of persuasion on the transferee.
-  - (5) has two grounds: forum access, and discovery.
-  - (8) is limited to a party invoking an agreement to defeat an IV-ter claim.
-  - (10) carries the criminal safeguard.
-  - Article VI(7) is added, plus a regime-record supplement in Protocol §2.
-- **IV-ter precedents: captured, `VERIFIED` (promoted 2026-12-01 on Endorphin's instruction; Drive readback 36/36).** Eight items in `docs/evidence/`. The Restatement is
-  a locator only (copyrighted). The reason 19 June 1913 was chosen (the Natives Land Act) is LOCATOR-ONLY.
-- **`docs/naming-the-move-set-2026-11-29.md`:** stable. Unchanged this session.
-- **`docs/gaslighting-dilution-restore-dissolve-test-2026-11-29.md`:** active. The operator's target (offhand
-  remarks) is still untested.
-- **`docs/indifference-screen-researcher-cohort-2026-11-22.md`:** active (v13). Unchanged.
-- **Ledger / `cases/`:** unchanged. The dissolving-move Pattern Registry candidate is still proposed, not entered.
-- **Developer-symmetry check:** run before every commit this session (held). The same four pre-existing docs fail.
+- **Convention v0.2.3, Article IV-ter: active, merged (PR #75).**
+  - (1) defines a prior exclusionary regime as a body of law, a rule, or a settled practice that subjected a
+    population or a person singled out under (1-bis) to (a)–(d).
+  - (1-bis) scale (household to state, no formal office), the enforcer test, dating, and the single-person
+    designation test ("To determine whether a rule singled out one person, … that those enforcing it applied
+    …"). For IV-ter alone, population references include that person.
+  - (2-bis) temporary protection, ancillary to a claim under (7): 48 hours for an order without notice; 14
+    calendar days from the first order to hearing and decision. No criminal use (10).
+  - (7) host institution as present holder, on tracing. Commentary: "Where the forum is captured."
+  - Spine note, (10), and Commentary list (2), (3), (4), (5), (6) individually; the v0.2.2 Amendment Note keeps
+    "(2) to (6)" as history.
+  - VI(7) restricted (2-bis) supplement; Protocol §2 supplement aligned and carries the (2-bis) checklist.
+- **IV-ter precedents:** unchanged (eight `VERIFIED`; two cut-off-date captures `HASHED-PENDING-BACKUP`).
+- **`docs/naming-the-move-set-2026-11-29.md`:** stable. **Gaslighting dilution test:** active, operator's
+  target untested. **Indifference screen (v13):** active. **Ledger / `cases/`:** unchanged.
+- **Developer-symmetry checker:** same four pre-existing failures; none touched.
 
 ## Top 3 priorities next session
 
-1. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
-   *Why:* the White Paper (captured 2026-12-01, `za-white-paper-land-policy-1997`) gives the government's reasons
-   against a no-cutoff rule: ethnic politics, scattered and multiplied descendants, and overlapping claims by
-   populations that held the same land in succession. The Commentary now names them as the objections (4) has to
-   meet; it does not yet answer them.
-2. **Hash readback of the two cut-off-date captures, then the promotion decision.** *Why:* their 8 files are in
-   Drive with matching sizes (`docs/evidence/custody-receipt-drive-2026-12-01-cutoff-date.*`), but no post-upload
-   hash comparison has been made. A readback like the one for the first 36 files closes it; promotion stays a
-   separate, logged decision.
-3. **Run the undirected claim check (§11) on the indifference doc, or hand it to a non-Anthropic reviewer as
-   one file.** *Why:* carried since 2026-11-23, and it is still the step that turns that record into a
-   measurement.
+1. **Run PR #75's two review cases against the merged text.** *Why:* the PR asked for them and the merge came
+   before any review. (a) A single adverse decision alleged to show a rule: does (1-bis) ("An adverse decision
+   on its own establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and
+   the enforcer differ? (b) Competing (2-bis) applications: does the second paragraph of (2-bis) give both
+   parties a fair chance to answer, inside 48 hours and 14 days?
+2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
+   *Why:* carried; the Commentary names the objections and does not yet answer them.
+3. **Hash readback of the two cut-off-date captures, then the promotion decision.** *Why:* carried; sizes match
+   in Drive but no post-upload hash comparison exists.
 
 **Carried open items:**
-- From 2026-11-29 and earlier, all unchanged:
-  - operator rulings on §7.2(b) funders, §9.4 "admit," and Entry 8 wording;
-  - platform access for the social-media sample;
-  - whether to enter the dissolving-move candidate;
-  - the four pre-existing symmetry failures;
-  - verify the (gen.) idiom rows;
-  - the RE-BOUND (WIDEN) code;
-  - a hub GLOSSARY check of the naming doc;
-  - everything carried from 2026-11-23 and the 2026-10-10 archive (see the 2026-11-29 seed in git history).
+- From 2026-11-29 and earlier, unchanged (see the previous seed in git history): operator rulings on §7.2(b)
+  funders, §9.4 "admit," Entry 8 wording; social-media sample access; the dissolving-move candidate; the four
+  symmetry failures; (gen.) idiom rows; RE-BOUND (WIDEN); hub GLOSSARY check of the naming doc; the undirected
+  claim check (§11) on the indifference doc.
+- From the earlier 2026-12-01 session: contested beams in the IV-ter Commentary (no cutoff date; regime from
+  testimony; archive debt without intent; restitution across generations; reach of (3)); proposed hub agreement
+  on naming every contributor (not applied).
 - From this session:
-  - Contested beams named in the IV-ter Commentary:
-    - no cutoff date;
-    - establishing a regime from testimony;
-    - archive debt without intent;
-    - restitution across generations;
-    - the reach of (3).
-  - Glossary candidates for the hub: "prior exclusionary regime," "archive debt," "historical offset."
-  - Proposed hub agreement on naming every contributor and their work (session log; not applied).
-  - IV-ter (2)–(6) as candidate imports for AHC Module 5. Nothing imports them yet.
+  - Whether (2-bis)'s household-scale measures sit with Article V(4) on a reviewer's reading (Claude found no
+    conflict; untested).
+  - Glossary candidates for the hub: "prior exclusionary regime" (use the v0.2.3 definition), "archive debt,"
+    "historical offset." Hub ATLAS/GLOSSARY not checked this session.
+  - IV-ter (2), (3), (4), (5), and (6) as candidate imports for AHC Module 5 (not "(2)–(6)", which would now
+    include (2-bis)). Nothing imports them yet.
 
 ## Standing notes
 
@@ -275,3 +266,15 @@ instruction.)*
 - **A fast-forward go-ahead covers the commit named.** *[Claude's rule, non-binding.]* Pushing later commits to
   someone else's PR branch needs a fresh go-ahead, or at least a plain statement in the same turn. Claude did the
   second, not the first, five times this session.
+
+### From the 2026-12-01 (later) session
+
+- **"Whether" keeps the question open.** Endorphin, verbatim (2026-12-01): "'Whether' matters here. It gives
+  'that person' an antecedent while leaving the forum to decide, on the evidence, whether the rule singled anyone
+  out."
+  - *Claude's operationalization (Claude's wording):* *[Non-binding until Endorphin adopts it (`RULES.md` R5).]*
+    a drafting fix must not presuppose the fact the forum has to find. Earned by Claude's proposed "Where a rule
+    singles out one person," which did.
+- **Word-diff every "one-sentence" change before confirming it.** *[Claude's rule, non-binding until Endorphin
+  adopts it.]* Earned by `50197c2`, whose one sentence carried a second, unintended deletion ("that those
+  enforcing it").
