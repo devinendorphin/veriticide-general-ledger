@@ -1,0 +1,24 @@
+{
+  "item_id": "za-interim-constitution-1993-s121",
+  "source_url": "https://www.justice.gov.za/legislation/constitution/history/INTERIM/INTERIM.PDF",
+  "source_urls": [
+    "https://www.justice.gov.za/legislation/constitution/history/INTERIM/INTERIM.PDF"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Section 121(1)-(3) copied from the PDF text layer.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:34:48Z",
+  "bears_date": "1993 (Act 200 of 1993; compiled text with amendment notes; repealed by the 1996 Constitution)",
+  "grade": "P1 (Department of Justice compiled text; justice.gov.za)",
+  "track": "reference",
+  "custody_state": "VERIFIED",
+  "sha256_transcript": "96617c44c4306ba2f509febd093116ed2dd27d769e193960f66d7157794c545c",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records (original/manifest.json, sha256sums.txt) and original/* bytes",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/za-interim-constitution-1993-s121 (https://drive.google.com/drive/folders/17188EUsvQoEzSdMw8FydCoWDoflOTbhr): raw original/* bytes (4 files), read back 2026-12-01 with SHA-256, MD5, and byte count matching the receipt"
+  ],
+  "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). WARC response HTTP 200 application/pdf; text layer checked 2026-12-01 (s. 121). VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary with Act 22 of 1994, s. 2(3), for the 19 June 1913 cutoff.",
+  "verified_at": "2026-12-01T03:37:25Z",
+  "verified_basis": "2026-12-01, operator-authorized (Endorphin: \"Promote the eight captures to VERIFIED\"): (1) original-form bytes hashed in original/manifest.json (2 artifacts); (2) off-platform second custodian: the operator's Google Drive holds all 4 original/* files, downloaded back by file ID with SHA-256, MD5, and byte count matching custody-receipt-drive-2026-12-01.json (custody-receipt-drive-2026-12-01-readback.json, commit 3b5c515); (3) content confirmed real at capture (see original_form_capture and transcript.md). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_custody_note": "transcript.md's Custody section records the state at capture (HASHED-PENDING-BACKUP). It is left unaltered so its hash in sha256.txt still verifies; capture.json governs the current state."
+}

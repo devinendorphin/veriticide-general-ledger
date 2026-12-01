@@ -1,0 +1,24 @@
+{
+  "item_id": "frcp-37e-lost-esi",
+  "source_url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+  "source_urls": [
+    "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Rule 37(e) copied from the PDF text layer.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:25:37Z",
+  "bears_date": "2025-12-01 (pamphlet edition)",
+  "grade": "P1 (official pamphlet; uscourts.gov)",
+  "track": "reference",
+  "custody_state": "VERIFIED",
+  "sha256_transcript": "1b90c70f028b73ceb94e484da50c8cfd667c0b8567fd1951a2fc3f3b20ccc37f",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records (original/manifest.json, sha256sums.txt) and original/* bytes",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/frcp-37e-lost-esi (https://drive.google.com/drive/folders/1autvtGTi5QKlRPXoJ83k5AQ6Ym6AOOfz): raw original/* bytes (4 files), read back 2026-12-01 with SHA-256, MD5, and byte count matching the receipt"
+  ],
+  "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). WARC response HTTP 200 application/pdf; text layer checked 2026-12-01. VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary (IV-ter (6)). Rule 37(e) governs electronically stored information only.",
+  "verified_at": "2026-12-01T03:37:25Z",
+  "verified_basis": "2026-12-01, operator-authorized (Endorphin: \"Promote the eight captures to VERIFIED\"): (1) original-form bytes hashed in original/manifest.json (2 artifacts); (2) off-platform second custodian: the operator's Google Drive holds all 4 original/* files, downloaded back by file ID with SHA-256, MD5, and byte count matching custody-receipt-drive-2026-12-01.json (custody-receipt-drive-2026-12-01-readback.json, commit 3b5c515); (3) content confirmed real at capture (see original_form_capture and transcript.md). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_custody_note": "transcript.md's Custody section records the state at capture (HASHED-PENDING-BACKUP). It is left unaltered so its hash in sha256.txt still verifies; capture.json governs the current state."
+}

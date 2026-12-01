@@ -1,0 +1,25 @@
+{
+  "item_id": "alexander-v-oklahoma-382-f3d-1206",
+  "source_url": "https://static.case.law/f3d/382/cases/1206-01.json",
+  "source_urls": [
+    "https://static.case.law/f3d/382/cases/1206-01.json",
+    "https://static.case.law/f3d/382/html/1206-01.html"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Quotations copied from casebody.opinions[0].text in the captured JSON.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:25:35Z",
+  "bears_date": "2004-09-08 (No. 04-5042)",
+  "grade": "P1 (published opinion; Caselaw Access Project digitization of F.3d)",
+  "track": "reference",
+  "custody_state": "VERIFIED",
+  "sha256_transcript": "dad1191f97842e87a772c1a4ec0df15495ddd285651af8293600ccef17f2aa28",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records (original/manifest.json, sha256sums.txt) and original/* bytes",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/alexander-v-oklahoma-382-f3d-1206 (https://drive.google.com/drive/folders/1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8): raw original/* bytes (6 files), read back 2026-12-01 with SHA-256, MD5, and byte count matching the receipt"
+  ],
+  "original_form_capture": "CAPTURED: 4 artifact(s) in original/ (manifest.json). WARC responses HTTP 200; opinion text checked 2026-12-01. VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary (IV-ter (5)). Caption names several hundred plaintiffs; not reproduced in the transcript.",
+  "verified_at": "2026-12-01T03:37:25Z",
+  "verified_basis": "2026-12-01, operator-authorized (Endorphin: \"Promote the eight captures to VERIFIED\"): (1) original-form bytes hashed in original/manifest.json (4 artifacts); (2) off-platform second custodian: the operator's Google Drive holds all 6 original/* files, downloaded back by file ID with SHA-256, MD5, and byte count matching custody-receipt-drive-2026-12-01.json (custody-receipt-drive-2026-12-01-readback.json, commit 3b5c515); (3) content confirmed real at capture (see original_form_capture and transcript.md). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_custody_note": "transcript.md's Custody section records the state at capture (HASHED-PENDING-BACKUP). It is left unaltered so its hash in sha256.txt still verifies; capture.json governs the current state."
+}

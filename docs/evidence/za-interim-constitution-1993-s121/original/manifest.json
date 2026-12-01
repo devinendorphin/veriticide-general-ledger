@@ -1,0 +1,16 @@
+{
+  "item": "./za-interim-constitution-1993-s121",
+  "captured_at": "2026-12-01T02:34:48Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.justice.gov.za_INTERIM.pdf": {
+      "sha256": "83af343617581ecc153758fe27bcf9beea9faecf8bf0c4b7a24a5a341cd75026",
+      "bytes": 343398
+    },
+    "www.justice.gov.za_INTERIM.warc.gz": {
+      "sha256": "cb899d76d9c2cb39e5e56243934b56d9f966349706f089ecff1193d7b78c43d7",
+      "bytes": 291676
+    }
+  }
+}

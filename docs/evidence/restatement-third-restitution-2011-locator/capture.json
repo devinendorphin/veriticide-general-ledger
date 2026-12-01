@@ -1,0 +1,26 @@
+{
+  "item_id": "restatement-third-restitution-2011-locator",
+  "source_url": "https://ali.org/publications/restatement-law-third/restatement-law",
+  "source_urls": [
+    "https://ali.org/publications/restatement-law-third/restatement-law",
+    "https://www.prnewswire.com/news-releases/the-american-law-institute-publishes-new-restatement-of-the-law-of-restitution-and-unjust-enrichment-129479433.html"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Excerpts copied from page text with markup stripped.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:25:38Z",
+  "bears_date": "2011-09-08 (publication announced)",
+  "grade": "P1 for existence and publication (publisher's page and press release); Restatement text not captured",
+  "track": "reference",
+  "custody_state": "VERIFIED",
+  "sha256_transcript": "ba69a681540f7725dc39679af7b19582e9d067096c9a5de8534586ea3e7a700c",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records (original/manifest.json, sha256sums.txt) and original/* bytes",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/restatement-third-restitution-2011-locator (https://drive.google.com/drive/folders/1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4): raw original/* bytes (6 files), read back 2026-12-01 with SHA-256, MD5, and byte count matching the receipt"
+  ],
+  "original_form_capture": "CAPTURED: 4 artifact(s) in original/ (manifest.json). ALI WARC 301 then 200 at www.ali.org; press release 200; page text checked 2026-12-01. VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Locator only: copyrighted ALI publication with no free official text. Cited in Convention v0.2.2 Art. IV-ter Commentary (IV-ter (7)).",
+  "verified_at": "2026-12-01T03:37:25Z",
+  "verified_basis": "2026-12-01, operator-authorized (Endorphin: \"Promote the eight captures to VERIFIED\"): (1) original-form bytes hashed in original/manifest.json (4 artifacts); (2) off-platform second custodian: the operator's Google Drive holds all 6 original/* files, downloaded back by file ID with SHA-256, MD5, and byte count matching custody-receipt-drive-2026-12-01.json (custody-receipt-drive-2026-12-01-readback.json, commit 3b5c515); (3) content confirmed real at capture (see original_form_capture and transcript.md). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_custody_note": "transcript.md's Custody section records the state at capture (HASHED-PENDING-BACKUP). It is left unaltered so its hash in sha256.txt still verifies; capture.json governs the current state.",
+  "verified_scope": "VERIFIED applies to this locator capture (the ALI publication page and press release). The Restatement's text is not captured and is not covered by this state."
+}

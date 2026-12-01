@@ -1,0 +1,16 @@
+{
+  "item": "./za-restitution-of-land-rights-act-22-1994",
+  "captured_at": "2026-12-01T02:25:23Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.gov.za_act22of1994.pdf": {
+      "sha256": "2b4430e6d14d60de1cf5ce3983d7d7f359bcb7aed4b0e77e275eb0b13bd628f0",
+      "bytes": 9485816
+    },
+    "www.gov.za_act22of1994.warc.gz": {
+      "sha256": "649b65c33bba19a775de59591a2a87ef2654c2ec5ee636f13e53a69544daa107",
+      "bytes": 8540267
+    }
+  }
+}

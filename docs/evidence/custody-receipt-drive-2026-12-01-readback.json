@@ -1,0 +1,377 @@
+{
+  "receipt": "IV-ter precedents, Drive readback",
+  "original_receipt": "custody-receipt-drive-2026-12-01.json",
+  "original_receipt_commit": "e14d999bdb7ed2a123d66bb884dde0d16759e0a8",
+  "drive_folder_id": "1XP_GekV-h58ofo3LKmf4gJWNufT_Su7e",
+  "method": "Downloaded the stored bytes from Drive by file ID. Computed SHA-256, MD5 and length locally and compared each with the original receipt. The reported digests are calculated from downloaded bytes. The three previously missing originals were retrieved from the pinned repository commit, checked against the receipt and uploaded to their item folders before readback.",
+  "totals": {
+    "items": 8,
+    "expected_files": 36,
+    "matched_files": 36,
+    "previously_missing_uploaded": 3
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Readback recorded. Promotion remains a separate decision.",
+  "files": [
+    {
+      "item": "mg-law-59-us-zone-1947",
+      "file": "manifest.json",
+      "drive_file_id": "1Nka1bSZVE7SxuDPszkcEAF8qc3DMufms",
+      "drive_folder_id": "1M-7XA8rrqkLEYgIZymfGvQk5OBFPNxkP",
+      "readback_bytes": 611,
+      "readback_sha256": "9621c127d0dcf6642ea7123bf71491ba6507f64e1500363ea65e462263747e04",
+      "readback_md5": "c745e88866aaaf153daca8f88c3370ae",
+      "matched": true
+    },
+    {
+      "item": "mg-law-59-us-zone-1947",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1YF4HJlmjUXs_Zt5fTZqE5bYAo46SDNwu",
+      "drive_folder_id": "1M-7XA8rrqkLEYgIZymfGvQk5OBFPNxkP",
+      "readback_bytes": 286,
+      "readback_sha256": "6479472951abf659bcd66cc705945d77735576fd7f485e489e567290fa247b41",
+      "readback_md5": "c24fe0b98a88282bb965c38118d0a2bd",
+      "matched": true
+    },
+    {
+      "item": "mg-law-59-us-zone-1947",
+      "file": "cms-q1.archivportal-d.de_1947-11-10_US_MRG_Nr_59_USREG_Ausgabe_G_DNB.warc.gz",
+      "drive_file_id": "13X7o2Udu5-LrUu04uoJXdO9Qu0ytle_x",
+      "drive_folder_id": "1M-7XA8rrqkLEYgIZymfGvQk5OBFPNxkP",
+      "readback_bytes": 3046220,
+      "readback_sha256": "0979a8a11d7375029b773a1e3adf5ddbf654d4e373bea7ea547cd1ab0c3ff876",
+      "readback_md5": "ca9181a9653150b58c67ad83356a7844",
+      "matched": true
+    },
+    {
+      "item": "mg-law-59-us-zone-1947",
+      "file": "cms-q1.archivportal-d.de_1947-11-10_US_MRG_Nr_59_USREG_Ausgabe_G_DNB.pdf",
+      "drive_file_id": "1T3Zr9GwbrFQl_8Vj4hHAVpcQ29WIkxel",
+      "drive_folder_id": "1M-7XA8rrqkLEYgIZymfGvQk5OBFPNxkP",
+      "readback_bytes": 3370099,
+      "readback_sha256": "767c7d78da64cb7488e76c31a9f3420c7d46facb83032a54a374bfecd1f54cd4",
+      "readback_md5": "3ea27460021a70698d5d3bdd6ad9a0b9",
+      "matched": true
+    },
+    {
+      "item": "za-restitution-of-land-rights-act-22-1994",
+      "file": "manifest.json",
+      "drive_file_id": "1GA3u3PWn029xzAfVU-kjB6rMSJ7c3AfB",
+      "drive_folder_id": "1gpqafDXFWumAgK3VK8Ezga_G48EXdbD0",
+      "readback_bytes": 538,
+      "readback_sha256": "6ad59c33248dd3197b80b79a7a0387726eea85588ddf109773b3d2588138d320",
+      "readback_md5": "7de03db83ef410327456388ee000497c",
+      "matched": true
+    },
+    {
+      "item": "za-restitution-of-land-rights-act-22-1994",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1zF2IM091ooiV5jEtM3GgFHN_en_l3I9M",
+      "drive_folder_id": "1gpqafDXFWumAgK3VK8Ezga_G48EXdbD0",
+      "readback_bytes": 194,
+      "readback_sha256": "fc81ed0599731cfd90df73db007569aae472b1075422080f8e744e080aa344a0",
+      "readback_md5": "53328aab0e8dc7595604576ce8a37086",
+      "matched": true
+    },
+    {
+      "item": "za-restitution-of-land-rights-act-22-1994",
+      "file": "www.gov.za_act22of1994.pdf",
+      "drive_file_id": "1phIfoGz11Wdrd5TMU61QwkFN9gI4d7Wh",
+      "drive_folder_id": "1gpqafDXFWumAgK3VK8Ezga_G48EXdbD0",
+      "readback_bytes": 9485816,
+      "readback_sha256": "2b4430e6d14d60de1cf5ce3983d7d7f359bcb7aed4b0e77e275eb0b13bd628f0",
+      "readback_md5": "4bb027aaf11b14b31a94668b5e89c8af",
+      "matched": true
+    },
+    {
+      "item": "za-restitution-of-land-rights-act-22-1994",
+      "file": "www.gov.za_act22of1994.warc.gz",
+      "drive_file_id": "1CNnuTCi2iFcLGwXA48x1Fxz8R-9199fN",
+      "drive_folder_id": "1gpqafDXFWumAgK3VK8Ezga_G48EXdbD0",
+      "readback_bytes": 8540267,
+      "readback_sha256": "649b65c33bba19a775de59591a2a87ef2654c2ec5ee636f13e53a69544daa107",
+      "readback_md5": "67ab96aa66fa06e0b6c1f8016330fdfb",
+      "matched": true
+    },
+    {
+      "item": "za-interim-constitution-1993-s121",
+      "file": "manifest.json",
+      "drive_file_id": "1TwOU46GhrYfNdLGE10xfT-i1Lf0gbcHm",
+      "drive_folder_id": "17188EUsvQoEzSdMw8FydCoWDoflOTbhr",
+      "readback_bytes": 536,
+      "readback_sha256": "e10426b087e450f865048c4f2918b7066a94d1926c1e72385913146968d38434",
+      "readback_md5": "8be4b73cd92205b803872852f88b41af",
+      "matched": true
+    },
+    {
+      "item": "za-interim-constitution-1993-s121",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1YpUH0TVl6PnOwqhVo2zcBhDkhv_1Mcfb",
+      "drive_folder_id": "17188EUsvQoEzSdMw8FydCoWDoflOTbhr",
+      "readback_bytes": 202,
+      "readback_sha256": "d4d3559d1b9bfd75aa0d72e4fd6c28c7171d5f700a3add410a783150c4f1e892",
+      "readback_md5": "eb0941f82529bafd33336a73609b8a6c",
+      "matched": true
+    },
+    {
+      "item": "za-interim-constitution-1993-s121",
+      "file": "www.justice.gov.za_INTERIM.pdf",
+      "drive_file_id": "1Q5xo1LswX6Bxh4CFZZiD2psZ_oM6Wzm7",
+      "drive_folder_id": "17188EUsvQoEzSdMw8FydCoWDoflOTbhr",
+      "readback_bytes": 343398,
+      "readback_sha256": "83af343617581ecc153758fe27bcf9beea9faecf8bf0c4b7a24a5a341cd75026",
+      "readback_md5": "87754ce0e55d7e105f3b19b2efea1e64",
+      "matched": true
+    },
+    {
+      "item": "za-interim-constitution-1993-s121",
+      "file": "www.justice.gov.za_INTERIM.warc.gz",
+      "drive_file_id": "1k9iBNDafHmO6idgycaRS53ohlO-Wf-f_",
+      "drive_folder_id": "17188EUsvQoEzSdMw8FydCoWDoflOTbhr",
+      "readback_bytes": 291676,
+      "readback_sha256": "cb899d76d9c2cb39e5e56243934b56d9f966349706f089ecff1193d7b78c43d7",
+      "readback_md5": "f9c90202ce3096c037faf9a4eb168619",
+      "matched": true
+    },
+    {
+      "item": "za-national-unity-reconciliation-act-34-1995",
+      "file": "manifest.json",
+      "drive_file_id": "1m0m3bVrHcRQXpMovU-xsSeonobRTxyvO",
+      "drive_folder_id": "1PaOFn6E-Ogt-u19NGKwrKFVfXCXFRD6n",
+      "readback_bytes": 549,
+      "readback_sha256": "61e464b2a1246f2e44b7d26b5537f1cb71e215c15f94d94e012f114180b7d836",
+      "readback_md5": "4bea0dd05c0e584ba84e0b75394c38fb",
+      "matched": true
+    },
+    {
+      "item": "za-national-unity-reconciliation-act-34-1995",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1MfKCd71cRncfPGdzx8dEuR9aUCSebjGJ",
+      "drive_folder_id": "1PaOFn6E-Ogt-u19NGKwrKFVfXCXFRD6n",
+      "readback_bytes": 204,
+      "readback_sha256": "dc164f20906a5ec7738d0e95309d4e5f59e8d79d94cc499b7db846e74c102df8",
+      "readback_md5": "c6329e52ece3261d530c13f04a36b3cc",
+      "matched": true
+    },
+    {
+      "item": "za-national-unity-reconciliation-act-34-1995",
+      "file": "www.justice.gov.za_1995-034.pdf",
+      "drive_file_id": "1z-u3-6gjc0QCjpfNRGSvvCSkqnAEZExr",
+      "drive_folder_id": "1PaOFn6E-Ogt-u19NGKwrKFVfXCXFRD6n",
+      "readback_bytes": 152373,
+      "readback_sha256": "da97eba1fbc2d91bc4dbac841e13adc95cf3bc891e23e8673ab43afead187830",
+      "readback_md5": "348cd3f5b30a9802aa3dd043c122014a",
+      "matched": true
+    },
+    {
+      "item": "za-national-unity-reconciliation-act-34-1995",
+      "file": "www.justice.gov.za_1995-034.warc.gz",
+      "drive_file_id": "1Jdrixf-op7CZjPVmCyo58TAXQQdFvk9q",
+      "drive_folder_id": "1PaOFn6E-Ogt-u19NGKwrKFVfXCXFRD6n",
+      "readback_bytes": 141450,
+      "readback_sha256": "e3e55d7e885b405fbddd5135e34485efebfdc5a54b09849f65ec97703d1b9632",
+      "readback_md5": "44bccf30dccf800ccc365fd6ec0ea8ed",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "manifest.json",
+      "drive_file_id": "1w3zxk7eaF9TzCX4DDw2GreD4SWAxXjxe",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 874,
+      "readback_sha256": "3c23e0be684d78303af92e2fad20a38e40775d4dff2d0a2995e6458721104ce2",
+      "readback_md5": "763d62bd7c72910c01b7095cc24adfba",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1Zc-0sbXMappQQgSm0AwqdTnsRmkyUAJY",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 436,
+      "readback_sha256": "14731e66b10e7878347402c46c8417d65c0858f73b0bffcdbf73c00f190fe14e",
+      "readback_md5": "d3c6431ba3ba0975518eb705225077c0",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "static.case.law_f3d_382_1206-01.html",
+      "drive_file_id": "1Ao089jDyj21Z8e1BtsmOL6eXB-jsCR_2",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 62136,
+      "readback_sha256": "d10724155d86d89df6ce11fe4bb6d335035b220faf3e1b583fa1314830297330",
+      "readback_md5": "8360e9d1d8742a7923db3b61fd92a4e5",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "static.case.law_f3d_382_1206-01.html.warc.gz",
+      "drive_file_id": "1PvwmivArPb7lG2Rk4HbgpDiVTgKLmKCP",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 23159,
+      "readback_sha256": "8ae3651110778c9d10b32e1b4b427c15eb4fc4f9fd66010c6d89dba87358e4d1",
+      "readback_md5": "c1c19b8a5ea515a056c2bb863003426a",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "static.case.law_f3d_382_1206-01.json",
+      "drive_file_id": "1kEbllSMRq3vz9CPnlmjtfgTPLVwr9-0R",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 73818,
+      "readback_sha256": "5061f77cae86ba53928fca6e39a0cc37c7584d05dfba126f38fac0d13ffdd1fc",
+      "readback_md5": "d4d0694f521a46e0b63235453b597154",
+      "matched": true
+    },
+    {
+      "item": "alexander-v-oklahoma-382-f3d-1206",
+      "file": "static.case.law_f3d_382_1206-01.json.warc.gz",
+      "drive_file_id": "1AhZexIxE7ESvNXSCw93HhHkcdOcIV6d3",
+      "drive_folder_id": "1mpH6YjhBianN4Uw52UF_aw_0spEkbz_8",
+      "readback_bytes": 24784,
+      "readback_sha256": "a24f290e96ee4674f58946324cded773dcd767a4cefed537fd30f20431dd5f92",
+      "readback_md5": "b038874659777e6182b6c8a8e0991fe2",
+      "matched": true
+    },
+    {
+      "item": "fre-201-judicial-notice",
+      "file": "manifest.json",
+      "drive_file_id": "1IGFZJQlfoeC1hoPWssocNL95mJB6HllM",
+      "drive_folder_id": "1P0u9no31ywN52qJaLYEDizPtqrYRCDWk",
+      "readback_bytes": 580,
+      "readback_sha256": "be882cc0e6ca7c19db950ee28662a6e8843bad10dde1b8c2dcbd6c0795543672",
+      "readback_md5": "bdf40988839538b05e96767b08318589",
+      "matched": true
+    },
+    {
+      "item": "fre-201-judicial-notice",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1fet47VvnbSlZvYqsMhrKI_UhRtiOHyM0",
+      "drive_folder_id": "1P0u9no31ywN52qJaLYEDizPtqrYRCDWk",
+      "readback_bytes": 256,
+      "readback_sha256": "c0ad076e2921243ea74c5a98322bd36fa0ce3001d14db50deaf15e464a1d8aee",
+      "readback_md5": "1188b287bff7fefb9d118733cabfcda0",
+      "matched": true
+    },
+    {
+      "item": "fre-201-judicial-notice",
+      "file": "www.uscourts.gov_federal-rules-of-evidence-dec-1-2024.pdf",
+      "drive_file_id": "1L9kEwomM_Oksmi-rnOu6_TygmZXMy3Y-",
+      "drive_folder_id": "1P0u9no31ywN52qJaLYEDizPtqrYRCDWk",
+      "readback_bytes": 235118,
+      "readback_sha256": "6d40b9dca62b1acb0d7e762473b6fad7779ef58b6cf19384575210af81a444ad",
+      "readback_md5": "ce45f5210f8786b305a9a44da748ebdb",
+      "matched": true
+    },
+    {
+      "item": "fre-201-judicial-notice",
+      "file": "www.uscourts.gov_federal-rules-of-evidence-dec-1-2024.warc.gz",
+      "drive_file_id": "1ksuyOAQ3r70P2OwAmXkl9ZnLVZ5rycdA",
+      "drive_folder_id": "1P0u9no31ywN52qJaLYEDizPtqrYRCDWk",
+      "readback_bytes": 203461,
+      "readback_sha256": "243d4c3129a85ccdf99bf399c340e081e0f6aa0a9fffa346d72e46ed9d643498",
+      "readback_md5": "b70b942abc5764c275cb2c32ecd8ad1b",
+      "matched": true
+    },
+    {
+      "item": "frcp-37e-lost-esi",
+      "file": "manifest.json",
+      "drive_file_id": "1k8NyTbF2QInqza-UmdzufoAzQM5ZAt9L",
+      "drive_folder_id": "1autvtGTi5QKlRPXoJ83k5AQ6Ym6AOOfz",
+      "readback_bytes": 588,
+      "readback_sha256": "481824aebb9da5c2ea8d2eedfd780d886e9a65f5f01dc0e85cc767be1f2fff0f",
+      "readback_md5": "95f93a5b2a3b017ae9085e072b6ba64a",
+      "matched": true
+    },
+    {
+      "item": "frcp-37e-lost-esi",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1VqalLDIElrc940uLlhcYv5fz4cSIuXMY",
+      "drive_folder_id": "1autvtGTi5QKlRPXoJ83k5AQ6Ym6AOOfz",
+      "readback_bytes": 270,
+      "readback_sha256": "7b6cdabe30982cbe3182c541365233e1b5a458a47d91f9c67f52d4125fbf542b",
+      "readback_md5": "5221405b6b3a908dcb1b1bbcbec206a4",
+      "matched": true
+    },
+    {
+      "item": "frcp-37e-lost-esi",
+      "file": "www.uscourts.gov_federal-rules-of-civil-procedure-dec-1-2025.pdf",
+      "drive_file_id": "15yolMce4tW4gEPBgkVpLlexcPdYUEJR4",
+      "drive_folder_id": "1autvtGTi5QKlRPXoJ83k5AQ6Ym6AOOfz",
+      "readback_bytes": 415707,
+      "readback_sha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
+      "readback_md5": "fef3f6f622527e50d1a88d45a095b983",
+      "matched": true
+    },
+    {
+      "item": "frcp-37e-lost-esi",
+      "file": "www.uscourts.gov_federal-rules-of-civil-procedure-dec-1-2025.warc.gz",
+      "drive_file_id": "1HHWTkhz2CQS5Fd82aoeG-wfKwpfBT2hD",
+      "drive_folder_id": "1autvtGTi5QKlRPXoJ83k5AQ6Ym6AOOfz",
+      "readback_bytes": 357350,
+      "readback_sha256": "9d0d6156d96140f7664645b9f91343c629b15db36194dcc5e99aef7f80c99ddf",
+      "readback_md5": "1ced9daf88bbd7df3bc8b1130cdc8192",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "manifest.json",
+      "drive_file_id": "1a3hra46giMqtN48C-WVKI-7LR7Ojwbuh",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 919,
+      "readback_sha256": "fbdc29abcc24339524fbb4187524cf4ac6ecf9354444b7f4447d648e128a22ea",
+      "readback_md5": "a8d37c1ed426453e9a75619982368cfb",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "sha256sums.txt",
+      "drive_file_id": "13iARGUkuFTO-wgHPDKD3pE2Kur48rqRs",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 470,
+      "readback_sha256": "fbcf49d09578b7c5d5565b6acf2fcfbf28bfe6373980a6c95d6fd1b75a81dfdb",
+      "readback_md5": "7b8b331351556c329a84e19405285467",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "www.ali.org_restatement-law-third_restitution.html",
+      "drive_file_id": "1yC8pnamRJ3GRM9btyh4vA33WCsrTY5nV",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 157640,
+      "readback_sha256": "e47905fd5d57a32fd53fd4973ee0260ba09d52aaa905152e68397f8e95332909",
+      "readback_md5": "6c6e2c1dd911f2b61e7f5a3a58022e14",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "www.ali.org_restatement-law-third_restitution.warc.gz",
+      "drive_file_id": "1lhYqtZPmMbxdZf0csrYEUOhg9rhoSkzb",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 36750,
+      "readback_sha256": "d206c825913a6053f1c53325acf234cbd961ae3947d6f695298515e29aaa8f09",
+      "readback_md5": "f2c1c236a505729984387f26d5c7869f",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "www.prnewswire.com_ali-restitution-2011.html",
+      "drive_file_id": "1c6yxDeZoE1SmJZxejOig2Qn_v2l-7022",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 171128,
+      "readback_sha256": "5659c339c4ba4cbbdfd1f4640d5a3652675816aaf775b6b9d9d67d9c4cd4e5b7",
+      "readback_md5": "6936d6d4de05a76657c16deaa834f3a5",
+      "matched": true
+    },
+    {
+      "item": "restatement-third-restitution-2011-locator",
+      "file": "www.prnewswire.com_ali-restitution-2011.warc.gz",
+      "drive_file_id": "1xwWoBIEBDUjfOZybfcAduUTgXNOQwNoI",
+      "drive_folder_id": "1K-x5irkVttDmI8PfF5jlhetbOJ77ZtL4",
+      "readback_bytes": 24923,
+      "readback_sha256": "30a71654f6be9e86688cf48a1c6dd88edf7328780c9e667496f4c8a98bf31027",
+      "readback_md5": "4acbabd22409b43f096080b8b972b979",
+      "matched": true
+    }
+  ]
+}

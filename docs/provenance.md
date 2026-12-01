@@ -978,3 +978,304 @@ passed, but the separate load for printing hit the challenge, and its 817 charac
 DOGE capture and the test runs:
 - passed: all 65 real pages and the real Cato and PMC PDFs;
 - failed: the three non-content HTML pages, the three blank PMC renders, and both leaked Imperva PDFs.
+
+---
+
+## 2026-11-30 — Convention v0.2.2: Article IV-ter (Historical Offset) and Article VI(7)
+
+**Additive.** Inserted Article IV-ter, Historical Offset, between Article IV-bis and Article V, and added
+item 7 (Regime record) to Article VI. No existing article text was changed; the version line in the
+header now notes v0.2.2.
+
+**Why.** Endorphin objected that symmetric, conduct-triggered evidence rules assume a legal order
+"starting from day one," and asked for an offset for "5 century 6 centuries of a colonizer impunity."
+IV-ter keys every presumption to a noticed prior exclusionary regime and to benefit still held, never to
+a party's identity (IV-ter (9)), and creates no criminal liability (IV-ter (10)).
+
+**Open.** Precedent citations in the IV-ter Commentary are LOCATOR-ONLY (primary texts not captured).
+The contested beams — no cutoff date, archive debt without intent, restitution across generations — are
+stated in the Commentary.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): revision of Article IV-ter after review of PR #70
+
+**Review.** Endorphin and 6.2 Astra reviewed PR #70. Endorphin raised the objection that opening a fair forum today leaves intact what centuries of exclusion produced. During the review, 6.2 Astra checked Articles 3, 4, and 15(2) against the 1947 U.S.-zone Gazette.
+
+**Decisions.** IV-ter (7) is kept as an independent restitution rule. The
+deciding case: a present holder who inherited land, makes no claim that the old title was just, deploys no
+justificatory instrument, and still holds the land would defeat a restitution claim that required a fresh
+Article II act by saying nothing. The spine paragraph of the Convention's opening Note now says that
+Articles II and IV govern the criminal accusation and that IV-ter (7) is an independent basis for
+restitution; IV-ter (2) to (6) are available in either proceeding where relevant. (8) is limited to a party
+invoking an agreement to defeat a claim under IV-ter.
+
+**Text changes.** (1): the sentence equating a prior exclusionary regime with the II(2)(d) act is deleted.
+(2): an initial hearing on any evidence, including community testimony, where a regime is not established
+by official text or is contested; the finding gets the same protection from repeat proof as notice.
+(3), (4), (5), (6), (9): each rule's trigger is stated; membership in (4) and (5) is the regime's own
+classification; present enrichment is a condition of (7) only; (5) uses one practical-access test to stop
+and restart the clock. (10): availability of (2) to (6) in either proceeding. The Amendment Note's
+attribution no longer uses a pronoun. Article VI(7) now covers a finding under IV-ter(2).
+`docs/documentation-standing-protocol-v0.1.md` §2 gains a conditional regime-record supplement (not a
+seventh track, so the six-track structure AHC Module 5 imports is unchanged). `README.md` updated.
+
+**Correction.** The IV-ter Commentary said Law No. 59 presumed duress for transfers "after 1935." Articles 3
+and 4 of Law No. 59, verified against the 1947 U.S.-zone Gazette (Military Government Gazette, Issue G,
+10 November 1947): Article 3 presumed confiscation from 30 January 1933, rebuttable by a fair price unless persecution
+denied free use of the proceeds; Article 4 gave an additional right from 15 September 1935 with stricter
+defences. The drafter's analysis of PR #70 inferred that IV-ter (4) copied Article 3's weaker test;
+it copies neither article. The Commentary now calls Law No. 59 a precedent for shifting the burden and
+identifies IV-ter (4)'s rebuttal standard as the Convention's own.
+
+**Open.** The Gazette text is not captured (capture owed). An attempted capture found only the British-zone
+Law No. 59 of 1949 (Wikimedia Commons, `MilRegG59.pdf`, scanned without a text layer), which is a
+different law and was not used. Two new contested beams are named in the Commentary: whether a finding
+under IV-ter(2) binds a later party absent from the initial hearing, and how the burden-shifting rules
+operate against an accused in a criminal proceeding.
+
+---
+
+## 2026-12-01 (later) — Convention v0.2.2 (draft): three pre-merge edits to Article IV-ter
+
+**Review.** Endorphin and 6.2 Astra reviewed PR #70. Endorphin raised the objection that opening a fair forum today leaves intact what centuries of exclusion produced. During the review, 6.2 Astra checked Articles 3, 4, and 15(2) against the 1947 U.S.-zone Gazette.
+
+**Decisions.** (1) IV-ter (2): a finding is carried forward with its evidence; a later party who
+lacked a meaningful opportunity to contest it may identify the points disputed and be heard on them.
+Precedent cited: Law No. 59, Article 15(2). (2) IV-ter (10): in a criminal proceeding the forum may consider
+evidence of a regime's operation, the prosecution must prove every Article II element beyond reasonable
+doubt, and the accused bears no presumption or burden under (3), (4), or (6). The contested beam on this
+point is removed from the Commentary. (3) The "spine of the entire/whole framework" wording is replaced in
+the Convention's opening note and in `README.md` by one sentence: "Articles II and IV govern the criminal
+accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains
+enriched."
+
+**Provenance.** Articles 3, 4, and 15(2) of Law No. 59 verified against the 1947 U.S.-zone Gazette (Military
+Government Gazette, Issue G, 10 November 1947). Repository capture pending.
+
+**Attribution corrected.** Earlier drafts of this entry, the 2026-12-01 entry above, and the IV-ter
+Commentary credited Endorphin personally with checking the Gazette, and the two entries and the Amendment
+Note credited the review to Endorphin alone. 6.2 Astra checked the Gazette during the review; the drafter
+did not check it. Both entries and the Amendment Note now name both reviewers and who did which work.
+
+---
+
+## 2026-12-01 — Capture: Military Government Law No. 59 (U.S. zone, Gazette Issue G, 10 November 1947)
+
+**Captured.** `docs/evidence/mg-law-59-us-zone-1947/`. Source: the Deutsche Nationale Bibliothek scan of
+the Gazette issue, hosted by Archivportal-D. `wget` WARC record (HTTP 200, `application/pdf`) and the PDF
+body are hashed in `original/manifest.json` and `original/sha256sums.txt`. The scan's title page reads
+"Law No. 59 / Restitution of Identifiable Property"; its back cover reads "Military Government Gazette …
+Issue G … 10 November 1947". Custody: `HASHED-PENDING-BACKUP` (no off-platform second custodian yet).
+
+**Transcript.** The English text of Articles 3, 4, and 15 was transcribed from page images rendered from the
+captured PDF, because the PDF's OCR layer is garbled in places. The German column is not transcribed.
+
+**Effect on the Convention.** The capture closes "repository capture pending" for Law No. 59 in the IV-ter
+Commentary. The transcript matches the Commentary's account of Articles 3, 4, and 15(2). Two paraphrases
+were replaced with the Gazette's own words: Article 4(1)(b) says "in an unusual manner and with substantial
+success" (the Commentary had "exceptional"), and Article 15(2) makes an adjudication effective "for and
+against" participants and duly served persons (the Commentary had "against"). Article 4(1) is now quoted as
+making a transaction avoidable "by a claimant" rather than described as a right of class members. The
+other IV-ter precedents remain LOCATOR-ONLY.
+
+---
+
+## 2026-12-01 — Capture: the remaining Article IV-ter precedents
+
+**Captured** in `docs/evidence/`, each with `capture.json`, a verbatim `transcript.md`, and the original file
+and its `wget` WARC record hashed in `original/`. Custody for all: `HASHED-PENDING-BACKUP`.
+
+- `za-restitution-of-land-rights-act-22-1994` — Government Gazette No. 16106 (25 November 1994), scanned,
+  gov.za. Section 2 transcribed from a page image.
+- `za-national-unity-reconciliation-act-34-1995` — Department of Justice consolidated text, justice.gov.za.
+  Sections 3(1)(b) and 20(1).
+- `alexander-v-oklahoma-382-f3d-1206` — Caselaw Access Project (static.case.law), JSON and HTML. The caption
+  names several hundred plaintiffs and is not reproduced in the transcript.
+- `fre-201-judicial-notice` — official Federal Rules of Evidence pamphlet (December 1, 2024), uscourts.gov.
+- `frcp-37e-lost-esi` — official Federal Rules of Civil Procedure pamphlet (December 1, 2025), uscourts.gov.
+- `restatement-third-restitution-2011-locator` — locator only: ALI publication page and ALI press release
+  (8 September 2011). The Restatement is copyrighted and has no free official text; its text is not captured.
+
+**Effect on the Convention (IV-ter Commentary).** The citation paragraph now points at the captures. Three
+statements were corrected against the captured text:
+- *Alexander.* The Commentary said the Tenth Circuit "dismissed" the survivors' claims and offered the case as
+  showing "the need" for IV-ter (5). The District Court dismissed and the Tenth Circuit affirmed. Both courts
+  accepted that extraordinary circumstances, including an inability to seek meaningful redress in Oklahoma
+  courts, tolled the period after 1921, and held that they had dissipated by the 1960s. The Commentary now
+  presents the case as showing the tolling doctrine and where it stops.
+- *FRCP 37(e)(2).* The rule governs lost electronically stored information only. The Commentary now says so,
+  and limits "existing doctrine is narrower" to where the doctrine is codified.
+- *Act 22.* The as-enacted text fixes 19 June 1913 (s. 2(3)) by reference to section 121(2)(a) of the 1993
+  Constitution. It does not itself state the "after" limit or name the Natives Land Act; both statements are
+  marked LOCATOR-ONLY in the Commentary.
+
+Act 34, s. 20(1)(c) ("the applicant has made a full disclosure of all relevant facts") is now quoted for
+IV-ter (8). FRE 201(b) matches the Commentary as written.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (5) discovery ground; Commentary corrections
+
+**Review.** Endorphin and 6.2 Astra reviewed the precedent captures. The discovery ground for (5), its
+threshold ("enough to bring the claim"), and the parcel example are from that review.
+
+**Text change.** IV-ter (5) keeps its first sentence. Its final sentence is replaced: the period also does not
+run while the regime's handling of records, or a later controller's, prevented the claimant from reasonably
+discovering facts necessary to bring the claim, judged on all sources available in practice, including
+community testimony and oral history; (6) applies where records are missing; the period begins or resumes
+when a competent forum is available in law and in practice and those facts are reasonably discoverable.
+IV-ter (9) states (5)'s triggers accordingly.
+
+**Correction (Alexander).** The Commentary, the earlier capture entry above, and the item's transcript said
+the courts held that the tolling circumstances "had dissipated by the 1960s." That was the District Court's
+finding. The Tenth Circuit declined to "pinpoint an exact date," pointed to 1960s civil-rights legislation for
+access and to evidence available in the massacre's immediate aftermath and at the latest in 1982 for
+information, and held that the District Court could find both sufficiently available before February 2001.
+Checked against the captured opinion before the change. The Commentary and transcript now say this; the
+transcript adds the passage verbatim and is rehashed.
+
+**Commentary additions.** FRE 201(e)–(f) cited as parallels to the later-party hearing in (2) and the
+criminal safeguard in (10). Against FRE 301, the effect of each burden rule is stated separately: (3)
+expressly places the burden of showing on the proponent, on that issue; (4)'s text does not say whether its
+rebuttal burden is one of production or persuasion; (6) is a rule of weight and does not by itself allocate
+the risk of non-persuasion on the underlying claim.
+
+**Capture.** `docs/evidence/za-interim-constitution-1993-s121/`: s. 121(1)–(3) of the 1993 interim
+Constitution (Department of Justice compiled text, justice.gov.za), `HASHED-PENDING-BACKUP`. Section 121(2)(a)
+("at any time after a date to be fixed by the Act") read with s. 2(3) of Act 22 ("19 June 1913") establishes
+the cutoff; the Commentary now cites both. The historical reason for the date (the Natives Land Act of 1913)
+remains a separate claim, LOCATOR-ONLY. The Act 22 transcript now points to the s. 121 capture and is rehashed.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (4) burden of persuasion
+
+**Decision (Endorphin).** The second sentence of IV-ter (4) now reads: "In a proceeding for restitution, the
+transferee or any successor may rebut the presumption by proving, on the balance of probabilities, both that
+the transferor received fair consideration and that the transferor freely consented." The deciding case: a
+deed records a fair price and a free sale; the family testifies that refusing meant expulsion; the forum finds
+the price fair but the evidence on consent evenly balanced. The presumption of duress stands. Under a
+production-only rule the deed would discharge the holder's burden while the forum remained undecided. FRE 301
+supplies the U.S. federal civil default of production only; the Convention states its own choice expressly.
+The claimant still bears the burden of showing that the transfer falls within (4) and, for restitution under
+(7), of tracing the benefit retained; (10) keeps the burden off an accused. The Commentary's FRE 301 paragraph
+and the Amendment Note are updated, and the open item in the PR #70 description is closed.
+
+---
+
+## 2026-12-01 — Drive second custodian for the IV-ter precedent captures (partial)
+
+The `original/` files of the eight IV-ter precedent captures were uploaded to the operator's Drive at
+`the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/` through the Google Drive connector,
+one call per file. 33 of 36 files are in Drive, and Drive's reported size matched the local size for all 33.
+Three files were **not sent** because they exceed the connector's 4.2 MB per-call limit: the Law No. 59
+Gazette PDF, and the Act 22 Gazette PDF and its WARC. This connector does not expose Drive's md5, and a direct
+Drive v3 call from this session was refused (401), so unlike the 2026-11-18 DOGE receipt there is no
+post-upload hash comparison. Local md5s are recorded for a later check. Receipt:
+`docs/evidence/custody-receipt-drive-2026-12-01.{md,json}`. **No item was promoted**; all eight remain
+`HASHED-PENDING-BACKUP`.
+
+---
+
+## 2026-12-01 — Drive second custodian for the IV-ter precedent captures: complete and read back
+
+6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED.
+
+The three originals that the connector could not carry (the Law No. 59 Gazette PDF, and the Act 22 Gazette PDF and
+WARC) were uploaded to their existing item folders, retrieved from the pinned repository commit and checked against
+the receipt first. *(Attribution corrected 2026-12-01: an earlier version of this entry said Endorphin uploaded
+them.)* All 36 files were then downloaded from Drive by file ID, and
+SHA-256, MD5, and byte count were computed from the downloaded bytes. **Every file matched the original
+receipt (36/36).** Readback receipt: `docs/evidence/custody-receipt-drive-2026-12-01-readback.json` (commit
+`3b5c515`), with an identical copy in the Drive capture folder. This closes the verification gap recorded in
+the entry above (sizes only, no post-upload hash comparison).
+
+Checked in this session against the record: all 36 readback entries match the original receipt's digests and
+sizes; the 33 connector uploads keep their original Drive file ids; the three new files are in the correct item
+folders with the expected sizes; the Drive copy of the readback receipt has the same size as the committed one.
+The first receipt now carries a note pointing to the readback.
+
+**No item was promoted.** All eight remain `HASHED-PENDING-BACKUP`. Promotion to `VERIFIED` is a separate,
+logged decision.
+
+---
+
+## 2026-12-01 — IV-ter precedent captures promoted to VERIFIED
+
+**Decision (Endorphin):** "Promote the eight captures to VERIFIED."
+
+Each of the eight items in `docs/evidence/` (`mg-law-59-us-zone-1947`, `za-restitution-of-land-rights-act-22-1994`,
+`za-interim-constitution-1993-s121`, `za-national-unity-reconciliation-act-34-1995`,
+`alexander-v-oklahoma-382-f3d-1206`, `fre-201-judicial-notice`, `frcp-37e-lost-esi`,
+`restatement-third-restitution-2011-locator`) meets the three conditions in `docs/custody-status-2026-07-02.md`:
+1. original-form bytes hashed in `original/manifest.json`;
+2. an off-platform second custodian: all 36 `original/*` files in the operator's Drive, read back with SHA-256,
+   MD5, and byte count matching (`custody-receipt-drive-2026-12-01-readback.json`);
+3. content confirmed real at capture. The one original not inspected directly at capture, the *Alexander* HTML,
+   was checked before promotion and holds the opinion text.
+
+Each `capture.json` now has `custody_state: VERIFIED`, a Drive custodian line naming the item's subfolder,
+`verified_at`, and `verified_basis`. The transcripts are unaltered; their Custody sections record the state at
+capture, and each `capture.json` notes this. Every `sha256.txt` and `original/sha256sums.txt` was re-checked after
+the change and verifies. For the Restatement item, `VERIFIED` covers the locator capture only (`verified_scope`).
+The IV-ter Commentary's citation paragraph now says `VERIFIED`.
+
+---
+
+## 2026-12-01 — Capture: the source for the 19 June 1913 cut-off date
+
+**Captured** (both `HASHED-PENDING-BACKUP`):
+- `docs/evidence/za-white-paper-land-policy-1997/`: White Paper on South African Land Policy (Department of Land
+  Affairs, April 1997), gov.za PDF; section 4.14 passage, p. 78 of 139. It states that 19 June 1913 "is the date
+  when the Native Land Act was promulgated," gives the reason for the cut-off, and lists the government's
+  objections to reaching pre-1913 dispossession through the courts.
+- `docs/evidence/za-natives-land-act-centenary-govza-2013/`: South African Government centenary page (gov.za,
+  2013): "The Act became law on 19 June 1913."
+
+**Not captured.** The Natives Land Act's own text:
+- The PDF linked from the gov.za page (ruraldevelopment.gov.za) returned 503.
+- web.archive.org was unreachable from the capture environment.
+- A PoliticsWeb transcription refused `wget` (HTTP 403). It was not retried with a different user agent, and it
+  is not relied on.
+
+**Effect on the Convention.** The IV-ter Commentary's "No cutoff date" beam now cites the White Paper for the reason
+behind the date, replacing the LOCATOR-ONLY marker. It also quotes the White Paper's objections to pre-1913 claims
+as the objections IV-ter (4) has to meet. The beam's list of open difficulties gains "overlapping claims by
+populations that held the same land in succession." This is a drafter's addition, recording counter-evidence
+under R3; Endorphin has not yet ruled on how (4) answers it.
+
+---
+
+## 2026-12-01 — Drive second custodian for the two cut-off-date captures
+
+The `original/` files of `za-white-paper-land-policy-1997` and `za-natives-land-act-centenary-govza-2013` (8
+files) were uploaded through the Google Drive connector to item subfolders of
+`the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/`. All 8 are in Drive, and Drive's
+reported size matched the local size for all 8. No post-upload hash comparison was possible through the connector;
+local md5s are recorded. Receipt: `docs/evidence/custody-receipt-drive-2026-12-01-cutoff-date.{md,json}`. **No item
+was promoted**; both remain `HASHED-PENDING-BACKUP`.
+
+---
+
+## 2026-12-01 — IV-ter consistency pass after a read-through at `1d227ee`
+
+A read-only review at `1d227ee` found that the main decisions held: (4), its deed example, the Amendment Note and
+provenance agree on the burden when consent is uncertain, and (7) and (10) keep restitution distinct from criminal
+liability. It found two inconsistencies that could affect a claimant, and two factual errors. All four are
+corrected here:
+- **(9) and (5).** (9) summarized (5) as "that membership, together with" a barrier, which could be read to deny a
+  claimant personally denied a forum, a case (5) covers. (9) now states (5)'s two grounds as (5) states them, and
+  adds (8)'s trigger to the list.
+- **Documenting an unwritten regime.** (2) gives a hearing where a regime's existence *or operation* is contested
+  (for example, which years a court enforced an agreed rule). VI(7) and the Protocol §2 supplement covered only
+  disputed existence; both now say "existence or operation". The Commentary said the forum reads membership "off
+  the regime's record"; it now says the forum finds how the regime classified and treated people, on the evidence
+  admitted under (2).
+- **"Every capture."** The Commentary said every capture was read back with matching hashes. Only the first eight
+  were; the two cut-off-date captures have sizes matched and await a hash readback. It now says "Those first eight
+  captures."
+- **Readback attribution.** The readback entry above said Endorphin uploaded the three large originals. It now
+  reads: "6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED." The entry is corrected in place with a marked note.
+- **(4) and (5) summary.** The Commentary's "Paragraphs (4) and (5) do turn on membership" is replaced: "Paragraph
+  (4) uses the regime's classification. Paragraph (5) uses it when a claim descends through an excluded population."

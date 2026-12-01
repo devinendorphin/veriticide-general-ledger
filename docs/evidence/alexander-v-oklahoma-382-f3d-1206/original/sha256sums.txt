@@ -1,0 +1,4 @@
+5061f77cae86ba53928fca6e39a0cc37c7584d05dfba126f38fac0d13ffdd1fc  ./static.case.law_f3d_382_1206-01.json
+a24f290e96ee4674f58946324cded773dcd767a4cefed537fd30f20431dd5f92  ./static.case.law_f3d_382_1206-01.json.warc.gz
+d10724155d86d89df6ce11fe4bb6d335035b220faf3e1b583fa1314830297330  ./static.case.law_f3d_382_1206-01.html
+8ae3651110778c9d10b32e1b4b427c15eb4fc4f9fd66010c6d89dba87358e4d1  ./static.case.law_f3d_382_1206-01.html.warc.gz

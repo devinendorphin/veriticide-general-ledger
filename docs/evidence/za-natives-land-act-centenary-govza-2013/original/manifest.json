@@ -1,0 +1,16 @@
+{
+  "item": "./za-natives-land-act-centenary-govza-2013",
+  "captured_at": "2026-12-01T03:44:40Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.gov.za_node_625965.html": {
+      "sha256": "10f4c7391ff742fbf65d82b2f9ae2ecea0381ad2b3f5307bf0eddb938665944c",
+      "bytes": 34483
+    },
+    "www.gov.za_node_625965.warc.gz": {
+      "sha256": "7cc5e5110f71a7b8162d44686a9cf0494450b58a0d89953d77b6addbd8f09d28",
+      "bytes": 14326
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "item": "./za-national-unity-reconciliation-act-34-1995",
+  "captured_at": "2026-12-01T02:25:31Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.justice.gov.za_1995-034.pdf": {
+      "sha256": "da97eba1fbc2d91bc4dbac841e13adc95cf3bc891e23e8673ab43afead187830",
+      "bytes": 152373
+    },
+    "www.justice.gov.za_1995-034.warc.gz": {
+      "sha256": "e3e55d7e885b405fbddd5135e34485efebfdc5a54b09849f65ec97703d1b9632",
+      "bytes": 141450
+    }
+  }
+}
