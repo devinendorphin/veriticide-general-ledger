@@ -33,10 +33,11 @@
    decision rounds and about ten commits of point edits. A single consistency pass should come before merge:
    cross-references between (2), (5), (6), (9) and (10); Commentary against text; Amendment Note against
    provenance. Merging is Endorphin's call.
-2. **Capture the Natives Land Act basis for the 19 June 1913 date, or cut that clause from the IV-ter
-   Commentary.** *Why:* the eight IV-ter precedent captures are now `VERIFIED` (2026-12-01), so the one remaining
-   LOCATOR-ONLY statement about a precedent (apart from the Restatement's text, which needs a licensed copy) is
-   the historical reason for the South African cutoff date.
+2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
+   *Why:* the White Paper (captured 2026-12-01, `za-white-paper-land-policy-1997`) gives the government's reasons
+   against a no-cutoff rule: ethnic politics, scattered and multiplied descendants, and overlapping claims by
+   populations that held the same land in succession. The Commentary now names them as the objections (4) has to
+   meet; it does not yet answer them. Back up the two new captures to Drive before any promotion.
 3. **Run the undirected claim check (§11) on the indifference doc, or hand it to a non-Anthropic reviewer as
    one file.** *Why:* carried since 2026-11-23, and it is still the step that turns that record into a
    measurement.

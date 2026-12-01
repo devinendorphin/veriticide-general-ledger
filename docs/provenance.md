@@ -1217,3 +1217,27 @@ Each `capture.json` now has `custody_state: VERIFIED`, a Drive custodian line na
 capture, and each `capture.json` notes this. Every `sha256.txt` and `original/sha256sums.txt` was re-checked after
 the change and verifies. For the Restatement item, `VERIFIED` covers the locator capture only (`verified_scope`).
 The IV-ter Commentary's citation paragraph now says `VERIFIED`.
+
+---
+
+## 2026-12-01 — Capture: the source for the 19 June 1913 cut-off date
+
+**Captured** (both `HASHED-PENDING-BACKUP`):
+- `docs/evidence/za-white-paper-land-policy-1997/`: White Paper on South African Land Policy (Department of Land
+  Affairs, April 1997), gov.za PDF; section 4.14 passage, p. 78 of 139. It states that 19 June 1913 "is the date
+  when the Native Land Act was promulgated," gives the reason for the cut-off, and lists the government's
+  objections to reaching pre-1913 dispossession through the courts.
+- `docs/evidence/za-natives-land-act-centenary-govza-2013/`: South African Government centenary page (gov.za,
+  2013): "The Act became law on 19 June 1913."
+
+**Not captured.** The Natives Land Act's own text:
+- The PDF linked from the gov.za page (ruraldevelopment.gov.za) returned 503.
+- web.archive.org was unreachable from the capture environment.
+- A PoliticsWeb transcription refused `wget` (HTTP 403). It was not retried with a different user agent, and it
+  is not relied on.
+
+**Effect on the Convention.** The IV-ter Commentary's "No cutoff date" beam now cites the White Paper for the reason
+behind the date, replacing the LOCATOR-ONLY marker. It also quotes the White Paper's objections to pre-1913 claims
+as the objections IV-ter (4) has to meet. The beam's list of open difficulties gains "overlapping claims by
+populations that held the same land in succession." This is a drafter's addition, recording counter-evidence
+under R3; Endorphin has not yet ruled on how (4) answers it.

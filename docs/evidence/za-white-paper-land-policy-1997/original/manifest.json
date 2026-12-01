@@ -1,0 +1,16 @@
+{
+  "item": "./za-white-paper-land-policy-1997",
+  "captured_at": "2026-12-01T03:42:42Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.gov.za_whitepaperlandreform.pdf": {
+      "sha256": "578a5c363b87ba00bebdb20a509beca1ccb04ce77c20f1d7e900900bc4e96d86",
+      "bytes": 769016
+    },
+    "www.gov.za_whitepaperlandreform.warc.gz": {
+      "sha256": "934aa572fa33bef05be7c113cfaf28b41aa26e572f67797a3f1cef23eb79cc9d",
+      "bytes": 724758
+    }
+  }
+}
