@@ -1279,3 +1279,25 @@ corrected here:
   reads: "6.2 Astra uploaded the three remaining originals and read back all 36 files from Drive. Every file matched the receipt in SHA-256, MD5, and byte count. Endorphin made the subsequent decision to promote the eight captures to VERIFIED." The entry is corrected in place with a marked note.
 - **(4) and (5) summary.** The Commentary's "Paragraphs (4) and (5) do turn on membership" is replaced: "Paragraph
   (4) uses the regime's classification. Paragraph (5) uses it when a claim descends through an excluded population."
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (1-bis), (2-bis), host holder under (7), captured forum, VI(7)
+
+**Source.** Endorphin supplied the text as a unified diff against `e61da19`, pasted without comment. Applied
+verbatim; the paste's last hunk was one trailing context line short and was applied with `git apply
+--recount`. No wording is the drafter's.
+
+**Changed.** New IV-ter (1-bis) (scale: household to state; a rule may single out one person) and (2-bis)
+(temporary protection pending a determination under (2), ancillary to a claim under (7); 48-hour expiry
+without notice; 14-day lapse). (2): "official record of an official practice" → "official record of a
+practice"; private directions and institutional records may be proved, not noticed on their author's
+authority. (7): a host institution may be the present holder, on tracing; hosting, record-keeping, or
+non-intervention alone does not establish receipt or retention. (9) adds the (2-bis) trigger. (10) and the
+spine note enumerate (2), (3), (4), (5), (6); (10) bars reliance on a (2-bis) application or disposition in a
+criminal proceeding and makes a carried-forward finding non-binding on the accused and the criminal
+factfinder. Commentary adds "Where the forum is captured." VI(7) adds a restricted (2-bis) supplement.
+
+**Open (raised by the drafter at application, not yet decided).** Listed in the session reply of this date:
+(1)'s text vs (1-bis); "(2) to (6)" ranges left in the Commentary; the Protocol §2 supplement no longer
+matching VI(7); the version header's "No existing article text is changed."
