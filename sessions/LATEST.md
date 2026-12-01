@@ -3,8 +3,8 @@
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
 **Last session:** `sessions/2026-12-01-convention-iv-ter-historical-offset.md`. Its branches are
-`ccr-9cc53bb5-g7sfrk` and PR #70's head `claude/convention-iv-ter-historical-offset`. Both carry this seed, which reaches main when PR #70 merges. The last Convention commit is `713687a`.
-**PR #70 is open, in draft, not merged.** The 2026-11-29 session merged via PR #68
+`ccr-9cc53bb5-g7sfrk` and PR #70's head `claude/convention-iv-ter-historical-offset`. **PR #70 was squash-merged
+into main on 2026-12-01 as `c8b590d`.** The 2026-11-29 session merged via PR #68
 (`sessions/2026-11-29-naming-the-move-set.md`). Its priorities are carried below.
 
 ## Project state
@@ -29,14 +29,15 @@
 
 ## Top 3 priorities next session
 
-1. **Merge decision on PR #70 (Endorphin's).** *Why:* the read-through was done at `1d227ee`. The four
-   inconsistencies it found are corrected: (9) and (5); "existence or operation" in VI(7) and Protocol §2; "Every
-   capture"; the readback attribution. The remaining open items are deliberately left for after the merge.
-2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
+1. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
    *Why:* the White Paper (captured 2026-12-01, `za-white-paper-land-policy-1997`) gives the government's reasons
    against a no-cutoff rule: ethnic politics, scattered and multiplied descendants, and overlapping claims by
    populations that held the same land in succession. The Commentary now names them as the objections (4) has to
-   meet; it does not yet answer them. The two new captures are in Drive (sizes match, 8/8); a hash readback is owed before any promotion.
+   meet; it does not yet answer them.
+2. **Hash readback of the two cut-off-date captures, then the promotion decision.** *Why:* their 8 files are in
+   Drive with matching sizes (`docs/evidence/custody-receipt-drive-2026-12-01-cutoff-date.*`), but no post-upload
+   hash comparison has been made. A readback like the one for the first 36 files closes it; promotion stays a
+   separate, logged decision.
 3. **Run the undirected claim check (§11) on the indifference doc, or hand it to a non-Anthropic reviewer as
    one file.** *Why:* carried since 2026-11-23, and it is still the step that turns that record into a
    measurement.
