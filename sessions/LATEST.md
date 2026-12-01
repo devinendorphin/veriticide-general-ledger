@@ -29,8 +29,10 @@ it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #7
    establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and the enforcer
    differ? (b) Competing (2-bis) applications: does the second paragraph of (2-bis) give both parties a fair
    chance to answer, inside 48 hours and 14 days?
-3. **Workstream A: Endorphin's decision on the `07-present-holder` template spec.** *Why:* per-case IV-ter mapping
-   in the ledger and Workstream D both wait on it.
+3. **Workstream A (PR #77, `codex/iv-ter-renovation`): Endorphin's decision on the `07-present-holder` template
+   spec.** *Why:* per-case IV-ter mapping in the ledger and Workstream D both wait on it. #77 no longer changes the
+   ledger (`b6819bb`). Its verification is pending: the Qwen PASS was a reconsideration, not an independent
+   review. Rebase #77 on `main` after #76 merges.
 
 **Carried open items:**
 - From 2026-11-29 and earlier, unchanged (see the previous seed in git history): operator rulings on §7.2(b)
@@ -51,6 +53,8 @@ it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #7
   - Workstream A (template spec) not yet adopted.
   - Workstream D (screen of the 10 packets) waits on A.
   - Workstream C waits on PR #75 review case (a).
+  - (2-bis) has no minimum preparation interval and gives little direction on a distinct, overlapping late
+    counter-application (from review case (b)). On #77's decision list.
 - Moved from the previous seed's priorities, unchanged in substance:
   - How IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession (the Commentary
     names the objections and does not yet answer them).

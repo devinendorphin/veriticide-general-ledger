@@ -39,6 +39,19 @@ Applied: the packet keeps Article II paragraphs 1–3 and the PR says the "only"
 these are two separate lines, so the PR's outside-section claim names both. Packet diff regenerated. Nothing on
 Workstream A. Not merged.
 
+## PR #77 (Workstream A, `codex/iv-ter-renovation`, opened by Endorphin's account)
+
+Instruction received this session: drop all `ledger/ledger.md` changes from #77, since Workstream B is #76;
+keep the template, stubs, README note and custody receipt; rebase #77 on `main` after #76 merges; add the (2-bis)
+item to the decision list; mark Workstream A's verification as pending, "the Qwen PASS was a reconsideration, not
+an independent review."
+
+Applied: `b6819bb` restores `ledger/ledger.md` to `86f3eb9` on #77's branch (23 files remain changed). #77's
+description now states that it does not change the ledger, carries a decision list (template adoption; the (2-bis)
+item), the sequencing, and "Verification: pending." The (2-bis) item was checked against the Convention text: no
+minimum interval between notice and hearing; on counter-applications, only "neither defeats nor stays the first"
+and a 14-day clock "of the first order". **Not done yet:** the rebase, which waits on #76 merging.
+
 ## What did not work
 
 - **The ledger said "reproduced" over text that was paraphrased** for at least the period since v0.2.1
