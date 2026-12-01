@@ -1195,3 +1195,25 @@ The first receipt now carries a note pointing to the readback.
 
 **No item was promoted.** All eight remain `HASHED-PENDING-BACKUP`. Promotion to `VERIFIED` is a separate,
 logged decision.
+
+---
+
+## 2026-12-01 — IV-ter precedent captures promoted to VERIFIED
+
+**Decision (Endorphin):** "Promote the eight captures to VERIFIED."
+
+Each of the eight items in `docs/evidence/` (`mg-law-59-us-zone-1947`, `za-restitution-of-land-rights-act-22-1994`,
+`za-interim-constitution-1993-s121`, `za-national-unity-reconciliation-act-34-1995`,
+`alexander-v-oklahoma-382-f3d-1206`, `fre-201-judicial-notice`, `frcp-37e-lost-esi`,
+`restatement-third-restitution-2011-locator`) meets the three conditions in `docs/custody-status-2026-07-02.md`:
+1. original-form bytes hashed in `original/manifest.json`;
+2. an off-platform second custodian: all 36 `original/*` files in the operator's Drive, read back with SHA-256,
+   MD5, and byte count matching (`custody-receipt-drive-2026-12-01-readback.json`);
+3. content confirmed real at capture. The one original not inspected directly at capture, the *Alexander* HTML,
+   was checked before promotion and holds the opinion text.
+
+Each `capture.json` now has `custody_state: VERIFIED`, a Drive custodian line naming the item's subfolder,
+`verified_at`, and `verified_basis`. The transcripts are unaltered; their Custody sections record the state at
+capture, and each `capture.json` notes this. Every `sha256.txt` and `original/sha256sums.txt` was re-checked after
+the change and verifies. For the Restatement item, `VERIFIED` covers the locator capture only (`verified_scope`).
+The IV-ter Commentary's citation paragraph now says `VERIFIED`.
