@@ -1301,3 +1301,25 @@ factfinder. Commentary adds "Where the forum is captured." VI(7) adds a restrict
 **Open (raised by the drafter at application, not yet decided).** Listed in the session reply of this date:
 (1)'s text vs (1-bis); "(2) to (6)" ranges left in the Commentary; the Protocol §2 supplement no longer
 matching VI(7); the version header's "No existing article text is changed."
+
+---
+
+## 2026-12-01 — Convention v0.2.3: five follow-up corrections to the IV-ter amendments
+
+**Source.** Endorphin decided the text of all five corrections after the drafter raised them on applying the
+preceding entry's diff. The drafter's own wording is limited to the v0.2.3 Amendment Note, the header
+version line, the Protocol §2 checklist's arrangement, and the README version label.
+
+**Changed.** (1) IV-ter (1) now carries the definition: a body of law, a rule, or a settled practice that
+subjected a population or a person singled out under (1-bis) to (a)–(d). (1-bis) loses "A rule qualifies only
+if it produced at least one of the effects in (1)" and "A rule may single out one person," and gains, before
+its Article II sentence, a rule reading references to the affected population and its members to include a
+singled-out person, for IV-ter alone. (2) The Commentary's discovery-ground paragraph and restitution bullet
+list (2), (3), (4), (5), and (6); the v0.2.2 Amendment Note keeps "(2) to (6)." (3) Protocol §2 supplement
+uses VI(7)'s wording and gains the (2-bis) checklist, with the 48-hour and 14-day deadlines recorded
+separately and the operative clauses quoted from (2-bis). Custody stays under Track F. (4) Title "Working
+Text v0.2.3"; introductory prose "version 0.2.3"; the v0.2.2 header line is in the past tense; a dated v0.2.3
+Amendment Note is added after the v0.2.2 note, which is unchanged. (5) IV-ter (9)'s (2-bis) trigger states
+the reasonable-grounds standard for both the rule's operation and the risk from delay.
+
+**Resolves.** The four open items in the preceding entry.

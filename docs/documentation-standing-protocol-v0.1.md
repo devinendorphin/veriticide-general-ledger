@@ -46,7 +46,22 @@ A complete record has six tracks. You do not need all six to begin, and a record
 | **E — Conscription (if present)** | Evidence the system's fluency was built from uncompensated expression of the affected group. | Optional for documentation-record purposes — Track A stands without it. Note: under Convention v0.2.1, conscription (Art. II(3)(b)) is the **aggravating element** for the *aggravated (conscriptive) form*; it is **not required for the base offence** (instrumental veriticide). A record lacking this track fully establishes the base offence's elements; it does not establish the aggravated form. |
 | **F — Custody** | How each item was captured, stored, and kept unaltered. | Makes the whole record believable and usable later. |
 
-**Conditional supplement — Regime record (only where Convention Art. IV-ter is invoked).** This is not a seventh track. Where a claim relies on Article IV-ter (Historical Offset), keep beside the six tracks a regime record matching Convention Art. VI(7): the enacted texts, judicial decisions, and official records that establish the prior exclusionary regime; or, where the regime ran by unrecorded practice or its existence or operation is contested, the testimony, oral history, genealogy, and community records offered for a finding under IV-ter(2). In either case record the population the regime operated against, the dates it operated, and the forums it closed. Custody of these items follows Track F.
+**Conditional supplement — Regime record (only where Convention Art. IV-ter is invoked).** This is not a seventh track. Where a claim relies on Article IV-ter (Historical Offset), keep beside the six tracks a regime record matching Convention Art. VI(7): the enacted texts, judicial decisions, and official records that establish the prior exclusionary regime; or, where the regime ran by unrecorded practice or its existence or operation is contested, the testimony, oral history, genealogy, and community records offered for a finding under IV-ter(2). In either case record whom the regime subjected to the rule, when it operated, and any forums it closed. Custody of these items follows Track F.
+
+*Where IV-ter (2-bis) is invoked (temporary protection).* Keep the following in a restricted part of this supplement, with access sufficient for meaningful challenge. Mark interim status and expiry on every copy used to administer the order. Testimony alone may suffice, and an incomplete checklist does not bar an application. This checklist records what was done; the operative wording is Convention Art. IV-ter (2-bis), which it does not replace.
+
+- **Connection to restitution.** The identified or intended claim under IV-ter (7) that the application serves.
+- **Who could enforce the alleged rule.** Who could give the exclusion practical effect, by what means, and the basis for attributing that power.
+- **Risk from delay.** The specific facts said to show an imminent risk to a person's safety, effective participation, or material evidence.
+- **Forum's authority.** The forum, its independence, and its lawful power to grant the measure.
+- **Each account and its sources.** Recorded separately for each application and counter-application.
+- **Common source.** Any source that several reports repeat.
+- **Contrary evidence.** The evidence bearing against each account.
+- **Reasons for the measure.** Why the least restrictive effective measure is necessary and reversible in practice; where both accounts support a measure, the separate reasons for its scope and effects on each person.
+- **Practical effects.** The measure's effects on each affected person, including access to housing, earnings, care, and the forum.
+- **Procedure.** Safe notice (or the recorded grounds for deferring it), responses, reconsideration, the hearing under IV-ter (2), the decision, and any variation, discharge, or lapse.
+- **Deadline: 48 hours.** Runs from issue of an order made without notice. Record the time of issue and whether, before expiry, "each affected party has had notice and a meaningful opportunity to be heard and the forum has reconsidered it."
+- **Deadline: 14 calendar days.** Runs from the first order and covers both the hearing under (2) and the decision of the disputed question. Record the date of the first order, the hearing, and the decision. "Refiling on the same facts cannot restart either period."
 
 ---
 
