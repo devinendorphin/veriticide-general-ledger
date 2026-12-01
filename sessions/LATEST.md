@@ -29,10 +29,9 @@
 
 ## Top 3 priorities next session
 
-1. **Read IV-ter end to end, then take the merge decision on PR #70.** *Why:* the Article went through four
-   decision rounds and about ten commits of point edits. A single consistency pass should come before merge:
-   cross-references between (2), (5), (6), (9) and (10); Commentary against text; Amendment Note against
-   provenance. Merging is Endorphin's call.
+1. **Merge decision on PR #70 (Endorphin's).** *Why:* the read-through was done at `1d227ee`. The four
+   inconsistencies it found are corrected: (9) and (5); "existence or operation" in VI(7) and Protocol §2; "Every
+   capture"; the readback attribution. The remaining open items are deliberately left for after the merge.
 2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
    *Why:* the White Paper (captured 2026-12-01, `za-white-paper-land-policy-1997`) gives the government's reasons
    against a no-cutoff rule: ethnic politics, scattered and multiplied descendants, and overlapping claims by

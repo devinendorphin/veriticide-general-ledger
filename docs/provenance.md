@@ -1180,9 +1180,12 @@ post-upload hash comparison. Local md5s are recorded for a later check. Receipt:
 
 ## 2026-12-01 — Drive second custodian for the IV-ter precedent captures: complete and read back
 
-Endorphin uploaded the three originals that the connector could not carry (the Law No. 59 Gazette PDF, and the
-Act 22 Gazette PDF and WARC) to their existing item folders, retrieving them from the pinned repository commit
-and checking them against the receipt first. All 36 files were then downloaded from Drive by file ID, and
+During the review of PR #70, the three originals that the connector could not carry (the Law No. 59 Gazette PDF,
+and the Act 22 Gazette PDF and WARC) were uploaded to their existing item folders, retrieved from the pinned
+repository commit and checked against the receipt first. *(Attribution corrected 2026-12-01: an earlier version
+of this entry said Endorphin uploaded them. The person who did the uploads and the readback reported them in this
+session and said it was not Endorphin. Endorphin's act in this sequence is the promotion decision recorded in the
+next entry.)* All 36 files were then downloaded from Drive by file ID, and
 SHA-256, MD5, and byte count were computed from the downloaded bytes. **Every file matched the original
 receipt (36/36).** Readback receipt: `docs/evidence/custody-receipt-drive-2026-12-01-readback.json` (commit
 `3b5c515`), with an identical copy in the Drive capture folder. This closes the verification gap recorded in
@@ -1252,3 +1255,26 @@ files) were uploaded through the Google Drive connector to item subfolders of
 reported size matched the local size for all 8. No post-upload hash comparison was possible through the connector;
 local md5s are recorded. Receipt: `docs/evidence/custody-receipt-drive-2026-12-01-cutoff-date.{md,json}`. **No item
 was promoted**; both remain `HASHED-PENDING-BACKUP`.
+
+---
+
+## 2026-12-01 — IV-ter consistency pass after a read-through at `1d227ee`
+
+A read-only review at `1d227ee` found that the main decisions held: (4), its deed example, the Amendment Note and
+provenance agree on the burden when consent is uncertain, and (7) and (10) keep restitution distinct from criminal
+liability. It found two inconsistencies that could affect a claimant, and two factual errors. All four are
+corrected here:
+- **(9) and (5).** (9) summarized (5) as "that membership, together with" a barrier, which could be read to deny a
+  claimant personally denied a forum, a case (5) covers. (9) now states (5)'s two grounds as (5) states them, and
+  adds (8)'s trigger to the list.
+- **Documenting an unwritten regime.** (2) gives a hearing where a regime's existence *or operation* is contested
+  (for example, which years a court enforced an agreed rule). VI(7) and the Protocol §2 supplement covered only
+  disputed existence; both now say "existence or operation". The Commentary said the forum reads membership "off
+  the regime's record"; it now says the forum finds how the regime classified and treated people, on the evidence
+  admitted under (2).
+- **"Every capture."** The Commentary said every capture was read back with matching hashes. Only the first eight
+  were; the two cut-off-date captures have sizes matched and await a hash readback. It now says "Those first eight
+  captures."
+- **Readback attribution.** The readback entry above said Endorphin uploaded the three large originals. The person
+  who did the uploads and the readback reported them in this session and said it was not Endorphin. The entry is
+  corrected in place with a marked note; the separate promotion decision remains Endorphin's.

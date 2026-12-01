@@ -1,14 +1,14 @@
 # Session 2026-12-01: Convention Article IV-ter (Historical Offset), review of PR #70, precedent captures
 
 **Branches:** `ccr-9cc53bb5-g7sfrk` (session branch) and `claude/convention-iv-ter-historical-offset` (PR #70's head).
-Both branches carry this log and `LATEST.md`; PR #70 was fast-forwarded to include them, so they reach main when PR #70 merges. The last Convention commit is `713687a`. **PR #70 is open, in draft, not merged.**
+Both branches carry this log and `LATEST.md`, which reach main when PR #70 merges. The log was first written after the decision rounds and brought current at the end of the session (see "After the first log"). **PR #70 is open, in draft, not merged.**
 
 **Files touched:**
 - `docs/convention-on-veriticide-v0.2.md`: spine note, Article IV-ter (revised throughout), Commentary, Amendment Note, Article VI(7)
 - `docs/documentation-standing-protocol-v0.1.md`: §2 conditional regime-record supplement (not a seventh track)
 - `README.md`: spine sentence, Convention row
 - `docs/provenance.md`: six dated entries
-- `docs/evidence/`: eight new capture directories (listed below)
+- `docs/evidence/`: ten new capture directories (listed below) and three Drive custody receipts
 - this log; `sessions/LATEST.md` (regenerated)
 
 **Who was in the room.** The user turns in this session were, by the user's own statement, a joint review:
@@ -66,6 +66,41 @@ below are attributed to "the review" for that reason.
 The developer-symmetry check was run before every commit this session: 4 pre-existing failures, unchanged.
 None of the touched files was among them.
 
+## After the first log (same session)
+
+8. **Drive backup of the eight precedent captures.** 33 of 36 `original/*` files were uploaded through the Google
+   Drive connector to `the veriticide suite/docs-evidence/capture-2026-12-01-iv-ter-precedents/`, with sizes
+   matching. Three files were over the connector's 4.2 MB limit. The direct Drive API returned 401 and no computer
+   was attached, so I could not run rclone.
+9. **Upload and readback by the reviewer.** The three large originals were uploaded and all 36 files were
+   downloaded back. SHA-256, MD5 and byte count matched the receipt for every file
+   (`custody-receipt-drive-2026-12-01-readback.json`, commit `3b5c515`, by the GitHub account `devinendorphin`). The
+   person who did this said it was not Endorphin, and the record does not name them; see "Who was in the room."
+10. **Promotion (Endorphin's decision).** "Promote the eight captures to VERIFIED." All eight now carry
+    `custody_state: VERIFIED`, a Drive custodian line, `verified_at` and `verified_basis`. Transcripts are
+    unaltered and all hashes re-verified. For the Restatement item, VERIFIED covers the locator only.
+11. **The 19 June 1913 date.** Two items captured:
+    - `za-white-paper-land-policy-1997`. The government's 1997 White Paper, s. 4.14: "This is the date when the
+      Native Land Act was promulgated." It also lists the government's objections to pre-1913 claims.
+    - `za-natives-land-act-centenary-govza-2013`: "The Act became law on 19 June 1913."
+
+    The Act's own text could not be fetched. The linked PDF returned 503, Wayback was unreachable, and
+    PoliticsWeb returned 403 to wget; I did not retry with a different user agent.
+
+    **On my own initiative**, I quoted the White Paper's objections in the "No cutoff date" contested beam as
+    what IV-ter (4) has to meet, and added overlapping successive claims to its list of open problems. Endorphin
+    has not ruled on how (4) answers them.
+12. **Drive backup of the two cut-off-date captures.** 8 of 8 files, sizes matching. The hash readback is still
+    owed.
+13. **Consistency pass after the reviewer's read-through at `1d227ee`.**
+    - (9) now states both grounds of (5) as (5) states them. It had made membership sound like an extra condition.
+      (8)'s trigger is added.
+    - VI(7) and Protocol §2 now cover a dispute over a regime's operation as well as its existence.
+    - The Commentary says the forum finds how the regime classified and treated people. It no longer says the
+      forum reads that "off the regime's record."
+    - "Every capture" in the Commentary is now "Those first eight captures."
+    - The readback entry's attribution is corrected.
+
 ## The review's key claims, in its words
 
 - The deciding case for (7): "A present holder who inherited land, makes no claim that the old title was
@@ -116,6 +151,16 @@ Two of my own findings changed the text and were accepted:
 - the spine contradiction;
 - three wording drifts from the captures: Art. 4(1)(b) "unusual," Art. 15(2) "for and against," and
   FRCP 37(e) applying to electronically stored information only.
+
+7. **Credited Endorphin with uploading the three large originals and doing the readback** (`provenance.md`).
+   The reviewer said they did it, not Endorphin. **This is the error my own new standing note was meant to
+   prevent, repeated an hour after I wrote the note.**
+8. **"Every capture" was read back.** I wrote that in the Commentary when only eight of the ten had been.
+9. **(9)'s summary of (5) narrowed it.** "That membership, together with" a barrier could deny a claimant whom
+   (5) covers. I wrote it in round 3 when (5) gained its second ground, and the reviewer's read-through caught it.
+10. **VI(7) and Protocol §2 lagged (2).** They covered disputed existence but not disputed operation.
+11. **A hash-check script run from the wrong directory.** It reported every original as missing. I caught it on
+    re-running before acting, and nothing was changed on the strength of it.
 
 ## Disagreements and tensions, both positions
 
