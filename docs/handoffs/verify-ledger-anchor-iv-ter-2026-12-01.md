@@ -2,11 +2,11 @@
 
 Branch `claude/new-session-irsgah`. Base commit `86f3eb9`. Each Convention excerpt below is copied byte for byte from `docs/convention-on-veriticide-v0.2.md` at that commit, inside a text fence.
 
-## 1. Full diff of `ledger/ledger.md` (base `86f3eb9` → `baa2930`)
+## 1. Full diff of `ledger/ledger.md` (base `86f3eb9` → `60f6f35`)
 
 ```diff
 diff --git a/ledger/ledger.md b/ledger/ledger.md
-index dc60fde..f6f0985 100644
+index dc60fde..46b7808 100644
 --- a/ledger/ledger.md
 +++ b/ledger/ledger.md
 @@ -24,23 +24,61 @@ Four discriminators: Deniability, Direction, Beneficiary, Boundedness. These are
@@ -100,7 +100,7 @@ index dc60fde..f6f0985 100644
 +
 +> **IV-ter (10) — Scope.** This Article governs the establishment of regimes, presumptions, limitation, archive gaps, restitution, and the effect given to agreements under (8). Paragraphs (2), (3), (4), (5), and (6) are available, where relevant, both in a proceeding for restitution under (7) and in a criminal proceeding under Article II. In a criminal proceeding, the forum may consider evidence of how a regime operated, but the prosecution must prove every element of Article II beyond reasonable doubt, and the presumptions and burdens in (3), (4), and (6) do not operate against the accused. Neither an application under (2-bis) nor its disposition may be relied on against anyone for any step in a criminal proceeding. Evidence underlying the application may be offered under the ordinary criminal rules and challenged on its own merits. Where the prosecution relies on a finding carried forward under (2), the finding binds neither the accused nor the criminal factfinder. The prosecution must prove the facts necessary to establish guilt without requiring the accused to identify points of dispute or rebut the finding. An accused has no duty to authenticate a record made under a regime, to prove that a transferor consented, or to account for a missing archive. This Article does not itself create criminal liability for any act, and neither descent, inheritance, nor a finding of restitution under (7) establishes any element of Article II.
 +
-+No ledger entry is mapped to Article IV-ter yet. Per-case mapping waits on the `07-present-holder` template (Workstream A), which Endorphin has not yet adopted.
++No ledger entry is mapped to Article IV-ter yet, and per-case mapping waits on the `07-present-holder` template (Workstream A), which Endorphin has not yet adopted.
  
  **Art. IV-bis — Reflexivity Clause (the protected path):** Interested dismissal directed at the identification of an offense — refusing to engage on the merits because of proximity, complexity, or the analyst's own stake — is itself a further instance of the offense. The protected path is honest engagement with the evidence: contesting facts, offering a competing account, or identifying a methodological flaw is always protected; substituting characterization for engagement is not. (The Reflexivity Clause below is the operative statement of Art. IV-bis for this ledger's formatting engine.)
  
