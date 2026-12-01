@@ -3,7 +3,7 @@
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
 **Last session:** `sessions/2026-12-01-convention-iv-ter-historical-offset.md`. Its branches are
-`ccr-9cc53bb5-g7sfrk` and PR #70's head `claude/convention-iv-ter-historical-offset`, both at the same commit.
+`ccr-9cc53bb5-g7sfrk` and PR #70's head `claude/convention-iv-ter-historical-offset` (at `713687a`). This seed is on the session branch; it reaches main only if PR #70 is fast-forwarded to include it, or by a separate PR.
 **PR #70 is open, in draft, not merged.** The 2026-11-29 session merged via PR #68
 (`sessions/2026-11-29-naming-the-move-set.md`). Its priorities are carried below.
 
