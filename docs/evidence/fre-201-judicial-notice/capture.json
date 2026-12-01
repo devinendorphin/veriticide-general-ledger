@@ -1,0 +1,20 @@
+{
+  "item_id": "fre-201-judicial-notice",
+  "source_url": "https://www.uscourts.gov/sites/default/files/2025-02/federal-rules-of-evidence-dec-1-2024_0.pdf",
+  "source_urls": [
+    "https://www.uscourts.gov/sites/default/files/2025-02/federal-rules-of-evidence-dec-1-2024_0.pdf"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Rule 201 copied from the PDF text layer.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:25:36Z",
+  "bears_date": "2024-12-01 (pamphlet edition); Rule 201 as amended eff. 2011-12-01",
+  "grade": "P1 (official pamphlet; uscourts.gov)",
+  "track": "reference",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "sha256_transcript": "761638dbe9c02f5fa569830df069e8761c88a17a57966fe2ee25e7981e953cc5",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git)"
+  ],
+  "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). WARC response HTTP 200 application/pdf; text layer checked 2026-12-01. VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary (IV-ter (2))."
+}

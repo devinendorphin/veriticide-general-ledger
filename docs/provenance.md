@@ -1078,3 +1078,37 @@ success" (the Commentary had "exceptional"), and Article 15(2) makes an adjudica
 against" participants and duly served persons (the Commentary had "against"). Article 4(1) is now quoted as
 making a transaction avoidable "by a claimant" rather than described as a right of class members. The
 other IV-ter precedents remain LOCATOR-ONLY.
+
+---
+
+## 2026-12-01 — Capture: the remaining Article IV-ter precedents
+
+**Captured** in `docs/evidence/`, each with `capture.json`, a verbatim `transcript.md`, and the original file
+and its `wget` WARC record hashed in `original/`. Custody for all: `HASHED-PENDING-BACKUP`.
+
+- `za-restitution-of-land-rights-act-22-1994` — Government Gazette No. 16106 (25 November 1994), scanned,
+  gov.za. Section 2 transcribed from a page image.
+- `za-national-unity-reconciliation-act-34-1995` — Department of Justice consolidated text, justice.gov.za.
+  Sections 3(1)(b) and 20(1).
+- `alexander-v-oklahoma-382-f3d-1206` — Caselaw Access Project (static.case.law), JSON and HTML. The caption
+  names several hundred plaintiffs and is not reproduced in the transcript.
+- `fre-201-judicial-notice` — official Federal Rules of Evidence pamphlet (December 1, 2024), uscourts.gov.
+- `frcp-37e-lost-esi` — official Federal Rules of Civil Procedure pamphlet (December 1, 2025), uscourts.gov.
+- `restatement-third-restitution-2011-locator` — locator only: ALI publication page and ALI press release
+  (8 September 2011). The Restatement is copyrighted and has no free official text; its text is not captured.
+
+**Effect on the Convention (IV-ter Commentary).** The citation paragraph now points at the captures. Three
+statements were corrected against the captured text:
+- *Alexander.* The Commentary said the Tenth Circuit "dismissed" the survivors' claims and offered the case as
+  showing "the need" for IV-ter (5). The District Court dismissed and the Tenth Circuit affirmed. Both courts
+  accepted that extraordinary circumstances, including an inability to seek meaningful redress in Oklahoma
+  courts, tolled the period after 1921, and held that they had dissipated by the 1960s. The Commentary now
+  presents the case as showing the tolling doctrine and where it stops.
+- *FRCP 37(e)(2).* The rule governs lost electronically stored information only. The Commentary now says so,
+  and limits "existing doctrine is narrower" to where the doctrine is codified.
+- *Act 22.* The as-enacted text fixes 19 June 1913 (s. 2(3)) by reference to section 121(2)(a) of the 1993
+  Constitution. It does not itself state the "after" limit or name the Natives Land Act; both statements are
+  marked LOCATOR-ONLY in the Commentary.
+
+Act 34, s. 20(1)(c) ("the applicant has made a full disclosure of all relevant facts") is now quoted for
+IV-ter (8). FRE 201(b) matches the Commentary as written.

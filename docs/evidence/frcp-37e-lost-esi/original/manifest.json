@@ -1,0 +1,16 @@
+{
+  "item": "./frcp-37e-lost-esi",
+  "captured_at": "2026-12-01T02:25:37Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.uscourts.gov_federal-rules-of-civil-procedure-dec-1-2025.pdf": {
+      "sha256": "bd8705fc038d87e4fe222a7ea2e4324222c9430e2373fce56826bd2dfa2f8baf",
+      "bytes": 415707
+    },
+    "www.uscourts.gov_federal-rules-of-civil-procedure-dec-1-2025.warc.gz": {
+      "sha256": "9d0d6156d96140f7664645b9f91343c629b15db36194dcc5e99aef7f80c99ddf",
+      "bytes": 357350
+    }
+  }
+}

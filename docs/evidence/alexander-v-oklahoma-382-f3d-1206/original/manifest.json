@@ -1,0 +1,24 @@
+{
+  "item": "./alexander-v-oklahoma-382-f3d-1206",
+  "captured_at": "2026-12-01T02:25:35Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 4,
+  "artifacts": {
+    "static.case.law_f3d_382_1206-01.json": {
+      "sha256": "5061f77cae86ba53928fca6e39a0cc37c7584d05dfba126f38fac0d13ffdd1fc",
+      "bytes": 73818
+    },
+    "static.case.law_f3d_382_1206-01.json.warc.gz": {
+      "sha256": "a24f290e96ee4674f58946324cded773dcd767a4cefed537fd30f20431dd5f92",
+      "bytes": 24784
+    },
+    "static.case.law_f3d_382_1206-01.html": {
+      "sha256": "d10724155d86d89df6ce11fe4bb6d335035b220faf3e1b583fa1314830297330",
+      "bytes": 62136
+    },
+    "static.case.law_f3d_382_1206-01.html.warc.gz": {
+      "sha256": "8ae3651110778c9d10b32e1b4b427c15eb4fc4f9fd66010c6d89dba87358e4d1",
+      "bytes": 23159
+    }
+  }
+}

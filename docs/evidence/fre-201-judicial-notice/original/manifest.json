@@ -1,0 +1,16 @@
+{
+  "item": "./fre-201-judicial-notice",
+  "captured_at": "2026-12-01T02:25:36Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 2,
+  "artifacts": {
+    "www.uscourts.gov_federal-rules-of-evidence-dec-1-2024.pdf": {
+      "sha256": "6d40b9dca62b1acb0d7e762473b6fad7779ef58b6cf19384575210af81a444ad",
+      "bytes": 235118
+    },
+    "www.uscourts.gov_federal-rules-of-evidence-dec-1-2024.warc.gz": {
+      "sha256": "243d4c3129a85ccdf99bf399c340e081e0f6aa0a9fffa346d72e46ed9d643498",
+      "bytes": 203461
+    }
+  }
+}

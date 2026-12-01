@@ -1,0 +1,24 @@
+{
+  "item": "./restatement-third-restitution-2011-locator",
+  "captured_at": "2026-12-01T02:25:38Z",
+  "capture_tool": "wget (WARC + response body) via Claude Code agent proxy, open egress",
+  "artifact_count": 4,
+  "artifacts": {
+    "www.ali.org_restatement-law-third_restitution.html": {
+      "sha256": "e47905fd5d57a32fd53fd4973ee0260ba09d52aaa905152e68397f8e95332909",
+      "bytes": 157640
+    },
+    "www.ali.org_restatement-law-third_restitution.warc.gz": {
+      "sha256": "d206c825913a6053f1c53325acf234cbd961ae3947d6f695298515e29aaa8f09",
+      "bytes": 36750
+    },
+    "www.prnewswire.com_ali-restitution-2011.html": {
+      "sha256": "5659c339c4ba4cbbdfd1f4640d5a3652675816aaf775b6b9d9d67d9c4cd4e5b7",
+      "bytes": 171128
+    },
+    "www.prnewswire.com_ali-restitution-2011.warc.gz": {
+      "sha256": "30a71654f6be9e86688cf48a1c6dd88edf7328780c9e667496f4c8a98bf31027",
+      "bytes": 24923
+    }
+  }
+}

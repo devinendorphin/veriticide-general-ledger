@@ -1,0 +1,21 @@
+{
+  "item_id": "alexander-v-oklahoma-382-f3d-1206",
+  "source_url": "https://static.case.law/f3d/382/cases/1206-01.json",
+  "source_urls": [
+    "https://static.case.law/f3d/382/cases/1206-01.json",
+    "https://static.case.law/f3d/382/html/1206-01.html"
+  ],
+  "capture_method": "Open-egress capture via Claude Code agent proxy: wget WARC (request+response) + response body per URL, hashed into original/manifest.json. Quotations copied from casebody.opinions[0].text in the captured JSON.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-01T02:25:35Z",
+  "bears_date": "2004-09-08 (No. 04-5042)",
+  "grade": "P1 (published opinion; Caselaw Access Project digitization of F.3d)",
+  "track": "reference",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "sha256_transcript": "6ceb4a16ca461b220efaeac41c935c726eedbe24ef7e821c53228710871efe03",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git)"
+  ],
+  "original_form_capture": "CAPTURED: 4 artifact(s) in original/ (manifest.json). WARC responses HTTP 200; opinion text checked 2026-12-01. VERIFIED requires a 2nd custodian + off-platform backup.",
+  "notes": "Cited in Convention v0.2.2 Art. IV-ter Commentary (IV-ter (5)). Caption names several hundred plaintiffs; not reproduced in the transcript."
+}
