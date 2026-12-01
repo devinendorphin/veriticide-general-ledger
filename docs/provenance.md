@@ -1146,3 +1146,18 @@ Constitution (Department of Justice compiled text, justice.gov.za), `HASHED-PEND
 ("at any time after a date to be fixed by the Act") read with s. 2(3) of Act 22 ("19 June 1913") establishes
 the cutoff; the Commentary now cites both. The historical reason for the date (the Natives Land Act of 1913)
 remains a separate claim, LOCATOR-ONLY. The Act 22 transcript now points to the s. 121 capture and is rehashed.
+
+---
+
+## 2026-12-01 — Convention v0.2.2 (draft): IV-ter (4) burden of persuasion
+
+**Decision (Endorphin).** The second sentence of IV-ter (4) now reads: "In a proceeding for restitution, the
+transferee or any successor may rebut the presumption by proving, on the balance of probabilities, both that
+the transferor received fair consideration and that the transferor freely consented." The deciding case: a
+deed records a fair price and a free sale; the family testifies that refusing meant expulsion; the forum finds
+the price fair but the evidence on consent evenly balanced. The presumption of duress stands. Under a
+production-only rule the deed would discharge the holder's burden while the forum remained undecided. FRE 301
+supplies the U.S. federal civil default of production only; the Convention states its own choice expressly.
+The claimant still bears the burden of showing that the transfer falls within (4) and, for restitution under
+(7), of tracing the benefit retained; (10) keeps the burden off an accused. The Commentary's FRE 301 paragraph
+and the Amendment Note are updated, and the open item in the PR #70 description is closed.
