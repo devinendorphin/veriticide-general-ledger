@@ -11,7 +11,8 @@ it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #7
 - **Ledger Convention Reference (PR #76, draft, verification pending).** Article II reproduced verbatim from the
   Convention under the bold `Art. II(…)` labels; the four ledger notes (II(1), II(2)(c), II(2)(d), II(3)(a)) moved
   into the crosswalk as "Ledger note, not Convention text."; anchor names v0.2.3 at `86f3eb9`; restitution-register
-  block quotes IV-ter (7) and (10). No ledger entry is mapped to IV-ter. No `Art. II(...)` citation elsewhere
+  block quotes IV-ter (7) and (10). Header `**Branch:**` and `**Last committed:**` updated to this branch and
+  2026-12-01 (Endorphin's ruling). No ledger entry is mapped to IV-ter. No `Art. II(...)` citation elsewhere
   changed.
 - **Convention v0.2.3, Article IV-ter:** unchanged since PR #75 (see the previous seed in git history for the
   paragraph summary).
@@ -21,8 +22,8 @@ it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #7
 ## Top 3 priorities next session
 
 1. **Non-proposer review of PR #76** via `docs/handoffs/verify-ledger-anchor-iv-ter-2026-12-01.md`. *Why:* the PR
-   changes the ledger's authoritative anchor, and Claude does not verify its own work. Endorphin also has not
-   ruled on the packet carrying Article II beyond the prompt's "contains only".
+   changes the ledger's authoritative anchor, and Claude does not verify its own work. The packet carries Article
+   II paragraphs 1–3 by Endorphin's ruling.
 2. **Run PR #75's two review cases against the merged text.** *Why:* carried, and Workstream C now waits on case
    (a). (a) A single adverse decision alleged to show a rule: does (1-bis) ("An adverse decision on its own
    establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and the enforcer
@@ -50,8 +51,6 @@ it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #7
   - Workstream A (template spec) not yet adopted.
   - Workstream D (screen of the 10 packets) waits on A.
   - Workstream C waits on PR #75 review case (a).
-  - Ledger header still reads "Last committed: 2026-06-22" with an old branch name (proposal in PR #76; not
-    changed).
 - Moved from the previous seed's priorities, unchanged in substance:
   - How IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession (the Commentary
     names the objections and does not yet answer them).

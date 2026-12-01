@@ -30,6 +30,15 @@ renovation; this session was Workstream B only.
 > 2. Move the four ledger notes out of the definitions. These are the notes on II(1), II(2)(c), II(2)(d) and II(3)(a). Each goes into the crosswalk below the definitions, labelled "Ledger note, not Convention text." They're useful, but they currently read as if they were part of the instrument.
 > 3. Fold this into the same Workstream B PR, as a new step before naming v0.2.3. The verification packet adds one question: "Does every Article II item now match the Convention word for word?"
 
+## Rulings on the open PR
+
+Endorphin, verbatim: "Rulings: (1) Keep Article II paragraphs 1–3 in the verification packet; the added question needs them. Note in the PR that the packet's "only" list was widened for that reason. (2) Update the ledger header's "Last committed" line to today's date and this branch, in this PR. Amend the PR description so the outside-section claim names this one changed line. (3) No action on Workstream A. Do not merge."
+
+Applied: the packet keeps Article II paragraphs 1–3 and the PR says the "only" list was widened. The header's
+`**Branch:**` (line 6) and `**Last committed:**` (line 7) now read `claude/new-session-irsgah` and `2026-12-01`;
+these are two separate lines, so the PR's outside-section claim names both. Packet diff regenerated. Nothing on
+Workstream A. Not merged.
+
 ## What did not work
 
 - **The ledger said "reproduced" over text that was paraphrased** for at least the period since v0.2.1
@@ -42,10 +51,6 @@ renovation; this session was Workstream B only.
 
 ## Open, not decided
 
-- **Verification packet departs from "contains only".** It also carries Article II paragraphs 1–3, because the
-  added question cannot be answered without them. Stated in PR #76; Endorphin has not ruled on it.
-- **Ledger header still reads "Last committed: 2026-06-22"** with an old branch name. Listed in PR #76 as a
-  proposal; not changed.
 - **Workstream A** (`07-present-holder` template spec) not yet adopted by Endorphin. **Workstream D** (screen of
   the 10 packets) waits on A. **Workstream C** waits on PR #75 review case (a).
 
