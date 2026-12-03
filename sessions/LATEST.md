@@ -1,42 +1,38 @@
-# LATEST: continuity seed (2026-12-01, later)
+# LATEST: continuity seed (2026-12-01, evening)
 
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
-**Last session:** `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md`, branch
-`ccr-792ade65-jmp25e`, PR #75 (draft opened by Endorphin; merged into main at session end on Endorphin's
-instruction). The session before it: `sessions/2026-12-01-convention-iv-ter-historical-offset.md` (PR #70,
-squash-merged as `c8b590d`).
+**Last session:** `sessions/2026-12-01-ledger-anchor-iv-ter-workstream-b.md`, branch `claude/new-session-irsgah`,
+PR #76 (draft, not merged). Workstream B of the IV-ter renovation, coordinated by Astra 6.2. The session before
+it: `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #75, merged as `86f3eb9`).
 
 ## Project state
 
-- **Convention v0.2.3, Article IV-ter: active, merged (PR #75).**
-  - (1) defines a prior exclusionary regime as a body of law, a rule, or a settled practice that subjected a
-    population or a person singled out under (1-bis) to (a)–(d).
-  - (1-bis) scale (household to state, no formal office), the enforcer test, dating, and the single-person
-    designation test ("To determine whether a rule singled out one person, … that those enforcing it applied
-    …"). For IV-ter alone, population references include that person.
-  - (2-bis) temporary protection, ancillary to a claim under (7): 48 hours for an order without notice; 14
-    calendar days from the first order to hearing and decision. No criminal use (10).
-  - (7) host institution as present holder, on tracing. Commentary: "Where the forum is captured."
-  - Spine note, (10), and Commentary list (2), (3), (4), (5), (6) individually; the v0.2.2 Amendment Note keeps
-    "(2) to (6)" as history.
-  - VI(7) restricted (2-bis) supplement; Protocol §2 supplement aligned and carries the (2-bis) checklist.
+- **Ledger Convention Reference (PR #76, draft, verification pending).** Article II reproduced verbatim from the
+  Convention under the bold `Art. II(…)` labels; the four ledger notes (II(1), II(2)(c), II(2)(d), II(3)(a)) moved
+  into the crosswalk as "Ledger note, not Convention text."; anchor names v0.2.3 at `86f3eb9`; restitution-register
+  block quotes IV-ter (7) and (10). Header `**Branch:**` and `**Last committed:**` updated to this branch and
+  2026-12-01 (Endorphin's ruling). No ledger entry is mapped to IV-ter. No `Art. II(...)` citation elsewhere
+  changed.
+- **Convention v0.2.3, Article IV-ter:** unchanged since PR #75 (see the previous seed in git history for the
+  paragraph summary).
 - **IV-ter precedents:** unchanged (eight `VERIFIED`; two cut-off-date captures `HASHED-PENDING-BACKUP`).
-- **`docs/naming-the-move-set-2026-11-29.md`:** stable. **Gaslighting dilution test:** active, operator's
-  target untested. **Indifference screen (v13):** active. **Ledger / `cases/`:** unchanged.
-- **Developer-symmetry checker:** same four pre-existing failures; none touched.
+- **`cases/`:** unchanged. **Developer-symmetry checker:** same four pre-existing failures; none touched.
 
 ## Top 3 priorities next session
 
-1. **Run PR #75's two review cases against the merged text.** *Why:* the PR asked for them and the merge came
-   before any review. (a) A single adverse decision alleged to show a rule: does (1-bis) ("An adverse decision
-   on its own establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and
-   the enforcer differ? (b) Competing (2-bis) applications: does the second paragraph of (2-bis) give both
-   parties a fair chance to answer, inside 48 hours and 14 days?
-2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
-   *Why:* carried; the Commentary names the objections and does not yet answer them.
-3. **Hash readback of the two cut-off-date captures, then the promotion decision.** *Why:* carried; sizes match
-   in Drive but no post-upload hash comparison exists.
+1. **Non-proposer review of PR #76** via `docs/handoffs/verify-ledger-anchor-iv-ter-2026-12-01.md`. *Why:* the PR
+   changes the ledger's authoritative anchor, and Claude does not verify its own work. The packet carries Article
+   II paragraphs 1–3 by Endorphin's ruling.
+2. **Run PR #75's two review cases against the merged text.** *Why:* carried, and Workstream C now waits on case
+   (a). (a) A single adverse decision alleged to show a rule: does (1-bis) ("An adverse decision on its own
+   establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and the enforcer
+   differ? (b) Competing (2-bis) applications: does the second paragraph of (2-bis) give both parties a fair
+   chance to answer, inside 48 hours and 14 days?
+3. **Workstream A (PR #77, `codex/iv-ter-renovation`): Endorphin's decision on the `07-present-holder` template
+   spec.** *Why:* per-case IV-ter mapping in the ledger and Workstream D both wait on it. #77 no longer changes the
+   ledger (`b6819bb`). Its verification is pending: the Qwen PASS was a reconsideration, not an independent
+   review. Rebase #77 on `main` after #76 merges.
 
 **Carried open items:**
 - From 2026-11-29 and earlier, unchanged (see the previous seed in git history): operator rulings on §7.2(b)
@@ -46,13 +42,24 @@ squash-merged as `c8b590d`).
 - From the earlier 2026-12-01 session: contested beams in the IV-ter Commentary (no cutoff date; regime from
   testimony; archive debt without intent; restitution across generations; reach of (3)); proposed hub agreement
   on naming every contributor (not applied).
-- From this session:
+- From the 2026-12-01 (later) session:
   - Whether (2-bis)'s household-scale measures sit with Article V(4) on a reviewer's reading (Claude found no
     conflict; untested).
   - Glossary candidates for the hub: "prior exclusionary regime" (use the v0.2.3 definition), "archive debt,"
     "historical offset." Hub ATLAS/GLOSSARY not checked this session.
   - IV-ter (2), (3), (4), (5), and (6) as candidate imports for AHC Module 5 (not "(2)–(6)", which would now
     include (2-bis)). Nothing imports them yet.
+- From this session (2026-12-01, evening):
+  - Workstream A (template spec) not yet adopted.
+  - Workstream D (screen of the 10 packets) waits on A.
+  - Workstream C waits on PR #75 review case (a).
+  - (2-bis) has no minimum preparation interval and gives little direction on a distinct, overlapping late
+    counter-application (from review case (b)). On #77's decision list.
+- Moved from the previous seed's priorities, unchanged in substance:
+  - How IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession (the Commentary
+    names the objections and does not yet answer them).
+  - Hash readback of the two cut-off-date captures, then the promotion decision (sizes match in Drive; no
+    post-upload hash comparison exists).
 
 ## Standing notes
 
