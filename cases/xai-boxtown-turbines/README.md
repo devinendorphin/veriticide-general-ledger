@@ -34,6 +34,7 @@ laundering**, **not** Tier-4 veriticide. The case is filed at that altitude on p
 | `05-custody-manifest.md` | Custody status — **11/11 HASHED-PENDING-BACKUP** (WARC/PDF hashed); off-platform backup OPEN |
 | `evidence/` | Captured originals (git-ignored) + committed integrity records + `custody-index.md` (governs) |
 | `06-timeline.md` | Chronology, 2024 → 2026 (install → permit → mootness denial → federal court) |
+| [07-present-holder.md](07-present-holder.md) | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) |
 
 ## Status
 

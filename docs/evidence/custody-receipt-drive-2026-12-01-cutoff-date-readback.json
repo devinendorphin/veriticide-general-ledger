@@ -1,0 +1,113 @@
+{
+  "receipt": "19 June 1913 cut-off sources, Drive readback",
+  "readback_date": "2026-12-01",
+  "original_receipt": "custody-receipt-drive-2026-12-01-cutoff-date.json",
+  "repository_comparison_commit": "86f3eb9fe3efea3200219f57d19f8ccf539fc24f",
+  "drive_folder_id": "1XP_GekV-h58ofo3LKmf4gJWNufT_Su7e",
+  "method": "Retrieved the stored files from Drive by the IDs in the original upload receipt. Computed SHA-256, MD5 and byte length from each download and separately from the corresponding repository original. Compared each download with the repository original and with the digests and both byte counts in the upload receipt.",
+  "totals": {
+    "items": 2,
+    "expected_files": 8,
+    "matched_files": 8
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Readback recorded. Promotion requires a separate logged decision.",
+  "files": [
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "manifest.json",
+      "drive_file_id": "1O9DoSiozg9Krw73yzHAVz1ihcWb-av5F",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "readback_bytes": 544,
+      "readback_sha256": "474fd966428c839c57133d2dcc79ad543fa4035f600d1d81f8f249a7423ef56a",
+      "readback_md5": "c5b119efb7aba979dc4ac0959cfd481f",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1O_DWzbSrzeUaJ987yFhDroxf6eOXNQ9Y",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "readback_bytes": 212,
+      "readback_sha256": "b0e15abefb7344ac3e7fdf748955afc247e8bde4eaef7e55859cfcd21d1b66e0",
+      "readback_md5": "b9187cfddee134feaa9deaf564706ec4",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "www.gov.za_whitepaperlandreform.pdf",
+      "drive_file_id": "10r2jUdVQd35QPYgLC8beYpZWGUqk-88b",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "readback_bytes": 769016,
+      "readback_sha256": "578a5c363b87ba00bebdb20a509beca1ccb04ce77c20f1d7e900900bc4e96d86",
+      "readback_md5": "8a8d94a32826c961f066bc26174ba9e1",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-white-paper-land-policy-1997",
+      "file": "www.gov.za_whitepaperlandreform.warc.gz",
+      "drive_file_id": "1hYHq8Tckww9NiWlqPDx-JpOrcFELepGH",
+      "drive_folder_id": "1DqcEwn-mJ11yaK0JGE5Mpvkd9eYXhpA7",
+      "readback_bytes": 724758,
+      "readback_sha256": "934aa572fa33bef05be7c113cfaf28b41aa26e572f67797a3f1cef23eb79cc9d",
+      "readback_md5": "ae84c9695d5c79200266723e64fad452",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "manifest.json",
+      "drive_file_id": "1GohZzI45l5xKpZGThuKTHJQo7SwAQo5p",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "readback_bytes": 534,
+      "readback_sha256": "4890e4def9e463424cc7d8a5525c298b660fc1aafe9c3b1981f549be3c4ee1dc",
+      "readback_md5": "81c6812894ddb2a2d5c15afde0a1c1c6",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "sha256sums.txt",
+      "drive_file_id": "1WYb1pUKU1cI2RSJj1YlXYVXTLU90whKj",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "readback_bytes": 195,
+      "readback_sha256": "7d45c3d8c75f0bc8795c8d6e6e6862dc3944d3611b9688ffff2ad741477ae9a7",
+      "readback_md5": "51bc6321f3a7fb0f83efbe6a628bfb38",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "www.gov.za_node_625965.html",
+      "drive_file_id": "1Jjo2LUurev55lZ_128DEWVK6haEeUuwY",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "readback_bytes": 34483,
+      "readback_sha256": "10f4c7391ff742fbf65d82b2f9ae2ecea0381ad2b3f5307bf0eddb938665944c",
+      "readback_md5": "802b2edff5508582fe98d26b51a48545",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    },
+    {
+      "item": "za-natives-land-act-centenary-govza-2013",
+      "file": "www.gov.za_node_625965.warc.gz",
+      "drive_file_id": "1KwAmPzWn_R5KJypqZWzmzkD9_vmx3xSL",
+      "drive_folder_id": "1BiwC7jXwi9OL2vj34QWvI9X_LyrKH-Kx",
+      "readback_bytes": 14326,
+      "readback_sha256": "7cc5e5110f71a7b8162d44686a9cf0494450b58a0d89953d77b6addbd8f09d28",
+      "readback_md5": "3d32cabd3b27ecaac79e6c68780664a2",
+      "matched_original": true,
+      "matched_receipt": true,
+      "matched": true
+    }
+  ]
+}

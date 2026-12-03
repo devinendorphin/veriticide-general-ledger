@@ -45,6 +45,7 @@ Defense 1).
 | 04 | Falsification memo (reflexivity load-bearing) | `04-falsification-memo.md` |
 | 05 | Custody manifest (SCREENSHOT-HELD) | `05-custody-manifest.md` |
 | 06 | Timeline (three registers interleaved) | `06-timeline.md` |
+| 07 | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) | [07-present-holder.md](07-present-holder.md) |
 | — | Evidence store + index | `evidence/` · `evidence/custody-index.md` |
 
 ## Custody (the weakest in the repo, by design)

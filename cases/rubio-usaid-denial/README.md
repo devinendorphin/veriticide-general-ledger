@@ -47,6 +47,7 @@ DOGE case, where causation was the hardest joint.
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Denial-vs-record timeline | `06-timeline.md` |
+| 07 | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) | [07-present-holder.md](07-present-holder.md) |
 | — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
 
 ## Charging register (Convention v0.2.1)

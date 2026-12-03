@@ -96,6 +96,8 @@ The domains the ledger covers — the organs through which the one mechanism (ab
 
 The framework operates in **three registers**, all in `docs/`. **Articles II and IV govern the criminal accusation. Article IV-ter(7) independently governs restitution to the extent the present holder remains enriched.** (Convention; Art. IV-ter is draft v0.2.3.) Everything else cites into these and carries no independent authority (see the Convention's "The spine, and what is annex to it").
 
+In the restitution register, draft IV-ter (1) and (1-bis) recognize that an exclusionary rule or settled practice can operate within a household and can single out one person. The forum identifies who could enforce the exclusion, by what means, and whose evidence, access, or rights it governed. To determine whether a rule singled out one person, the forum identifies the treatment those enforcing the rule applied and the evidence of its enforcement. An adverse decision alone establishes neither a rule nor a designation.
+
 **Hot register — the naming that does not sand down**
 
 | Document | Path | Purpose |

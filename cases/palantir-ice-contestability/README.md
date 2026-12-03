@@ -34,6 +34,7 @@ DECLINED.** The **hard joint is attribution** ("we're a neutral tool") — conce
 | `04-falsification-memo.md` | What would defeat or shrink the charge |
 | `05-custody-manifest.md` | Custody status — 10 items, **9 HASHED-PENDING-BACKUP · 1 LOCATOR** (`palantir-defense`, Medium-blocked) |
 | `06-timeline.md` | Chronology 2013 → 2026 |
+| [07-present-holder.md](07-present-holder.md) | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) |
 
 ## Status
 

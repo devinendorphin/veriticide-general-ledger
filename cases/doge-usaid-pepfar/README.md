@@ -29,6 +29,7 @@ auditor, reporter, or oversight body actually needs:
 | 04 | Falsification memo | `04-falsification-memo.md` | "one falsification memo" |
 | 05 | Custody manifest | `05-custody-manifest.md` | "one custody manifest" |
 | 06 | Decision/warning/harm timeline | `06-timeline.md` | "day-by-day timeline" |
+| 07 | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) | [07-present-holder.md](07-present-holder.md) | — |
 | — | Capture & custody store | `evidence/` | the preserved artifacts (Track F) |
 | — | **Canonical custody index** | `evidence/custody-index.md` | single source of truth for custody + grade |
 

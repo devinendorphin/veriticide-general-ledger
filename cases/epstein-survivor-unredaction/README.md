@@ -42,6 +42,7 @@ purpose (shield the vulnerable) into its opposite (expose the vulnerable, shield
 | 04 | Falsification memo (reproduction + reflexivity conditions) | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
+| 07 | Present holder under IV-ter (7) (proposed worksheet, `UNTESTED`) | [07-present-holder.md](07-present-holder.md) |
 | 07 | Annex: powerful-associate records in the releases (Thiel / Valar). Recorded as a **counter-instance** to leg B | `07-powerful-associates-annex.md` |
 | — | Evidence store + index | `evidence/` · `evidence/custody-index.md` |
 
