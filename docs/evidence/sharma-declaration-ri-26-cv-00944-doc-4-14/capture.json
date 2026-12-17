@@ -9,7 +9,7 @@
   "bears_date": "Executed 2026-11-12 (Edinburgh); filed 2026-12-16",
   "grade": "P1 as a filed artifact. Its factual content is sworn, named, on-record testimony; the declarant marks opinion and belief as such (para. 2, para. 10).",
   "track": "Track A intake; no ledger entry written",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git): original/ bytes and integrity records (original/manifest.json, original/sha256sums.txt)",
     "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-17-sharma-declaration/sharma-declaration-ri-26-cv-00944-doc-4-14 (https://drive.google.com/drive/folders/1yVaRnKBoCTDmS-YX4VezRmQrV_EqWVmU): 3 files, read back 2026-12-17 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-17-sharma-declaration.json)"
@@ -21,5 +21,7 @@
   "verification": "Claims about Anthropic's public documents were checked 2026-12-17: ../anthropic-rsp-primaries-2026-12-17/verification-memo.md",
   "analyst_stake": "The analyst is a Claude model built by Anthropic, the declaration's subject. See the memo's Analyst stake section and ledger/ledger.md, line 56.",
   "notes": "VERIFIED requires an off-platform second custodian with readback, plus confirmation that the content is real.",
-  "custody_note": "Second custodian with readback exists as of 2026-12-17. custody_state stays HASHED-PENDING-BACKUP until a promotion decision is made."
+  "custody_note": "Promoted 2026-12-17 without a PACER hash comparison, on the operator's instruction. A PACER pull matching dfc11905\u2026 would close the remaining gap.",
+  "verified_at": "2026-12-17T23:00:00Z",
+  "verified_basis": "2026-12-17, operator-authorized (Endorphin: \"Yes promote to verified\", answering whether to promote without a PACER comparison): (1) original-form bytes hashed in original/manifest.json (1 artifact); (2) off-platform second custodian: the operator's Google Drive holds all 3 original/* files, downloaded back by file ID with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-17-sharma-declaration.json); (3) content: born-digital text layer read in full; CM/ECF header on every page; producer field records modification by the Administrative Office of the United States Courts; press reports corroborate a filing with this caption, date, length and signing date. Not done: no PACER download was compared by hash, so that these bytes are the court's copy rests on the operator's upload and the markers above. Previous state: HASHED-PENDING-BACKUP."
 }
