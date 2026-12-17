@@ -2,7 +2,7 @@
   "item": "./anthropic-rsp-primaries-2026-12-17",
   "captured_at": "2026-12-17T21:05:00Z",
   "capture_tool": "wget (WARC + response body) via Claude Code agent proxy",
-  "artifact_count": 17,
+  "artifact_count": 18,
   "artifacts": {
     "alignment.anthropic.com_introducing-safeguards-research-team.html": {
       "sha256": "399dea854258f3456769ec589f47c1d972e0910bb56f525a3c6ceeee1c27f1e4",
@@ -71,6 +71,11 @@
     "www.anthropic.com_responsible-scaling-policy.warc.gz": {
       "sha256": "9b26055763ee70b5786acd08df5c40cd92564bbce01fb2767e4592135c09efaf",
       "bytes": 50946
+    },
+    "commoncrawl_CC-MAIN-2025-26_activating-asl3-protections_20250613225113.warc.gz": {
+      "sha256": "b5ca5409afb922fe28e8f5b59ec279fc18bea5cf485da32d85b126b944662ade",
+      "bytes": 47179,
+      "source": "Common Crawl CC-MAIN-2025-26, data.commoncrawl.org range request (offset 525915362, length 47179) of crawl-data/CC-MAIN-2025-26/segments/1749709481282.86/warc/CC-MAIN-20250613213349-20250614003349-00078.warc.gz, located via cc-index cluster.idx and cdx-00033.gz; fetched 2026-12-17"
     }
   }
 }

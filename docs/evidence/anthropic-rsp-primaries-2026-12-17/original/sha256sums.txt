@@ -1,5 +1,6 @@
 399dea854258f3456769ec589f47c1d972e0910bb56f525a3c6ceeee1c27f1e4  ./alignment.anthropic.com_introducing-safeguards-research-team.html
 b5c0f86acaa1c362129eaac617878d72cafb5b0f9058fa0930d1b5a31d45a691  ./alignment.anthropic.com_introducing-safeguards-research-team.warc.gz
+b5ca5409afb922fe28e8f5b59ec279fc18bea5cf485da32d85b126b944662ade  ./commoncrawl_CC-MAIN-2025-26_activating-asl3-protections_20250613225113.warc.gz
 de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523  ./www-cdn.anthropic.com_asl3-deployment-safeguards-report-2025-05.pdf
 c70cad51e3453c97af0de48914a71bb1db50acd1810da7cee1c269cc295d32f4  ./www-cdn.anthropic.com_asl3-deployment-safeguards-report-2025-05.warc.gz
 466d4672809bf746ab0168f922c9f480d0c263b65130c61a6bb222b1eb921a55  ./www-cdn.anthropic.com_declaration-fn12-404.warc.gz
