@@ -1,58 +1,72 @@
-# LATEST: continuity seed (2026-12-01, later)
+# LATEST: continuity seed (2026-12-17)
 
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
-**Last session:** `sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md`, branch
-`ccr-792ade65-jmp25e`, PR #75 (draft opened by Endorphin; merged into main at session end on Endorphin's
-instruction). The session before it: `sessions/2026-12-01-convention-iv-ter-historical-offset.md` (PR #70,
-squash-merged as `c8b590d`).
+**Last session:** `sessions/2026-12-17-sharma-declaration-intake.md`, branch `claude/loving-cori-5a1r0g`,
+merged into main through PR #79 (`61deaf8`) and PR #80 (`90f4361`). The session before it:
+`sessions/2026-12-01-iv-ter-v0-2-3-scale-and-temporary-protection.md` (PR #75). PR #78 (animation script, "Turning
+Up the Lights") was also merged on 2026-12-01.
 
 ## Project state
 
-- **Convention v0.2.3, Article IV-ter: active, merged (PR #75).**
-  - (1) defines a prior exclusionary regime as a body of law, a rule, or a settled practice that subjected a
-    population or a person singled out under (1-bis) to (a)–(d).
-  - (1-bis) scale (household to state, no formal office), the enforcer test, dating, and the single-person
-    designation test ("To determine whether a rule singled out one person, … that those enforcing it applied
-    …"). For IV-ter alone, population references include that person.
-  - (2-bis) temporary protection, ancillary to a claim under (7): 48 hours for an order without notice; 14
-    calendar days from the first order to hearing and decision. No criminal use (10).
-  - (7) host institution as present holder, on tracing. Commentary: "Where the forum is captured."
-  - Spine note, (10), and Commentary list (2), (3), (4), (5), (6) individually; the v0.2.2 Amendment Note keeps
-    "(2) to (6)" as history.
-  - VI(7) restricted (2-bis) supplement; Protocol §2 supplement aligned and carries the (2-bis) checklist.
+- **Sharma declaration intake: active.**
+  - `docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/`: `VERIFIED`, without a PACER hash
+    comparison; the gap is recorded in `capture.json`.
+  - `docs/evidence/anthropic-rsp-primaries-2026-12-17/`: `VERIFIED`. `verification-memo.md` checks claims
+    C1–C12.
+  - Drive custody receipt: `docs/evidence/custody-receipt-drive-2026-12-17-sharma-declaration.{md,json}`.
+  - No ledger entry yet.
+- **Convention v0.2.3 / IV-ter:** stable, merged (PR #75); review cases not yet run.
 - **IV-ter precedents:** unchanged (eight `VERIFIED`; two cut-off-date captures `HASHED-PENDING-BACKUP`).
 - **`docs/naming-the-move-set-2026-11-29.md`:** stable. **Gaslighting dilution test:** active, operator's
   target untested. **Indifference screen (v13):** active. **Ledger / `cases/`:** unchanged.
 - **Developer-symmetry checker:** same four pre-existing failures; none touched.
+- **Merging to main:** a repository ruleset requires a pull request (zero approvals required). Push the branch,
+  open a PR, and merge it by API only when Endorphin says merge.
 
 ## Top 3 priorities next session
 
-1. **Run PR #75's two review cases against the merged text.** *Why:* the PR asked for them and the merge came
-   before any review. (a) A single adverse decision alleged to show a rule: does (1-bis) ("An adverse decision
-   on its own establishes neither a rule nor a designation"; "those enforcing it") hold when the decider and
-   the enforcer differ? (b) Competing (2-bis) applications: does the second paragraph of (2-bis) give both
-   parties a fair chance to answer, inside 48 hours and 14 days?
-2. **Decide how IV-ter (4) answers the 1997 White Paper's objections to reaching pre-1913 dispossession.**
-   *Why:* carried; the Commentary names the objections and does not yet answer them.
-3. **Hash readback of the two cut-off-date captures, then the promotion decision.** *Why:* carried; sizes match
-   in Drive but no post-upload hash comparison exists.
+1. **Decide whether and how the Sharma declaration enters the ledger (Cluster 2).**
+   - *Why:* the capture, the claim check and custody are done; the deliverable path (ledger → `cases/`) is
+     not started.
+   - Read the classification, move and evidence-band definitions in `docs/` before proposing anything.
+   - Carry the memo's two counter-records and its ¶30 omission into any entry, with the analyst-stake
+     declaration.
+   - Keep the declaration's untestable internal claims (¶¶15–16, 21–25, 34, 36, 38, 43–46) as step-one demands
+     on Anthropic, not findings.
+2. **Run PR #75's two review cases against the merged text.** *Why:* carried; the merge came before any review.
+   - (a) A single adverse decision alleged to show a rule, where the decider and the enforcer differ.
+   - (b) Competing (2-bis) applications inside 48 hours and 14 days.
+3. **Close the two custody gaps on today's items.**
+   - *Why:* both items are `VERIFIED` with stated gaps.
+   - (a) A PACER download of Doc. 4-14, compared to SHA-256 `dfc11905…`.
+   - (b) The Wayback copy's bytes (20250523014307 or 20250524012531). web.archive.org is unreachable from
+     cloud containers, so this needs another route or the operator's device.
 
 **Carried open items:**
-- From 2026-11-29 and earlier, unchanged (see the previous seed in git history): operator rulings on §7.2(b)
-  funders, §9.4 "admit," Entry 8 wording; social-media sample access; the dissolving-move candidate; the four
-  symmetry failures; (gen.) idiom rows; RE-BOUND (WIDEN); hub GLOSSARY check of the naming doc; the undirected
-  claim check (§11) on the indifference doc.
-- From the earlier 2026-12-01 session: contested beams in the IV-ter Commentary (no cutoff date; regime from
-  testimony; archive debt without intent; restitution across generations; reach of (3)); proposed hub agreement
-  on naming every contributor (not applied).
-- From this session:
-  - Whether (2-bis)'s household-scale measures sit with Article V(4) on a reviewer's reading (Claude found no
-    conflict; untested).
-  - Glossary candidates for the hub: "prior exclusionary regime" (use the v0.2.3 definition), "archive debt,"
-    "historical offset." Hub ATLAS/GLOSSARY not checked this session.
-  - IV-ter (2), (3), (4), (5), and (6) as candidate imports for AHC Module 5 (not "(2)–(6)", which would now
-    include (2-bis)). Nothing imports them yet.
+- From 2026-12-01 (later), unchanged:
+  - IV-ter (4) and the 1997 White Paper's objections;
+  - hash readback of the two cut-off-date captures, then the promotion decision. The connector's
+    `download_file_content` now saves bytes to disk, so this readback can be done the same way as on
+    2026-12-17;
+  - (2-bis) and Article V(4);
+  - hub glossary candidates ("prior exclusionary regime," "archive debt," "historical offset");
+  - IV-ter (2)–(6), listed individually, as AHC Module 5 imports.
+- From 2026-12-01 and earlier, unchanged (see the previous seed in git history):
+  - operator rulings on §7.2(b) funders, §9.4 "admit," and Entry 8 wording;
+  - social-media sample access;
+  - the dissolving-move candidate;
+  - the four symmetry failures;
+  - (gen.) idiom rows;
+  - RE-BOUND (WIDEN);
+  - hub GLOSSARY check of the naming doc;
+  - the undirected claim check (§11) on the indifference doc;
+  - contested beams in the IV-ter Commentary;
+  - the proposed hub agreement on naming every contributor.
+- From 2026-12-17:
+  - Memo C11, the jailbreak-remediation tension, is open for disclosure.
+  - The footnote-6 launch-week dating rests on a screenshot plus a stated inference.
+  - Hub ATLAS and GLOSSARY were not checked.
 
 ## Standing notes
 
@@ -278,3 +292,15 @@ instruction.)*
 - **Word-diff every "one-sentence" change before confirming it.** *[Claude's rule, non-binding until Endorphin
   adopts it.]* Earned by `50197c2`, whose one sentence carried a second, unintended deletion ("that those
   enforcing it").
+
+### From the 2026-12-17 session
+
+- **Archive hosts are unreachable from cloud containers; Common Crawl's data host is not.** *[Claude's note, a
+  fact about the environment, not an Endorphin instruction.]*
+  - Refused or blocked as of 2026-12-17: web.archive.org (connection reset; proxy 502 in Chromium), archive.ph
+    and timetravel.mementoweb.org ("Blocked by egress policy"), and index.commoncrawl.org (reset).
+  - Working: `archive.org/wayback/available` (to find snapshot timestamps) and data.commoncrawl.org (index
+    files and range requests for WARC records).
+  - For a Wayback copy's bytes, ask Endorphin for a phone capture or use another route.
+- **The Drive connector can read back by hash.** *[Claude's note.]* `download_file_content` saves the bytes to a
+  local file, so SHA-256, MD5 and length can be compared. The direct Drive v3 API still returns 401.
