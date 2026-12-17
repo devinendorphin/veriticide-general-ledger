@@ -93,7 +93,9 @@ not for any finding.
 
 ## Custody of the primaries
 
-`HASHED-PENDING-BACKUP`: the original bytes and WARCs are hashed in `original/manifest.json`, and there is
-no off-platform second custodian yet. The HTML pages are live pages captured on 2026-12-17, not
+`VERIFIED` (2026-12-17, operator-authorized; `capture.json` governs). The original bytes and WARCs are
+hashed in `original/manifest.json`. All files are held in the operator's Google Drive, read back with matching
+hashes (`../custody-receipt-drive-2026-12-17-sharma-declaration.json`). The operator screenshots keep their
+own grade: screenshots, not archive bytes. The HTML pages are live pages captured on 2026-12-17, not
 publication-date copies. The PDFs carry their own effective dates; nothing captured shows whether they were
 revised after those dates.
