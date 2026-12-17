@@ -66,6 +66,8 @@ Both of the analyst's declared pulls acted within a single same-model pass. A sa
 
 Human review has not been run. Entry 2.12 stays DRAFT.
 
+*Addendum, same day:* Operator ruling 2026-12-17 (Endorphin): "Human Reviews not required humans cannot perform a read of this type of writing you do." The human-review gate above was Claude's, not an adopted rule (`RULES.md` R5). Entry 2.12 is filed on this review.
+
 ## Developer-symmetry check
 
 The review names OpenAI only as the benchmark: the Cluster 7 conduct-leg record against which Entry 2.12's standards were tested. The subject of the review is Anthropic.
