@@ -1,0 +1,12 @@
+{
+  "item": "./sharma-declaration-ri-26-cv-00944-doc-4-14",
+  "captured_at": "2026-12-17",
+  "capture_tool": "operator upload to Claude Code session (file c747ae21-04-14.pdf); not re-fetched from PACER",
+  "artifact_count": 1,
+  "artifacts": {
+    "rid-1-26-cv-00944-doc-4-14.pdf": {
+      "sha256": "dfc1190530d5f7b7b06aa454f90a0782e584f8cb08a37bfc9dfcd8c08d644e3a",
+      "bytes": 196723
+    }
+  }
+}

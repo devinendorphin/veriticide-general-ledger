@@ -1,0 +1,17 @@
+399dea854258f3456769ec589f47c1d972e0910bb56f525a3c6ceeee1c27f1e4  ./alignment.anthropic.com_introducing-safeguards-research-team.html
+b5c0f86acaa1c362129eaac617878d72cafb5b0f9058fa0930d1b5a31d45a691  ./alignment.anthropic.com_introducing-safeguards-research-team.warc.gz
+de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523  ./www-cdn.anthropic.com_asl3-deployment-safeguards-report-2025-05.pdf
+c70cad51e3453c97af0de48914a71bb1db50acd1810da7cee1c269cc295d32f4  ./www-cdn.anthropic.com_asl3-deployment-safeguards-report-2025-05.warc.gz
+466d4672809bf746ab0168f922c9f480d0c263b65130c61a6bb222b1eb921a55  ./www-cdn.anthropic.com_declaration-fn12-404.warc.gz
+f0ac67ca61b1726cbcd159e6d2f595ce4f26de2ee29c594ba488f53f780d4ee7  ./www-cdn.anthropic.com_rsp-v2.1.pdf
+dd06245e375db70a7a5d0bdd7bbb8f178181694619513d6d64b21f2df4f07556  ./www-cdn.anthropic.com_rsp-v2.1.warc.gz
+4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39  ./www-cdn.anthropic.com_rsp-v2.2.pdf
+1c720f1feaecb171a23aca31ce7423f10b1afe260790201cde0bd0470ee2ad76  ./www-cdn.anthropic.com_rsp-v2.2.warc.gz
+a71bfa08a7fa4b750b2b408b4b9c8681ad50c6b53271c314f591c59c84c38064  ./www-cdn.anthropic.com_rsp-v3.0.pdf
+2506c68974467f687f2287078437e86c00006bfb38f646d88b23f0c02b54ce72  ./www-cdn.anthropic.com_rsp-v3.0.warc.gz
+e10278a3b1099098386de34e4db34bd9aa73eff69ffad054693272aa0d54cbb2  ./www.anthropic.com_careers.html
+1862bc2a5b228b07cb0a01a6aab00748971e37cca0e92b2f4c313de24a2beaa6  ./www.anthropic.com_careers.warc.gz
+be2c035c4db1b7244378e53950436d4b7f7af43c3473d26a19a86c36957991b7  ./www.anthropic.com_news_activating-asl3-protections.html
+71cebabadd8178cc47f3651a792b9aa43f62da882001b41d250706d61619be0f  ./www.anthropic.com_news_activating-asl3-protections.warc.gz
+937f5d4f9bce9e119393e9a79fac725456b3ee01706a73e75e3b4c7f90bedbec  ./www.anthropic.com_responsible-scaling-policy.html
+9b26055763ee70b5786acd08df5c40cd92564bbce01fb2767e4592135c09efaf  ./www.anthropic.com_responsible-scaling-policy.warc.gz

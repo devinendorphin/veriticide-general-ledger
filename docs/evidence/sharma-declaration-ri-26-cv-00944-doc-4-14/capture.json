@@ -1,0 +1,23 @@
+{
+  "item_id": "sharma-declaration-ri-26-cv-00944-doc-4-14",
+  "title": "Declaration of Mrinank Sharma in response to subpoena and civil investigative demand (Office of the Attorney General of Kentucky, CID issued 2026-11-04)",
+  "court_locator": "D.R.I. No. 1:26-cv-00944-MSM-AEM, Document 4-14 (Exhibit 14), filed 2026-12-16, 24 pages, PageID 511-534",
+  "source_url": null,
+  "capture_method": "Operator upload to a Claude Code session (2026-12-17). Not re-fetched from PACER. Bytes copied unaltered into original/ and hashed.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-17",
+  "bears_date": "Executed 2026-11-12 (Edinburgh); filed 2026-12-16",
+  "grade": "P1 as a filed artifact. Its factual content is sworn, named, on-record testimony; the declarant marks opinion and belief as such (para. 2, para. 10).",
+  "track": "Track A intake; no ledger entry written",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): original/ bytes and integrity records (original/manifest.json, original/sha256sums.txt)"
+  ],
+  "original_form_capture": "CAPTURED: 1 artifact in original/. Born-digital text layer present. Every page carries a CM/ECF header ('Case 1:26-cv-00944-MSM-AEM Document 4-14 Filed 12/16/26'). The PDF producer field records modification by the Administrative Office of the United States Courts; ModDate 2026-12-16. These are consistent with a court-system download. They do not prove one.",
+  "corroboration": "Press reports (2026-12-16/17) describe a 24-page Sharma declaration filed 2026-12-16 as Exhibit 14 in D.R.I. 1:26-cv-00944, signed 2026-11-12 after a Kentucky AG CID of 2026-11-04. That corroborates that such a filing exists, not that these are its bytes. A PACER pull and hash comparison would close the gap.",
+  "redactions": "The appendix (farewell letter) carries redactions of personal contact details as filed. They are preserved, not restored (RULES.md R5 hard boundary).",
+  "privacy_note": "The appendix names colleagues incidentally. Derivatives in this repo do not carry those names.",
+  "verification": "Claims about Anthropic's public documents were checked 2026-12-17: ../anthropic-rsp-primaries-2026-12-17/verification-memo.md",
+  "analyst_stake": "The analyst is a Claude model built by Anthropic, the declaration's subject. See the memo's Analyst stake section and ledger/ledger.md, line 56.",
+  "notes": "VERIFIED requires an off-platform second custodian with readback, plus confirmation that the content is real."
+}
