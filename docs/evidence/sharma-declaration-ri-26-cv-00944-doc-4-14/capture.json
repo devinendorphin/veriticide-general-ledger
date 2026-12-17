@@ -11,7 +11,8 @@
   "track": "Track A intake; no ledger entry written",
   "custody_state": "HASHED-PENDING-BACKUP",
   "custodians": [
-    "devinendorphin/veriticide-general-ledger (git): original/ bytes and integrity records (original/manifest.json, original/sha256sums.txt)"
+    "devinendorphin/veriticide-general-ledger (git): original/ bytes and integrity records (original/manifest.json, original/sha256sums.txt)",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-17-sharma-declaration/sharma-declaration-ri-26-cv-00944-doc-4-14 (https://drive.google.com/drive/folders/1yVaRnKBoCTDmS-YX4VezRmQrV_EqWVmU): 3 files, read back 2026-12-17 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-17-sharma-declaration.json)"
   ],
   "original_form_capture": "CAPTURED: 1 artifact in original/. Born-digital text layer present. Every page carries a CM/ECF header ('Case 1:26-cv-00944-MSM-AEM Document 4-14 Filed 12/16/26'). The PDF producer field records modification by the Administrative Office of the United States Courts; ModDate 2026-12-16. These are consistent with a court-system download. They do not prove one.",
   "corroboration": "Press reports (2026-12-16/17) describe a 24-page Sharma declaration filed 2026-12-16 as Exhibit 14 in D.R.I. 1:26-cv-00944, signed 2026-11-12 after a Kentucky AG CID of 2026-11-04. That corroborates that such a filing exists, not that these are its bytes. A PACER pull and hash comparison would close the gap.",
@@ -19,5 +20,6 @@
   "privacy_note": "The appendix names colleagues incidentally. Derivatives in this repo do not carry those names.",
   "verification": "Claims about Anthropic's public documents were checked 2026-12-17: ../anthropic-rsp-primaries-2026-12-17/verification-memo.md",
   "analyst_stake": "The analyst is a Claude model built by Anthropic, the declaration's subject. See the memo's Analyst stake section and ledger/ledger.md, line 56.",
-  "notes": "VERIFIED requires an off-platform second custodian with readback, plus confirmation that the content is real."
+  "notes": "VERIFIED requires an off-platform second custodian with readback, plus confirmation that the content is real.",
+  "custody_note": "Second custodian with readback exists as of 2026-12-17. custody_state stays HASHED-PENDING-BACKUP until a promotion decision is made."
 }
