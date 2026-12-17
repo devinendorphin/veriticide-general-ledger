@@ -1,8 +1,9 @@
 # CUSTODY RECEIPT: Sharma declaration and cited Anthropic primaries · Drive second custodian · 2026-12-17
 
 > **Later the same day:** on the operator's instruction ("Promote to verified"), `anthropic-rsp-primaries-2026-12-17`
-> was promoted to `VERIFIED` on the basis of this receipt (see its `capture.json`). The declaration capture was not
-> promoted. The paragraph below is kept as the state at the time of the receipt.
+> was promoted to `VERIFIED` on the basis of this receipt (see its `capture.json`). On a second instruction ("Yes promote
+> to verified"), `sharma-declaration-ri-26-cv-00944-doc-4-14` was also promoted, without a PACER hash comparison;
+> its `capture.json` records that gap. The paragraph below is kept as the state at the time of the receipt.
 
 *Off-platform copy of two captures. Per-file sha256, md5, sizes, and Drive file and folder ids are in
 `custody-receipt-drive-2026-12-17-sharma-declaration.json`.*
