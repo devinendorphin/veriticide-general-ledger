@@ -8,7 +8,7 @@
     "anthropic-rsp-primaries-2026-12-17/operator-screenshots": "1U8A7_xSm6Ff0aQc6F5qf_8SgatNGM4Wz"
   },
   "uploaded_at": "2026-12-17T22:18Z/22:20Z",
-  "readback_at": "2026-12-17T22:2xZ",
+  "readback_at": "2026-12-17T22:20Z/22:20Z (local file save times of the downloads)",
   "upload_method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
   "readback_method": "Google Drive connector download_file_content by file ID; the bytes were saved locally and SHA-256, MD5 and length computed from them and compared with the local originals. Direct Drive v3 API from this session returned HTTP 401, as on 2026-12-01.",
   "totals": {
