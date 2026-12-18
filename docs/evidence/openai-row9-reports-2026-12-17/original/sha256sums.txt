@@ -1,0 +1,2 @@
+69b4b81644607c653814aa809618aff1e7c696c2440ac897a841d5747b9a2611  tech.yahoo.com_extremetech-relay-of-nyt_2026-10-01.warc.gz
+ae246f04708677f4617a1ed3c4867d00453547efa3b3f47acdd5e9c6663316a6  www.techtimes.com_openai-fires-3-safety-researchers_2026-10-02.warc.gz

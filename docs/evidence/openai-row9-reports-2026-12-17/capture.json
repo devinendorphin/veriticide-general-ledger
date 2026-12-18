@@ -1,0 +1,43 @@
+{
+  "item_id": "openai-row9-reports-2026-12-17",
+  "title": "Secondary reporting for Cluster 7 conduct-leg row 9 (OpenAI internal safety dissent, Sept-Oct 2026): the NYT safety-warnings story and the WSJ report of three safety researchers dismissed",
+  "source_urls": [
+    "https://tech.yahoo.com/ai/chatgpt/articles/openai-ignored-employees-warned-major-173556589.html",
+    "https://www.techtimes.com/articles/328427/20261002/openai-fires-3-safety-researchers-allegedly-sharing-info-external-safety-groups-says-report.htm",
+    "https://thehackernews.com/2026/10/openai-parts-ways-with-three-safety.html"
+  ],
+  "capture_method": "wget --warc-file through the agent proxy; article text extracted from <p> elements for reading",
+  "captured_by": "Claude (analyst), at operator direction (\"File the Track D candidate for OpenAI row 9\")",
+  "captured_at": "2026-12-17T23:58:31Z",
+  "bears_date": {
+    "nyt_story": "2026-09-29 (relayed 2026-10-01)",
+    "wsj_dismissal_report": "2026-10-01 (relayed 2026-10-01 and 2026-10-02)"
+  },
+  "grade": "S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture.",
+  "track": "D (TD-012); Cluster 7 conduct-leg row 9",
+  "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note",
+  "custodians": [
+    "this repository (two WARCs)",
+    "Google Drive, docs-evidence folder 1CTNncGhTCKoz2xoOfb6dpde68K0zhE23 (The Hacker News WARC only)"
+  ],
+  "original_form_capture": {
+    "tech.yahoo.com_extremetech-relay-of-nyt_2026-10-01.warc.gz": "ExtremeTech (Jon Martindale) via Yahoo Tech, relaying the NYT story",
+    "www.techtimes.com_openai-fires-3-safety-researchers_2026-10-02.warc.gz": "Tech Times (Isaiah Richard), relaying the WSJ report; carries commentary from unnamed critics and observers",
+    "thehackernews.com_openai-parts-ways-with-three-safety_2026-10.warc.gz (NOT IN REPO)": {
+      "sha256": "046d070259100ca9f1ac86ab82ce85472e79424107c2158fa11d1e5d029a4de8",
+      "bytes": 61819,
+      "drive_file_id": "1YQgLWr2locbqe2C17cn3_wQkTcWxmkzq",
+      "drive_readback": "2026-12-18T00:00:06Z, SHA-256 and byte count match",
+      "note": "The Hacker News relaying the WSJ report, with the fuller OpenAI statement and the Bloomberg detail. Held off-repo because it names the three researchers (named by the WSJ citing people familiar with the matter; not named by OpenAI or, on the captured record, by themselves). Third-party privacy (RULES.md R5 hard boundary)."
+    }
+  },
+  "failed_captures": {
+    "https://techcrunch.com/2026/10/01/openai-cuts-ties-with-three-safety-researchers-wsj-reports/": "HTTP 403, Cloudflare challenge (site-side). This is the article marked as read in Cluster 7 row 9 on 2026-10-03; its body was not re-read in this capture.",
+    "https://www.nwaonline.com/news/2026/oct/04/employees-say-openai-ignored-their-warnings-about/": "HTTP 200 but paywalled (\"available exclusively to our subscribers\"); no article text; WARC not kept",
+    "https://gvwire.com/2026/09/30/openai-ignored-employees-who-warned-about-security-lapses/": "HTTP 403",
+    "https://www.technology.org/2026/10/02/openai-fires-three-safety-researchers-confidential-information/": "HTTP 403"
+  },
+  "custody_note": "Captured to raise row 9 above search-summary grade before TD-012 was filed. The NYT spokesperson response (Drew Pusateri: committed to safety; internal channels for reporting safety issues) appears in search-result summaries only and is not in these captures.",
+  "verified_at": null,
+  "verified_basis": null
+}
