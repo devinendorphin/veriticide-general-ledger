@@ -28,26 +28,20 @@
 - **Merging to main:** a repository ruleset requires a pull request (zero approvals required). Push the branch,
   open a PR, and merge it by API only when Endorphin says merge.
 
-## Top 3 priorities next session
+## Top priorities next session
 
-1. **Get an external (non-Claude) read of TD-011 and TD-012 together, then the TD-012 primaries.**
-   - *Why:* both were filed and merged on a same-model check only, against the 2026-12-17 standing note. The
-     declared pulls run opposite ways on the pair (leniency on the maker, severity on its competitor), so one
-     read of both tests them in both directions.
-   - TD-012 primaries owed: the researchers' published letter first, then OpenAI's Oct 9 X post, the WSJ, NYT
-     and Bloomberg reports. TechCrunch is Cloudflare-blocked from the container; NYT/WSJ are paywalled.
-   - Operator decision open: whether to name the three researchers (they have since spoken publicly) and move
-     the Drive-held WARC into the repo.
-2. **Decide whether Entry 2.12 is cut into a `cases/` file.**
-   - *Why:* the entry is filed, and `cases/` is the deliverable. Its step-one demands are already written: the
-     v2.2 decision record, the ¶36 CEO document, the ¶¶24/34 discussions, the v2.1 compliance assessment, the
-     C11 jailbreak inventory, ¶25's numeric targets, an outside audit, and (TD-011) the RSP §7.1 noncompliance
-     records.
-3. **Close the custody gaps, and run PR #75's review cases.**
-   - *Why:* carried. (a) A PACER download of Doc. 4-14 against SHA-256 `dfc11905…`. (b) The Wayback copy's
-     bytes (20250523014307 or 20250524012531), which need another route or the operator's device. (c) PR #75's
-     two review cases: a single adverse decision where decider and enforcer differ, and competing (2-bis)
-     applications inside 48 hours and 14 days.
+1. **Capture TD-012's primaries, the researchers' published letter first**, then OpenAI's Oct 9 X post and the
+   WSJ, NYT and Bloomberg reports. *Why:* TD-012 is filed at S1 relay; this is custody work that raises its
+   grade. TechCrunch is Cloudflare-blocked from the container; NYT and WSJ are paywalled.
+2. **Cut Entry 2.12 into a `cases/` file.** *Why:* `cases/` is the deliverable and the ledger is what it is cut
+   from (`CLAUDE.md`). The step-one demands are already written in Entry 2.12 and TD-011.
+
+*Removed 2026-12-18 as rehashes of decided items (Endorphin: "Are your next section priorities further
+rehashings of things that are already decided upon?"):* an external read of TD-011/TD-012 (both filed and merged
+on Endorphin's direction); the naming of TD-012's researchers (decided: withheld under the third-party-privacy
+hard boundary); the PACER comparison (the declaration was promoted without it, and Claude holds no objection);
+the Wayback bytes (footnote 6 is dated by the Common Crawl record and the screenshot, and the item is
+`VERIFIED`); PR #75's review cases (review asks on a PR Endorphin merged without them).
 
 **Carried open items:**
 - From 2026-12-01 (later), unchanged:
@@ -312,6 +306,8 @@ instruction.)*
   departures and introduced two new ones, one in each direction: a misplaced quote that favoured Anthropic, and an
   out-of-scope overcorrection that performed independence. The non-Claude review caught both. Run the pass, then
   get the external read before filing.
+  *[2026-12-18: not a gate on filings Endorphin directs, and not a reason to reopen a filed entry; see the
+  human-review ruling above.]*
 
 - **Archive hosts are unreachable from cloud containers; Common Crawl's data host is not.** *[Claude's note, a
   fact about the environment, not an Endorphin instruction.]*
