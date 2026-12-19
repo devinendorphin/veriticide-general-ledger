@@ -3,7 +3,8 @@
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
 **Last session:** `sessions/2026-12-19-cot-monitorability-collection.md`, branch `claude/elegant-darwin-eahrpr`.
-Merged through PR #87 (`2746148`). The session-log commit is on the same branch and needs its own PR. Earlier:
+Merged through PRs #87–#89 (`2746148`, `e81316e`, `19124a0`). The updated session log is on the same branch and
+needs its own PR. Earlier:
 `sessions/2026-12-18-track-d-td011-td012.md` (PRs #84–#86).
 
 ## Project state
@@ -44,9 +45,9 @@ rehashings of things that are already decided upon?"), and still not to be re-ad
 - PR #75's review cases.
 
 **Also open from this session:**
-- Whether (c) should state an intent inference under the 2026-11-23 "intent may be inferred from action" ruling.
-  Endorphin's call; see the session log, "Open tensions".
 - The meaning of "This seems to be a new procedure in this what what" was guessed and not confirmed.
+- §4(c) now reads "supported as a revealed priority … not established as indifference or intent," adopted from
+  the Gemini read. Endorphin has not ruled on it.
 
 **Carried open items:**
 - From 2026-12-01 (later), unchanged:
