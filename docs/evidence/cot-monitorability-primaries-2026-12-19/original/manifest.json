@@ -1,0 +1,35 @@
+{
+  "item": "cot-monitorability-primaries-2026-12-19",
+  "captured_at": "2026-12-19",
+  "capture_method": "WebFetch (agent proxy); bytes saved by the harness, copied unmodified",
+  "artifacts": {
+    "anthropic_risk-report-august-2026_redacted.pdf": {
+      "source_url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "description": "Anthropic, Risk Report: August 2026 (redacted); coverage date July 15, 2026. www-cdn.anthropic.com URL 302-redirects here",
+      "grade": "primary",
+      "sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "bytes": 4569677
+    },
+    "uk-aisi_monitorability-trends-technical-report.pdf": {
+      "source_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf",
+      "description": "UK AISI Model Transparency Team, Evidence & Trends in AI Monitorability, technical report, Dec 2, 2026 (also arXiv 2612.03862). Exact fetch URL to be confirmed at refetch; see verification record",
+      "grade": "primary",
+      "sha256": "23913303db9f08731cb9a88bf50fe0c38c113efef279501df931ebbb41cd7e24",
+      "bytes": 4297350
+    },
+    "arxiv_2611.13873v1_transparency-disclosures.pdf": {
+      "source_url": "https://arxiv.org/pdf/2611.13873",
+      "description": "Davies & Bearman, Transparency Disclosures for Chain-of-Thought Monitorability, arXiv 2611.13873v1, submitted Nov 10, 2026",
+      "grade": "primary",
+      "sha256": "4d2876bb3884dc8d3602d76eae8c61960de839746d90bbf18bcefd98ac67a35f",
+      "bytes": 543734
+    },
+    "openai_gpt-6-2-astra-sol-system-card.pdf": {
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "description": "OpenAI, GPT-6.2 Astra and Sol System Card, published Nov 17, 2026 (change log: Nov 17, Nov 22)",
+      "grade": "primary",
+      "sha256": "6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50",
+      "bytes": 10000509
+    }
+  }
+}
