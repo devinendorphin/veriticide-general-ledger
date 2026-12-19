@@ -30,6 +30,13 @@
       "grade": "primary",
       "sha256": "6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50",
       "bytes": 10000509
+    },
+    "arxiv_2507.11473v2_korbak-et-al.pdf": {
+      "source_url": "https://arxiv.org/pdf/2507.11473v2",
+      "description": "Korbak et al., Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety, v2 (7 Dec 2025); author affiliations on p. 1. Fetched by curl 2026-12-19",
+      "grade": "primary",
+      "sha256": "420d2c12a787b6903242b4369d3b6c5c7949e27fdfa62dd4c2dc5b4e2f399307",
+      "bytes": 416330
     }
   }
 }
