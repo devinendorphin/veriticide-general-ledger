@@ -1,23 +1,24 @@
-# CASE FILE: THE PRESIDENT / THE INSPECTORS GENERAL, JANUARY–FEBRUARY 2025
+# CASE FILE: THE PRESIDENT / THE INSPECTORS GENERAL, 2025
 
 *A cold extract from the Veriticide Master Ledger (Track D, TD-007).*
 
 ## What happened
 
-- **15 May 2020.** In the first term, the President removed two inspectors general and gave Congress the 30 days' notice the law then required, but no reasons. Senators of both parties asked. "None came." In 2022 Congress answered by requiring the reasons as well.
-- **24 January 2025.** On the fifth day of the term, the President removed about 17 inspectors general by email. The law requires 30 days' notice to Congress and a "substantive rationale, including detailed and case-specific reasons".
-  Congress got neither. Four days later the Republican chair and the ranking Democrat of the Senate Judiciary Committee asked for both "immediately".
-- **10–11 February 2025.** USAID's inspector general published a report on the cuts at that agency. It found nearly $500 million in food aid at risk of spoiling. The next day the inspector general was fired by a two-sentence email that gave no reason.
-- **24 September 2025.** In *Storch v. Hegseth*, a federal judge wrote: "President Trump violated the IGA. That much is obvious." The judge refused reinstatement, because the President could give notice and fire them again. The judge did not decide whether the notice law is constitutional.
-- **29 June 2026.** In *Trump v. Slaughter* the Supreme Court greatly widened the President's power to remove officials. *Storch* has moved on to summary judgment.
+- **15 May 2020.** In the first term, the President removed two inspectors general. Congress got the 30 days' notice the law then required, and one reason: "loss of confidence". Senators of both parties asked for more. "None came." In 2022 Congress changed the law to require "detailed and case-specific reasons".
+- **24 January 2025.** The White House emailed 17 inspectors general that they were removed, effective immediately, "due to changing priorities". Congress was not told first and was given no reasons. Four days later the Republican chair and the ranking Democrat of the Senate Judiciary Committee asked for them "immediately".
+- **25 January 2025.** A reporter asked the President why. The answer: "Because it's a very common thing to do." Of those removed: "I don't know them, but some people thought that some were unfair or some were not doing the job." Of the one the President said was staying, at the Justice Department: "I thought his report on Comey was incredible, actually."
+- **10–11 February 2025.** USAID's inspector general reported that more than $489 million in food aid was at risk of spoiling or being diverted. The next day, two senators wrote, the office's staff were locked out, and that evening the inspector general was fired. No reason was given.
+- **24 September 2025.** In *Storch v. Hegseth*, a federal judge wrote: "President Trump violated the IGA. That much is obvious." The judge refused reinstatement.
+- **15 October 2025.** Three weeks later the President fired the inspector general of the Export-Import Bank. Senator Grassley, a Republican, said Congress had not been told, and "thats still the law".
+- **30 November 2026.** After the Supreme Court widened the President's power to remove officials (*Trump v. Slaughter*), the government asked for judgment in *Storch*. Its brief says the President did not "provide to Congress an explanation for the removals".
 
 ## The charge
 
-**The offices built to tell Congress what an agency was doing wrong lost their heads without the notice the law requires, and Congress has never been given the reasons.** The government conceded that notice was not given. The same President had given it in 2020, so the rule was known. In the USAID case the removal came a day after a critical report.
+**The President removed 17 inspectors general and never gave Congress the reasons the law requires. For the eight who sued, the government now admits this in court. It says the duty is owed to Congress and is for Congress to enforce. The reasons are still owed.**
 
-**Tier 4 (Veriticide), correction-environment form:** the act removed the officials whose job is to make harm visible.
+**Tier 4 (Veriticide), correction-environment form:** the act removed the officials whose job is to make harm visible, and withheld why.
 
-Not charged: that the President lacked power to remove them, that each removal targeted a pending report, or that inspector-general work stopped.
+Not charged: that the President lacked power to remove them, that each removal targeted a particular report, or that inspector-general work stopped.
 
 ## The cold extracts
 
@@ -42,3 +43,5 @@ Not charged: that the President lacked power to remove them, that each removal t
 *v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
 
 *v0.2, 2026-12-30. Reread in full against the held opinion and the older DOGE-packet item. Added: the 2020 removals, when notice was given; the bipartisan letter; the unused quick route; the food-aid finding. Corrected: the court left the constitutional question undecided, and "changing priorities" comes from the case summary, not the opinion.*
+
+*v0.3, 2026-12-30. Added: the court filings of 2025–26, the President's own answer to the press, the USAID report itself, the October 2025 removal, and the 2024 comparison. Corrected: v0.2 said "changing priorities" could be sourced only to a case summary. The emails say it, and the government does not dispute it. v0.2 also said the 2020 removals came with no reason. "Loss of confidence" was given.*

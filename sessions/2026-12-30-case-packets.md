@@ -21,6 +21,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Actually why don't you go to all of the other 16 cases and look at the held evidence and reshape the cases as need be."
 - "Start with the Flock case"
 - "Yes, draft both records requests"
+- "Go to the next case" (Claude took the inspectors general case, first on the list)
 
 ## What did not work
 
@@ -35,7 +36,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
   - The packet on Anthropic's agents left out a failed stop command. The one on silent safeguards gave an end date that nobody has published.
   - The Grok packet said that no direction from the top was shown, while holding reports of the owner's public campaign to change it.
   - The Google and Microsoft packet's main act was wrong, and one public page showed it.
-- **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet.
+- **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet. The same happened in the inspectors general packet: the government's November 2026 filing, the President's press transcript and the USAID report were all public, and v0.2 had none of them.
 
 ## Next
 

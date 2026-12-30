@@ -10192,7 +10192,7 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 **TD-007: DOGE bypass of accountability mechanisms (courts, IGs, GAO) as encoded dismissal**
 
-> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`.
+> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`. The first packet narrows this entry. The offices kept working, so the corps was not "removed". The January removals are not tied to particular reviews. The packet now holds the *Storch* opinion, the USAID report, and the government's filing of 30 November 2026, which lists the missing notice and reasons as undisputed. It also adds the Export-Import Bank removal of 15 October 2025.
 
 | Field | Content |
 |---|---|

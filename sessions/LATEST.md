@@ -25,6 +25,7 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 1. **Go through the 17 new cases one by one with Endorphin.**
    - *Why:* it is what Endorphin asked for next ("we'll go one by one on them").
    - *Done:* every packet reread and revised. Each README footer says what changed. *Next:* discussion, in whatever order Endorphin picks.
+   - **Inspectors general case is at v0.3** and rests on the government's own court filing. *Storch v. Hegseth* is fully briefed as far as is held (21 December 2026), so check for a ruling.
    - **Deadline:** Flock has said it will delete search logs older than two years from **1 February 2027**. The logs of the search in `cases/flock-abortion-search/` reach two years in May 2027. The preservation request there is model text and has not been sent. Two records requests are drafted in `08-records-requests.md` and not sent. The Mount Prospect one should go in the first week of January to be answered in time.
    - *Lesson from the first:* reading the source in full found a passage that helped the respondent and that v0.1 had left out. That was done for each packet. For any new packet, do it before v0.1. Also search `docs/` and `docs/evidence/` for what the repo already holds on the subject: the FRONTLINE transcript was there and was missed.
 2. **Check the docket in *Rhode Island v. OpenAI Foundation* (D.R.I. No. 1:26-cv-00944) for Anthropic's and OpenAI's responses**, due 2026-12-30.

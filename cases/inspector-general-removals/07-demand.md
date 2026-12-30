@@ -2,12 +2,16 @@
 
 *Model text for whoever has standing to send it. **NOT SERVED.***
 
-**To:** the White House Counsel; the Office of Presidential Personnel.
+## To the White House Counsel and the Office of Presidential Personnel
 
-**Preserve** every record of the decision to remove each inspector general in January and February 2025.
+**Preserve** every record of the decision to remove each inspector general since January 2025.
 
-**Answer** the Senate Judiciary Committee's bipartisan letter of 28 January 2025.
+**Disclose** to both Houses of Congress the "substantive rationale, including detailed and case-specific reasons" for each removal that 5 U.S.C. § 403(b) requires. For USAID, include the date the decision was made and why the staff were locked out. For the 17, say who "thought that some were unfair or some were not doing the job", which ones, and why.
 
-**Disclose** to the committees named in 5 U.S.C. § 403(b) the "substantive rationale, including detailed and case-specific reasons" for each removal, and for USAID the date the decision was made.
+## To the committees of Congress
+
+**Renew** the Senate Judiciary Committee's bipartisan request of 28 January 2025, which has not been answered. On 30 November 2026 the government told a federal court that this duty is "an obligation to Congress that Congress can pursue".
+
+**Ask** for the reasons before voting on the two of the eight posts that had no confirmed successor on 30 November 2026: State and Education.
 
 **What would satisfy this demand:** the reasons the statute already requires, one per removal.

@@ -1,0 +1,14 @@
+{
+  "item_id": "usaid-ig-report",
+  "title": "The USAID inspector general’s report of 10 February 2025, and the senators’ letter after the firing",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://oig.usaid.gov/sites/default/files/2025-02/USAID%20OIG%20-%20Oversight%20of%20USAID-Funded%20Humanitarian%20Assistance%20Programming%20021025.pdf",
+    "https://www.hsgac.senate.gov/wp-content/uploads/2025.02.13.GP_.JS.Letter-re-USAID-IG_FINAL-002.pdf"
+  ],
+  "sha256_transcript": "7ba7bdc0462a633260e77837579dfb53d77a969821eb9e806f3038864c668d18",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

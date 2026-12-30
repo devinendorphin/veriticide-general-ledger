@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-30",
-  "item_count": 6,
+  "item_count": 9,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 1,
+    "HASHED-PENDING-BACKUP": 4,
     "VERIFIED": 5
   },
   "items": [
@@ -11,6 +11,13 @@
       "path": "../../../cases/doge-usaid-pepfar/evidence/ig-firings-jan2025",
       "held": "shared",
       "grade": "S1 (multiple reputable outlets) + reported P1 (Storch v. Hegseth ruling; USAID OIG report) \u2014 original ruling/report capture pending",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "later-record",
+      "path": "later-record",
+      "held": "this packet",
+      "grade": "S1",
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
@@ -42,11 +49,25 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "storch-filings",
+      "path": "storch-filings",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "storch-ruling",
       "path": "storch-ruling",
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "usaid-ig-report",
+      "path": "usaid-ig-report",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }
