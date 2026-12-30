@@ -3,12 +3,14 @@
   "title": "Claude Fable 5 system card, 9 June 2026",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
   ],
   "sha256_transcript": "378e41b1f40ddf17e02d9642f82ce5541d8ae3aa7e6ad258ae933dcdee3a804a",
   "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 7 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 13 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

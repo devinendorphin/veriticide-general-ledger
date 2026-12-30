@@ -63,7 +63,7 @@ material before meeting the widest framing.
 | OpenAI / safety commitments | `cases/openai-safety-commitments/` | Conduct-leg record, Entry 7.3 — Tier 4 candidate, held at missing accountability; no public account of the 20% compute pledge, and a safety framework that changed or was outrun without saying so | 11 VERIFIED |
 | Anthropic / pause commitment dropped | `cases/anthropic-rsp-pause-removal/` | Entry 7.2, TB-002, TC-002 — accountability case, Tier 4 declined; a promise to stop, called "binding" and then ended on a forecast. Nine months later Anthropic said it had crossed a similar line, and slowed by choice, not by rule. The Pentagon link is removed | 9 VERIFIED (3 in shared stores) |
 | Flock / abortion search | `cases/flock-abortion-search/` | Cluster 8, TC-005 — Tier 1, with Tier 4 a candidate for the uncorrected public account; sworn records contradict it. **Flock says it will start deleting old search logs on 1 February 2027** | 4 VERIFIED · 1 HASHED-PENDING-BACKUP |
-| Anthropic / silent safeguards | `cases/anthropic-silent-safeguards/` | Entry 2.1, corrected — Tier 1, Tier 4 declined; answers weakened by design without notice for about two days; Anthropic apologized, then revised the document that described it without saying the first version was hidden | 0 VERIFIED · 7 HASHED-PENDING-BACKUP |
+| Anthropic / silent safeguards | `cases/anthropic-silent-safeguards/` | Entry 2.1, corrected — Tier 1, Tier 4 declined; answers weakened by design without notice for about two days; Anthropic apologized, then revised the document that described it without saying the first version was hidden | 7 VERIFIED |
 
 **Band 3 — interpretive, deliberately restrained (filed to demonstrate the protocol's limits)**
 
