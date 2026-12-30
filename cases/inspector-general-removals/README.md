@@ -32,6 +32,7 @@ Not charged: that the President lacked power to remove them, that each removal t
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
 | 07 | Step-one demand (model text; **not served**) | `07-demand.md` |
+| 08 | Letter to the Senate Judiciary Committee (draft; **not sent**) | `08-letter-to-congress.md` |
 | — | Evidence and canonical index | `evidence/` |
 
 ## What this packet is
@@ -45,3 +46,5 @@ Not charged: that the President lacked power to remove them, that each removal t
 *v0.2, 2026-12-30. Reread in full against the held opinion and the older DOGE-packet item. Added: the 2020 removals, when notice was given; the bipartisan letter; the unused quick route; the food-aid finding. Corrected: the court left the constitutional question undecided, and "changing priorities" comes from the case summary, not the opinion.*
 
 *v0.3, 2026-12-30. Added: the court filings of 2025–26, the President's own answer to the press, the USAID report itself, the October 2025 removal, and the 2024 comparison. Corrected: v0.2 said "changing priorities" could be sourced only to a case summary. The emails say it, and the government does not dispute it. v0.2 also said the 2020 removals came with no reason. "Loss of confidence" was given.*
+
+*v0.3.1, 2026-12-30. Added the letter to Congress (`08`). The three newest evidence items promoted to `VERIFIED` by Endorphin's decision.*

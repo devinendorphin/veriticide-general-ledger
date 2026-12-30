@@ -6,4 +6,4 @@
 - **Held in:** Google Drive, `the veriticide suite/docs-evidence/capture-2026-12-30-case-packets/`, private to the owner. File id `1ndPeBx1K5RVPgKywPfy_LF6kQSNThsSH`.
 - **Read back:** yes. The downloaded copy matched the hash above.
 
-**Custody state is unchanged.** The items remain `HASHED-PENDING-BACKUP`. Promotion to `VERIFIED` is a separate decision by Endorphin.
+**Promoted to `VERIFIED`** later the same day by Endorphin's decision ("promote the evidence sets to verified"). Every file in the downloaded copy was hashed again and matched `original/sha256sums.txt`, and every file opened as the named document.

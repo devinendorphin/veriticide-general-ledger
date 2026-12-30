@@ -9398,7 +9398,7 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-004: DOGE General Authorization Structure**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March. **v0.3:** the case file now rests on two decisions with no order behind them, closing USAID's headquarters and taking down its website (*Does 1–26 v. Musk*, opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8).
 
 | Field | Content |
 |---|---|

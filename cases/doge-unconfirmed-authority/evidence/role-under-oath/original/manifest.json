@@ -1,0 +1,30 @@
+[
+  {
+    "file": "fisher-declaration.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277463/gov.uscourts.dcd.277463.24.1.pdf",
+    "sha256": "43016bbc537b004ce94bb5b96460699967ad8e376edda45ef812a4fc4f26617f",
+    "bytes": 55087,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "scotus-joint-appendix.pdf",
+    "source_url": "https://www.supremecourt.gov/DocketPDF/25/25-1103/434657/20261204164514675_25-1103%20USDS%20JA.pdf",
+    "sha256": "f61676d0b572e24e2804f31dc13fba0e21f6f66bacc897966e06fc17917a4ea3",
+    "bytes": 1290824,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "scotus-government-brief.pdf",
+    "source_url": "https://www.supremecourt.gov/DocketPDF/25/25-1103/434648/20261204162134515_25-1103tsUnitedStates.pdf",
+    "sha256": "3fb9b3edb62371f3cbd9f88eb7c89b6fb3ee5199d5702163558b7958496a1de2",
+    "bytes": 618734,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "scotus-docket.html",
+    "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1103.html",
+    "sha256": "01f3c9293320125cbb7e5450722645ebb77a80da5f53cb0a2c1292fbd6b05a56",
+    "bytes": 25060,
+    "captured_at": "2026-12-30"
+  }
+]

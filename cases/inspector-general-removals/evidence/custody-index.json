@@ -2,8 +2,8 @@
   "generated": "2026-12-30",
   "item_count": 9,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 4,
-    "VERIFIED": 5
+    "HASHED-PENDING-BACKUP": 1,
+    "VERIFIED": 8
   },
   "items": [
     {
@@ -18,7 +18,7 @@
       "path": "later-record",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "removals-press",
@@ -53,7 +53,7 @@
       "path": "storch-filings",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "storch-ruling",
@@ -67,7 +67,7 @@
       "path": "usaid-ig-report",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

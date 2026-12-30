@@ -1,0 +1,16 @@
+{
+  "item_id": "role-under-oath",
+  "title": "What the government has said about Elon Musk’s role, under oath and since",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277463/gov.uscourts.dcd.277463.24.1.pdf",
+    "https://www.supremecourt.gov/DocketPDF/25/25-1103/434657/20261204164514675_25-1103%20USDS%20JA.pdf",
+    "https://www.supremecourt.gov/DocketPDF/25/25-1103/434648/20261204162134515_25-1103tsUnitedStates.pdf",
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1103.html"
+  ],
+  "sha256_transcript": "5bc279fc0ab4e634323d902b4a7d180451dbab1f576fb4e45fbb4023174264ce",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -18,6 +18,10 @@
 - majority on evidence, p. 7: "The question is whether Musk both directed those decisions and did so without the approval or ratification of USAID officials. And no record evidence shows that he did."
 - majority on the district court's own finding, p. 6: "most of the actions about which plaintiffs complain were approved or ratified by Rubio, Marocco and other USAID officials"
 - majority on the two exceptions, p. 7: "defendants produced no specific evidence showing USAID officials approved or ratified the decisions to move USAID out of its previous headquarters and to take down the USAID website"
+- majority on the trial judge's conclusion, p. 7: "That conclusion is dubious."
+- majority, pp. 7-8, on the government's evidence (the page turns after "were"): "that all decisions pertaining to USAID were [...] either made or approved by those so authorized"
+- majority, p. 8, on timing: "removal of USAID’s website occurred after Rubio and Marocco had assumed their roles at USAID"
+- majority, p. 8, on the posts and articles: "do not indicate Rubio and Marocco were not part of those two decisions"
 ## `clearinghouse-does.html`
 
 Civil Rights Litigation Clearinghouse summary and docket [S1]. <https://clearinghouse.net/case/46119/>

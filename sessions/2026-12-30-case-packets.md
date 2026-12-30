@@ -9,7 +9,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 | `cases/` | 17 new packets, first cut at v0.1, then all reread against held evidence and revised (fossil v0.3, the other 16 v0.2). The list, and what was not cut, is in `cases/TRIAGE-2026-12-30.md` |
 | `ledger/ledger.md` | Dated notes linking each entry to its packet, with corrections where cutting found an error |
 | Google Drive | 12 archives of originals, read back with matching hashes. 4 were over the connector's limit |
-| Custody | 32 items in 12 packets promoted to `VERIFIED`. One held back |
+| Custody | 32 items in 12 packets promoted to `VERIFIED`, then 3 more in the inspectors general packet. One held back |
 | README, readers' map, provenance | Updated |
 
 ## Endorphin's words this session
@@ -22,6 +22,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Start with the Flock case"
 - "Yes, draft both records requests"
 - "Go to the next case" (Claude took the inspectors general case, first on the list)
+- "Just draft the letter and promote the evidence sets to verified and move on to next case." (the letter to Congress on the inspectors general, its three new evidence items, and then the DOGE authority case)
 
 ## What did not work
 
@@ -36,7 +37,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
   - The packet on Anthropic's agents left out a failed stop command. The one on silent safeguards gave an end date that nobody has published.
   - The Grok packet said that no direction from the top was shown, while holding reports of the owner's public campaign to change it.
   - The Google and Microsoft packet's main act was wrong, and one public page showed it.
-- **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet. The same happened in the inspectors general packet: the government's November 2026 filing, the President's press transcript and the USAID report were all public, and v0.2 had none of them.
+- **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet. The same happened in the inspectors general packet: the government's November 2026 filing, the President's press transcript and the USAID report were all public, and v0.2 had none of them. It happened again in the DOGE packet: v0.2 listed the Maryland opinion as unavailable, and it held the strongest point in the case.
 
 ## Next
 

@@ -4,24 +4,22 @@
 
 ## What happened
 
-- **January–February 2025.** The Department of Government Efficiency (DOGE) moved through federal agencies. USAID was closed as a working agency. In public the President said: "I signed an order creating the Department of Government Efficiency and put a man named Elon Musk in charge." In court the government said Musk was an adviser with no authority over it.
-- **3 February 2025.** Musk posted: "We spent the weekend feeding USAID into the wood chipper."
-- **25 February 2025.** Facing lawsuits, the White House named Amy Gleason as DOGE's acting administrator. The same day it said "the President tasked Elon Musk to oversee the DOGE effort". In court, the government could not say who had held the post for the five weeks before.
-- **18 March 2025.** A federal judge in Maryland found that Musk and DOGE had likely violated the Appointments Clause, and issued a limited injunction.
-- **28 March 2025.** An appeals court suspended that order. Two of three judges thought Musk likely "functioned as an advisor to the President". The third wrote that he "acted as an Officer of the United States, in violation of
-  the Appointments Clause", but agreed the wrong people had been sued.
-- **27 May 2025.** A second federal judge, in Washington, let fourteen states' Appointments Clause claim go forward. In February the same judge had written that "Even Defendants concede there is no apparent 'source of legal authority granting [DOGE] the power' to take some of the actions challenged here", while refusing emergency relief.
-- **20 November 2025.** The Maryland judge warned the government about preserving evidence, "noting discrepancies between counsel's assurances and public statements by DOGE officials".
-- **4 March 2026.** The appeals court blocked depositions of Musk and two others for now. It said this "does not mean that the depositions … are barred for the remainder of these proceedings".
-- **November 2026.** Discovery in the Maryland case was closing, and the plaintiffs say they will seek final judgment.
+- **1–3 February 2025.** USAID's website went down on Saturday. On Monday, staff of the Department of Government Efficiency (DOGE) told employees the headquarters was closing that day. Elon Musk posted: "We spent the weekend feeding USAID into the wood chipper."
+- **17 February 2025.** A White House official swore to a court that Musk "has no actual or formal authority to make government decisions himself".
+- **19 February 2025.** The President said: "I signed an order creating the Department of Government Efficiency and put a man named Elon Musk in charge."
+- **25 February 2025.** The White House named Amy Gleason as DOGE's acting administrator. In court, the government could not say who had held the post for the five weeks before. Gleason later swore: "Elon Musk does not work at USDS", the DOGE office. A judge said that "is contradicted by President Trump's and Musk's own statements".
+- **18 March 2025.** A federal judge in Maryland had asked for the signed orders behind a list of USAID decisions. The government produced them for most, "but not for these two": closing the headquarters for good, and taking down the website. On that early record, the judge found that Musk had made both.
+- **28 March 2025.** An appeals court suspended that ruling. Two of three judges thought Musk likely an adviser, and noted that Secretary Rubio and Peter Marocco were already running USAID by then.
+- **4 February 2026.** The Maryland judge wrote that the answers were still missing. The government had "effectively acknowledged that these orders were given orally, with no documentary record". The judge allowed Musk to be questioned under oath. A month later the appeals court blocked that, for now.
+- **2 March 2027.** The Supreme Court will hear a separate case on how far DOGE can be questioned about its power.
 
 ## The charge
 
-**The government told the public that Elon Musk was in charge of DOGE, and told the courts that he was not. For DOGE's first five weeks it could not tell a judge who was. After almost two years, no sworn testimony from Musk has settled which account is true.**
+**Two decisions began the end of USAID: closing its headquarters and taking down its website. Musk said in public that he was shutting the agency down. The government swore that Musk had no power to decide anything. A judge asked who gave the orders, and the government produced none. On the public record held here, it still has not said.**
 
 **Tier 4 (Veriticide), correction-environment form:** the act kept the holder of power from being identified while the power was used. The deaths charged in `cases/doge-usaid-pepfar/` are not charged again here.
 
-Not charged: that the Appointments Clause was violated. Judges have divided, and it is their question.
+Not charged: that the Appointments Clause was violated, that the sworn statements were false, or that Musk alone closed USAID.
 
 ## The cold extracts
 
@@ -46,3 +44,5 @@ Not charged: that the Appointments Clause was violated. Judges have divided, and
 *v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
 
 *v0.2, 2026-12-30. Rebuilt around evidence already held: the President's "in charge" statement, Musk's own post, the five weeks without a named administrator, and the judge's warning on evidence. Two ledger claims removed. The finding that officials approved most USAID actions is now stated.*
+
+*v0.3, 2026-12-30. The charge moved to the two decisions with no order behind them. Added: the Maryland opinion and the February 2026 order, both appeals rulings side by side, the sworn declarations, and the Supreme Court case set for 2 March 2027. Corrected: v0.2 listed the Maryland opinion as unavailable, and passed over the strongest point in the record.*

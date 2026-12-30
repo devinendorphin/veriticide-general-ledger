@@ -9,7 +9,7 @@
     "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/157788.pdf",
     "https://clearinghouse.net/case/46119/"
   ],
-  "sha256_transcript": "52a969f396c92e9fe99bef9ce68b86478db57681e843f947c58b1424e2fa5863",
+  "sha256_transcript": "52adfc155c624dd742588cb134183b0da176e0a57b6bb70284e76bee527fc41d",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 6 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",

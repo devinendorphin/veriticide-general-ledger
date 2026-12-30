@@ -2,11 +2,12 @@
 
 | Record | If it shows | Then |
 |---|---|---|
-| The discovery record in *Does 1–26* | Agency officials decided, and Musk advised | The charge falls |
-| Same | Instructions ran from DOGE to officials who signed | The charge becomes a finding for the court |
-| The declarations on Musk's role | They described the role fully and accurately | Act 1 narrows to the public statements |
-| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January, and counsel simply did not know | Act 1b falls to a failure to inform the court |
+| Any deposition or written answer in *Does 1–26* | An appointed official ordered both | The charge falls |
+| Same | The President ordered both | The charge falls for Musk, and the answer is known |
+| Same | Musk ordered them | The charge becomes a finding for the court |
+| Written orders for the two decisions, dated at the time | They existed | Act 1 becomes a failure to produce them |
+| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January, and counsel simply did not know | Act 5 falls to a failure to inform the court |
 
-**CONTROL condition:** an informal adviser whose instructions to agencies are logged and disclosed.
+**CONTROL condition:** the other USAID decisions on the judge's list. The government produced signed documents for most of them. The question can be answered, and for those it was.
 
-**Reflexive check.** The ledger's earlier entry listed rulings for one side and left out the appeal. That is the error this method exists to catch. Version 0.1 of this packet made the opposite one: it named the missing public statements as its weakest point while holding them, in the appeals order it had captured and in the USAID packet next door.
+**Reflexive check.** The ledger's earlier entry listed rulings for one side and left out the appeal. That is the error this method exists to catch. Version 0.1 of this packet made the opposite one: it named the missing public statements as its weakest point while holding them. Version 0.2 charged a five-week gap and two accounts of one person's role, and mentioned the two undocumented decisions only in passing. They were the strongest thing in the record. It also listed the Maryland opinion as out of reach when the court's own file was public.
