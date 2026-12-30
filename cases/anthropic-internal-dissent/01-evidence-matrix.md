@@ -1,28 +1,38 @@
 # EVIDENCE MATRIX: ANTHROPIC INTERNAL DISSENT
 
-Grades are defined in `02-source-bundle.md`. **U** = undetermined.
+Grades are defined in `02-source-bundle.md`. **U** = undetermined. Paragraph numbers are Sharma's declaration unless marked "Wu".
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
 | 1 | Concerns were raised in writing from September 2024 | ¶46 | P2, sworn, untested |
-| 1a | Several employees raised concerns after the launch that the commitment had not been met. Sharma recalls no reply from senior leadership | ¶24 | P2, sworn, untested |
-| 1b | An internal document by the chief executive said ASL-3 security was "barely" achieved, on readings chosen "in the direction of easier to meet" | ¶36 | P2, sworn; the document is not produced |
-| 2 | No document setting out the May 2025 decision was shown to Sharma | ¶24 | P2, sworn, untested |
-| 3 | The October 2025 memo had recommendations, and no substantial feedback followed | ¶45 | P2, sworn, untested |
-| 4 | Anthropic promised to track and investigate noncompliance "reported or otherwise identified", and to document corrective action | RSP v2.2 §7.1 | P1 |
-| 4a | It promised "pathways" for staff to raise "any issues related to this policy, including the overall risk levels of our models" | RSP v2.2, footnote 14 | P1 |
-| 4b | It added a path for "informal inquiries about potential RSP violations" in 2026, after these events | Updates page, 24 March 2026 | P1 |
+| 2 | Several employees raised concerns after the launch that the commitment had not been met. Sharma recalls no reply from senior leadership | ¶24 | P2, sworn, untested |
+| 3 | An internal document by the chief executive said ASL-3 security was "barely" achieved, on readings chosen "in the direction of easier to meet" | ¶36 | P2, sworn; the document is not produced |
+| 4 | No document setting out the May 2025 decision was shown to Sharma | ¶24 | P2, sworn, untested |
+| 5 | The October 2025 memo made six recommendations, and no substantial feedback followed | ¶45 | P2, sworn, untested |
+| 6 | From 15 October 2024 Anthropic promised to track and investigate noncompliance "reported or otherwise identified" | RSP v2.0, v2.2 §7.1 | P1 |
+| 7 | It promised to "periodically release information on internal reports" | RSP v2.0, v2.2 §7.2 | P1 |
+| 8 | No such release was found for October 2024 to February 2026 | Updates page; February 2026 risk report; web search | Absence, after a limited search |
+| 9 | Neither promise is in version 3.0 (24 February 2026) or version 3.4 | Text search of both | P1 |
+| 10 | The change log, the announcement and the updates page do not mention their removal | All three | P1 |
+| 11 | Under the February 2026 staff rule, an informal conversation is not a "report" and does not trigger an investigation | Reporting policy | P1 |
+| 12 | A security colleague wrote internally in April or May 2026 that Anthropic met an outside security standard "on paper" and "failed to meet that standard in spirit" | Wu ¶33 | P2, sworn; the message is not produced |
+| 13 | Both companies' policies can be revised to "remove any stated commitment that is likely to be unmet" | Wu ¶55 | Opinion, sworn |
 
 ## Counter-evidence, kept in view
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
 | C1 | "these concerns were listened to" | ¶46 | P2, sworn |
-| C1a | Sharma did not raise concerns at the launch, and thought the risk low | ¶24 | P2, sworn |
-| C1b | Sharma says the safeguards "reduced risk" and the effort "should be commended" | ¶27 | P2, sworn |
-| C1c | Anthropic published excerpts of an internal adversarial review in December 2026 | Updates page | P1 |
-| C2 | Sharma was promoted after a leave | ¶48 | P2, sworn |
-| C3 | Sharma does not know whether retaliation took place | ¶43 | P2, sworn |
-| C4 | Anthropic disagrees with the lawsuit's claims | Reuters, 28 Dec 2026 | S1 |
-| C4a | Sharma holds Anthropic shares worth millions, by their own account. That cuts against a motive to harm the company | ¶41 | P2, sworn |
-| C5 | The declaration was gathered by parties suing the company, and how witnesses were chosen is not known | Reuters | S1 |
+| C2 | Sharma did not raise concerns at the launch, and thought the risk low | ¶24 | P2, sworn |
+| C3 | Sharma says the safeguards "reduced risk" and the efforts "should be commended" | ¶27 | P2, sworn |
+| C4 | Sharma was promoted in 2025, after the first concerns and before the memo | ¶48 | P2, sworn |
+| C5 | Sharma does not know whether retaliation took place | ¶43 | P2, sworn |
+| C6 | Sharma holds Anthropic shares worth millions, which cuts against a motive to harm the company | ¶41 | P2, sworn |
+| C7 | Wu recalls no "clear-cut misstatements" by either company about safety, and thinks Anthropic's founders "seem genuinely committed" | Wu ¶¶11, 46 | P2, sworn |
+| C8 | The chief executive answered staff directly on at least one hard question | Wu ¶56 | P2, sworn |
+| C9 | Anthropic's internal reviewers criticize its risk reports in writing, share the criticism with the Board and the Trust, and get written answers | Internal review | P1, from Anthropic's own selection |
+| C10 | One August criticism said the reasoning on automated AI research was "not as robust as it should be". In December Anthropic changed that rating from "low" to "uncertain" | Internal review; updates page | P1. An outside evaluator had said the same, so the cause is **U** |
+| C11 | The 2026 rules document every report, go to the Board quarterly, and tell managers to "Immediately escalate concerns" | RSP v3.0; reporting policy | P1 |
+| C12 | In October 2024 Anthropic published a list of its own shortfalls under the policy | Updates page | P1 |
+| C13 | Anthropic disagrees with the lawsuit's claims | Reuters; NPR | S1 |
+| C14 | The declarations were gathered by parties suing the company, and how witnesses were chosen is not known | Reuters | S1 |

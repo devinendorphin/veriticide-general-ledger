@@ -22,6 +22,6 @@
 ## Owed
 
 1. The docket after 30 December 2026, when responses to the injunction motion were due. Any Anthropic filing goes in as counter-evidence.
-2. Declaration of Jeffrey Wu (Exhibit 16). He was at Anthropic in May 2025. A trade page says it gives general opinion, not a specific incident.
+2. Declaration of Jeffrey Wu (Exhibit 16). **Now held, and not yet worked in here (2026-12-30).** Held in `cases/anthropic-internal-dissent/evidence/second-declaration-2026/` (document 4-16). He was at Anthropic in May 2025. It does not describe the May 2025 change. It does say that a security colleague wrote in April or May 2026 that Anthropic met an outside security standard "on paper" and "failed to meet that standard in spirit" (¶33).
 3. A PACER copy of Doc. 4-14, for a hash comparison.
 4. Any published third-party procedural review covering May 2025. None was found in the pages held; no wider search was run.

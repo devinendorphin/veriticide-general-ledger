@@ -1,0 +1,13 @@
+{
+  "item_id": "second-declaration-2026",
+  "title": "Declaration of a second former Anthropic researcher, December 2026",
+  "grade": "P1 as a court filing; the content is sworn first-hand testimony with opinion, P2",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.16.pdf"
+  ],
+  "sha256_transcript": "2ba02107c7761800d41d001da4754cbfabf64e97fa5bcdcc094284f8ad898083",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

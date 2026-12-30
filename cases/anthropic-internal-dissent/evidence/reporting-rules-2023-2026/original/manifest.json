@@ -1,0 +1,72 @@
+[
+  {
+    "file": "rsp-v1.0.pdf",
+    "source_url": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+    "sha256": "14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43",
+    "bytes": 527694,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-v2.0.pdf",
+    "source_url": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+    "sha256": "cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f",
+    "bytes": 336390,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-v2.2.pdf",
+    "source_url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+    "sha256": "4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39",
+    "bytes": 342638,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-v3.0.pdf",
+    "source_url": "https://assets.claude.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf",
+    "sha256": "a71bfa08a7fa4b750b2b408b4b9c8681ad50c6b53271c314f591c59c84c38064",
+    "bytes": 473604,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-v3.4.pdf",
+    "source_url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+    "sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+    "bytes": 304755,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "reporting-policy-2025-12.pdf",
+    "source_url": "https://www-cdn.anthropic.com/fcf136d0f2204e2184f73c6bd082bea27f2d631b/RSP%20Noncompliance%20Reporting%20and%20Anti-Retaliation%20Policy%20(Final%202025.12.04).pdf",
+    "sha256": "94f403892f1461d533b31a8233b135cbc455f0f070560eb77f42272c58199075",
+    "bytes": 373298,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "reporting-policy-2026-02.pdf",
+    "source_url": "https://www-cdn.anthropic.com/b7a5629e40b391b2adfb4cc8c0888ac9d6bfddf6/RSP%20Noncompliance%20Reporting%20and%20Anti-Retaliation%20Policy.pdf",
+    "sha256": "13eb470a35614ee286e5cc846f8776bf8b4f913555d7d7688e1810ce3c7a0782",
+    "bytes": 251445,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-updates.html",
+    "source_url": "https://www.anthropic.com/rsp-updates",
+    "sha256": "0875acad7174aa4e92fea2c63000e4d2dd8af7b5fcfe46fac707235cfe24ecb7",
+    "bytes": 215768,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "rsp-v3-post.html",
+    "source_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+    "sha256": "f5973cfdea40bff400d7ca48ad74377eef078800e81f3755ec3fd5251297340e",
+    "bytes": 189095,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "reflections-2024-05.html",
+    "source_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
+    "sha256": "4e84ac4fc3780f632ab4b24c3966d62826b8a848aa2753e64516fc6a02f9daa5",
+    "bytes": 186874,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -20,3 +20,5 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 **Not relied on.** Conduct-leg row 1 (corporate structure), row 2 (military-use policy), row 6 (the November 2023 board events) and row 10 (chain-of-thought monitoring). Each needs its own captures. Row 9 is `cases/openai-safety-dismissals/`.
 
 **Owed.** OpenAI's letter on SB 1047 (its public address no longer works). The *Financial Times* report on the Preparedness team. The Midas Project's complaints. Delaware's statement on OpenAI's restructuring.
+
+**Not yet worked in (2026-12-30).** A former member of OpenAI's Superalignment team swears that he "never saw this commitment operationalized internally", about the 2023 promise of 20% of computing power (¶49). He also says that whether it is met depends on how it is read. Held in `cases/anthropic-internal-dissent/evidence/second-declaration-2026/` (document 4-16).

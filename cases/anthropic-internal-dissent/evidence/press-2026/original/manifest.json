@@ -1,0 +1,30 @@
+[
+  {
+    "file": "fortune-11-28.html",
+    "source_url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+    "sha256": "05db7bcf33da1752df88c8d97a37a6bbaa7ea244eccbdef82cfc26e61d0e982d",
+    "bytes": 517788,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fortune-09-09.html",
+    "source_url": "https://www.fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/",
+    "sha256": "544b6d5ee5d15ec2a1404cbb9e950d7626d989d6094b108f7f6b02d9bcc7fa9a",
+    "bytes": 467280,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "npr-12-19.html",
+    "source_url": "https://www.wypr.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+    "sha256": "68823ef2d2e4b8a1ae1b6e199047a5276d85198af13f45e722f982e456d933ec",
+    "bytes": 181945,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fli-indicator-2026.pdf",
+    "source_url": "https://futureoflife.org/_astro/Indicator-Whistleblowing_Policy_Transparency-s26.Dao_npsC.pdf",
+    "sha256": "a71a7f76375a2d0ce88c646db7f09a9b62c48b1ff8844c33eba8c9a115ef35fe",
+    "bytes": 42662,
+    "captured_at": "2026-12-30"
+  }
+]

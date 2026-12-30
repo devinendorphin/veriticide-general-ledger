@@ -1,0 +1,16 @@
+{
+  "item_id": "press-2026",
+  "title": "Press on dissent inside Anthropic, 2026",
+  "grade": "S1",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+    "https://www.fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/",
+    "https://www.wypr.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+    "https://futureoflife.org/_astro/Indicator-Whistleblowing_Policy_Transparency-s26.Dao_npsC.pdf"
+  ],
+  "sha256_transcript": "636a9d07d405fdcbf0c54aed341b2eff78bf09165975d58d31165b06b2a09ffa",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

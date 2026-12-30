@@ -1,0 +1,15 @@
+{
+  "item_id": "answers-on-record",
+  "title": "Where criticism from inside or outside got a recorded answer",
+  "grade": "P1",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/document/aug-2026-risk-report-review",
+    "https://metr.org/assets/2025_pilot_risk_report_metr_review.pdf",
+    "https://aiwi.org/anthropic-publishes-their-partial-whistleblowing-policy-first-thoughts-and-context/"
+  ],
+  "sha256_transcript": "f6292b5d012a2020522dc2c447836a1c6c94dcd5c19319bfd3b7848233acbdcf",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
