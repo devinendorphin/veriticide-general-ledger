@@ -11,6 +11,7 @@
     "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/",
     "https://engadget.com/2192004/anthropic-walks-back-policy-sabotaging-research"
   ],
-  "sha256_transcript": "d2edc49075a5be54c4b0ec76d9f7f96836eb6bd70ccad81baff47d36605d4d5f",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "00a2cc260b11e9695c99f683617b6c02267118ee280172d2838e75a854ec1ad5",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

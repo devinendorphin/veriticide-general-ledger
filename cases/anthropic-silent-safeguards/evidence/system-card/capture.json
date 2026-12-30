@@ -8,6 +8,7 @@
   "source_url": [
     "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf"
   ],
-  "sha256_transcript": "5723ec16f1c0b091175813fa82c8702e2d5cfd568ba26729c716902748b7c9f9",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "2918afea521048635ceb4d64b2bc9cdab398c81c3acd8ccec6682478ff4daa54",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }
