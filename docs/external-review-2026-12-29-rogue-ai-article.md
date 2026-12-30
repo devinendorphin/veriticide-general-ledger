@@ -8,7 +8,8 @@
 - **Limit on the review:** it opened none of the linked originals. Its Part A and B quotations come from excerpts the
   analyst chose.
 - **SHA-256 of the review as reproduced below** (UTF-8, from `document:`, one trailing newline): `817a7c5f0e5c5145ccb89bbf0b51747af2de3cc887225dc11a835f8ff73606a8`
-- **Status:** nothing here is filed to `ledger/ledger.md`. The disposition is written by the audited analyst.
+- **Status:** the reconciled read (section 3) and the warning record (section 2) were added to Entry 7.5 as an addendum on
+  the operator's instruction, 2026-12-29. The disposition is written by the audited analyst.
 
 Source numbers (B1–B8) are the packet's.
 

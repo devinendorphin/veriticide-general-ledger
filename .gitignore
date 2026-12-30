@@ -12,3 +12,8 @@ ledger/.capture-index.json
 ledger/captures/*/*/original/*
 !ledger/captures/*/*/original/manifest.json
 !ledger/captures/*/*/original/sha256sums.txt
+
+# Entry 7.5 addendum primaries (2026-12-29): only the integrity record is tracked.
+docs/evidence/pacing-moment-incident-primaries-2026-12-29/original/*
+!docs/evidence/pacing-moment-incident-primaries-2026-12-29/original/manifest.json
+!docs/evidence/pacing-moment-incident-primaries-2026-12-29/original/sha256sums.txt
