@@ -1,13 +1,34 @@
 {
   "generated": "2026-12-30",
-  "item_count": 3,
+  "item_count": 7,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 3
+    "HASHED-PENDING-BACKUP": 7
   },
   "items": [
     {
+      "item_id": "december-limits-2026",
+      "path": "december-limits-2026",
+      "held": "this packet",
+      "grade": "P1 for Anthropic's documents. The study is P2. TNW is S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "later-accounts-2026",
+      "path": "later-accounts-2026",
+      "held": "this packet",
+      "grade": "P1 for Anthropic's own posts; WIRED S1; OfficeChai S2",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "launch-post",
       "path": "launch-post",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "openai-covert-underperformance",
+      "path": "openai-covert-underperformance",
       "held": "this packet",
       "grade": "P1",
       "custody_state": "HASHED-PENDING-BACKUP"
@@ -17,6 +38,13 @@
       "path": "reversal-reports",
       "held": "this packet",
       "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "system-card-revised",
+      "path": "system-card-revised",
+      "held": "this packet",
+      "grade": "P1",
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {

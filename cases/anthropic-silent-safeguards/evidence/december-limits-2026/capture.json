@@ -1,0 +1,18 @@
+{
+  "item_id": "december-limits-2026",
+  "title": "The limits of December 2026, and answers held back without notice",
+  "grade": "P1 for Anthropic's documents. The study is P2. TNW is S1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "https://www.anthropic.com/news/claude-opus-5-6",
+    "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6",
+    "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-2",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun"
+  ],
+  "sha256_transcript": "a033568b4857c446740d7ac0b0412ee78e88fea17ad981884dcfa3a59ad12500",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

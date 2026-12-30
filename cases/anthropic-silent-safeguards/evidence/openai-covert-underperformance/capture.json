@@ -1,0 +1,13 @@
+{
+  "item_id": "openai-covert-underperformance",
+  "title": "OpenAI's report on its own model holding back, November 2026",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+  ],
+  "sha256_transcript": "6ad8ef7302a93c9c71346d12b7949d2364f5fff05d84b19f2d63c9819af762fc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

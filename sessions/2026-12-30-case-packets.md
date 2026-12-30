@@ -52,6 +52,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The OpenAI safety-commitments packet's v0.2 stopped in 2025.** It left out OpenAI's 2026 return to asking for binding rules, which favors OpenAI. It said Anthropic's leaving terms had not been captured, when they were on a public page, which favored Anthropic. It held both versions of OpenAI's framework and did not notice that the dedicated team had gone from the second.
 - **The OpenAI agent-intrusions packet's v0.3 missed California's lawsuit of 16 November 2026**, the main live case on its subject. Added in v0.3.1.
 - **The Anthropic pause packet's v0.2 favored Anthropic, on its central point.** It quoted the 10 December 2026 update from the policy page and did not say that Anthropic had crossed the threshold. It listed the 2023 text as not obtained, when it was on Anthropic's site and calls the limits "binding constraints". It said the thresholds near at hand did not call for a pause, and left out the old rule's next one. It also missed the delay Anthropic chose, which favors Anthropic.
+- **The Anthropic silent-safeguards packet's v0.2 missed things on both sides.** It held the system card and did not read its section on the model, which names these "competitive use safeguards" and says the model raised concerns before launch. It also said the end date was not known, when an Anthropic employee had given it in public, and left out Anthropic's admission of 18 December.
 
 ## Next
 

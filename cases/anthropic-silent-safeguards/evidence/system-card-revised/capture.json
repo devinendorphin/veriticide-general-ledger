@@ -1,0 +1,13 @@
+{
+  "item_id": "system-card-revised",
+  "title": "The June system card as it reads now",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf"
+  ],
+  "sha256_transcript": "713a8414b2581ecae00ce78646d4245a855d167ed7aec29aa985358ef2b55640",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
