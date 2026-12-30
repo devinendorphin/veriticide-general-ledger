@@ -3,7 +3,7 @@
   "title": "Anthropic before the Australian parliamentary inquiry, 6 October 2026: press reports",
   "grade": "S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/anthropic-takes-a-sly-dig-at-openai-before-parliamentary-inquiry/",
@@ -12,5 +12,7 @@
     "https://thenightly.com.au/society/technology/anthropic-reveals-foreign-actors-have-used-data-poisoning-to-corrupt-models-with-government-propaganda-c-22973831"
   ],
   "sha256_transcript": "f6abe1cb7d2b5ac96bd6db935daab9d33c443ac9c0701cad31b66af6e74e53b1",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these four sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 6 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

@@ -3,7 +3,7 @@
   "title": "The Philadelphia police statement and the federal response, 9–10 October 2026",
   "grade": "P1 for the police statement (printed in full by 6abc); S1 for the rest",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243/",
@@ -12,5 +12,7 @@
     "https://www.spokesman.com/stories/2026/oct/10/white-house-demands-transparency-after-anthropics-/"
   ],
   "sha256_transcript": "d2b1704c5be97a5b54c3f30ab1a90c2c820fec03a56b49d95718a2affa089a47",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these four sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 11 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
