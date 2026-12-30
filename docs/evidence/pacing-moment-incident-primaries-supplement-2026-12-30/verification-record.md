@@ -1,0 +1,11 @@
+# Verification record: Pacing Moment incident primaries, supplement (2026-12-30)
+
+*Six sources read while checking Gemini's review of the Entry 7.5 addendum
+(`docs/external-review-2026-12-30-entry-7-5-addendum.md`). They are kept apart from the 2026-12-29 store so that its `VERIFIED`
+record is not altered. Binaries are git-ignored; `original/manifest.json` and `original/sha256sums.txt` are tracked.*
+
+**Custody state: HASHED-PENDING-BACKUP.** No off-platform copy yet.
+
+**What was read.** Meta's retrospective: in full. Anthropic, August 31: in full. Anthropic, October 23: summary sections and the
+passages on resampling. UK AISI, August 4: most of the page. UK AISI's later investigation: in part. METR's Anthropic assessment:
+summary and selected passages only.

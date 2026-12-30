@@ -1,0 +1,6 @@
+284186799fc4e0ee0e41def076b86b3a2b41ed00738438a87f975201de888faf  meta_muse-spark-1-1-retrospective-2026-08-14.html
+cfc0c4caa4fcd5cb42c29b7e48cb1ebd651c84446af1926b49deb1066ca43047  anthropic_alignment-and-security-practices-2026-08-31.html
+c69e798ffd86b66599711bd507888878979084e86f6030b91fe56761cbcd39f2  anthropic_alignment-assessment-ukaisi-2026-10-23.html
+c46f3bae1c9715d9c7ea8c2e4ada4faf09cdb19f8f28054d686fc2d7f072380d  uk-aisi_incident-report-2026-08-04.html
+149c93f7d615127e6d41381490afc14a82b95892d43e47579f53c3d5e465b5e9  uk-aisi_investigating-alignment-failures.html
+0b54571c73cf867295273aab068c0d8d17fbfb4a57bde71dfbb1af909f8ce503  metr_anthropic-control-assessment-2026-12-22.html

@@ -1408,3 +1408,18 @@ OpenAI alone; OpenAI's hindsight statement had been omitted; one Anthropic quota
 in `docs/external-review-2026-12-29-rogue-ai-article.md` are corrected. The 2026-12-29 entry above repeats the July 9 date and
 is left as written. The earlier script check confirmed that quoted words existed in a source, not that they described the
 event they were attached to.
+
+## 2026-12-30 (later still) — Entry 7.5 addendum revised after Gemini's review
+
+**Source.** Operator-relayed review, filed verbatim with its SHA-256 and a disposition at
+`docs/external-review-2026-12-30-entry-7-5-addendum.md`.
+
+**Changed.** Twelve findings conceded and applied; four not accepted. Section 1 of the addendum is relabelled by kind of event and
+carries OpenAI's repairs and admissions beside the timeline. Section 4 is rewritten for Anthropic and Meta. The analyst's own
+check added Anthropic's earlier signals (its August 31 post) and OpenAI's monitoring admission. All changes are logged in the
+addendum. No classification changes.
+
+**Custody.** Six further sources hashed at `docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30/`
+(`HASHED-PENDING-BACKUP`).
+
+**Open.** The revised text has not had an outside read.
