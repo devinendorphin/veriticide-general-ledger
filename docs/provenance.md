@@ -1424,3 +1424,12 @@ addendum. No classification changes.
 `docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-supplement.md`. Not promoted.
 
 **Open.** The revised text has not had an outside read.
+
+## 2026-12-30 (custody) — Entry 7.5 supplement sources promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote the six sources to verified".
+
+**Basis.** Original bytes hashed; Google Drive copy read back with matching hashes (`docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-supplement.md`);
+all six sources checked and found to hold real content. Recorded in `docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30/capture.json`.
+
+**Scope.** Those six sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.

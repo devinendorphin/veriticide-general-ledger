@@ -1,5 +1,9 @@
 # CUSTODY RECEIPT: Pacing Moment incident primaries, supplement · Drive second custodian · 2026-12-30 (UTC)
 
+> **Later the same day:** on the operator's instruction ("yes, promote the six sources to verified"), the item was promoted to
+> `VERIFIED` after a content check of each source (see its `capture.json`). The text below is kept as the state at the
+> time of the receipt.
+
 *Off-platform copy of the six sources added when the Entry 7.5 addendum was revised. Per-file sha256, md5, sizes and Drive ids are in
 `custody-receipt-drive-2026-12-30-pacing-moment-supplement.json`.*
 
