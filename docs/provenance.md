@@ -1433,3 +1433,13 @@ addendum. No classification changes.
 all six sources checked and found to hold real content. Recorded in `docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30/capture.json`.
 
 **Scope.** Those six sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.
+
+## 2026-12-30 (latest) — Entry 7.5: Anthropic part corrected again; second outside-read packet drafted
+
+**Source.** Operator instruction: "yes, draft the Gemini prompt for the Anthropic section".
+
+**Changed.** Rereading the sources for the packet turned up six errors in the Anthropic part of section 4, five of them in Anthropic's
+favor. The largest: the Opus 4.7 attack, which Anthropic calls the most serious impact, was missing. Corrected and logged in the
+addendum. The packet is `docs/handoffs/nonclaude-read-entry-7-5-anthropic-section-2026-12-30.md`.
+
+**Open.** No outside read of the corrected text yet. Most of METR's December 22 report and UK AISI's technical report are unread.
