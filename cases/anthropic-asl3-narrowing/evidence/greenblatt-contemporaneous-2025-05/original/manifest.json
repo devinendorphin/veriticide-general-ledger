@@ -1,0 +1,28 @@
+{
+  "item": "greenblatt-contemporaneous-2025-05",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "artifacts": {
+    "lesswrong_duteJTXboAyQmvHfb.json": {
+      "source_url": "https://www.lesswrong.com/graphql (comment duteJTXboAyQmvHfb)",
+      "description": "the post with site timestamps, from the site API",
+      "http_status": 200,
+      "sha256": "509d77e2a4d020a81491ced465bb7d7a9255e08ead5b1fd4af3be959212b09b8",
+      "bytes": 11091
+    },
+    "lesswrong_permalink.html": {
+      "source_url": "https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=duteJTXboAyQmvHfb",
+      "description": "the post page; also carries other commenters",
+      "http_status": 200,
+      "sha256": "287da54c3a42678a32174d535de79b1750ba8a5894a78127372d01158d5289db",
+      "bytes": 328729
+    },
+    "threadreader_1925992236648464774.html": {
+      "source_url": "https://threadreaderapp.com/thread/1925992236648464774.html",
+      "description": "third-party copy of the original X thread",
+      "http_status": 200,
+      "sha256": "77b98f4fa26233c9d5519f7c2fd9e10c3c053dfa1b1f6d716b5ce71c8d56d821",
+      "bytes": 62009
+    }
+  }
+}

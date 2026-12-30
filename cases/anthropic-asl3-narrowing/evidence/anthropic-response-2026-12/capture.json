@@ -1,0 +1,13 @@
+{
+  "item_id": "anthropic-response-2026-12",
+  "title": "Anthropic's public response to the declarations and the suit; docket status",
+  "grade": "S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates",
+  "track": "D / counter",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+  "sha256_transcript": "47f54b765da0493cc7f4d1fdb921408a22e1feeefbbfd3cd5afa41c6286e7f1d",
+  "note": "Third-party page bytes are kept out of the public repo (.gitignore); the repo tracks hashes, sizes, URLs and the quoted passages. Second custodian: the operator's Google Drive, read back with matching hashes 2026-12-30 (../custody-receipt-drive-2026-12-30.json).",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"yes, promote both sources to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30.json); (3) content: every quoted passage was matched to the saved pages. Limits: Anthropic's statement is held as Reuters quotes it, carried by The Star, not from Anthropic; the docket dates come from a vendor's page, not the docket. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

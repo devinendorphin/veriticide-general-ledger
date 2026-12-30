@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 5,
+  "custody_states": {
+    "VERIFIED": 5
+  },
+  "items": [
+    {
+      "item_id": "sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "path": "../../../docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "held": "shared",
+      "grade": "P1 as a filed artifact. Its factual content is sworn, named, on-record testimony; the declarant marks opinion and belief as such (para. 2, para. 10).",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-rsp-primaries-2026-12-17",
+      "path": "../../../docs/evidence/anthropic-rsp-primaries-2026-12-17",
+      "held": "shared",
+      "grade": "P1 (the subject's own published documents)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-launch-documents-2025-05",
+      "path": "anthropic-launch-documents-2025-05",
+      "held": "this packet",
+      "grade": "P1 (the respondent's own published documents)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-response-2026-12",
+      "path": "anthropic-response-2026-12",
+      "held": "this packet",
+      "grade": "S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "greenblatt-contemporaneous-2025-05",
+      "path": "greenblatt-contemporaneous-2025-05",
+      "held": "this packet",
+      "grade": "P1 as a dated public post; its content is outside expert opinion (S2)",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

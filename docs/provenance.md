@@ -1534,3 +1534,63 @@ say that their web pages do not hold images. `HASHED-PENDING-BACKUP`; the Drive 
 summer incidents. No classification changes.
 
 **Open.** Section 4c has not had an outside read.
+
+## 2026-12-30 (case file) — Entry 2.12 cut into `cases/anthropic-asl3-narrowing/`
+
+**Decision (Endorphin):** "cut Entry 2.12 into a case file".
+
+**Done.** Eight files, an evidence index, and model demand text that has not been served. Drafted from the sworn declaration and Anthropic's documents, not from the ledger entry alone.
+Two new sources captured (`HASHED-PENDING-BACKUP`): Ryan Greenblatt's May 2025 criticism, and Reuters' report of Anthropic's response.
+
+**Changed in the ledger.** Entry 2.12 carries a dated note: one correction in Anthropic's favor, two additions against it, one in its favor, one in both directions, and its response. TD-011's gap (6) is updated.
+No classification changes.
+
+**Analyst calls, open to the operator.** Placement in Band 2. Tier 4 declined on the Palantir precedent. The instrument element left unresolved.
+
+**Open.** No outside read. The two new sources are not backed up. The docket after 2026-12-30 was not reachable.
+
+## 2026-12-30 (custody) — ASL-3 case file: two new sources backed up to Drive
+
+**Decision (Endorphin):** "yes, back up both new sources to my Google Drive".
+
+**Done.** Nine files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30.md`. Supersedes "not backed up" in the entry above.
+Custody state unchanged; promotion is a separate decision.
+
+## 2026-12-30 (custody) — ASL-3 case file: two sources promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote both sources to verified".
+
+**Basis.** Bytes hashed; Drive copy read back with matching hashes; content checked against every quoted passage. Recorded in each item's `capture.json`.
+
+**Limits.** The Greenblatt post is the edited version of 2025-05-24. Anthropic's statement is held as Reuters quotes it. The docket dates come from a trade page.
+
+**Scope.** Custody only. No source grade, classification or claim changes. All four items in the packet are now `VERIFIED`.
+
+## 2026-12-30 (correction) — ASL-3 case file v0.2 and Entry 2.12, after an outside read
+
+**Source.** Operator chose the reviewer ("This time do astra 6.3") and relayed its answer. Record: `docs/external-review-2026-12-30-asl3-case-file.md`.
+
+**Changed.** The charge drops "no way to check". Entry 2.12 withdraws "No external verification step is disclosed", "'minor' cannot describe coverage", and Move 1. It adds ¶31 and the dropped ASL-4 reference.
+SPECIMEN stands.
+
+**Cause of the main error.** The analyst relied on the launch announcement and never opened the full report it links twice.
+
+**Also corrected.** The 2026-12-17 capture mistyped the address in the declaration's footnote 12 and logged a 404. The printed address works.
+
+**Analyst calls, open to the operator.** Withdrawing Move 1, which an earlier outside read had asked for. Keeping Moves 5 and 6 as labels for the form of the wording.
+
+## 2026-12-30 (custody) — ASL-3 case file: Anthropic's launch documents backed up to Drive
+
+**Decision (Endorphin):** "yes, back up the three PDFs to my Google Drive".
+
+**Done.** Five files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30-launch-documents.md`. Custody state unchanged; promotion is a separate decision.
+
+## 2026-12-30 (custody) — ASL-3 case file: Anthropic's launch documents promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote the three PDFs to verified".
+
+**Basis.** Bytes hashed; Drive copy read back with matching hashes; every quoted passage matched in the named file. Recorded in the item's `capture.json`.
+
+**Limits.** Live copies of 2026-12-30. The system card was corrected after launch.
+
+**Scope.** Custody only. No grade, classification or claim changes. All five items in the packet are now `VERIFIED`.

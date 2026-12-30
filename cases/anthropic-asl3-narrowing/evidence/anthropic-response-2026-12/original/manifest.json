@@ -1,0 +1,21 @@
+{
+  "item": "anthropic-response-2026-12",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "artifacts": {
+    "thestar_reuters_2026-12-28.html": {
+      "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+      "description": "Reuters report carried by The Star",
+      "http_status": 200,
+      "sha256": "f1355e8f3b973c6bcec54601a064ed095f38d083c1738a83ed3118cbe0ba18d0",
+      "bytes": 407793
+    },
+    "captaincompliance_declarations.html": {
+      "source_url": "https://captaincompliance.com/news/former-ai-researchers-state-ag-frontier-ai-lawsuit-safety/",
+      "description": "exhibit list and docket dates; a vendor page",
+      "http_status": 200,
+      "sha256": "275fd9bb430b1cb83991d575d73f2ac0970645fdb37a9995a33459c65a78c639",
+      "bytes": 117049
+    }
+  }
+}

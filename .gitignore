@@ -37,3 +37,8 @@ docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/original/*
 docs/evidence/pacing-moment-page-figures-2026-12-30/original/*
 !docs/evidence/pacing-moment-page-figures-2026-12-30/original/manifest.json
 !docs/evidence/pacing-moment-page-figures-2026-12-30/original/sha256sums.txt
+
+# Anthropic ASL-3 case packet (2026-12-30): only the integrity record is tracked.
+cases/anthropic-asl3-narrowing/evidence/*/original/*
+!cases/anthropic-asl3-narrowing/evidence/*/original/manifest.json
+!cases/anthropic-asl3-narrowing/evidence/*/original/sha256sums.txt
