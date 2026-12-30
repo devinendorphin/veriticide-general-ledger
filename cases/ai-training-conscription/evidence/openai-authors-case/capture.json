@@ -1,0 +1,16 @@
+{
+  "item_id": "openai-authors-case",
+  "title": "*In re OpenAI Copyright Infringement Litigation*: both sides' filings and one order, 2026",
+  "grade": "P1 for what each filed and what the judge ordered. The authors' statement is one side's account, citing exhibits not held",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.606655/gov.uscourts.nysd.606655.1221.0.pdf",
+    "https://authorsguild.org/app/uploads/2026/09/Class-Plaintiffs-SUF-9.17.26.pdf",
+    "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/02/Judge-Stein-ruling-on-waiver-Feb-6-2026.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.1690.0.pdf"
+  ],
+  "sha256_transcript": "1bd3d2501237590a2b0c4ce3e7530ee98e00937453039d1918ab04a48cb45116",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

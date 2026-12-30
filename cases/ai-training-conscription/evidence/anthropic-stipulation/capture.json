@@ -1,0 +1,13 @@
+{
+  "item_id": "anthropic-stipulation",
+  "title": "Agreed facts, *Gilbert v. Anthropic*, 19 November 2026",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/11/Stipulation-of-Facts-gov.uscourts.mad_.301104.56.0-1.pdf"
+  ],
+  "sha256_transcript": "7d9a9ff4d366375076fa86e3669ca2acebcfb3dcbf207d5586f2ed1023040c04",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

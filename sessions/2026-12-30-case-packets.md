@@ -26,6 +26,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes, mark it verified and go to the next case" (`role-under-oath`, then the gender-care case)
 - "Yes please" (the other 12 gender-care evidence sets, then the OpenAI agent-intrusions case)
 - "Yes please" (the 7 OpenAI evidence sets, then the Anthropic agent-intrusions case)
+- "Yes please" (the 4 Anthropic evidence sets, then the AI training case)
 
 ## What did not work
 
@@ -44,6 +45,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The gender-care packet's v0.2 charged concealment in Georgia.** The drafting lawyer's group had been named in the press in March 2020. Withdrawn in v0.3.
 - **The OpenAI agent-intrusions packet's v0.2 was out of date on its main point.** It said that the discovery date was unpublished and that the Australian review was still open. Both had been public for weeks. It also listed OpenAI's reply to Congress as owed, when a footnote in a letter already held gave its address.
 - **The Anthropic agent-intrusions packet's v0.2 favored Anthropic again.** Its symmetry table said no member of Congress had been found complaining about Anthropic's answers. Rep. Casar had written "Your response was insufficient." to both companies on the same day. The OpenAI packet already held his letter to OpenAI.
+- **The AI training packet's v0.2 left OpenAI out and understated Anthropic's duty.** It said no record on OpenAI was held, when OpenAI's own brief had been public since September 2026. It said Anthropic must destroy its copies of the listed works, when the settlement covers every LibGen and Pirate Library Mirror file. It missed three filings about Anthropic from November and December 2026.
 
 ## Next
 

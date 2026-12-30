@@ -1,25 +1,26 @@
-# CASE FILE: ANTHROPIC AND META / PIRATED BOOKS AS TRAINING STOCK, 2021–2026
+# CASE FILE: ANTHROPIC, META AND OPENAI / PIRATED BOOKS AS TRAINING STOCK, 2018–2026
 
-*A cold extract from the Veriticide Master Ledger (Cluster 7, conduct-leg record rows 6 and 7; Appendix A).*
+*A cold extract from the Veriticide Master Ledger (Cluster 7, conduct-leg record rows 6 and 7; Track E, TE-001; Appendix A).*
 
-> **Stake declared.** Drafted by a Claude model. **The lead respondent is the company that made it, and the company trains its models on books.** The case is written against its own origin. No outside read has been done.
+> **Stake declared.** Drafted by a Claude model. **One respondent is the company that made it, and the company trains its models on books.** The other two are its competitors. All three get the same test and the same demand. No outside read has been done.
 
-## What happened (from the court records)
+## What happened
 
-*The Anthropic order was made before any trial, and it "accepted the Authors' version of the facts" on the pirated copies. The case then settled, so no jury tested them. In the Meta order, most of the facts below were undisputed.*
-
-- **2021–2022, Anthropic.** It "pirated over seven million copies of books" from shadow libraries, a federal judge wrote, for a central library it meant to keep "forever". It had other places to buy books. It "preferred to steal them", the judge wrote, to avoid what its chief executive, Dario Amodei, called "legal/practice/business slog".
-- **2024, Anthropic.** It had grown "not so gung ho about" training on pirated books "for legal reasons". It sent "an email or two" to major publishers about licensing, "let those conversations wither", and bought and scanned millions of print copies. It kept the pirated ones.
-- **2022–2024, Meta.** It tried to license books and discussed spending up to $100 million. That proved hard: authors, not publishers, usually hold the rights, some publishers did not reply, and one gave a price. In spring 2023, "following escalation to CEO Mark Zuckerberg", it used the pirated LibGen library instead. It ended the licensing effort after confirming that LibGen held most of what was on offer. In early 2024 it took another pirate collection.
-- **June 2025.** Two judges in the same court ruled within days. In *Bartz v. Anthropic*, training was "exceedingly transformative" and a fair use, and keeping the pirated library was not. In *Kadrey v. Meta*, Meta won on a thin record. The judge wrote that the ruling "does not
-  stand for the proposition that Meta's use of copyrighted materials to train its language models is lawful".
-- **20 July 2026.** A $1.5 billion class settlement with Anthropic won final approval. It covers 482,460 works. Authors had claimed 91.3% of them. Anthropic must destroy its pirated copies of those works. It stated that no part of two of the three pirate libraries was used to train any model it had released commercially.
+- **2018–2022, OpenAI.** An employee "downloaded pirated copies of books from Library Genesis" (LibGen), a federal judge wrote. OpenAI's own brief says LibGen books were used to train GPT-3 and GPT-3.5. It says no other model in the case was trained on them. It deleted the files in mid-2022.
+- **2021–2022, Anthropic.** It "pirated over seven million copies of books", a judge wrote, for a library it meant to keep "forever". Two of its founders had come from OpenAI, where, the authors suing OpenAI say, they had worked on the LibGen data. In October 2022 it decided that no model it released to the public would be trained on LibGen.
+- **2022–2024, Meta.** It tried to license books, then stopped. In spring 2023, "following escalation to CEO Mark Zuckerberg", it used LibGen instead. It put the books into the data that trained its Llama models.
+- **June 2025.** Two judges in the same court ruled within days. In *Bartz v. Anthropic*, training was a fair use and keeping the pirated library was not. In *Kadrey v. Meta*, Meta won on a thin record.
+- **20 July 2026.** Anthropic's $1.5 billion class settlement won final approval. It had 30 days to destroy its LibGen and Pirate Library Mirror files "and any copies that originate from the torrented copies", unless a legal duty to preserve evidence stood in the way.
+- **19 November 2026.** In another case Anthropic agreed as fact that it still held a LibGen copy, and that LibGen text was still in use in a filter. The filter compares Claude's output against that text and blocks matches.
+- **4 December 2026.** Music publishers told a court that Anthropic's chief executive, Dario Amodei, had admitted he "approved obtaining LibGen by torrenting".
 
 ## The charge
 
-**Both companies took millions of books without asking the people who wrote them, from sources they knew to be pirated, because it was easier than asking.** That is **Tier 2 (Conscription)**: authors' work was put to use in building a product, and they had no chance to refuse.
+**1. Taking. All three companies took books by the hundred thousand or the million, without asking, from a library they knew to be pirated.** That is **Tier 2 (Conscription)**: authors' work was put to use in building a product, and they had no chance to refuse.
 
-Not charged: that training on books is illegal. One court has held that it was fair use in Anthropic's case, and the packet says so wherever it matters. Also not charged: that any released Claude model was trained on the pirated copies.
+**2. Naming. The public descriptions did not say so.** OpenAI's paper called the LibGen books "two internet-based books corpora (Books1 and Books2)". Inside the company, one of its authors wrote that the wording was "deliberately vague since it's libgen". Anthropic's 2021 paper said "internet books". Meta named one pirate library in 2023 and later wrote only "publicly available sources". This is **move 5, bureaucratic abstraction**. The proof is strong for OpenAI, partial for Meta, and weakest for Anthropic.
+
+**Not charged:** that training on books is illegal. One court held it a fair use in Anthropic's case. Also not charged: that any released Claude model was trained on LibGen, that the three companies agreed on any of this, or that Anthropic has broken the settlement.
 
 ## The cold extracts
 
@@ -44,3 +45,5 @@ Not charged: that training on books is illegal. One court has held that it was f
 *v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
 
 *v0.2, 2026-12-30. Both orders and the settlement approval were read again. Anthropic's chief executive is now treated as Meta's is. Anthropic's statement about its released models is added. "Court findings" is corrected to what the orders say they are.*
+
+*v0.3, 2026-12-30. OpenAI is added as a respondent, on its own brief and a judge's account. The second charge is new. Anthropic's November 2026 agreed facts, its settlement agreement and the December 2026 complaint naming its chief executive are added. v0.2 said Anthropic had to destroy only its copies of the listed works; the agreement covers every LibGen and Pirate Library Mirror file.*

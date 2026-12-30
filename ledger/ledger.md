@@ -10765,7 +10765,7 @@ that record now runs on the accused party's terms, not hers.
 
 **TE-001: AI-lab base-model conscription (industry-wide)**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/ai-training-conscription/`. It charges only Anthropic and Meta, on court findings.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/ai-training-conscription/`. It charges Anthropic, Meta and, since v0.3, OpenAI, on court orders and the companies' own filings. It adds a second charge: the source was left out of the public descriptions of the training data.
 
 | Field | Content |
 |---|---|

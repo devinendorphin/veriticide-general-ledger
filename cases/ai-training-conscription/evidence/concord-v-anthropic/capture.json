@@ -1,0 +1,15 @@
+{
+  "item_id": "concord-v-anthropic",
+  "title": "*Concord Music Group v. Anthropic, Amodei and Mann*, November–December 2026",
+  "grade": "P1 for what was filed and ordered. The complaint is allegation",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.147.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.141.0.pdf",
+    "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/159-Concord-Music-Group-Inc.-et-al-v.-Anthropic-PBC-et-al-Docket-No.-5_26-cv-00880-N.D.-Cal.-Jan-28-2026-Court-Docket.pdf"
+  ],
+  "sha256_transcript": "13ab916018ca46a7884092c19acbdddaee06a020622dc7c521476d5e37bb07ab",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

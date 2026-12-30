@@ -1,20 +1,47 @@
 # EVIDENCE MATRIX: AI TRAINING CONSCRIPTION
 
-Grades are defined in `02-source-bundle.md`. **U** = undetermined.
+Grades are defined in `02-source-bundle.md`. "One side" marks a statement by a party's opponent, quoting papers that are not held.
+
+## Anthropic
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
-| 1 | Anthropic downloaded over seven million pirated books | *Bartz* | P1 (order before trial, on the authors' version of the facts) |
-| 2 | It kept them after deciding not to train on them | *Bartz* | P1 |
-| 3 | It resisted showing which copies were used | *Bartz* | P1 |
-| 3a | It "preferred to steal them" to avoid what its chief executive called "legal/practice/business slog" | *Bartz* | P1 (the judge's words; the quoted phrase is from an exhibit not held) |
-| 3b | Parts of all three pirated collections were used to train LLMs | *Bartz* | P1, same limit |
-| 3c | It took back a spreadsheet showing what went into its training mixes | *Bartz* | P1 |
-| 4 | Meta torrented LibGen after failing to acquire licenses | *Kadrey* | P1 |
-| 5 | The decision followed escalation to its chief executive | *Kadrey* | P1 |
-| 5a | Meta added the pirated books to the data used to train Llama | *Kadrey* | P1, undisputed |
-| 5b | It abandoned licensing after confirming LibGen held most of the works on offer | *Kadrey* | P1 |
-| 6 | The *Bartz* settlement covers 482,460 works, 91.3% claimed | Final approval order | P1 |
+| A1 | It downloaded over seven million pirated books | *Bartz* | P1 (order before trial, on the authors' version) |
+| A2 | It did so to avoid "legal/practice/business slog", in its chief executive's words | *Bartz* | P1, same limit |
+| A3 | Parts of all three pirated collections were used to train models | *Bartz* | P1, same limit |
+| A4 | It used LibGen text in training runs in 2021 and 2022 | Agreed facts, *Gilbert* | P1 (its own representation; one book and "other text from LibGen") |
+| A5 | It still held a LibGen copy on 19 November 2026 | Agreed facts | P1 |
+| A6 | LibGen text went into Claude's output filter around February 2024 and was in use on that date | Agreed facts | P1 |
+| A7 | It had promised to destroy all LibGen files and copies within 30 days of final judgment, subject to preservation duties | Settlement, section 2.2 | P1 |
+| A8 | Final judgment was entered on 20 July 2026 | *Bartz*, final approval | P1 |
+| A9 | Its chief executive approved the LibGen download | *Concord* complaint, paragraph 92 | One side, quoting formal admissions |
+| A10 | It asked the court to keep a June 2021 Amodei–Mann exchange sealed | *Concord*, Doc. 159 | One side |
+| A11 | Its December 2021 paper said "internet books" | The paper | P1 |
+| A12 | It resisted showing which copies were used, and took back a spreadsheet | *Bartz* | P1 |
+
+## OpenAI
+
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| O1 | An employee downloaded pirated LibGen books in 2018, and OpenAI trained GPT-3 and GPT-3.5 on datasets made from them | Judge Stein, 6 February 2026 | P1 (background to a ruling, not a finding after trial) |
+| O2 | The same use | OpenAI's brief, 4 September 2026 | P1 (its own statement) |
+| O3 | It published the source as "Books1 and Books2" | GPT-3 paper | P1 |
+| O3a | The first download was about 117,859 books | Authors' statement, paragraph 149 | One side |
+| O4 | The wording was "deliberately vague since it's libgen" | Authors' statement, paragraph 275 | One side, quoting a message |
+| O5 | Dr. Amodei, then at OpenAI, asked whether the name was "sketchy" | Same, paragraph 276 | One side, quoting a message |
+| O6 | It told the authors in 2024 that the files were deleted "due to their non-use", then withdrew that statement in 2025 | Judge Stein | P1 |
+| O7 | The data was still in use when it was deleted | Authors' statement, paragraph 268 | One side; disputed in effect by O6 |
+
+## Meta
+
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| M1 | It took LibGen after failing to acquire licenses, following escalation to its chief executive | *Kadrey*, 2025 | P1 |
+| M2 | It added the pirated books to the data used to train Llama | *Kadrey*, 2025 | P1, undisputed |
+| M3 | It named Books3 in its Llama 1 paper, and later wrote only "publicly available sources" | The paper; the Llama 3 model card | P1 |
+| M4 | A December 2023 memo said "we would not disclose use of Libgen datasets used to train" | *Elsevier* complaint, paragraph 101 | One side, quoting a memo |
+| M5 | It uploaded 40.42 terabytes while torrenting between April and July 2024 | Same, paragraph 99 | One side |
+| M6 | It does not dispute that its software uploaded while downloading | *Kadrey*, Doc. 897 | One side |
 
 ## Counter-evidence, kept in view
 
@@ -22,8 +49,11 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 |---|---|---|---|
 | C1 | Training was held to be a fair use in *Bartz* | *Bartz* | P1 |
 | C2 | Digitizing purchased print books was held to be a fair use | *Bartz* | P1 |
-| C3 | Meta won summary judgment | *Kadrey* | P1 |
+| C3 | Meta won summary judgment in 2025 | *Kadrey* | P1 |
 | C4 | Anthropic paid $1.5 billion and moved to purchased copies | Final approval; *Bartz* | P1 |
-| C5 | Anthropic states that no part of LibGen or PiLiMi was "in the training corpus of any of its commercially released large language models". The statement does not mention Books3 | Settlement, quoted in the final approval | P1 (its own statement) |
-| C6 | It must destroy its pirated copies of the listed works | Final approval | P1 |
-| C7 | Licensing was hard: rights sat with individual authors, some publishers ignored Meta, one gave a price | *Kadrey* | P1, undisputed |
+| C5 | Anthropic states that no released model was trained on LibGen or Pirate Library Mirror. Neither statement says so for Books3 | Settlement; agreed facts | P1 (its own statements) |
+| C6 | The filter that uses the pirated text stops Claude from reproducing it | Agreed facts | P1 |
+| C7 | OpenAI states that no other model in the case was trained on LibGen downloads | Its brief | P1 (its own statement) |
+| C8 | Licensing was hard: rights sat with individual authors, and some publishers ignored Meta | *Kadrey* | P1, undisputed |
+| C9 | A judge granted Dr. Amodei's motion to dismiss an earlier complaint, with leave to amend, and faulted the publishers for claims about Claude's output that they had not backed up | *Concord*, 6 November 2026 | P1 |
+| C10 | A judge criticized the authors' lawyers in *Kadrey* for blaming Meta for their own mistakes | *Kadrey*, 25 March 2026 | P1 |

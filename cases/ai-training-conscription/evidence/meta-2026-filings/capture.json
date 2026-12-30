@@ -1,0 +1,15 @@
+{
+  "item_id": "meta-2026-filings",
+  "title": "Meta: the publishers' complaint, the authors' new motion, and an order, March–December 2026",
+  "grade": "P1 for what was filed and ordered. The complaint and motion are one side's account",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://publishers.org/wp-content/uploads/2026/05/2026-05-05-Complaint.pdf",
+    "https://lunch.publishersmarketplace.com/wp-content/uploads/2026/12/Kadrey-summary-judgement-motion.pdf",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/03/Kadrey-v-Meta-Order-Granting-Motion-for-Leave-3-25-26.pdf"
+  ],
+  "sha256_transcript": "51c37b9ac500deb70203bf69c2a013751fcec111911da825cae0d0e280e7f9bb",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

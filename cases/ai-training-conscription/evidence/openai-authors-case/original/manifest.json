@@ -1,0 +1,30 @@
+[
+  {
+    "file": "openai-1221-openai-motion.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.606655/gov.uscourts.nysd.606655.1221.0.pdf",
+    "sha256": "3fb184cb3f98cb52975f13fb2a0fb3ba0eac8595a62646d7b05074a8d9f6dac0",
+    "bytes": 619150,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-1987-authors-statement-of-facts.pdf",
+    "source_url": "https://authorsguild.org/app/uploads/2026/09/Class-Plaintiffs-SUF-9.17.26.pdf",
+    "sha256": "abffc536198b3498adb4480fa351d536a9683ad70cd19910602fce5beb5f9cff",
+    "bytes": 2459934,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-1276-privilege-order.pdf",
+    "source_url": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/02/Judge-Stein-ruling-on-waiver-Feb-6-2026.pdf",
+    "sha256": "d64f7d9809bbc3716b3bb54af1cc681cf24a3f90ad9d2747985eb1a85f54f40c",
+    "bytes": 917037,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-1690-microsoft-motion.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.1690.0.pdf",
+    "sha256": "7e7284ef353d61ce3869d809d7d871ddb4df80a23871dc40d00a1a7426e59fe7",
+    "bytes": 380179,
+    "captured_at": "2026-12-30"
+  }
+]

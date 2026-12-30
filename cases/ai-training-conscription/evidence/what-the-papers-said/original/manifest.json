@@ -1,0 +1,37 @@
+[
+  {
+    "file": "openai-2020-gpt3-paper.pdf",
+    "source_url": "https://arxiv.org/pdf/2005.14165",
+    "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+    "bytes": 6768044,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-2020-scaling-laws-paper.pdf",
+    "source_url": "https://arxiv.org/pdf/2001.08361",
+    "sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+    "bytes": 2493004,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "anthropic-2021-assistant-paper.pdf",
+    "source_url": "https://arxiv.org/pdf/2112.00861",
+    "sha256": "8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069",
+    "bytes": 2518122,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "meta-2023-llama1-paper.pdf",
+    "source_url": "https://arxiv.org/pdf/2302.13971",
+    "sha256": "2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "bytes": 726566,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "meta-2024-llama3-model-card.md",
+    "source_url": "https://raw.githubusercontent.com/meta-llama/llama3/main/MODEL_CARD.md",
+    "sha256": "0a9371e99e54671d2eed83baf5c71f33611bff00901c6e2ced03f311d34a5a0e",
+    "bytes": 22633,
+    "captured_at": "2026-12-30"
+  }
+]

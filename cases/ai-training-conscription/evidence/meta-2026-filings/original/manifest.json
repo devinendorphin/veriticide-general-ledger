@@ -1,0 +1,23 @@
+[
+  {
+    "file": "elsevier-1-complaint.pdf",
+    "source_url": "https://publishers.org/wp-content/uploads/2026/05/2026-05-05-Complaint.pdf",
+    "sha256": "4b69b7ce5ab7506d3325655d3a8ea4a968c9a727094da04dc1a6b065958d1e34",
+    "bytes": 374044,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "kadrey-897-plaintiffs-motion.pdf",
+    "source_url": "https://lunch.publishersmarketplace.com/wp-content/uploads/2026/12/Kadrey-summary-judgement-motion.pdf",
+    "sha256": "07e6c6817fa7dcbf8d6c25cb38a9efcadbdfc5a7eca1b1f66455c28288abfbf6",
+    "bytes": 3950341,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "kadrey-700-order.pdf",
+    "source_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/03/Kadrey-v-Meta-Order-Granting-Motion-for-Leave-3-25-26.pdf",
+    "sha256": "cd84e4c5a6ccf8eeff8c0d9003f8c0af7232e16c56cbce3dc7bfe9a33e7adcae",
+    "bytes": 172908,
+    "captured_at": "2026-12-30"
+  }
+]

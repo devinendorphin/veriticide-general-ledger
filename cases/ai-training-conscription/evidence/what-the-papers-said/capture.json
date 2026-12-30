@@ -1,0 +1,17 @@
+{
+  "item_id": "what-the-papers-said",
+  "title": "How each company described its book data in public, 2020–2024",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://arxiv.org/pdf/2005.14165",
+    "https://arxiv.org/pdf/2001.08361",
+    "https://arxiv.org/pdf/2112.00861",
+    "https://arxiv.org/pdf/2302.13971",
+    "https://raw.githubusercontent.com/meta-llama/llama3/main/MODEL_CARD.md"
+  ],
+  "sha256_transcript": "c883a94a00c21451fdc7fa9f019f93c88c6a60d0a83d37f102e7f4bdafec5e7d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
