@@ -10,9 +10,9 @@
 
 - **18 August 2026.** Ann Altman gave a recorded deposition in her suit against her brother, Samuel Altman. Her lawyer said on the record: "Everything is going to be made public. It's her statement."
 - **30 August 2026.** The defense designated portions of the transcript confidential, under an order both sides had agreed to earlier. The defense says these are the portions "that relate to" her allegations, and that more than two hours were left undesignated.
+- **16 October 2026.** The defense asked that discovery materials be destroyed.
 - **19 October 2026.** The judge dismissed her claims with prejudice for repeated failures to meet court-ordered discovery. The merits were never reached. The judge wrote that deciding the case "on the merits" was "no longer possible".
-- **30 October 2026.** She asked the court to release the whole recording: "Plaintiff, an adult, chooses disclosure of her own testimony."
-- **16 October and 13 November 2026.** The defense asked that discovery materials be destroyed, and opposed release.
+- **30 October 2026.** She asked the court to release the whole recording: "Plaintiff, an adult, chooses disclosure of her own testimony." The defense opposed it on 13 November.
 - **29 December 2026.** The judge denied both requests for now, because her appeal is pending. The restrictions stay in force.
 
 ## The charge
