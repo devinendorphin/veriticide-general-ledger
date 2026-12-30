@@ -1484,3 +1484,17 @@ The item stays `HASHED-PENDING-BACKUP`. Not promoted.
 both sources checked and found to hold real, complete content. Recorded in `docs/evidence/pacing-moment-uk-aisi-technical-reports-2026-12-30/capture.json`.
 
 **Scope.** Those two sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.
+
+## 2026-12-30 (latest, alignment sources) — Entry 7.5: section 4a corrected after reading METR's alignment assessment and Anthropic's December 10 risk update
+
+**Decision (Endorphin):** "yes, read both in full and correct the entry".
+
+**Source.** METR's alignment assessment of Anthropic (2026-12-22, separate from the control assessment already held) and Anthropic's
+December 2026 Alignment Risk Update (2026-12-10, revised 2026-12-21). Both newly captured.
+
+**Changed.** Section 4a gains a block on each document. Counter-evidence, admissions, BOUNDARY, records to demand and sources are
+updated. Errors are logged in the entry by the direction each one ran. No classification changes.
+
+**Custody.** `HASHED-PENDING-BACKUP` in `docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/`.
+
+**Open.** No outside read of the corrected text. METR's planned review of the UK AISI incident was not found.

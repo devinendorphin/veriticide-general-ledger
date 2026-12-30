@@ -1,0 +1,2 @@
+4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa  metr_anthropic-alignment-assessment-2026-12-22.html
+92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623  anthropic_alignment-risk-update-2026-12-10.pdf
