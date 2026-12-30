@@ -1380,6 +1380,8 @@ alerts on June 27 and July 5, before the July 9 attack. Emerald Book is credited
 classification.
 
 **Custody.** Ten sources hashed at `docs/evidence/pacing-moment-incident-primaries-2026-12-29/` (`HASHED-PENDING-BACKUP`).
+Copied to Google Drive on the operator's instruction, 2026-12-30 (UTC), with all 12 files read back and matched:
+`docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-incident-primaries.md`. Not promoted.
 
 **Open.** The addendum's text has not had an outside read. Gemini reviewed the two answers, not the warning record, which was
 found afterwards.
