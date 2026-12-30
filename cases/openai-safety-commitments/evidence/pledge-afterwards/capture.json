@@ -1,0 +1,16 @@
+{
+  "item_id": "pledge-afterwards",
+  "title": "The 20% pledge after May 2024: what was reported, and what OpenAI has published",
+  "grade": "P1 for OpenAI's pages; S1 for the New Yorker",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted",
+    "https://openai.com/index/openai-safety-update/",
+    "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+    "https://openai.com/news/rss.xml"
+  ],
+  "sha256_transcript": "3b6cd5ccfe7be8a30a68c1c6d51211fb1bc6ecc762441d663bdae68949c19542",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

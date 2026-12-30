@@ -24,3 +24,10 @@ State senator's response to OpenAI's SB 1047 letter, August 2024. <https://sd11.
 TechCrunch, August 2024 [S1]. <https://techcrunch.com/2024/08/21/openais-opposition-to-californias-ai-law-makes-no-sense-says-state-senator/>
 - federal bills: "OpenAI has endorsed several federal bills regulating AI models"
 - OpenAI's reason for opposing SB 1047: "we must protect America’s AI edge with a set of federal policies — rather than state ones"
+
+## `newsom-letter.html`
+
+OpenAI, post on its letter to California's governor, 12 August 2025. The post does not name SB 53. <https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation>
+- on California: "calling for California to lead the way in harmonizing state-based AI regulation with national"
+- what it asked for: "treat frontier model developers as compliant with state requirements when they have entered into a safety-oriented agreement with a relevant US federal agency"
+- its warning: "CEQA for AI innovation"

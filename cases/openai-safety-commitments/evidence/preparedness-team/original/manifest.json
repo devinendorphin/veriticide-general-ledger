@@ -1,0 +1,16 @@
+[
+  {
+    "file": "openai-preparedness-team-2023.html",
+    "source_url": "https://openai.com/index/frontier-risk-and-preparedness/",
+    "sha256": "0e214163be003df9d3142ec83e08d8319c11a84391c3364df8d84addf95b374d",
+    "bytes": 364613,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "thenextweb.html",
+    "source_url": "https://thenextweb.com/news/openai-preparedness-team-disbanded-ipo-streamlining",
+    "sha256": "c2bbda1c1fe178cde671e51bdfec53aeeb040e7f3ac9cd13b1b6626712685e08",
+    "bytes": 214687,
+    "captured_at": "2026-12-30"
+  }
+]

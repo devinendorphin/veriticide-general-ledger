@@ -2,6 +2,7 @@
 
 `evidence/custody-index.md` governs. It is generated from each item's `capture.json`.
 
-- **This packet's items:** 5, captured 2026-12-30, `HASHED-PENDING-BACKUP`. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
-- **Promotion to `VERIFIED`** needs a hashed original with an off-platform second custodian and confirmed content, and it is a separate Endorphin decision.
-- **No second custodian yet.** The archive of originals (`openai-safety-commitments-originals-2026-12-30.zip`, SHA-256 `17ad8a9297edba6c59650a20408d1a42a6f6bec6bdef8d82f82c41c4df9ca667`) is over the Drive connector's size limit and was not uploaded.
+- **This packet's items:** 11, captured 2026-12-30, all `HASHED-PENDING-BACKUP`. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
+- **Second custodian:** Drive copies of all 11, uploaded and read back on 2026-12-30 (`evidence/custody-receipt-drive-2026-12-30-v0.3.md`). Version 0.2 said the archive was too large to upload. It has now been split.
+- **Promotion to `VERIFIED`** is a separate Endorphin decision and has not been made.
+- **Shared items:** 1, read in place from the ledger's own stores and never copied here.

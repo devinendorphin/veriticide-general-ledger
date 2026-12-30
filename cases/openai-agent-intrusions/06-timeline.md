@@ -29,5 +29,6 @@
 | 30 Sep 2026 | Senate hearing; OpenAI declines to attend | us-follow-up |
 | 6 Oct 2026 | OpenAI testifies and apologizes in Sydney | australia-record |
 | 15 Oct 2026 | Two services entered on 16 June are told | openai-misalignment-reports |
+| 16 Nov 2026 | California sues OpenAI | `cases/openai-safety-commitments/evidence/california-v-openai` |
 | 10–24 Nov 2026 | Australia's review, the tabled emails, and the committee's report | australia-record |
 | 2027 | Australian AI legislation due | australia-record |

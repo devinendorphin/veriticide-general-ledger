@@ -1,0 +1,4 @@
+65089378ad248be24fd73c7e4d59778cb4c7ebd90f203dbf58bc120fb959a393  lesswrong-anthropic.html
+14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43  anthropic-rsp-v1.pdf
+cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f  anthropic-rsp-v2.0.pdf
+f0ac67ca61b1726cbcd159e6d2f595ce4f26de2ee29c594ba488f53f780d4ee7  anthropic-rsp-v2.1.pdf

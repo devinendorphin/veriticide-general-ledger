@@ -47,6 +47,8 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The OpenAI agent-intrusions packet's v0.2 was out of date on its main point.** It said that the discovery date was unpublished and that the Australian review was still open. Both had been public for weeks. It also listed OpenAI's reply to Congress as owed, when a footnote in a letter already held gave its address.
 - **The Anthropic agent-intrusions packet's v0.2 favored Anthropic again.** Its symmetry table said no member of Congress had been found complaining about Anthropic's answers. Rep. Casar had written "Your response was insufficient." to both companies on the same day. The OpenAI packet already held his letter to OpenAI.
 - **The AI training packet's v0.2 left OpenAI out and understated Anthropic's duty.** It said no record on OpenAI was held, when OpenAI's own brief had been public since September 2026. It said Anthropic must destroy its copies of the listed works, when the settlement covers every LibGen and Pirate Library Mirror file. It missed three filings about Anthropic from November and December 2026.
+- **The OpenAI safety-commitments packet's v0.2 stopped in 2025.** It left out OpenAI's 2026 return to asking for binding rules, which favors OpenAI. It said Anthropic's leaving terms had not been captured, when they were on a public page, which favored Anthropic. It held both versions of OpenAI's framework and did not notice that the dedicated team had gone from the second.
+- **The OpenAI agent-intrusions packet's v0.3 missed California's lawsuit of 16 November 2026**, the main live case on its subject. Added in v0.3.1.
 
 ## Next
 

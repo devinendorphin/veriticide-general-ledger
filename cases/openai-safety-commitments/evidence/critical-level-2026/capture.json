@@ -1,0 +1,18 @@
+{
+  "item_id": "critical-level-2026",
+  "title": "A model reaches the \"Critical\" level, August–September 2026",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+    "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+    "https://openai.com/index/path-to-astra/",
+    "https://deploymentsafety.openai.com/gpt-6-astra",
+    "https://cdn.openai.com/pdf/e37d949b-8c9f-4d76-b99e-4272f4631a7e/openai-frontier-governance-framework.pdf",
+    "https://openai.com/index/openai-frontier-governance-framework/"
+  ],
+  "sha256_transcript": "5fad77ebf79e83034e27b858fcc0253651ad30e12c5f3fa488f6ea713b0d1086",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

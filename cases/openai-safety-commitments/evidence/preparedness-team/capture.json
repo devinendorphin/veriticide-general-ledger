@@ -1,0 +1,14 @@
+{
+  "item_id": "preparedness-team",
+  "title": "The Preparedness team, 2023 and 2026",
+  "grade": "P1 for OpenAI; S1 for The Next Web, relaying the *Financial Times*",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/frontier-risk-and-preparedness/",
+    "https://thenextweb.com/news/openai-preparedness-team-disbanded-ipo-streamlining"
+  ],
+  "sha256_transcript": "ee122774e0dd1acd1fe823bc19bceddec0eb3a4ef8d49a360cee19599f7489a0",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

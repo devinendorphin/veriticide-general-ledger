@@ -63,3 +63,5 @@ Not charged: that OpenAI hid the breach for good (it was OpenAI that disclosed i
 *v0.2, 2026-12-30. Rebuilt on OpenAI's own technical report, which this repo already held. The lead charge is now the two alerts and the restart. A claim that OpenAI told everyone late is removed: it told Hugging Face within a day.*
 
 *v0.3, 2026-12-30. Rebuilt on OpenAI's own later accounts, its reply to Congress, and the Australian record. The lead charge is now the month between finding the Australian break-in and reporting it. Version 0.2 said that the discovery date was unpublished and that the Australian review was still open. Both were wrong: the date is 11 August, and the review was finished in November. Version 0.2 also said that OpenAI's reply and reports could not be obtained. They could.*
+
+*v0.3.1, 2026-12-30. California's lawsuit of 16 November 2026 is added to `00`, `01` and `06`. Version 0.3 missed it. The charge is unchanged.*

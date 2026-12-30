@@ -1,0 +1,16 @@
+{
+  "item_id": "openai-on-law-2026",
+  "title": "OpenAI on regulation in 2026",
+  "grade": "P1 for OpenAI; S1 for Transformer and Reuters",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy/",
+    "https://openai.com/index/ai-policy-window/",
+    "https://www.transformernews.ai/p/is-openai-changing-its-tune-on-ai-laws-illinois-regulation",
+    "https://www.thestar.com.my/tech/tech-news/2026/10/21/openai-president-urges-ai-safeguards-as-group-he-funds-opposes-regulation"
+  ],
+  "sha256_transcript": "2b2e083ef0e73df8b63fcf0a8994b9bd2a8ffc874f7d28c465cae932fe259320",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

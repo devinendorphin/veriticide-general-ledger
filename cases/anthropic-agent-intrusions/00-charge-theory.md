@@ -69,3 +69,4 @@ Anthropic's research and security leadership approved the evaluations and chose 
 - **ACTIVE:** civil investigative demands to Anthropic and OpenAI, sent in October 2026 (Entry 7-I).
 - **ACTIVE, 2027:** Australian AI legislation. The committee holds the hearing record.
 - **ACTIVE:** *Rhode Island v. OpenAI Foundation*, No. 1:26-cv-00944 (D.R.I.), which names Anthropic.
+- **ACTIVE:** a complaint by four nonprofits against five AI companies, Anthropic first among them, dated 12 November 2026, San Francisco Superior Court. Known here from a public case register only [S2]; the complaint is not held and its claims were not read.

@@ -10,6 +10,7 @@
     "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
     "https://openai.com/index/updating-our-preparedness-framework/"
   ],
-  "sha256_transcript": "bc5bfdfda1d50191bd4f6f46dec4c2c032a9681caee0da81b74838174a5c5f2e",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "db05c792568424c66fca82b6ba18ae8ae70e2a9ab640bfb567d48777c935e785",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

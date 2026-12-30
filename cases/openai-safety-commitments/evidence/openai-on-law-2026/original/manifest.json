@@ -1,0 +1,30 @@
+[
+  {
+    "file": "openai-political-advocacy.html",
+    "source_url": "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy/",
+    "sha256": "72806c7fef94b56204719fdaf0b014cf07a4b71734e356a634cda2ef2732b1c3",
+    "bytes": 316010,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-9-september.html",
+    "source_url": "https://openai.com/index/ai-policy-window/",
+    "sha256": "186493e77f02e87429a4b99a2b4b902c561b3e7c699c167811e8e01f996d1dc7",
+    "bytes": 409999,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "transformer-illinois.html",
+    "source_url": "https://www.transformernews.ai/p/is-openai-changing-its-tune-on-ai-laws-illinois-regulation",
+    "sha256": "4a4cb5340c33f5d123c091f1761ca79abcecfcc8e70b140b25750c885e206e64",
+    "bytes": 259925,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "reuters-brockman.html",
+    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/10/21/openai-president-urges-ai-safeguards-as-group-he-funds-opposes-regulation",
+    "sha256": "87163b04fb45ae54fe0993beefcf7514532b8d2aab9faacaae34c403e6c18200",
+    "bytes": 402899,
+    "captured_at": "2026-12-30"
+  }
+]

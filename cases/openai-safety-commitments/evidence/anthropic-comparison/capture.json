@@ -1,0 +1,16 @@
+{
+  "item_id": "anthropic-comparison",
+  "title": "The same two tests, put to Anthropic",
+  "grade": "P1 for Anthropic's co-founder and its policies; P2 for a former employee",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed",
+    "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+    "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+    "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
+  ],
+  "sha256_transcript": "8d6803dd2f4960bbe261c61007251d1385687fba3eb660e986c82592e577a6b7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
