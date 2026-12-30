@@ -1,0 +1,29 @@
+{
+  "item_id": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+  "title": "METR's alignment assessment of Anthropic and Anthropic's December 2026 risk update, read for Entry 7.5, section 4a",
+  "source_urls": [
+    "https://www.anthropic.com/dec-2026-alignment-risk-update (redirects to https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf)",
+    "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  ],
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified; HTTP 200 for both. No WARC.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-30",
+  "grade": "per artifact; see original/manifest.json",
+  "custody_state": "VERIFIED",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records only (original/manifest.json, sha256sums.txt)",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-anthropic-alignment-primaries: original bytes, 4 files, read back 2026-12-30 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30-anthropic-alignment-primaries.json)"
+  ],
+  "content_check": {
+    "checked_at": "2026-12-30",
+    "method": "hashes re-checked; text extracted from the hashed files; title, publisher, date, length and ending checked; scanned for block, login and error-page markers; both had been read in full for the entry",
+    "results": {
+      "anthropic_alignment-risk-update-2026-12-10.pdf": "82 pages, about 24,900 words, complete through the last page",
+      "metr_anthropic-alignment-assessment-2026-12-22.html": "about 115,200 words including page navigation; text complete through the last footnote and citation block; chart images not included"
+    }
+  },
+  "limit": "METR's page loads its charts as separate image files. Those files were not captured, so the custody copy holds METR's full text but not its charts.",
+  "verified_at": "2026-12-30T03:50:20Z",
+  "verified_basis": "Operator-authorized (Endorphin: \"yes, promote both sources to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes; (3) content confirmed real for both (content_check). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "custody_note": "VERIFIED is a custody state. It says these are the bytes served on 2026-12-30, not that the statements in them are true. Source grades are unchanged. original/manifest.json still reads HASHED-PENDING-BACKUP because it records the state at capture and its hash must match the Drive copy; this file holds the current state."
+}

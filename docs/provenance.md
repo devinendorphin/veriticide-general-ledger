@@ -1505,3 +1505,14 @@ updated. Errors are logged in the entry by the direction each one ran. No classi
 
 **Done.** Four files (one PDF, one HTML page, manifest, sums) uploaded, read back and matched: `docs/evidence/custody-receipt-drive-2026-12-30-anthropic-alignment-primaries.md`.
 The item stays `HASHED-PENDING-BACKUP`. Not promoted.
+
+## 2026-12-30 (custody) — Entry 7.5: METR alignment assessment and Anthropic risk update promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote both sources to verified".
+
+**Basis.** Original bytes hashed; Google Drive copy read back with matching hashes (`docs/evidence/custody-receipt-drive-2026-12-30-anthropic-alignment-primaries.md`);
+both sources checked and found to hold real content. Recorded in `docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/capture.json`.
+
+**Limit.** METR's page loads its charts as separate image files. Those files were not captured, so the custody copy holds METR's full text but not its charts.
+
+**Scope.** Those two sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.
