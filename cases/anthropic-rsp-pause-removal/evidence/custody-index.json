@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-30",
-  "item_count": 4,
+  "item_count": 5,
   "custody_states": {
-    "VERIFIED": 4
+    "VERIFIED": 5
   },
   "items": [
     {
@@ -17,6 +17,13 @@
       "path": "../../../docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30",
       "held": "shared",
       "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "path": "../../../docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "held": "shared",
+      "grade": "P1 as a filed artifact. Its factual content is sworn, named, on-record testimony; the declarant marks opinion and belief as such (para. 2, para. 10).",
       "custody_state": "VERIFIED"
     },
     {

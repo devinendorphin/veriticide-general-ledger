@@ -12,6 +12,7 @@
 | "The Defense Secretary's ultimatum caused the change" (TB-002) | **REMOVED** | The timing overlaps. The dispute with the Pentagon was about permitted uses, which Anthropic did not give up. *TIME* reports nearly a year of internal discussion. No document links the two |
 | "Anthropic lowered its protections" | **REMOVED** | A reviewer: "Anthropic is not lowering any of its existing mitigations" |
 | "The old promise was absolute" (TC-002) | **REMOVED** | It had the footnote quoted in the README |
+| "Anthropic had crossed a threshold and changed the rule to escape it" | **REMOVED** | It judged that the model had not crossed. What is shown is that the judgment was getting harder, by its own account |
 | "The change was hidden" | **REMOVED** | It was announced with reasons, a new text and an interview |
 | The ledger's quoted rationale | **CORRECTED** | It was a press paraphrase. The policy's own words are used here |
 
@@ -22,6 +23,8 @@
 | 1 | Presenting the policy as a "commitment not to train or deploy", with the exception in a footnote | Move 1, care-register credit for a promise with an exit | RSP v2.2 [P1] |
 | 2 | Leaving in place a public belief that it was binding | Withholding (mild; an outside reviewer's judgment) | GovAI [S1] |
 | 3 | Ending it on a situation that "has not yet arisen" | Move 4: the trigger is a prediction no outsider can test | RSP v3.0 [P1] |
+| 3a | Replacing the next research threshold with a higher one, two weeks after saying the old one was hard to rule out, and dropping the public case it required | Resetting the test as it comes near. The reasons given do not mention the two weeks | Updates page; RSP v2.2 and v3.0 [P1]; GovAI [S1] |
+| 3b | Moving from "a public commitment" to "our voluntary framework" in the policy's first line | Move 5 (**mild**; both descriptions are accurate) | RSP v2.2, v3.0 [P1] |
 | 4 | Goals that are "not hard commitments but rather public goals" | None. Stated plainly | RSP v3.0 [P1] |
 
 ## Authorization chain
@@ -35,7 +38,7 @@ The chief executive proposes, and the board approves in consultation with the Lo
 | (a) Instrument | No | One policy change |
 | (b) Conscription | Partly | Staff, customers and lawmakers relied on the earlier promise |
 | (c) Legibility | Partly | The change is legible. The weight of the old promise was not |
-| (d) Mental element | None shown beyond the stated reasons | — |
+| (d) Mental element | The stated reason was competitive, and stated openly. A sworn account of an internal document says the same | RSP v3.0; declaration ¶15 [P2, sworn, untested] |
 
 **Protected interest:** the public's ability to rely on a safety promise by a company building what it calls potentially catastrophic systems. **Respondent:** Anthropic.
 

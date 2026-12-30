@@ -6,7 +6,9 @@
 
 **"Sharma was heard, and not agreed with."** This may be the whole truth. It would still leave §7.1's records to be produced.
 
-**"The formal channel was never used."** Possible. The declaration does not say a §7.1 report was filed. If none was, the charge narrows to whether raising it with the Chief Safety Officer should have counted.
+**"The formal channel was never used."** Possible. The declaration does not say a §7.1 report was filed. The policy does not limit its promise to formal reports. It covers noncompliance "otherwise identified". Concerns written in shared documents and raised with the Chief Safety Officer fit those words on their face.
+
+**"Sharma agreed at the time."** Conceded. The written concerns came months later.
 
 **"Emojis are how a large company acknowledges a memo."** Conceded as custom. The memo asked for four structural changes.
 
@@ -14,7 +16,7 @@
 
 A written promise to document, and a sworn statement by the person best placed to see the document, who says it was never shown.
 
-**Weakest joint:** the formal channel. Nothing held shows it was used.
+**Weakest joint:** everything internal rests on one person's memory of documents nobody outside has seen. And a general worry about standards is not plainly a report of "noncompliance".
 
 ## Symmetry table
 

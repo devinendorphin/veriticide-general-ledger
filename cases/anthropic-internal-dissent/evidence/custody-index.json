@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-30",
-  "item_count": 3,
+  "item_count": 4,
   "custody_states": {
-    "VERIFIED": 3
+    "VERIFIED": 4
   },
   "items": [
     {
@@ -24,6 +24,13 @@
       "path": "../../../cases/anthropic-asl3-narrowing/evidence/anthropic-response-2026-12",
       "held": "shared",
       "grade": "S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "rsp-v3-announcement",
+      "path": "../../../cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement",
+      "held": "shared",
+      "grade": "P1",
       "custody_state": "VERIFIED"
     }
   ]
