@@ -10,6 +10,7 @@
     "https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/",
     "https://techcrunch.com/2024/05/18/openai-created-a-team-to-control-superintelligent-ai-then-let-it-wither-source-says/"
   ],
-  "sha256_transcript": "08eb795df0a99cdff29862bdb10c50bceee17a617118178b310a586870e7f446",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "aebe3c7b1b6a32f54f007e523ebdf198524c1b2f08a314fcbaa9497800c0ac96",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

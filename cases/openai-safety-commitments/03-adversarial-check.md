@@ -4,7 +4,9 @@
 
 **"Four years had not passed."** The pledge ran to 2027. The team it was made to was dissolved after ten months. OpenAI could answer this in one sentence: whether the commitment continued elsewhere, and how much has been spent.
 
-**"The sources are anonymous."** Conceded, and there are about six. OpenAI did not respond to them.
+**"The sources are anonymous."** Conceded. There are about six in one report and one in another. A team leader said part of it under their own name. The sources gave the leaving terms as a reason for not being named.
+
+**"We never enforced the leaving terms."** So OpenAI says, and nothing held contradicts it. A threat does its work without being carried out.
 
 **"Federal rules are better than fifty state rules."** A reasonable position, and one others hold. The charge does not rest on it.
 
@@ -12,9 +14,9 @@
 
 ## What survives
 
-The unreported end of the compute pledge, and the leaving agreements that kept former staff from saying so.
+The unreported end of the compute pledge, and the leaving agreements that made it costly for former staff to say so.
 
-**Weakest joint:** the finding that the compute was never supplied rests on one outlet's unnamed sources.
+**Weakest joint:** the finding that the compute was never supplied still rests on unnamed sources, with one public remark that fits it. Nobody outside OpenAI has seen the allocation.
 
 ## Symmetry table
 
@@ -29,6 +31,10 @@ The unreported end of the compute pledge, and the leaving agreements that kept f
 ## Countermeasures to expect
 
 "Policies evolve." That answers why a commitment changed. It does not answer whether anyone was told.
+
+## The same gap today
+
+The pledge had a number and no way of checking it. OpenAI's September 2026 model card has the reverse: a promise with no number. It "will not accept further degradation of monitoring beyond a limit", and states no limit (ledger, conduct-leg record, row 10). The ledger grades that as a softer commitment, and so does this packet.
 
 ## Open
 

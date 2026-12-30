@@ -12,8 +12,15 @@ Written testimony, Senate Judiciary subcommittee, 16 May 2023. <https://www.judi
 Submission to the White House science office, 13 March 2025. <https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf>
 
 - preemption: "relief from the 781 and counting proposed AI-related bills"
+- what replaces it: "on a purely voluntary and"
+- what companies get: "liability protections including preemption from state-based"
 ## `wiener-response.html`
 
 State senator's response to OpenAI's SB 1047 letter, August 2024. <https://sd11.senate.ca.gov/news/senator-wiener-responds-openai-opposition-sb-1047>
 
 - conclusion: "SB 1047 is a highly reasonable bill that asks large AI labs to do what they've already committed to doing"
+## `techcrunch-sb1047.html`
+
+TechCrunch, August 2024 [S1]. <https://techcrunch.com/2024/08/21/openais-opposition-to-californias-ai-law-makes-no-sense-says-state-senator/>
+- federal bills: "OpenAI has endorsed several federal bills regulating AI models"
+- OpenAI's reason for opposing SB 1047: "we must protect America’s AI edge with a set of federal policies — rather than state ones"

@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 5,
+  "item_count": 6,
   "custody_states": {
-    "VERIFIED": 5
+    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1
   },
   "items": [
     {
@@ -11,6 +12,13 @@
       "held": "shared",
       "grade": "per artifact; see original/manifest.json",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-row9-reports-2026-12-17",
+      "path": "../../../docs/evidence/openai-row9-reports-2026-12-17",
+      "held": "shared",
+      "grade": "S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture.",
+      "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
     },
     {
       "item_id": "congress-letters",

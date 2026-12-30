@@ -8,6 +8,7 @@
   "source_url": [
     "https://www.vox.com/future-perfect/351132/openai-vested-equity-nda-sam-altman-documents-employees"
   ],
-  "sha256_transcript": "7d8604a75fd1c08dc1ce9b1b060107129005e29b01ebfaecadc255556d9e7072",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "50b7d4e76b9b080c2dd87f27a4877ac36495af203e054fdaaf99096db3263d73",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

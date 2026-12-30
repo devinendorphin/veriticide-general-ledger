@@ -9,6 +9,7 @@
 **Disclose**
 1. Compute spent against the 2023 pledge, by quarter, with the method of counting.
 2. Whether the pledge is still in force, and if not, when it ended and who decided.
-3. Any use of the rival-developer clause in the framework.
+3. Whether any former employee is still bound by a promise not to criticize the company, and how many.
+4. Any use of the rival-developer clause in the framework.
 
-**What would satisfy this demand:** one table and one date.
+**What would satisfy this demand:** one table, one date and one number.

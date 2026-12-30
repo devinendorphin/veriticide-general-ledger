@@ -12,3 +12,5 @@ Letter: OpenAI cannot make AI safe on its own. (withheld: the address contains t
 - page 2: "We were not the source of the leak"
 - page 2: "If conduct that was considered normal last month now constitutes grounds for sudden dismissal, everyone at OpenAI is left guessing where the line is."
 - page 3: "Our firing should not be used as a pretext for stepping away from those partnerships."
+- page 2, on policy: "internal policies were being developed in real time"
+- page 2, on materials shared outside: "took care to remove sensitive details from materials before sharing them"

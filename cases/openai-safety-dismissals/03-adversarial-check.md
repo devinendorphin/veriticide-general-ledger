@@ -6,13 +6,15 @@
 
 **"Personnel matters are private."** Conceded for the details. The company chose to announce misconduct publicly. It can name the policy without naming anything else.
 
-**"There is no link to the incident review."** Possible. The timing and one man's account are the only link held.
+**"There is no link to the incident review."** Possible. The link rests on the timing, on what two of the three say they were told, and on their account of the message review. All of that comes from them.
+
+**"This was a leak inquiry, not a safety matter."** A strong rival. A press leak about OpenAI's model design came first, and the two describe a "leak hunt". The three say they were not its source.
 
 **"The three have an interest in their version."** Conceded. Their letter is graded as a first-hand account, not as proof.
 
 ## What survives
 
-The dismissal of an investigated company's contact with its investigators, with no public statement of the rule broken.
+The dismissal of an investigated company's contact with its investigators, with no public statement of the rule broken, and a direct conflict over whether the rule existed yet.
 
 **Weakest joint:** everything about the reason rests on one side's account and the other side's refusal to give details.
 

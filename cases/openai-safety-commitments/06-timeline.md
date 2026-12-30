@@ -2,6 +2,7 @@
 
 | Date | Event | Source |
 |---|---|---|
+| 10 Apr 2023 | Holding-company documents signed, with power over earned equity | leaving-agreements |
 | 16 May 2023 | Senate testimony | regulation-record |
 | 5 Jul 2023 | 20% pledge | superalignment-pledge |
 | Dec 2023 | Framework beta tracks persuasion | preparedness-framework |

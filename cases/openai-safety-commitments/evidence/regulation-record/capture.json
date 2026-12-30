@@ -12,6 +12,7 @@
     "https://sd11.senate.ca.gov/news/senator-wiener-responds-openai-opposition-sb-1047",
     "https://techcrunch.com/2024/08/21/openais-opposition-to-californias-ai-law-makes-no-sense-says-state-senator/"
   ],
-  "sha256_transcript": "734e8b50553bba9e52f22e35465d750123de43b2fa5237b036ce79eb157a9139",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "sha256_transcript": "5ac021b982995bf0ac1d12af75494f36df457c4d75b0fff9b054b974dc2d14b9",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

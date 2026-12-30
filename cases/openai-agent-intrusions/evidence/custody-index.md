@@ -3,11 +3,12 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 5 · **States:** VERIFIED 5
+**Generated:** 2026-12-30 · **Items:** 6 · **States:** HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note 1, VERIFIED 5
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
 | [`pacing-moment-incident-primaries-2026-12-29`](../../../docs/evidence/pacing-moment-incident-primaries-2026-12-29/) | shared | per artifact; see original/manifest.json | VERIFIED |
+| [`openai-row9-reports-2026-12-17`](../../../docs/evidence/openai-row9-reports-2026-12-17/) | shared | S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture. | HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note |
 | [`congress-letters`](congress-letters/) | this packet | P1 | VERIFIED |
 | [`medicare-press`](medicare-press/) | this packet | S1 | VERIFIED |
 | [`metr-investigation`](metr-investigation/) | this packet | P1 | VERIFIED |
