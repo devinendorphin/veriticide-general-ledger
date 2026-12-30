@@ -11,6 +11,9 @@ Google, 2026. <https://blog.google/company-news/outreach-and-initiatives/sustain
 - on the grid: "accelerating faster than the grid is decarbonizing"
 - on the goals: "From the start, we were clear that these moonshots were intentionally aspirational"
 - counter: "we successfully reduced our operational emissions by 2% year-over-year"
+- a claim of separation: "These milestones prove it's possible to decouple our rapid operational growth from our carbon footprint."
+- supply chain, disclosed: "our supply chain emissions grew by 25% year-over-year"
+- the goals: "reaching our climate moonshots is getting harder"
 ## `trellis-google.html`
 
 Trellis, 30 June 2026. <https://trellis.net/article/googles-ai-expansion-weighs-heavily-on-climate-goals/>

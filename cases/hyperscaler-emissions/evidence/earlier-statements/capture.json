@@ -1,0 +1,15 @@
+{
+  "item_id": "earlier-statements",
+  "title": "Google's 2020 and 2022 statements of its goals, and Microsoft's 2025 report post",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://blog.google/company-news/outreach-and-initiatives/sustainability/our-third-decade-climate-action-realizing-carbon-free-future/",
+    "https://blog.google/company-news/outreach-and-initiatives/sustainability/cop27-google-climate-action/",
+    "https://blogs.microsoft.com/on-the-issues/2025/05/29/environmental-sustainability-report/"
+  ],
+  "sha256_transcript": "e052fe22e94962a848b4efd2c1478a7495fc48358b2306b47a27a55a268c104c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

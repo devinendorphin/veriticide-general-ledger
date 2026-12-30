@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 3,
+  "item_count": 5,
   "custody_states": {
-    "VERIFIED": 3
+    "VERIFIED": 3,
+    "HASHED-PENDING-BACKUP": 2
   },
   "items": [
     {
@@ -11,6 +12,20 @@
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "earlier-statements",
+      "path": "earlier-statements",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "full-reports-2026",
+      "path": "full-reports-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "google-2026",

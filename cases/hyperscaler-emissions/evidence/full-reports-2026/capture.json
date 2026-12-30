@@ -1,0 +1,16 @@
+{
+  "item_id": "full-reports-2026",
+  "title": "Google's and Microsoft's full 2026 environmental reports, and Microsoft's data fact sheet",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://sustainability.google/files/google-2026-environmental-report.pdf",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf"
+  ],
+  "sha256_transcript": "1d4f96e7fbeb3da6fb76dee8702a1c5dcc804108e1d80b7e70731e0f970bc1e6",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+}

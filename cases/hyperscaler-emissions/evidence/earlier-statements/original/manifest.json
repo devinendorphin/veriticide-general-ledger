@@ -1,0 +1,23 @@
+[
+  {
+    "file": "google-2020-goal.html",
+    "source_url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/our-third-decade-climate-action-realizing-carbon-free-future/",
+    "sha256": "934544e02fe58f643dde669268b230ea00823ed5c4cd326db5e9630a2f34eb0d",
+    "bytes": 443114,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "google-2022-netzero.html",
+    "source_url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/cop27-google-climate-action/",
+    "sha256": "16a919e7f276efb2b0c40fd21c54cfd15324a7972ee89b1661efca4ced2c11e5",
+    "bytes": 443403,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "msft-2025-blog.html",
+    "source_url": "https://blogs.microsoft.com/on-the-issues/2025/05/29/environmental-sustainability-report/",
+    "sha256": "4108e595a3293b60561f8e4c556335ac6571696ba4405aaf2ef64e538887ed9f",
+    "bytes": 168017,
+    "captured_at": "2026-12-30"
+  }
+]
