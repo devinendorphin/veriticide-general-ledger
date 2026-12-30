@@ -24,6 +24,8 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 
 1. **Go through the 17 new cases one by one with Endorphin.**
    - *Why:* it is what Endorphin asked for next ("we'll go one by one on them").
+   - *Done:* `fossil-climate-suppression` revised to v0.2. *Next:* `inspector-general-removals`.
+   - *Lesson from the first:* reading the source in full found a passage that helped the respondent and that v0.1 had left out. Do that for each packet.
 2. **Check the docket in *Rhode Island v. OpenAI Foundation* (D.R.I. No. 1:26-cv-00944) for Anthropic's and OpenAI's responses**, due 2026-12-30.
    - *Why:* several packets name it as a live forum. A mirror search page on 2026-12-30 showed no Anthropic response. A later try was refused.
 3. **Read Anthropic's Mythos 5.1/5.2 cards and DeepMind's Gemini 4 Argon report.**

@@ -7,7 +7,7 @@
 **Preserve** all records of the Global Climate Science Communications Team, the Global Climate Coalition science committee, and paid climate columns, 1989–2002.
 
 **Disclose**
-1. The final distributed version of the 1995 primer and its distribution list.
+1. The minutes of the committee's January 1996 meeting, every version of the primer, and any record of why the contrarian section was dropped.
 2. Every approval, budget and progress measurement for the April 1998 plan.
 3. The scientific review, if any, done on each paid climate column before it ran.
 

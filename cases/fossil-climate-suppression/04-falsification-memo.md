@@ -2,10 +2,12 @@
 
 | Record | If it shows | Then |
 |---|---|---|
-| The final GCC primer as distributed | The "cannot be denied" passage and the rebuttal of contrarian theories were kept in | Act 2 becomes evidence of candour, and the charge weakens to the plan and the columns |
+| The January 1996 minutes in full | The section was dropped for length, or the coalition published its content elsewhere | Act 2a falls, and the primer becomes evidence of candour |
+| The coalition's public primer of about 1998 | It told readers the contrarian theories were unconvincing | Act 2a falls |
 | The plan's funding and approval file | It was rejected and nothing followed | Acts 3–5 become a discarded proposal |
 | A recount of the paid columns | The 81% figure fails on re-coding | Act 6 falls |
-| Distribution lists for the 1995 primer | A plan author received it | The weakest joint closes, and the mental element strengthens |
+| Notes of the 1998 team | Members separated the real uncertainties from the settled part and chose to blur them | The weakest joint closes, and the mental element strengthens |
+| **Run 2026-12-30:** was any plan author present when the primer was reviewed? | Yes, one | Joint closed for that person, at S1 |
 
 **CONTROL condition:** an industry body that publishes its own scientists' finding against its interest, to the same audience it advertises to.
 

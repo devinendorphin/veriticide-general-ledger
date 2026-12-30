@@ -9,22 +9,21 @@
 
 - **12 November 1982.** Exxon circulated a technical primer on carbon dioxide to its own staff. It discussed "potentially catastrophic events". Its cover letter said it "should be restricted to Exxon personnel and not distributed
   externally". The same letter said staff could use it as a basis for talking to outsiders.
-- **21 December 1995.** A Mobil employee sent the Global Climate Coalition's science committee a near-final primer. It said the basis for the greenhouse effect, and for the potential impact of human CO2 on climate, "is well
-  established and cannot be denied". It said the contrarian theories "do not offer convincing arguments".
-- **3 April 1998.** A team with members from Exxon, Chevron, Southern Company and the American Petroleum Institute wrote a plan. It defined victory as the public and media recognizing "uncertainties in climate science", until that
-  recognition "becomes part of the 'conventional wisdom'". It proposed recruiting scientists with no history in the debate, on purpose.
+- **21 December 1995.** A Mobil employee sent the Global Climate Coalition's science committee a near-final primer. It said that "the potential impact of human emissions of greenhouse gases such as CO2 on climate is well established and cannot be denied". It listed the "contrarian" theories and found they "do not offer convincing arguments". It also said that claims a human impact had already been detected "are unjustified".
+- **January 1996.** The committee met at Southern Company's Washington offices to review it. Its minutes, as quoted in a 2022 report, say "Most suggestions were to drop the 'contrarian' part", and that "that portion of the paper will be dropped". The approved draft no longer said "cannot be denied".
+- **3 April 1998.** A team with members from Exxon, Chevron, Southern Company and the American Petroleum Institute drafted a plan. It said it was not known for sure whether "climate change actually is occurring". It defined victory as the public and media recognizing "uncertainties in climate science". Southern Company's member of the team, Robert Gehri, is listed among those at the January 1996 meeting.
 - **2017 and 2023.** Two peer-reviewed studies compared what Exxon wrote privately with what it paid to print. About 80% of its internal papers acknowledged human-caused warming. About 81% of its paid newspaper pieces expressed doubt.
 - **5 October 2026.** The Supreme Court heard *Suncor v. Boulder County*, on whether state courts can hear claims like these at all. It has not ruled.
 
 ## The charge
 
-An industry that had been told, by its own scientists, that the greenhouse mechanism was established paid to make the public think that was in doubt, and wrote down that public uncertainty was the goal.
+The industry's coalition wrote down that the greenhouse mechanism was established and that the main arguments against it were not convincing. It cut that second finding from its own primer. Two years later a team that shared a member with that committee drafted a plan whose stated victory was public recognition of uncertainty. Separately, Exxon paid for newspaper columns that mostly expressed doubt, while most of its own papers acknowledged human-caused warming.
 
-**Tier 4 (Veriticide):** the target was a population's ability to recognize a harm. This is the strongest Tier 4 record in the ledger outside the DOGE case, because the aim is written in the authors' own words.
+**Tier 4 (Veriticide):** the target was a population's ability to recognize a harm, and the aim is written in the authors' own words.
 
 **Tier 5 (Mundicide) is named and not charged.** The harm at issue is planetary. How much of it this campaign caused is not shown here.
 
-Not charged: that Exxon hid all its science (it published much of it), that every company in the coalition saw the 1995 primer, or that the campaign caused a stated number of deaths or degrees.
+Not charged: that Exxon hid all its science (it published much of it), that the coalition hid a finding that humans had already changed the climate (its scientists said that was not shown), that every company in the coalition saw the 1995 primer, that the 1998 plan was funded or carried out, or that the campaign caused a stated number of deaths or degrees.
 
 ## The cold extracts
 
@@ -46,4 +45,6 @@ Not charged: that Exxon hid all its science (it published much of it), that ever
 
 ---
 
-*v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
+*v0.2, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"; "Start with the fossil fuel case"). No outside read yet.*
+
+**What changed from v0.1.** One person now links the 1995 primer to the 1998 plan (`03`). The coalition's removal of its own rebuttal is added as an act (`00`, 2a). A passage that helps the industry, which v0.1 left out, is added (`01`, C2a), and the charge is narrowed to fit it. The 1998 document is now called a draft, which it is.

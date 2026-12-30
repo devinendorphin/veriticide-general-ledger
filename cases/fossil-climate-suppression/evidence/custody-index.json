@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-30",
-  "item_count": 7,
+  "item_count": 8,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 7
+    "HASHED-PENDING-BACKUP": 8
   },
   "items": [
     {
@@ -45,6 +45,13 @@
       "path": "gcc-1995-primer",
       "held": "this packet",
       "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "gcc-1996-minutes-reports",
+      "path": "gcc-1996-minutes-reports",
+      "held": "this packet",
+      "grade": "S1",
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
