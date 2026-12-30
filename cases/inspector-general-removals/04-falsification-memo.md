@@ -9,4 +9,4 @@
 
 **CONTROL condition:** an inspector general removed with notice and stated reasons.
 
-**Reflexive check.** The DOGE packet depends on this one for its account of missing oversight. That gives this ledger a reason to overstate it. Two overstatements in TD-007 are removed in `00`.
+**Reflexive check.** The DOGE packet depends on this one for its account of missing oversight. That gives this ledger a reason to overstate it. Two overstatements in TD-007 are removed in `00`. Version 0.1 of this packet added two errors of its own, both in the case's favor: it said the court had ruled on the constitutional question, and it cited the opinion for a phrase the opinion does not use.

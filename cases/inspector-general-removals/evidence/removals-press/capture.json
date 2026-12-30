@@ -10,8 +10,9 @@
     "https://www.cbsnews.com/news/trump-fires-usaid-inspector-general/",
     "https://federalnewsnetwork.com/agency-oversight/2025/09/trump-unlawfully-fired-17-agency-igs-judge-finds-but-wont-reinstate-them/"
   ],
-  "sha256_transcript": "ea7aa916d3274bb4c8b898a8eba4e72301531df0c818d0196c75d34f544fee17",
+  "sha256_transcript": "4fce7fe9c2e72e51b5166e726fc77419653c48053b62c76b647f6365a1d5718b",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
-  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 3 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 3 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

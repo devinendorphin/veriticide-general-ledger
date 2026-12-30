@@ -13,3 +13,6 @@ CBS News, 12 February 2025. <https://www.cbsnews.com/news/trump-fires-usaid-insp
 
 - USAID: "one day after he released a report detailing the impact of the administration's cuts to the agency"
 - USAID: "was given no reason for his dismissal in a two-sentence email"
+- the report: "Investigators found that nearly $500 million in food aid was at risk of spoiling as it sat in ports, ships and warehouses after the funding cuts."
+- sender: "a two-sentence email from Trent Morse, deputy director of the White House's Office of Presidential Personnel"
+- the office afterwards: "No one else at the USAID inspector general's office has been put on leave"

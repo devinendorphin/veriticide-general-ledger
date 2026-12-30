@@ -8,6 +8,7 @@
   "source_url": [
     "https://www.motherjones.com/politics/2023/03/anti-trans-transgender-health-care-ban-legislation-bill-minors-children-lgbtq/"
   ],
-  "sha256_transcript": "0e417df2ea3efee2b0cfbd70ab0bb3deee7a9b9598d8b5202940ad58270e116e",
-  "note": "The emails themselves are not held."
+  "sha256_transcript": "8f6ab5858ddef82a8a65c741d656ca2cbf02039f96d2012b1a3c515bd49cd1b7",
+  "note": "The emails themselves are not held.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

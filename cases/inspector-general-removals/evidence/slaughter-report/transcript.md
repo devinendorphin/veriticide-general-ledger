@@ -7,3 +7,4 @@
 NPR. <https://www.npr.org/2026/06/29/nx-s1-5816232/supreme-court-ftc-independent-agencies-humphreys-executor>
 
 - majority: "If anything more is left of Humphrey's, the Court overrules it"
+- scope: "Congress has held that commissioners can only be fired for "inefficiency, neglect of duty or malfeasance in office.""

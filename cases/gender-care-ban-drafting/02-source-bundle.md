@@ -14,5 +14,4 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 
 **Not relied on.** TC-007's suicide figures. The ledger's ADF and Heritage personnel list, which has errors. Entry 5.1's debate transcript, which concerns a speaker and not these bills.
 
-**Owed.** The ACPeds minutes and the email set themselves. Committee records in Georgia, Alabama, Kentucky and Ohio, to see whether witnesses disclosed the drafting role. ADF's own statement on its role. This last is the largest gap: no ADF, Liberty Counsel or
-ACPeds response specific to the minutes is held.
+**Owed.** The ACPeds minutes and the email set themselves. The emails were later released in full by a third party, so they can be read; they contain private messages, so any capture needs a privacy decision first. The Georgia newspaper report. Committee records in Georgia, Alabama, Kentucky and Ohio, to see whether witnesses disclosed the drafting role. Any answer from ADF, Liberty Counsel or ACPeds about the minutes. ADF's general answer about the emails is held.

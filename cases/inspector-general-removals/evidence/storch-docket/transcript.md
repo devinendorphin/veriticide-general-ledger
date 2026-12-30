@@ -7,3 +7,4 @@
 Civil Rights Litigation Clearinghouse. <https://clearinghouse.net/case/46107/>
 
 - docket entry 58: "58 July 13, 2026 Joint STATUS REPORT"
+- stated ground: "on account of “changing priorities.”"

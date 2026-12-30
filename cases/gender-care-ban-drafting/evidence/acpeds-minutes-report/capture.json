@@ -8,6 +8,7 @@
   "source_url": [
     "https://www.splcenter.org/resources/hate-watch/documents-reveal-adf-requested-anti-trans-research-american-college-pediatricians/"
   ],
-  "sha256_transcript": "9527e1bcdbc7aa12e340127b700efc4cbdb705d9cd15e8cc593ba68dfd31ddd5",
-  "note": "The minutes themselves are not held."
+  "sha256_transcript": "04389c9e4ea26796acc648e6ea77856050dff4e0af4cf4cab19d32331734e6ea",
+  "note": "The minutes themselves are not held.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }
