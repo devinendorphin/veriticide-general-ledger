@@ -1555,3 +1555,13 @@ No classification changes.
 
 **Done.** Nine files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30.md`. Supersedes "not backed up" in the entry above.
 Custody state unchanged; promotion is a separate decision.
+
+## 2026-12-30 (custody) — ASL-3 case file: two sources promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote both sources to verified".
+
+**Basis.** Bytes hashed; Drive copy read back with matching hashes; content checked against every quoted passage. Recorded in each item's `capture.json`.
+
+**Limits.** The Greenblatt post is the edited version of 2025-05-24. Anthropic's statement is held as Reuters quotes it. The docket dates come from a trade page.
+
+**Scope.** Custody only. No source grade, classification or claim changes. All four items in the packet are now `VERIFIED`.
