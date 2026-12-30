@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 4,
+  "item_count": 5,
   "custody_states": {
-    "VERIFIED": 4
+    "VERIFIED": 4,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -18,6 +19,13 @@
       "held": "shared",
       "grade": "P1 (the subject's own published documents)",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-launch-documents-2025-05",
+      "path": "anthropic-launch-documents-2025-05",
+      "held": "this packet",
+      "grade": "P1 (the respondent's own published documents)",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "anthropic-response-2026-12",

@@ -60,4 +60,6 @@ Endorphin, verbatim: "cut Entry 2.12 into a case file". This was done after PR #
   trust on policy changes. Neither the filing pass nor the outside read had caught it.
 - **It also found things the entry had missed in both directions:** the same two officers propose the standard and judge compliance, and the launch page lists two-party control on weight access.
 - **Outside criticism from launch week had been missed entirely.** It both supports the entry's reading and defeats any charge that the change was hidden.
-- **Not done:** an outside read, and a look at the docket after 30 December. The two new sources were backed up to Drive on Endorphin's instruction and read back, then promoted to `VERIFIED` on Endorphin's authorization.
+- **The outside read (GPT-6.3 Astra) found v0.1 had missed Anthropic's full activation report,** which the launch page links twice. Entry 2.12 had missed it too, and so had its first outside read. The charge was
+  narrowed, Move 1 withdrawn, and the falsification memo rebuilt. v0.1 had overstated the charge and also made it too easy to close.
+- **Not done:** a look at the docket after 30 December. The two new sources were backed up to Drive on Endorphin's instruction and read back, then promoted to `VERIFIED` on Endorphin's authorization.

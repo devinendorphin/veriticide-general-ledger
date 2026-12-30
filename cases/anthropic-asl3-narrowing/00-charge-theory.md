@@ -1,69 +1,86 @@
 # 00: CHARGE THEORY
 
-*Narrowed to one act (RSP v2.2, 14 May 2025), one respondent (Anthropic), one authorization chain (the RSP's own), and one gap (no outside means of checking).*
+*Narrowed to one act (RSP v2.2, 14 May 2025, and its announcement), one respondent (Anthropic), and three questions the public record leaves open.*
 
 ---
 
-## The charge, in one sentence
+## The charge
 
-**Eight days before launching Claude Opus 4, Anthropic took out of its ASL-3 Security Standard every insider who has or can request access to the systems that process model
-weights, and every state-compromised insider; called that "a minor revision"; determined that it met the standard as changed; and
-announced the standard as "activated" without saying it had just been narrowed, leaving the public no way to check whether the earlier standard was met, whether the later one
-was, or why it changed.**
+**Eight days before launching Claude Opus 4 under its ASL-3 standard, Anthropic narrowed that standard's insider-risk promise from "most" to "basic", called the revision "minor", and announced the
+standard as "activated" without saying it had just been narrowed. Its published account of its controls leaves open whether the earlier promise was met, whether the change affected
+permission to launch, and what prompted it.**
 
-The chargeable core is the **contestability gap**, the register used in `cases/palantir-ice-contestability/`.
+This is a **contestability** charge, the register used in `cases/palantir-ice-contestability/`. Here it means limited independent verification beside substantial public documentation. It does not mean that nothing could be checked.
+
+| Question | What the public can check | What it cannot |
+|---|---|---|
+| Was v2.1's promise met before 14 May? | The text of the promise | Whether it was met. No dated assessment was found |
+| Was v2.2 met at launch? | A published report that maps controls to each criterion, and mentions earlier outside audits of the "initial ASL-3 design of controls" | Whether the controls worked as described. The audits' findings, and whether any covered the final standard, are not given |
+| Why did it change? | A published rationale, which an outside critic tested and disputed | What prompted it then, and the evidence behind the risk judgment |
 
 ## What the disconfirming tests removed
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "Anthropic hid the change" | **REMOVED** | It published the new text, definitions, old scope and a reason on the updates page and in the changelog. An outsider found it from there within nine days. |
-| "The launch was unsafe" or "the new standard was inadequate" | **REMOVED** | Nothing held tests either. The declarant: "The lower bar may have been 'safe enough'" (¶35). |
-| "The bar was lowered because it could not be met" | **NOT CHARGED; an open rival** | The declarant fears it and does not know it (¶¶33–35). The CEO note (¶36) points that way. The changelog gives a different reason. |
-| "No reasons were given" (¶33) | **REMOVED** | The changelog gives one. What is missing is the internal decision record. |
-| Tier 4, veriticide proper | **DECLINED** | Recognition worked. This is the ground on which the Palantir packet declines it. |
-| Tier 3, reduction of a population | **NOT MET** | The harm at issue is a risk. The declarant knows of no Anthropic model that has "helped anyone produce or deploy a novel biological or chemical weapon" (¶53). |
-| The jailbreak and "effective remediations" question | **HELD OUT** | Three readings survive, and the public record cannot separate them (Entry 2.12, memo C11). It stays in the demand. |
-| Treatment of the declarant's concerns | **OUT OF SCOPE** | Filed as TD-011. |
+| "The public has no way to check" (this packet's v0.1) | **REMOVED** | The activation report, the published rationale and the redline give real means of checking. v0.1 had missed the report |
+| "Anthropic removed *every* insider with access" (v0.1) | **REMOVED** | The old promise covered "most" insider risk, not every insider. Some state-compromised insiders were already out. How many were newly removed is unknown |
+| "Anthropic hid the change" | **REMOVED** | It published the new text, definitions, old scope, reasons and a redline |
+| "The launch was unsafe" or "the new standard was inadequate" | **REMOVED** | Nothing held tests either. The declarant: "The lower bar may have been 'safe enough'" (¶35) |
+| "The bar was lowered because it could not be met" | **NOT CHARGED; an open rival** | The declarant fears it and does not know it (¶¶33–35) |
+| Tier 4, veriticide proper | **DECLINED** | No evidence of an attack on the ability to recognize the harm. Open documentation and prompt outside criticism point the other way |
+| Tier 3, reduction of a population | **NOT MET** | No reduction of any definable group's viability is shown. The harm at issue is a risk |
+| The jailbreak and "effective remediations" question | **HELD OUT** | A different safeguard (Entry 2.12, memo C11). Its records are in the demand, marked separate |
+| Treatment of the declarant's concerns | **OUT OF SCOPE** | Filed as TD-011 |
 
 ## The act
 
-| # | Component | Move (Entry 2.12) | Source |
+| # | Component | Move | Source |
 |---|---|---|---|
-| 1 | **The narrowing.** From "most insider risk" to "basic insider risk", defined by lack of access to "systems that process model weights" | — | RSP v2.1 and v2.2, footnote 11 [P1] |
-| 2 | **The label.** "A minor revision, amending a footnote." It describes the size of the edit. The changelog describes those removed as "the relatively small number of employees who might be capable of model theft" | Move 5 (primary); Move 6 (minimization form) | Updates page; changelog [P1] |
-| 3 | **The body text left standing.** RSP v2.2 §4.2 still lists "internal employees" among the groups in scope. Only the footnote takes out those with access | Move 5 | RSP v2.2 §4.2 [P1] |
-| 4 | **The launch label.** "Sophisticated insider risk" is out of scope, with no definition on the page. The policy defines it by access, not sophistication | Move 5 | Launch announcement, footnote 6 [P1] |
-| 5 | **The uncheckable reason.** The excluded risk "does not significantly affect the risk level". No figure, method or outside check is given | Move 4 | Changelog [P1] |
-| 6 | **The voluntary frame.** "A precautionary and provisional action." The policy required the ASL-3 safeguards once ASL-3 risk could not be ruled out | Move 1 (secondary) | Launch announcement; RSP §3.3 [P1] |
+| 1 | **The narrowing.** "Most insider risk" became "basic insider risk". The tie to "ASL-4 preparations" became "higher security levels" | — | RSP v2.1 and v2.2, footnote 11 [P1] |
+| 2 | **The word "minor".** It could describe the size of the edit, the effect on risk, or the reduction in coverage. Anthropic did not say which. The changelog argues for the second | Move 5; Move 6 (minimization form) | Updates page; changelog [P1] |
+| 3 | **The label "sophisticated".** The policy defines a "sophisticated insider" by access, not by skill. The launch announcement uses the label without the definition. The linked report gives the definition in an appendix | Move 5 | RSP v2.2; launch page, footnote 6; activation report, Appendix B [P1] |
+| 4 | **The silence about timing.** Neither the announcement nor the linked report says the exclusion was eight days old. The page links to RSP v2.2, whose changelog does | — | Launch page; activation report [P1] |
+| 5 | **The risk judgment.** The excluded risk "does not significantly affect the risk level". The reasoning is public. The evidence for the weighting is not | Move 4 | Changelog [P1] |
+
+*The move labels code the form of the wording, as Entry 2.1 did. They are not findings that a statement was false. v0.1 also coded Move 1, because Anthropic called the activation "precautionary". That is
+withdrawn: the same page says the higher standard is "required" when the threshold cannot be ruled out, and the report describes a decision, made after Claude Sonnet 3.7, to prepare early.*
 
 ## Authorization chain (the RSP's own terms; text the same in v2.1 and v2.2)
 
-1. **Change.** "Changes to this policy will be proposed by the CEO and the Responsible Scaling Officer and approved by the Board of Directors, in consultation with the Long-Term
-   Benefit Trust." (§7.1)
-2. **Compliance.** The CEO and the Responsible Scaling Officer "make the ultimate determination as to whether we have satisfied the Required Safeguards". (§4.3)
-3. **Ambiguity.** Where the policy "is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or CEO's judgment, and aim to clarify the ambiguity in
-   the next policy update". (footnote 16)
+| Step | Who |
+|---|---|
+| Propose a policy change | The CEO and the Responsible Scaling Officer (§7.1) |
+| Approve it | The Board, "in consultation with the Long-Term Benefit Trust" (§7.1) |
+| Resolve an unintended ambiguity | The Responsible Scaling Officer **or** the CEO (footnote 16) |
+| Decide whether the safeguards are met | The CEO and the Responsible Scaling Officer: "the ultimate determination" (§4.3) |
+| Receive that decision, the Safeguards Report and the feedback "before moving forward" | The Board and the Trust (§4.3) |
+| Reaffirm the safeguards at least annually | The same process (§4.3) |
+| Certify to the public that the standard is met | No one outside Anthropic is assigned this |
 
-**The same two officers propose the standard, resolve its ambiguities and decide whether it is met.** The Board approves, and the Trust, "an external body", is consulted. Whether those steps
-happened for v2.2, and what they were told, is **undetermined (U)**: none of it is in the record held.
+**Two officers hold both the power to propose the standard and the final say on whether it is met.** The policy surrounds that with Board approval, reports to the Board and Trust, staff access to reports,
+expert input, noncompliance reporting and public summaries. The system card says the *capability* report went to the Board and the Trust. Whether the security Safeguards Report did, and whether the
+Trust was consulted on v2.2, is **undetermined (U)**.
 
 ## The elements (Art. II(3))
 
 | Element | Status |
 |---|---|
-| (a) **Instrument** | **Unresolved (U).** The RSP is a justificatory instrument in the ordinary sense: compliance with it is the stated ground for deployment. That it operates "at a scale or speed exceeding that attainable by unaided human agency" is not shown. The Rubio/ICC packet withdrew "met" on the same gap. |
+| (a) **Instrument** | **Unresolved (U).** Compliance with the RSP is the stated ground for deployment. That it operates "at a scale or speed exceeding that attainable by unaided human agency" is not shown. The Rubio/ICC packet withdrew "met" on the same gap. |
 | (b) **Conscription** | Not charged. |
-| (c) **Legibility** | **Met as to the change in coverage:** Anthropic wrote both definitions. **Not shown as to a reduction** in any population's viability. |
-| (d) **Mental element** | **Knowledge of the change in coverage: met on the face of the documents.** Knowledge that the function was to render a harm undiscernable: **not shown and not charged.** |
+| (c) **Legibility** | **Met as to the change in wording:** Anthropic wrote both. **Not shown as to a reduction** in any population's viability. |
+| (d) **Mental element** | **Knowledge of the change in wording: met on the face of the documents.** Knowledge that the function was to render a harm undiscernable: **not shown and not charged.** |
 
 **Consequence.** Veriticide is not made out on this record. The act form is Art. II(2)(d), governance-exclusion form, as Entry 2.12 classifies it (SPECIMEN).
 The packet supports step one and nothing further.
 
+## The standard Anthropic set for itself
+
+The demand does not rest on an outside idea of what a company owes. RSP §7.2 commits Anthropic to disclosures "to enable examination of our actions", including summaries of Safeguards Reports and
+periodic information on "potential instances of non-compliance and other implementation challenges". The first question is which of those were met for v2.2.
+
 ## Protected interest
 
-The people who would bear the consequences if a model Anthropic could not clear of ASL-3 weapons risk were stolen. They were given a public
-standard to rely on and no means to test it.
+The people who would bear the consequences if a model Anthropic could not clear of ASL-3 weapons risk were stolen, and who were given a public standard to rely on.
 
 ## Respondent
 

@@ -1,0 +1,28 @@
+{
+  "item": "anthropic-launch-documents-2025-05",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; redirects followed; response bytes unmodified",
+  "artifacts": {
+    "activating-asl3-report-2025-05.pdf": {
+      "source_url": "https://www.anthropic.com/activating-asl3-report",
+      "description": "Activating AI Safety Level 3 Protections, full report; served from assets.claude.com/807c59454757214bfd37592d6e048079cd7a7728.pdf",
+      "http_status": 200,
+      "sha256": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+      "bytes": 507659
+    },
+    "claude-4-system-card.pdf": {
+      "source_url": "https://www.anthropic.com/claude-4-system-card",
+      "description": "Claude 4 System Card; current copy, carries its own changelog; served from assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "http_status": 200,
+      "sha256": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+      "bytes": 4976826
+    },
+    "rsp-v2.2-redline.pdf": {
+      "source_url": "https://assets.claude.com/ee775bdcf76b2e2af32d658c934f460383d07c46.pdf",
+      "description": "Official redline of RSP v2.2 against v2.1; the same bytes are served at the declaration footnote 12 address",
+      "http_status": 200,
+      "sha256": "3fd9544beb5c54583e249693f91c3cfe315fcda5479f34282623a0979ec4412e",
+      "bytes": 360631
+    }
+  }
+}
