@@ -4,8 +4,9 @@
 `docs/external-review-2026-12-29-rogue-ai-article.md`. Binaries live in `original/` and are git-ignored by convention.
 The durable record is `original/manifest.json` and `original/sha256sums.txt`.*
 
-**Custody state: HASHED-PENDING-BACKUP.** The originals were copied to Google Drive on 2026-12-30 (UTC) and read back with
-matching hashes; see `docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-incident-primaries.md`. Promotion to `VERIFIED` is a separate decision and has not been made.
+**Custody state: VERIFIED** (2026-12-30 UTC, on the operator's instruction; basis in `capture.json`). The originals were copied to Google Drive on 2026-12-30 (UTC) and read back with
+matching hashes; see `docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-incident-primaries.md`. All ten were then checked and hold
+real source content. `VERIFIED` covers custody, not the truth of what the sources say.
 
 **What was read.** OpenAI's technical report: sections II, III and VIII and the May–July timeline, in part. METR/Redwood:
 scope, instructions, reasoning and appendix passages. Anthropic: the October 9 post in full; the July 30 and September 9

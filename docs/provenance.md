@@ -1385,3 +1385,14 @@ Copied to Google Drive on the operator's instruction, 2026-12-30 (UTC), with all
 
 **Open.** The addendum's text has not had an outside read. Gemini reviewed the two answers, not the warning record, which was
 found afterwards.
+
+## 2026-12-30 — Entry 7.5 incident primaries promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote the ten sources to verified".
+
+**Basis.** Original bytes hashed; Google Drive copy read back with matching hashes
+(`docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-incident-primaries.md`); all ten sources checked and found to hold
+real content, not block or error pages. Recorded in `docs/evidence/pacing-moment-incident-primaries-2026-12-29/capture.json`.
+
+**Scope.** Those ten sources only. The rest of Entry 7.5 stays `SESSION-HELD`. No source grade, classification or claim
+changes. Git holds the hashes, not the bytes, and there is no Internet Archive snapshot.
