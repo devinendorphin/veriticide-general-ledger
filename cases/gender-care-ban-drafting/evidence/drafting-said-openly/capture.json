@@ -1,0 +1,20 @@
+{
+  "item_id": "drafting-said-openly",
+  "title": "What the groups said in public about their role (evidence for the defense)",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.breitbart.com/politics/2020/03/07/georgia-bill-would-make-child-transgender-surgeries-drugs-illegal/",
+    "https://www.ncregister.com/news/georgia-bill-would-make-transgender-treatment-for-minors-a-felony",
+    "https://www.alreporter.com/2020/03/09/senate-passes-bill-banning-treatments-surgeries-for-transgender-youth/",
+    "https://1819news.com/news/item/lawmakers-doctors-and-advocates-push-transgender-age-restriction-04-01-2022",
+    "https://www.alreporter.com/2022/09/08/eagle-forum-fighting-doj-subpoena-over-bill-targeting-trans-medical-treatment-ban/",
+    "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/committees/cmte_h_families_aging_1/meetings/cmte_h_families_aging_1_2022-05-19-0900_1395/testimony/14125/hb454.dr.andre.van.mol.proponent.pdf",
+    "https://dakotafreepress.com/2020/01/22/out-of-state-interests-persuade-gop-majority-to-advance-hb-1057/",
+    "https://womensliberationfront.org/news/south-dakotas-vulnerable-child-protection-act-passes-committee"
+  ],
+  "sha256_transcript": "4fdb11f796ed8bd9f63e6f053989cfcb1a9062df6bad9adf5488cadf663990fe",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -4,26 +4,47 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
-| 1 | ACPeds minutes: the acts were "drafted by ADF [Alliance Defending Freedom]/LC [Liberty Counsel] & ACPeds" | SPLC Hatewatch, 2023 | S1 (original not held) |
-| 2 | Members "recruited to testify" in Georgia, Alabama, Kentucky and Ohio | Same | S1 (original not held) |
-| 3 | "please do not share this with the media" | Mother Jones, 2023 | S1 (original not held) |
-| 4 | "Using them surrenders the language" | Same | S1 (original not held) |
-| 5 | Variations of the act were introduced in at least nine other states by 2020; by early 2023 at least 18 states had considered bills with closely similar language | Same | S1 |
-| 5a | Georgia: the group's lawyer wrote "our bill"; the sponsor was reported as saying she had drafted it | Same, relaying the *Atlanta Journal-Constitution* | S1; the newspaper report is S2 here |
-| 5b | A common witness list, used in several states | Same | S1 (original public, not held) |
-| 5c | ADF asked ACPeds for papers in 2014. ACPeds sought $15,000 from ADF in 2019 for a paper against the medical guideline | SPLC, quoting internal documents | S1 (original not held) |
-| 5d | Alabama (2022) and South Dakota (2023) enacted updated versions | Mother Jones | S1 |
-| 6 | Idaho enacted a "Vulnerable Child Protection Act", effective 1 January 2024 | Idaho Legislature | P1 |
-| 7 | The bans have closed clinics and forced travel for care | Human Rights Watch, 51 interviews, 2025 | S1 |
+| 0 | In committee, asked twice who wrote the findings, the sponsor said that his name was on the bill. Before that a voice, not identified, says "I did" | Recording, 2 Mar 2022, about 11:30; AL.com the same day | P1; S1 |
+| 0a | All 16 findings are in Iowa H.F. 2272, in the same order. 90% of their words match | Word comparison, `findings-word-match` | P1 (the count is ours) |
+| 0b | Alabama's 2020 bill, and its 2021 bills as filed, do not contain them | Same | P1 |
+| 1 | The judge asked who wrote the bill. The State's lawyer answered "the work product of the Legislature", and then "That's what we have to say" | Transcript, 6 May 2022, pp. 251–252 | P1 |
+| 2 | Eagle Forum of Alabama "developed proposed legislation" and "arranged for witnesses" | Gerritson declaration ¶ 6 | P1 |
+| 3 | Its general counsel proposed drafts and "helped prepare numerous expert and fact witnesses" for seven hearings | Clarke declaration ¶ 6 | P1 |
+| 4 | The Senate and House sponsors contacted the lawyer who helped to draft the bill | Johnston declaration ¶ 4 | P1 |
+| 5 | The federal government did not know "for certain" who wrote the bill until those declarations | Hearing, 14 Oct 2022, p. 10 | P1 |
+| 6 | The Legislature makes "no recordings of proceedings" | Johnston declaration ¶ 7 | P2 (see C7) |
+| 7 | The State produced no document answering the families' requests about the Legislature | Plaintiffs' brief, 2024, p. 5 | S1 (a party's account) |
+| 8 | The families' lawyers withdrew their subpoenas and paid $25,000 and $5,000 | Order, 15 Apr 2024 | P1 |
+| 9 | WPATH was made to produce its papers: 101,726 pages | Order, 27 Mar 2023; plaintiffs' brief, p. 5 | P1; S1 for the count |
+| 10 | The House sponsor: the guideline "was drafted with input from liberal activists. That's not science" | Allen release, May 2025 | P1 |
+| 11 | The Attorney General: the standards "were crafted with input from lawyers and activists" | Attorney General release, 1 May 2025 | P1 |
+| 12 | The State asked the court to admit a lawyer from ADF to its defense team in April 2024 | Motion, Doc. 470 | P1 (openly filed) |
+
+## National background
+
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| 13 | ACPeds minutes: the acts were "drafted by ADF [Alliance Defending Freedom]/LC [Liberty Counsel] & ACPeds" | SPLC Hatewatch, 2023 | S1 (original not held) |
+| 14 | Members "recruited to testify" in Georgia, Alabama, Kentucky and Ohio | Same | S1 (original not held) |
+| 15 | "please do not share this with the media" | Mother Jones, 2023 | S1 (original not held) |
+| 16 | A common witness list was used in several states. An Alabama message about it was signed by the same general counsel | Same | S1 (original not held) |
+| 17 | South Dakota, 2020: a doctor whom the report places in the working group was entered in the minutes as speaking for "self" | Dakota Free Press, copying the minutes; Mother Jones | S2 (see C6) |
+| 18 | By early 2023 at least 18 states had considered bills with closely similar language | Mother Jones | S1 |
+| 19 | Idaho enacted a "Vulnerable Child Protection Act" | Idaho Legislature | P1 |
+| 20 | The bans have closed clinics and forced travel for care | Human Rights Watch, 51 interviews, 2025 | S1 |
 
 ## Counter-evidence, kept in view
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
-| C1 | The Supreme Court upheld Tennessee's ban and found it does not classify by sex or transgender status in a way that triggers closer review | *Skrmetti* | P1 |
-| C2 | "The voices in these debates raise sincere concerns" | *Skrmetti* | P1 |
-| C3 | A 2025 federal review found the evidence for these treatments in minors weak, and accused the other side's guideline writers of suppressing evidence | HHS review | P1 (a government position, itself disputed) |
-| C4 | ADF, asked about the emails: "That's a normal part of a healthy democracy." An Idaho legislator who took the network's help, on a different bill, said much the same | Mother Jones | S1 |
-| C4a | Eagle Forum of Alabama says it acted after hearing from citizens, parents and doctors there | Mother Jones, quoting a press release | S1 |
-| C5 | South Dakota's 2020 bill, where the secrecy request was made, failed after doctors testified against it. The request did not stop a real debate | Mother Jones | S1 |
-| C6 | The opposing guideline body did something close to act 2. A review it had steered was published saying it "had no role", while its own checklist recorded its part in design, drafting and approval | HHS review, p. 175, citing *Boe v. Marshall* exhibits | P1 (a government position on court exhibits) |
+| C1 | Eagle Forum backed the bill openly from 2020, and called its involvement "no secret" in September 2022 | Alabama Political Reporter | S1 |
+| C2 | Each side had an equal number of witnesses at every one of seven hearings, and the bill was amended | Clarke declaration ¶ 5 | P2 |
+| C3 | The court held the drafting papers "unlikely to reveal or lead to any information that would help resolve the fundamental issue" | Order, 24 Oct 2022 | P1 |
+| C4 | The court had a stated reason for opening WPATH's papers: its guidelines were "part and parcel" of the families' case | Order, 27 Mar 2023 | P1 |
+| C5 | Georgia: the drafting lawyer's group was described in the press as "involved in the drafting of the bill" while the bill was pending | Breitbart, 7 Mar 2020 | S1 |
+| C6 | The South Dakota minutes also list as "self" a witness who told the committee that she spoke for her group. The entry does not show what was said aloud | Dakota Free Press; Women's Liberation Front | S2; S1 |
+| C7 | A recording of one committee meeting exists, made by an advocacy group from the Legislature's live stream. The State cited it in court | State's responses, Doc. 413-1 | P1 |
+| C7a | A hearing with witnesses was held a week before the recorded meeting. The drafters may have been named there | AL.com | S1 (no record of it held) |
+| C8 | The Supreme Court upheld Tennessee's ban, and said "The voices in these debates raise sincere concerns" | *Skrmetti* | P1 |
+| C9 | A 2025 federal review found the evidence for these treatments in minors weak, and says that WPATH steered a review published as having "had no role" from it | HHS review, p. 175 | P1 (a government position, itself disputed) |
+| C10 | ADF, asked about the emails: "That's a normal part of a healthy democracy." | Mother Jones | S1 |

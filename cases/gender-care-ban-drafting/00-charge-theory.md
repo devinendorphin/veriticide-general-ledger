@@ -2,48 +2,55 @@
 
 ## The charge
 
-**The authorship and the witness pool of a multi-state campaign were organized by the same few groups, and an internal instruction asked that this not reach the press while the bills were live.** The legislative record is where that belonged.
+**Alabama wrote 16 medical findings into law as its Legislature's own. The text had been filed in Iowa two years before. Outside advocates helped to draft the bill and prepared its witnesses. A legislator asked who wrote the findings, and then a judge asked who wrote the bill. Neither got that answer.** The standard for who should have been told is the one that the ban's own sponsor and the State's Attorney General applied to the other side in 2025.
 
 ## What the disconfirming tests removed
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "The bans caused a rise in suicide attempts" (TC-007) | **REMOVED from the charge** | Lee et al. (2024) found increases. A 2026 critique says the largest figure rests on one state with few respondents and enjoined laws. The authors stand by their work. Contested evidence cannot carry a charge |
-| "ADF was counsel of record in *L.W. v. Skrmetti*" (TB-009) | **REMOVED** | Tennessee's Attorney General defended the statute. The ledger is wrong and is corrected |
+| "Georgia hid the bill's authorship" (act 1a in v0.2) | **REMOVED** | The drafting lawyer's group was described in the press on 7 March 2020 as "involved in the drafting of the bill" |
+| "ACPeds witnesses hid their group" (act 2 in v0.2) | **REMOVED as a finding; the question stays open** | In Ohio in 2022 the witness testified on ACPeds letterhead. Whether any witness told a committee that ACPeds had helped draft a bill is **U** |
+| "The sponsor lied to the committee" | **NOT CHARGED** | He said that his name was on the bill, which was true. A voice on the recording says "I did", and whose it is has not been settled |
+| "Eagle Forum wrote the findings" | **NOT CHARGED; U** | It swore that it proposed drafts. No record held links it to the findings |
+| "The State's lawyer misled the court" | **NOT CHARGED** | His answer is correct as a matter of law, and nothing shows that he knew of the drafters. He offered to answer more detailed questions |
+| "The judge applied a double standard" | **NOT CHARGED** | The medical guideline was the families' own proposed standard, so its making was relevant. He gave that reason in writing |
+| "The bans caused a rise in suicide attempts" (TC-007) | **REMOVED** | Contested evidence cannot carry a charge |
+| "ADF was counsel of record in *L.W. v. Skrmetti*" (TB-009) | **REMOVED** | Tennessee's Attorney General defended the statute |
 | "Drafting model bills is wrongful" | **REMOVED** | It is lawful and ordinary. Groups on every side do it |
-| "Turning Point elected the legislators who passed them" (TB-005) | **NOT CHARGED** | No held evidence links a vote to that mobilization |
-| "The groups' stated reasons are a pretext" | **NOT CHARGED; U** | The emails show strategy. They do not show disbelief. If anything they show strong belief |
-| "Idaho's 2023 law was written by this group" | **REMOVED** | The shared title is the only link held. The Idaho legislator in the emails was working on a birth-certificate bill |
+| "The groups' stated reasons are a pretext" | **NOT CHARGED; U** | What is held shows strong belief |
+| "Idaho's 2023 law was written by this group" | **REMOVED** | The shared title is the only link held |
 
 ## The acts
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | Joint drafting by ADF, Liberty Counsel and ACPeds, noted in ACPeds's own minutes | — | SPLC, quoting the minutes [S1 for a P1 record] |
-| 1a | Georgia: "our bill" to the group, the sponsor's own work in the press | Concealment of authorship from the public | Mother Jones [S1 for a P1 record]. The newspaper report is relayed, not held |
-| 2 | Recruiting members as witnesses in four states for bills the group helped draft | Move 2: expert support appears independent | Same. The emails agree: a shared "witness list", and advice to find "a diversity of witnesses" |
-| 2a | ADF asking ACPeds for papers to "substantiate" its positions (2014), and ACPeds seeking $15,000 from ADF for a paper to refute the medical guideline (2019) | Move 2 again: a client and its expert, shown as two voices | SPLC, quoting internal documents [S1 for a P1 record] |
-| 3 | "Fly under the radar" | Concealment (from the press, while pending) | Mother Jones, quoting the emails [S1 for a P1 record] |
-| 4 | Advice to avoid the words "transgender", "cisgender" and "non-binary" | Move 5. It asks that the affected group not be named | Same |
-| 5 | The title "Vulnerable Child Protection Act" | Move 1, care-register | Idaho H.B. 71 [P1] |
+| 0 | The Act presents 16 findings as the Legislature's own. They match an Iowa bill of 7 February 2020 in order and in 90% of their words | Move 5: a borrowed text under an official name | Bills of both states [P1] |
+| 0a | Asked in committee who wrote them, the sponsor said that his name was on the bill, and opposed removing them | Move 2: authority asserted in place of a source | Recording [P1]; AL.com [S1] |
+| 1 | Eagle Forum of Alabama "developed proposed legislation". The Southeast Law Institute's president helped to draft it, at the request of the group and both sponsors | — | Three sworn declarations [P1] |
+| 2 | The same group arranged witnesses, and its general counsel prepared them | Move 2, if the committee was not told: support that looks self-evident because it looks independent | Same [P1]. What the committees were told is **U** |
+| 3 | Asked in court who wrote the bill, the State named only the Legislature | Move 5: an institution named in place of the people | Hearing transcript [P1] |
+| 4 | The drafting papers were never produced. The State said it did not control the Legislature's records, the federal subpoena was quashed, and a later one was withdrawn with $30,000 paid | — (each step was lawful) | Court orders [P1]; plaintiffs' brief |
+| 5 | In 2025 the House sponsor and the Attorney General faulted the opposing guideline because activists and lawyers had helped to write it | Asymmetry, set out in `03`. None of the six moves is claimed | Two official news releases [P1] |
+| 6 | National background: joint drafting by ADF, Liberty Counsel and ACPeds; recruited witnesses; "fly under the radar" | — | SPLC and Mother Jones, quoting papers not held [S1] |
 
 ## Authorization chain
 
-Drafting group → state sponsors → committee testimony → enactment by elected legislators and governors → review by the Supreme Court. **Every ban charged here was passed by a legislature with the authority to pass it.** The gap is
-upstream, in what those legislatures were told.
+Eagle Forum of Alabama and the Southeast Law Institute → the Senate and House sponsors → seven public hearings → enactment by the Legislature → the governor. **The Legislature had the authority to pass this law.** The gap is in what its members and the public were told.
 
 ## Elements (Art. II(3))
 
 | Element | Shown? | Basis |
 |---|---|---|
-| (a) Instrument | Partly | A shared bill title and shared drafting across states |
-| (b) Conscription | Yes, limited | Members "recruited to testify" for bills their own board recorded co-drafting |
-| (c) Legibility | Yes, as an aim | "Under the radar"; the instruction on words |
-| (d) Mental element | Intent to keep the drafting from the press is written. Intent toward the affected group is **U**. One message bears on it: the ACPeds director wrote that recognizing transgender people means joining "a lie akin to 2+2=5". That is a belief about the group. It is not evidence of a plan to harm it | Emails |
+| (a) Instrument | Yes | The Act, and the drafts that preceded it |
+| (b) Conscription | Partly | Witnesses were arranged and prepared by the drafter. Whether they or the committees knew how the roles fitted together is **U** |
+| (c) Legibility | Yes | The drafters appear nowhere in the State's answer to the judge. Their lawyer swore that legislators "must believe they can receive this legal assistance without fear of their consultations being open to public comment" |
+| (d) Mental element | Intent to keep the consultations confidential is sworn. Intent toward the affected group is **U** | Johnston ¶ 3 |
 
-**Protected interest:** a legislature's, and an affected minority's, ability to know who is speaking. **Respondents:** Alliance Defending Freedom; Liberty Counsel; the American College of Pediatricians. Legislators are not respondents.
+**Protected interest:** a legislature's, and an affected minority's, ability to know who is speaking.
+**Respondents:** the bill's sponsors; the State of Alabama, through its Attorney General's office; Eagle Forum of Alabama; the Southeast Law Institute. ADF, Liberty Counsel and ACPeds are asked for records only.
 
 ## Forum now
 
-- **ACTIVE:** state lobbying-disclosure and legislative-ethics bodies, which can ask who drafted a bill and who arranged its witnesses.
+- **ACTIVE:** Alabama's own legislature and ethics bodies, which can ask who drafted a bill and who prepared its witnesses.
+- **CLOSED:** *Boe v. Marshall*, which the families dropped in May 2025.
 - **DORMANT:** the equal-protection route, after *Skrmetti*.

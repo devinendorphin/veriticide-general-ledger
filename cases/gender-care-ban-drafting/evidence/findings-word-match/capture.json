@@ -1,0 +1,22 @@
+{
+  "item_id": "findings-word-match",
+  "title": "The medical findings in Alabama's law, and the earlier bills that contain them",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2022RS/PrintFiles/SB184-Enr.pdf",
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2022RS/PrintFiles/HB266-Int.pdf",
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB219-Int.pdf",
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB219-Eng.pdf",
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/SB10-Int.pdf",
+    "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/HB1-Int.pdf",
+    "https://www.legis.iowa.gov/docs/publications/LGI/88/HF2272.pdf",
+    "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2272&ga=88",
+    "https://www.legis.iowa.gov/docs/publications/LGI/89/HF193.pdf",
+    "https://ncleg.gov/Sessions/2021/Bills/Senate/PDF/S514v0.pdf"
+  ],
+  "sha256_transcript": "c0f365e06d4863a0aa9c2355003dafec9a72c45c826334be896e9cfdb343d1fc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

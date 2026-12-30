@@ -1,0 +1,4 @@
+e67a7275a5e1386a9a752f14ac7466fc57e310c7c1bb56b9b67eeb9a788432b5  committee-excerpt-audio.m4a
+92cb47cdc540d1b1ddbb945cac727c77a12b09826101b51bfe2c0244701fb27c  committee-frame.png
+065db7374b8f5ee099cfa2fb6d6667c4c7fe0ff2aa9504d1817ff1b259f8ac54  committee-exchange.txt
+d87c1b13ca92f6f1cb7b7f7264b212984c502ffff7dd2dfe4051e73070383190  alcom-march-2022.html

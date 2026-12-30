@@ -1,0 +1,58 @@
+[
+  {
+    "file": "subpoena-hearing-2022.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.191.0.pdf",
+    "sha256": "562df4f14ded82e02a7c7b6e0282b70a175a09bd5f06e89e76dfe158fb29c64e",
+    "bytes": 333670,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "order-quashing-2022.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.192.0.pdf",
+    "sha256": "7d8f138832ef4d63af19969f8cd68bfc1e55c8baaab777286aeafacf0855cbf7",
+    "bytes": 123312,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "order-wpath-subpoena.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.263.0.pdf",
+    "sha256": "4ef2de19dae203660954ffe364997d8bdb130e0c1f678c02059a243b8ea711b3",
+    "bytes": 158105,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "plaintiffs-opposition-2024.pdf",
+    "source_url": "http://files.eqcf.org/wp-content/uploads/2024/05/413-P-Corrected-Oppn-to-Eagle-Forum-Mtn-to-Quash.pdf",
+    "sha256": "4fa56c35bbf227b50e3b79b548052fa0c92b85278829de693565778eb1a17852",
+    "bytes": 550197,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "state-discovery-responses.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.413.1.pdf",
+    "sha256": "ca1071459876b53653f66cf2ec66fb83e6e9b66c5f48efd10def6eae54218e11",
+    "bytes": 329107,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "order-payment-2024.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.469.0.pdf",
+    "sha256": "04893a5bba1f8335df4fee37e58c5e8c9a848be32592dd117648a5f0fbc9eada",
+    "bytes": 144438,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "clarke-second-declaration.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.186.2.pdf",
+    "sha256": "66a9d31befecc0e1bbfdf186ab965fc8489306b4ec756c26681b687e7f6df6e4",
+    "bytes": 380352,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "adf-lawyer-admission.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.470.0.pdf",
+    "sha256": "1c0912bd70a54e4df36c1f0ed30936810433bf65fadbf605c8851d310096dd9f",
+    "bytes": 237249,
+    "captured_at": "2026-12-30"
+  }
+]

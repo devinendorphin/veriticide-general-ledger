@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-30",
-  "item_count": 7,
+  "item_count": 13,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 7
+    "HASHED-PENDING-BACKUP": 13
   },
   "items": [
     {
@@ -13,10 +13,52 @@
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
+      "item_id": "alabama-officials-2025",
+      "path": "alabama-officials-2025",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "alabama-papers-withheld",
+      "path": "alabama-papers-withheld",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "alabama-who-wrote-it",
+      "path": "alabama-who-wrote-it",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "committee-asks-sponsor",
+      "path": "committee-asks-sponsor",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "drafting-emails-report",
       "path": "drafting-emails-report",
       "held": "this packet",
       "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "drafting-said-openly",
+      "path": "drafting-said-openly",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "findings-word-match",
+      "path": "findings-word-match",
+      "held": "this packet",
+      "grade": "P1",
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {

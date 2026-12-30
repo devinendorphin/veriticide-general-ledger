@@ -1,0 +1,30 @@
+[
+  {
+    "file": "committee-excerpt-audio.m4a",
+    "source_url": "https://vimeo.com/683940881/4edaeefda2",
+    "sha256": "e67a7275a5e1386a9a752f14ac7466fc57e310c7c1bb56b9b67eeb9a788432b5",
+    "bytes": 1500867,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "committee-frame.png",
+    "source_url": "https://vimeo.com/683940881/4edaeefda2",
+    "sha256": "92cb47cdc540d1b1ddbb945cac727c77a12b09826101b51bfe2c0244701fb27c",
+    "bytes": 561563,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "committee-exchange.txt",
+    "source_url": "https://vimeo.com/683940881/4edaeefda2",
+    "sha256": "065db7374b8f5ee099cfa2fb6d6667c4c7fe0ff2aa9504d1817ff1b259f8ac54",
+    "bytes": 792,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alcom-march-2022.html",
+    "source_url": "https://www.al.com/news/2022/03/alabama-ban-on-puberty-blockers-hormones-for-minors-with-gender-dysphoria-could-advance.html",
+    "sha256": "d87c1b13ca92f6f1cb7b7f7264b212984c502ffff7dd2dfe4051e73070383190",
+    "bytes": 574042,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "item_id": "alabama-officials-2025",
+  "title": "Alabama officials on who wrote the other side's standards, May 2025",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.alabamaag.gov/attorney-general-steve-marshall-announces-victory-in-defense-of-alabamas-law-prohibiting-sex-change-procedures-for-minors/",
+    "https://www.sos.alabama.gov/newsroom/wes-allen-declares-victory-battle-liberals-alabamas-children-are-safer"
+  ],
+  "sha256_transcript": "c68db5a0ae91b1c67e3c3e88bf518d62883174f40ee2e318ef6f5032c7b097b5",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "alabama-act-2022.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2022RS/PrintFiles/SB184-Enr.pdf",
+    "sha256": "fc750d56cce3da51322d24845d6b19faeaaa6b1a4fe01ba32d3a565a342e3e83",
+    "bytes": 42840,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alabama-hb266-2022.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2022RS/PrintFiles/HB266-Int.pdf",
+    "sha256": "de8a08ad745106791ec4e7cb1c1854a759eb03d21406b5602773cba631f9647e",
+    "bytes": 44329,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alabama-sb219-2020.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB219-Int.pdf",
+    "sha256": "54b5d61d2e6c1b4255ba5dae7d41b9cf2f460a3c18d0ba4b76330079a8339619",
+    "bytes": 39235,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alabama-sb219-2020-engrossed.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB219-Eng.pdf",
+    "sha256": "b69c8c2697c63b84f8febb8916525fbf6319fe238648714f9ae9ef14909b5644",
+    "bytes": 37485,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alabama-sb10-2021.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/SB10-Int.pdf",
+    "sha256": "d4e47fb7f514122977c9704606b9ebdddc19394d6fbb60c68c6be2a0862c602d",
+    "bytes": 36005,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alabama-hb1-2021.pdf",
+    "source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/HB1-Int.pdf",
+    "sha256": "003ea97c2c81af87bad658df7e404641472d9d915460f11b42de39b1af5e018f",
+    "bytes": 39435,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "iowa-hf2272-2020.pdf",
+    "source_url": "https://www.legis.iowa.gov/docs/publications/LGI/88/HF2272.pdf",
+    "sha256": "62e630db9be66f2c86d70bcc146d2d2b64b86480cf97b37832214dddc98d04d3",
+    "bytes": 65217,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "iowa-hf2272-history.html",
+    "source_url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2272&ga=88",
+    "sha256": "847364149b06c8908c4ddc3454f1b011cb6e306a96c7c05f4defc9ee0c4312e7",
+    "bytes": 14237,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "iowa-hf193-2021.pdf",
+    "source_url": "https://www.legis.iowa.gov/docs/publications/LGI/89/HF193.pdf",
+    "sha256": "86e969b895121b679310574d4a3e66a914d60fdcf595a2ad8662fbcf8f28a99f",
+    "bytes": 64938,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "north-carolina-s514-2021.pdf",
+    "source_url": "https://ncleg.gov/Sessions/2021/Bills/Senate/PDF/S514v0.pdf",
+    "sha256": "b0589fc2f76313623f24e50d714d55554ad3109b7f7154901810d5bea664c813",
+    "bytes": 111083,
+    "captured_at": "2026-12-30"
+  }
+]

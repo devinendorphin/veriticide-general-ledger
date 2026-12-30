@@ -4,6 +4,12 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 
 | Item | What | Grade |
 |---|---|---|
+| [`committee-asks-sponsor`](evidence/committee-asks-sponsor/) | A legislator asks the sponsor who wrote the findings, 2 March 2022: audio, frame, transcription, press report | P1 |
+| [`findings-word-match`](evidence/findings-word-match/) | Alabama's findings compared with earlier Iowa, North Carolina and Alabama bills | P1 |
+| [`alabama-who-wrote-it`](evidence/alabama-who-wrote-it/) | The judge's question, and three sworn declarations by the groups that helped to draft the ban | P1 |
+| [`alabama-papers-withheld`](evidence/alabama-papers-withheld/) | The subpoena hearing, the orders for both sides, and the 2024 payment | P1 |
+| [`alabama-officials-2025`](evidence/alabama-officials-2025/) | The sponsor and the Attorney General on who wrote the opposing guideline | P1 |
+| [`drafting-said-openly`](evidence/drafting-said-openly/) | Public statements about the drafting role, kept for the defense | S1 |
 | [`acpeds-minutes-report`](evidence/acpeds-minutes-report/) | SPLC Hatewatch report quoting ACPeds board minutes of 21 January 2020 | S1 |
 | [`drafting-emails-report`](evidence/drafting-emails-report/) | Mother Jones report quoting emails among the bills' drafters | S1 |
 | [`idaho-hb71`](evidence/idaho-hb71/) | Idaho House Bill 71 (2023) and the Supreme Court's stay order, No. 23A763 | P1 |
@@ -14,4 +20,6 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 
 **Not relied on.** TC-007's suicide figures. The ledger's ADF and Heritage personnel list, which has errors. Entry 5.1's debate transcript, which concerns a speaker and not these bills.
 
-**Owed.** The ACPeds minutes and the email set themselves. The emails were later released in full by a third party, so they can be read; they contain private messages, so any capture needs a privacy decision first. The Georgia newspaper report. Committee records in Georgia, Alabama, Kentucky and Ohio, to see whether witnesses disclosed the drafting role. Any answer from ADF, Liberty Counsel or ACPeds about the minutes. ADF's general answer about the emails is held.
+**Owed.** Who first wrote the 16 findings, and how they reached Alabama. The amended Alabama bills of 2021. Records of the public hearing a week before the recorded meeting, and of the other hearings. The drafts themselves. The South Dakota minutes and audio. The ACPeds minutes and the emails, which contain private messages, so any capture needs a privacy decision first. Committee records in Georgia and Kentucky. Any answer from Liberty Counsel or ACPeds.
+
+**Kept in part.** The May 2022 hearing transcript contains families' testimony about their children. Only the cover and the two pages with the judge's question are held. The committee recording is kept only for the exchange about the findings.
