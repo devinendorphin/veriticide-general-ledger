@@ -1578,3 +1578,9 @@ SPECIMEN stands.
 **Also corrected.** The 2026-12-17 capture mistyped the address in the declaration's footnote 12 and logged a 404. The printed address works.
 
 **Analyst calls, open to the operator.** Withdrawing Move 1, which an earlier outside read had asked for. Keeping Moves 5 and 6 as labels for the form of the wording.
+
+## 2026-12-30 (custody) — ASL-3 case file: Anthropic's launch documents backed up to Drive
+
+**Decision (Endorphin):** "yes, back up the three PDFs to my Google Drive".
+
+**Done.** Five files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30-launch-documents.md`. Custody state unchanged; promotion is a separate decision.

@@ -1,0 +1,83 @@
+{
+  "receipt": "custody-receipt-drive-2026-12-30-launch-documents",
+  "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-30-anthropic-asl3-narrowing/anthropic-launch-documents-2025-05/",
+  "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+  "uploaded_at": "2026-12-30T05:37Z",
+  "readback_at": "2026-12-30T05:38Z",
+  "upload_method": "Google Drive connector create_file, one call per file; disableConversionToGoogleType=true",
+  "readback_method": "Google Drive connector download_file_content by file ID; SHA-256, MD5 and length compared with the local originals",
+  "totals": {
+    "items": 1,
+    "files": 5,
+    "matched_files": 5
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Off-platform second custodian established with readback. Promotion to VERIFIED is a separate decision and was not made.",
+  "files": [
+    {
+      "item": "anthropic-launch-documents-2025-05",
+      "file": "original/activating-asl3-report-2025-05.pdf",
+      "drive_file_id": "1Q5Cfv8v4S15GFtkkq9dZi-igDrPpjb7j",
+      "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+      "local_bytes": 507659,
+      "sha256": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+      "md5": "7a4e119126e05395ae5ded67a72d17e4",
+      "readback_bytes": 507659,
+      "readback_sha256": "df89550474a3c9870c27724bf9ee95e7e35e0e5cafb4fe843ffd8410c9cdc124",
+      "readback_md5": "7a4e119126e05395ae5ded67a72d17e4",
+      "matched": true
+    },
+    {
+      "item": "anthropic-launch-documents-2025-05",
+      "file": "original/claude-4-system-card.pdf",
+      "drive_file_id": "1WzSrrBw1Jn86POJiy8bjNRblLBLuNOYH",
+      "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+      "local_bytes": 4976826,
+      "sha256": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+      "md5": "7b0161b1a8dbe2d70c5b6392c5d7c130",
+      "readback_bytes": 4976826,
+      "readback_sha256": "5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb",
+      "readback_md5": "7b0161b1a8dbe2d70c5b6392c5d7c130",
+      "matched": true
+    },
+    {
+      "item": "anthropic-launch-documents-2025-05",
+      "file": "original/rsp-v2.2-redline.pdf",
+      "drive_file_id": "1ng6ThBj0cCeS7SlYaj5k-WBqwmAzAqcY",
+      "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+      "local_bytes": 360631,
+      "sha256": "3fd9544beb5c54583e249693f91c3cfe315fcda5479f34282623a0979ec4412e",
+      "md5": "89fbbf87bfd4a9db7a7d916062ddbdce",
+      "readback_bytes": 360631,
+      "readback_sha256": "3fd9544beb5c54583e249693f91c3cfe315fcda5479f34282623a0979ec4412e",
+      "readback_md5": "89fbbf87bfd4a9db7a7d916062ddbdce",
+      "matched": true
+    },
+    {
+      "item": "anthropic-launch-documents-2025-05",
+      "file": "original/manifest.json",
+      "drive_file_id": "1dRUZWmZZBOhBmWfC0Z7eKO74elKGkb8k",
+      "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+      "local_bytes": 1421,
+      "sha256": "db4b3c1192bba5856c4f6c8664c6e1a3b954284986d718b5683928a19de9f5ab",
+      "md5": "a1931f36ec0aa86e0d64327e94c54a71",
+      "readback_bytes": 1421,
+      "readback_sha256": "db4b3c1192bba5856c4f6c8664c6e1a3b954284986d718b5683928a19de9f5ab",
+      "readback_md5": "a1931f36ec0aa86e0d64327e94c54a71",
+      "matched": true
+    },
+    {
+      "item": "anthropic-launch-documents-2025-05",
+      "file": "original/sha256sums.txt",
+      "drive_file_id": "1XfzURwbp81nqn0i25Dv-Cr795v5aE-ra",
+      "drive_folder_id": "1zjdNs1H8WGPC2OBX-JwT5DwjLwFWsJa1",
+      "local_bytes": 279,
+      "sha256": "d4b39fdac7a637f3b95aab72467792545b5918eaf5907e5a0c708884185e1ca8",
+      "md5": "51f6289d198c0470b768cfe920c00280",
+      "readback_bytes": 279,
+      "readback_sha256": "d4b39fdac7a637f3b95aab72467792545b5918eaf5907e5a0c708884185e1ca8",
+      "readback_md5": "51f6289d198c0470b768cfe920c00280",
+      "matched": true
+    }
+  ]
+}

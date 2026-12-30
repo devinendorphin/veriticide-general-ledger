@@ -7,5 +7,5 @@
   "captured_at": "2026-12-30",
   "source_url": "https://www.anthropic.com/activating-asl3-report",
   "sha256_transcript": "ad4d8e239ff6642c5202eb2eca48914ab5b99934e9407f9f6b1d2a7b2123e6e1",
-  "note": "Page bytes are kept out of the public repo (.gitignore) and exist only in the capturing session until backed up. These are live copies of 2026-12-30, not copies from May 2025. Captured after an outside read (GPT-6.3 Astra) found the activation report missing from this packet."
+  "note": "Page bytes are kept out of the public repo (.gitignore). Second custodian: the operator's Google Drive, read back with matching hashes 2026-12-30 (../custody-receipt-drive-2026-12-30-launch-documents.json). Not promoted. These are live copies of 2026-12-30, not copies from May 2025. Captured after an outside read (GPT-6.3 Astra) found the activation report missing from this packet."
 }
