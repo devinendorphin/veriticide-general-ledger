@@ -1,0 +1,13 @@
+{
+  "item_id": "acpeds-minutes-report",
+  "title": "SPLC Hatewatch report quoting ACPeds board minutes of 21 January 2020",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.splcenter.org/resources/hate-watch/documents-reveal-adf-requested-anti-trans-research-american-college-pediatricians/"
+  ],
+  "sha256_transcript": "9527e1bcdbc7aa12e340127b700efc4cbdb705d9cd15e8cc593ba68dfd31ddd5",
+  "note": "The minutes themselves are not held."
+}

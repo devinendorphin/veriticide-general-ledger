@@ -1,0 +1,17 @@
+# SOURCE BUNDLE: FOSSIL CLIMATE SUPPRESSION
+
+Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 weaker relay.
+
+| Item | What | Grade |
+|---|---|---|
+| [`api-1998-plan`](evidence/api-1998-plan/) | Global Climate Science Communications Action Plan, 3 April 1998 | P1 |
+| [`gcc-1995-primer`](evidence/gcc-1995-primer/) | Global Climate Coalition primer, approval draft, December 1995 | P1 |
+| [`exxon-1982-primer`](evidence/exxon-1982-primer/) | Exxon CO2 "Greenhouse" Effect primer, 12 November 1982 | P1 |
+| [`exxon-communications-studies`](evidence/exxon-communications-studies/) | Peer-reviewed comparisons of Exxon's private and public statements (2017, 2023) | S1 |
+| [`congress-2024-report`](evidence/congress-2024-report/) | Joint House Oversight Democratic and Senate Budget staff report, April 2024 | S1 |
+| [`suncor-v-boulder`](evidence/suncor-v-boulder/) | Suncor Energy v. Boulder County, No. 25-170: question presented and argument report | P1 |
+| [`california-ag-suit`](evidence/california-ag-suit/) | California Attorney General, announcement of suit against oil companies, 2023 | S1 |
+
+**Not relied on.** The ledger's Koch funding totals, the White House edits of 2001–2005, the 1997 Beijing remarks and the TB-010 list of chief executives. None is captured here.
+
+**Owed.** The final published GCC primer, to compare with the draft. Approval and funding records for the 1998 plan. Exxon's own response page (its site refused the request). Brulle's 2013 funding study. The 2005 record of the White House edits.

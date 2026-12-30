@@ -1,0 +1,14 @@
+# Letter from the three dismissed researchers, published 8 October 2026
+
+*Transcript of the passages relied on. Captured 2026-12-30. The originals are held outside this public repo; `original/manifest.json` has their addresses, hashes and sizes.*
+
+A public first-hand account. It is quoted without the signatories' names.
+
+## `researchers-letter.pdf`
+
+Letter: OpenAI cannot make AI safe on its own. (withheld: the address contains the name of a person this packet does not name; it is kept with the private original)
+
+- page 1: "made our former colleagues afraid to speak"
+- page 2: "We were not the source of the leak"
+- page 2: "If conduct that was considered normal last month now constitutes grounds for sudden dismissal, everyone at OpenAI is left guessing where the line is."
+- page 3: "Our firing should not be used as a pretext for stepping away from those partnerships."

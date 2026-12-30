@@ -1,0 +1,23 @@
+{
+  "item": "rsp-v3-announcement",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "rsp-v3-post.html": {
+      "source_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+      "description": "Announcement, 24 February 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3d194017aa82e1287eaa21a0d06121ec86c6e544e45c7806aa2fdb7eda12ecaf",
+      "bytes": 189099
+    },
+    "rsp-updates.html": {
+      "source_url": "https://www.anthropic.com/rsp-updates",
+      "description": "Updates page, read 30 December 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1efb4c04ddbce7d79dfb269f1dfba542778b8c11c305c654d6a29a302544e397",
+      "bytes": 215771
+    }
+  }
+}

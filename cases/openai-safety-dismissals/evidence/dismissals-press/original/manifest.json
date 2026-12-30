@@ -1,0 +1,39 @@
+{
+  "item": "dismissals-press",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "techcrunch-10-08.html": {
+      "source_url": "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
+      "description": "TechCrunch, 8 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "abc7ea95ec5b539dd938e3daeb7bc1f59d6b5083830a4a2ac20bb4a351bcfc85",
+      "bytes": 239689
+    },
+    "newsweek-letter.html": {
+      "source_url": "https://www.newsweek.com/trio-workers-fired-openai-read-warning-letter-full-12545081",
+      "description": "Newsweek, 9\u201310 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "763abb4d5f877ecbd26f652a7208f353891b525b780580e68b032089b6d0cacb",
+      "bytes": 441873
+    },
+    "aljazeera.html": {
+      "source_url": "https://aljazeera.com/economy/2026/10/9/ex-openai-staff-say-they-were-fired-for-raising-safety-concerns",
+      "description": "Al Jazeera, 9 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "491e8839e62ea07a537e9e1b52f77fbc2f8179b2351e71257f2f07b2876671b9",
+      "bytes": 223474
+    },
+    "sfstandard.html": {
+      "source_url": "https://sfstandard.com/2026/10/24/openai-firings-safety-signal-chats/",
+      "description": "San Francisco Standard, 24 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b67b076bc7c2f30855bcf88e40b349b5aaa20843cb9063cec9fcef99ac3345e6",
+      "bytes": 321804
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item": "lee-2024",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "lee-nhb-2024.html": {
+      "source_url": "https://www.nature.com/articles/s41562-024-01979-5",
+      "description": "Article page",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4e2d64ff2a73f5200425460fd86d3ad3d736864232bf45e012bdeada217f74e1",
+      "bytes": 424415
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item": "statute-5usc403",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "5usc403.html": {
+      "source_url": "https://www.law.cornell.edu/uscode/text/5/403",
+      "description": "Statute",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "866c9f96c19541f57b1dcbb455fef030cd01f27876f94475c7f01d18b2511ed5",
+      "bytes": 84434
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "idaho-hb71",
+  "title": "Idaho House Bill 71 (2023) and the Supreme Court's stay order, No. 23A763",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0071/",
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/23a763.html"
+  ],
+  "sha256_transcript": "364976ef18130a7c99fb1ca034d572a819c1d3cfcd56df5f8c82c5fb4d6ee054",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

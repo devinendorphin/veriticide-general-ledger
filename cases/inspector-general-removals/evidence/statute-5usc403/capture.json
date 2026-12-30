@@ -1,0 +1,13 @@
+{
+  "item_id": "statute-5usc403",
+  "title": "5 U.S.C. § 403, removal of inspectors general",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.law.cornell.edu/uscode/text/5/403"
+  ],
+  "sha256_transcript": "b282c2bc3b419bf3c73743cf5ff83f662a68abc2f14edbb66f8cfbe3470460b7",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

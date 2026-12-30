@@ -1,0 +1,15 @@
+{
+  "item": "california-ag-suit",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "hoekstra-lawsuit.html": {
+      "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-lawsuit-against-oil-and-gas-companies",
+      "description": "California AG press release",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "49342a53237928b19de4b9dec9894d205599523c0df33c39b6e8d9c36476b1a9",
+      "bytes": 56770
+    }
+  }
+}

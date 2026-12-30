@@ -1,0 +1,23 @@
+{
+  "item": "does-v-musk",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fourth-circuit-stay.pdf": {
+      "source_url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/157788.pdf",
+      "description": "4th Cir. No. 25-1273, order of 28 March 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "5f012135b340216a6f0a27fce20f1ea3e7fc727c20e812b93ddb40b07fa93ffc",
+      "bytes": 301127
+    },
+    "clearinghouse-does.html": {
+      "source_url": "https://clearinghouse.net/case/46119/",
+      "description": "Civil Rights Litigation Clearinghouse summary and docket [S1]",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9ae3e7e40769d4914b76612c45d55f64662af51ff5ee066d47492c8b8a874826",
+      "bytes": 234542
+    }
+  }
+}

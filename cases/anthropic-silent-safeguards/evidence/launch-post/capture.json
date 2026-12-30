@@ -1,0 +1,13 @@
+{
+  "item_id": "launch-post",
+  "title": "Anthropic's launch post for Claude Fable 5",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+  ],
+  "sha256_transcript": "6ea9b53c2f623e5fd37b7ed3faef19af9c9b4c8b4f09acafdb50df0c9416381d",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

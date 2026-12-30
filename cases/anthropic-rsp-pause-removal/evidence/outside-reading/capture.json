@@ -1,0 +1,15 @@
+{
+  "item_id": "outside-reading",
+  "title": "TIME, the Centre for the Governance of AI, and Engadget on version 3",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/",
+    "https://governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+    "https://www.engadget.com/ai/anthropic-weakens-its-safety-pledge-in-the-wake-of-the-pentagons-pressure-campaign-183436413.html"
+  ],
+  "sha256_transcript": "38c1d6e600a0b91cde029f330f258e0cd9ba66cbc5d6f8b6f60789a9a45ffb96",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

@@ -1,0 +1,13 @@
+{
+  "item_id": "exxon-1982-primer",
+  "title": "Exxon CO2 \"Greenhouse\" Effect primer, 12 November 1982",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://insideclimatenews.org/wp-content/uploads/2015/09/1982-Exxon-Primer-on-CO2-Greenhouse-Effect.pdf"
+  ],
+  "sha256_transcript": "67d558db09a4ebcb1a88a5c85f9c3f6a75a2007c3b27d3e894694bca30c1b785",
+  "note": "The scan's text layer is badly garbled. Two passages were checked against it by eye."
+}

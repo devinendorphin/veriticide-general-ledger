@@ -1,0 +1,16 @@
+{
+  "item_id": "congress-letters",
+  "title": "Letters from members of Congress to OpenAI, August–September 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-openai-openai-hugging-face-incident.pdf",
+    "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/openai-follow-up-letter.pdf",
+    "https://cyberscoop.com/wp-content/uploads/sites/3/2026/09/2026-09-09-Hawley-Letter-to-OpenAI-re-Hugging-Face-AI-Agent-Hack.pdf",
+    "https://www.blumenthal.senate.gov/imo/media/doc/20260909_-_openai_-_cot_and_rogue_agentspdf.pdf"
+  ],
+  "sha256_transcript": "361cf71a1e246dceda46f4982cb7cbd948f8674922a60258935221d5d9789932",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

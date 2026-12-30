@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 7,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 7
+  },
+  "items": [
+    {
+      "item_id": "acpeds-minutes-report",
+      "path": "acpeds-minutes-report",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "drafting-emails-report",
+      "path": "drafting-emails-report",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "hhs-review-2025",
+      "path": "hhs-review-2025",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "hrw-2025",
+      "path": "hrw-2025",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "idaho-hb71",
+      "path": "idaho-hb71",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "lee-2024",
+      "path": "lee-2024",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "skrmetti-opinion",
+      "path": "skrmetti-opinion",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

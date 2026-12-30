@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 2,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 2
+  },
+  "items": [
+    {
+      "item_id": "does-v-musk",
+      "path": "does-v-musk",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "new-mexico-v-musk",
+      "path": "new-mexico-v-musk",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

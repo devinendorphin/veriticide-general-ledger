@@ -1,0 +1,15 @@
+{
+  "item": "hhs-review-2025",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "hhs-review.pdf": {
+      "source_url": "https://opa.hhs.gov/sites/default/files/2025-11/gender-dysphoria-report.pdf",
+      "description": "HHS report, November 2025 version",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "d0528cab39635b62e966d7e982b69702880ffb6d40985532ff9ffd9056ee1ab1",
+      "bytes": 7250605
+    }
+  }
+}

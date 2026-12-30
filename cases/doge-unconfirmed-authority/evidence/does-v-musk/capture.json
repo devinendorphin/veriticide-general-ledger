@@ -1,0 +1,14 @@
+{
+  "item_id": "does-v-musk",
+  "title": "Does 1–26 v. Musk: appeals court stay order, and case summary with docket",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/157788.pdf",
+    "https://clearinghouse.net/case/46119/"
+  ],
+  "sha256_transcript": "dcda5f652e90ea14161ad4912150fd0cc351e6f98169944f5122ea9b3c8743d8",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

@@ -1,0 +1,15 @@
+{
+  "item": "openai-hf-notice",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "oai-hf-incident.html": {
+      "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+      "description": "OpenAI",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "58fe1e977799369d0c20872e226b4dba8a1c54c301053df2465df303a591867a",
+      "bytes": 389152
+    }
+  }
+}

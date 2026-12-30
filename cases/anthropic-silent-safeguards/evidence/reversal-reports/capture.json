@@ -1,0 +1,16 @@
+{
+  "item_id": "reversal-reports",
+  "title": "Reports of the discovery and reversal, 10–11 June 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://simonwillison.net/2026/Jun/10/if-claude-fable-stops-helping-you/",
+    "https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/",
+    "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/",
+    "https://engadget.com/2192004/anthropic-walks-back-policy-sabotaging-research"
+  ],
+  "sha256_transcript": "d2edc49075a5be54c4b0ec76d9f7f96836eb6bd70ccad81baff47d36605d4d5f",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

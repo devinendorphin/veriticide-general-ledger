@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 3,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
+    "HASHED-PENDING-BACKUP": 2
+  },
+  "items": [
+    {
+      "item_id": "openai-row9-reports-2026-12-17",
+      "path": "../../../docs/evidence/openai-row9-reports-2026-12-17",
+      "held": "shared",
+      "grade": "S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture.",
+      "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
+    },
+    {
+      "item_id": "dismissals-press",
+      "path": "dismissals-press",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "researchers-letter",
+      "path": "researchers-letter",
+      "held": "this packet",
+      "grade": "P2",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

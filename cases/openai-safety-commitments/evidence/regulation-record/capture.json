@@ -1,0 +1,17 @@
+{
+  "item_id": "regulation-record",
+  "title": "OpenAI on regulation, 2023–2025, and the response to its SB 1047 letter",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.judiciary.senate.gov/imo/media/doc/2023-05-16%20-%20Bio%20&%20Testimony%20-%20Altman.pdf",
+    "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+    "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation/",
+    "https://sd11.senate.ca.gov/news/senator-wiener-responds-openai-opposition-sb-1047",
+    "https://techcrunch.com/2024/08/21/openais-opposition-to-californias-ai-law-makes-no-sense-says-state-senator/"
+  ],
+  "sha256_transcript": "734e8b50553bba9e52f22e35465d750123de43b2fa5237b036ce79eb157a9139",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

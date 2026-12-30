@@ -1,0 +1,23 @@
+{
+  "item": "suncor-v-boulder",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "qp.pdf": {
+      "source_url": "https://www.supremecourt.gov/qp/25-00170qp.pdf",
+      "description": "Supreme Court question presented",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "959c6afdf1adfc5fd76a5105fd396ac3af730186d142df312b4976ccd1d91eff",
+      "bytes": 372102
+    },
+    "scotusblog-2026-10.html": {
+      "source_url": "https://www.scotusblog.com/2026/10/supreme-court-to-consider-whether-suit-may-go-forward-seeking-to-hold-energy-companies-liable-fo/",
+      "description": "SCOTUSblog report",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b2fb09f8906bd006b1b71f8df3fcb0d8aa3d60a46f4c72b5fdb8584541a3d59c",
+      "bytes": 468579
+    }
+  }
+}

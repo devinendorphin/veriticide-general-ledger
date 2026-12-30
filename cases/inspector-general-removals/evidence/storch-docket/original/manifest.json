@@ -1,0 +1,15 @@
+{
+  "item": "storch-docket",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "clearinghouse-46107.html": {
+      "source_url": "https://clearinghouse.net/case/46107/",
+      "description": "Civil Rights Litigation Clearinghouse",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a041f8df463949dc69f7ff5a318a30d13a50d95110d000b7a8d23a592e5bf76e",
+      "bytes": 205922
+    }
+  }
+}

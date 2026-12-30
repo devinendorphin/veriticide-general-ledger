@@ -1,0 +1,15 @@
+{
+  "item_id": "superalignment-pledge",
+  "title": "The 20% compute pledge and reporting on its end",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/introducing-superalignment/",
+    "https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/",
+    "https://techcrunch.com/2024/05/18/openai-created-a-team-to-control-superintelligent-ai-then-let-it-wither-source-says/"
+  ],
+  "sha256_transcript": "08eb795df0a99cdff29862bdb10c50bceee17a617118178b310a586870e7f446",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

@@ -1,0 +1,13 @@
+{
+  "item_id": "slaughter-report",
+  "title": "NPR on Trump v. Slaughter, 29 June 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.npr.org/2026/06/29/nx-s1-5816232/supreme-court-ftc-independent-agencies-humphreys-executor"
+  ],
+  "sha256_transcript": "7c0aefff8d078eea784b3746ecacaaf989dd63dcc76a2fe880ab2d3bb77de2c6",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

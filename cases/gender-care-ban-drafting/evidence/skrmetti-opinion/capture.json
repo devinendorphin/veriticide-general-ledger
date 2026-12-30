@@ -1,0 +1,13 @@
+{
+  "item_id": "skrmetti-opinion",
+  "title": "United States v. Skrmetti (18 June 2025)",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf"
+  ],
+  "sha256_transcript": "f35a9b5896839d57f239bc395e115f53afc82821dce4598a19edc7d49f6147b0",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

@@ -1,0 +1,23 @@
+{
+  "item": "idaho-hb71",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "idaho-hb71.html": {
+      "source_url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0071/",
+      "description": "Idaho Legislature bill page",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "209bf0a418152a3c03f28420f83ef02b1d0caf2a9d438f01656975a158e91031",
+      "bytes": 103650
+    },
+    "poe-scotus-docket.html": {
+      "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/23a763.html",
+      "description": "Supreme Court docket, Labrador v. Poe",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "7b482ac1256693aaa1e8308297463545f18e6f7c111a5b27e30cd1bcca791612",
+      "bytes": 23766
+    }
+  }
+}

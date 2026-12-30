@@ -1,0 +1,14 @@
+{
+  "item_id": "suncor-v-boulder",
+  "title": "Suncor Energy v. Boulder County, No. 25-170: question presented and argument report",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.supremecourt.gov/qp/25-00170qp.pdf",
+    "https://www.scotusblog.com/2026/10/supreme-court-to-consider-whether-suit-may-go-forward-seeking-to-hold-energy-companies-liable-fo/"
+  ],
+  "sha256_transcript": "734ac8f15716ec0907777c1cea892061877349addb0171d0cc7cb33c929f89c6",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

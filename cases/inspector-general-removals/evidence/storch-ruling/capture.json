@@ -1,0 +1,13 @@
+{
+  "item_id": "storch-ruling",
+  "title": "Storch v. Hegseth, Memorandum Opinion, 24 September 2025 (Doc. 54)",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2025cv00415/277385/54/0.pdf"
+  ],
+  "sha256_transcript": "641c37804eb9bcd4e9d634388925f9fbf006d9bc1e4128ac66f56069c9c4e05d",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

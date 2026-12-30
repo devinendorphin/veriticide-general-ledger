@@ -1,0 +1,15 @@
+{
+  "item_id": "preparedness-framework",
+  "title": "OpenAI's Preparedness Framework, beta (2023) and version 2 (2025)",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://openai.com/index/updating-our-preparedness-framework/"
+  ],
+  "sha256_transcript": "bc5bfdfda1d50191bd4f6f46dec4c2c032a9681caee0da81b74838174a5c5f2e",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

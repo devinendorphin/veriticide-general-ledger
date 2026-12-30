@@ -1,0 +1,15 @@
+{
+  "item": "gcc-1995-primer",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "ucs-dossier7-gcc.pdf": {
+      "source_url": "https://www.ucsusa.org/sites/default/files/attach/2015/07/Climate-Deception-Dossier-7_GCC-Climate-Primer.pdf",
+      "description": "GCC primer with Mobil and AIAM cover memos",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "837d384853834872b75eb284d0a4f6f8602889091f3f7ac565b02ddadd0ebfac",
+      "bytes": 3307175
+    }
+  }
+}

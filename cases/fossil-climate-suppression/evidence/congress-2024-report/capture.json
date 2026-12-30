@@ -1,0 +1,13 @@
+{
+  "item_id": "congress-2024-report",
+  "title": "Joint House Oversight Democratic and Senate Budget staff report, April 2024",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.budget.senate.gov/imo/media/doc/fossil_fuel_report1.pdf"
+  ],
+  "sha256_transcript": "bb3c06229430d637e1ffc1e45448119b937f9ae41079ac8608f845006ad11424",
+  "note": "A partisan staff report. It is used for the company documents it quotes, not for its adjectives."
+}

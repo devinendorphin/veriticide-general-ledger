@@ -1,0 +1,15 @@
+{
+  "item": "launch-post",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fable5-news2.html": {
+      "source_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "description": "Launch post",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8d6f607c9272c0fdf5d75320e19a4f6ad108e63874ca443112c257d5a9fe5054",
+      "bytes": 269521
+    }
+  }
+}

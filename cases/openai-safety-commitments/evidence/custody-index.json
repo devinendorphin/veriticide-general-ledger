@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 5,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 5
+  },
+  "items": [
+    {
+      "item_id": "critics-subpoenas",
+      "path": "critics-subpoenas",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "leaving-agreements",
+      "path": "leaving-agreements",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "preparedness-framework",
+      "path": "preparedness-framework",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "regulation-record",
+      "path": "regulation-record",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "superalignment-pledge",
+      "path": "superalignment-pledge",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

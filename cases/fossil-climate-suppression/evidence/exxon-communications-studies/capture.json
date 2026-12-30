@@ -1,0 +1,14 @@
+{
+  "item_id": "exxon-communications-studies",
+  "title": "Peer-reviewed comparisons of Exxon's private and public statements (2017, 2023)",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://iopscience.iop.org/article/10.1088/1748-9326/aa815f",
+    "https://news.harvard.edu/gazette/story/2023/01/harvard-led-analysis-finds-exxonmobil-internal-research-accurately-predicted-climate-change/"
+  ],
+  "sha256_transcript": "b6afc14eb559addf5a5bb9aa4e2c4a700b69f00e8ef00edd5c12763d3bd8ee67",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

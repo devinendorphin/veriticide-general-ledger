@@ -1,0 +1,13 @@
+{
+  "item_id": "storch-docket",
+  "title": "Docket and case summary for Storch v. Hegseth through December 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://clearinghouse.net/case/46107/"
+  ],
+  "sha256_transcript": "b08a38799a9309d5c1919e2df2a89703e2888ca96c491bf79fd50401056c6430",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

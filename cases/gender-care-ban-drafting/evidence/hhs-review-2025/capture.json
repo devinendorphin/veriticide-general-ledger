@@ -1,0 +1,13 @@
+{
+  "item_id": "hhs-review-2025",
+  "title": "HHS review, Treatment for Pediatric Gender Dysphoria",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://opa.hhs.gov/sites/default/files/2025-11/gender-dysphoria-report.pdf"
+  ],
+  "sha256_transcript": "63288826b65610c5cd44c6bba644b4bafbaaa6b528e796346337e1351e5ddcfe",
+  "note": "Held as counter-evidence."
+}

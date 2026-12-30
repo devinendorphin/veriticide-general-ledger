@@ -1,0 +1,15 @@
+{
+  "item": "exxon-1982-primer",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "exxon-1982-primer.pdf": {
+      "source_url": "https://insideclimatenews.org/wp-content/uploads/2015/09/1982-Exxon-Primer-on-CO2-Greenhouse-Effect.pdf",
+      "description": "Exxon Research and Engineering primer and cover letter",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "50e7a9193c7fbc18a873465bcc59ea96c5f89b35e604fb358057df4f4aeb8637",
+      "bytes": 13680702
+    }
+  }
+}

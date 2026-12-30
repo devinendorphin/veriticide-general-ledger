@@ -1,0 +1,15 @@
+{
+  "item": "researchers-letter",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "researchers-letter.pdf": {
+      "source_url": "withheld: the address contains the name of a person this packet does not name; it is kept with the private original",
+      "description": "Letter: OpenAI cannot make AI safe on its own",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "d742e7707990553b3c5e5a396f3eec8621031f0bd7b18d68ffbcd660c008cb3f",
+      "bytes": 149938
+    }
+  }
+}

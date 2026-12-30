@@ -1,0 +1,31 @@
+{
+  "item": "preparedness-framework",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "pf-beta.pdf": {
+      "source_url": "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+      "description": "Beta, December 2023",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398",
+      "bytes": 27448530
+    },
+    "pf-v2.pdf": {
+      "source_url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "description": "Version 2, 15 April 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "fae6e4cc6f7212a010bb9348fc0cde1fe711b9cad426c6a99db97740ee52729b",
+      "bytes": 170399
+    },
+    "pf-v2-post.html": {
+      "source_url": "https://openai.com/index/updating-our-preparedness-framework/",
+      "description": "Announcement",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8a9d5d1350d94a160099d1cabb1b0b085fa74c78e7679a7019cc3db1de16af4e",
+      "bytes": 317516
+    }
+  }
+}

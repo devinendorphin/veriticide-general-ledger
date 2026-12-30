@@ -1,0 +1,15 @@
+{
+  "item": "critics-subpoenas",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fortune-encode2.html": {
+      "source_url": "https://fortune.com/2025/10/10/a-3-person-policy-non-profit-that-worked-on-californias-ai-safety-law-is-publicly-accusing-openai-of-intimidation-tactics/",
+      "description": "Fortune, 10 October 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ab96f22940303c11455dd08abfd55ff502a732a67e32ab882d19120ef2b7f273",
+      "bytes": 467578
+    }
+  }
+}

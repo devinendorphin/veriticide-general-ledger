@@ -1,0 +1,14 @@
+{
+  "item_id": "new-mexico-v-musk",
+  "title": "New Mexico v. Musk: opinion on the motion to dismiss, and case summary",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.justsecurity.org/wp-content/uploads/2025/05/musk-doge-appointments-clause-district-court-dc-may-27-2025.pdf",
+    "https://clearinghouse.net/case/46121/"
+  ],
+  "sha256_transcript": "df2cd3098ab39e3723b2e04e0a99cada478f9c65d0d28644b7027aac524f3118",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

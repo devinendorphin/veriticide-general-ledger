@@ -1,0 +1,13 @@
+{
+  "item_id": "california-ag-suit",
+  "title": "California Attorney General, announcement of suit against oil companies, 2023",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-lawsuit-against-oil-and-gas-companies"
+  ],
+  "sha256_transcript": "bce502f514ea1f3d25f3a4b02711d1403bd27f60164205cbe274be28167522de",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

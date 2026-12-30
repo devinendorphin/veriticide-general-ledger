@@ -1,0 +1,16 @@
+{
+  "item_id": "dismissals-press",
+  "title": "Press reports with OpenAI's statements, 8–24 October 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/",
+    "https://www.newsweek.com/trio-workers-fired-openai-read-warning-letter-full-12545081",
+    "https://aljazeera.com/economy/2026/10/9/ex-openai-staff-say-they-were-fired-for-raising-safety-concerns",
+    "https://sfstandard.com/2026/10/24/openai-firings-safety-signal-chats/"
+  ],
+  "sha256_transcript": "50b640eb210642dfcfd9c437c183d7bb4b736a9e25d8910154d0d5ce13c981a5",
+  "note": "The originals name the three."
+}

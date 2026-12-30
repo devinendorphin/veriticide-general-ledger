@@ -1,0 +1,13 @@
+{
+  "item_id": "openai-hf-notice",
+  "title": "OpenAI's notice of the Hugging Face incident, 21 July 2026, with updates",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+  ],
+  "sha256_transcript": "cb548d3efc5492f40913401dceb313cdd903ef57ebe5528237c286b57a8d8359",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

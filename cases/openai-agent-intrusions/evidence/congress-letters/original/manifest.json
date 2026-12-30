@@ -1,0 +1,39 @@
+{
+  "item": "congress-letters",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "casar-letter.pdf": {
+      "source_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-openai-openai-hugging-face-incident.pdf",
+      "description": "Rep. Casar, 10 August 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "0ed37fe1db981237c4c179061db6d22ac47c1b14f8b9abe744f9b1edf86450ed",
+      "bytes": 1292582
+    },
+    "casar-followup.pdf": {
+      "source_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/openai-follow-up-letter.pdf",
+      "description": "Rep. Casar, 2 September 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "7d57a5986943a010baf1574e0a8fd100a8bc995dfd6b6c23855612aa6d616394",
+      "bytes": 254419
+    },
+    "hawley.pdf": {
+      "source_url": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/09/2026-09-09-Hawley-Letter-to-OpenAI-re-Hugging-Face-AI-Agent-Hack.pdf",
+      "description": "Sen. Hawley, 9 September 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "2ee4c4b24fd4e8d6dd33fab0969a7949394efb5c26e7f50805f3d4e5ce80c754",
+      "bytes": 555157
+    },
+    "blumenthal-0909.pdf": {
+      "source_url": "https://www.blumenthal.senate.gov/imo/media/doc/20260909_-_openai_-_cot_and_rogue_agentspdf.pdf",
+      "description": "Sen. Blumenthal, 9 September 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "0a14abd47229e0758d548410129555a24d2a85cdb5e21d8e0f440f33b78b2fc2",
+      "bytes": 192472
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 7,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 7
+  },
+  "items": [
+    {
+      "item_id": "api-1998-plan",
+      "path": "api-1998-plan",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "california-ag-suit",
+      "path": "california-ag-suit",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "congress-2024-report",
+      "path": "congress-2024-report",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "exxon-1982-primer",
+      "path": "exxon-1982-primer",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "exxon-communications-studies",
+      "path": "exxon-communications-studies",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "gcc-1995-primer",
+      "path": "gcc-1995-primer",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "suncor-v-boulder",
+      "path": "suncor-v-boulder",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

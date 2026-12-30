@@ -1,0 +1,13 @@
+{
+  "item_id": "researchers-letter",
+  "title": "Letter from the three dismissed researchers, published 8 October 2026",
+  "grade": "P2",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "withheld: the address contains the name of a person this packet does not name; it is kept with the private original"
+  ],
+  "sha256_transcript": "ed5b4bef0d0aa8df70515032ae32bdfcea25e7f1811a71985bb6e3febc9280f4",
+  "note": "A public first-hand account. It is quoted without the signatories' names."
+}
