@@ -4,7 +4,8 @@
 (`docs/external-review-2026-12-30-entry-7-5-addendum.md`). They are kept apart from the 2026-12-29 store so that its `VERIFIED`
 record is not altered. Binaries are git-ignored; `original/manifest.json` and `original/sha256sums.txt` are tracked.*
 
-**Custody state: HASHED-PENDING-BACKUP.** No off-platform copy yet.
+**Custody state: HASHED-PENDING-BACKUP.** Copied to Google Drive on 2026-12-30 (UTC) and read back with matching hashes; see
+`docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-supplement.md`. Promotion to `VERIFIED` is a separate decision and has not been made.
 
 **What was read.** Meta's retrospective: in full. Anthropic, August 31: in full. Anthropic, October 23: summary sections and the
 passages on resampling. UK AISI, August 4: most of the page. UK AISI's later investigation: in part. METR's Anthropic assessment:

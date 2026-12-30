@@ -1420,6 +1420,7 @@ check added Anthropic's earlier signals (its August 31 post) and OpenAI's monito
 addendum. No classification changes.
 
 **Custody.** Six further sources hashed at `docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30/`
-(`HASHED-PENDING-BACKUP`).
+(`HASHED-PENDING-BACKUP`). Copied to Google Drive the same day on the operator's instruction, all 8 files read back and matched:
+`docs/evidence/custody-receipt-drive-2026-12-30-pacing-moment-supplement.md`. Not promoted.
 
 **Open.** The revised text has not had an outside read.
