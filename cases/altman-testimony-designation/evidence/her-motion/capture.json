@@ -1,0 +1,13 @@
+{
+  "item_id": "her-motion",
+  "title": "Doc. 165, her motion for release, with the filings on it",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.165.0.pdf"
+  ],
+  "sha256_transcript": "02b6bf48cb490c9da41e274cb7258e41144f28d124567cc7be0c6e20c8957699",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

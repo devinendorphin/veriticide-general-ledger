@@ -9,8 +9,8 @@ Anthropic can give either one.
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "He was retaliated against" | **REMOVED** | He does not claim to know it. He was promoted after a leave |
-| "Leadership ignored him" | **NARROWED** | He says the concerns were "listened to". What he says was missing is change, reasons and a record |
+| "Sharma was retaliated against" | **REMOVED** | Sharma does not claim to know it, and was promoted after a leave |
+| "Leadership ignored Sharma" | **NARROWED** | Sharma says the concerns were "listened to". What was missing, on this account, is change, reasons and a record |
 | "Staff were silenced" | **REMOVED** | No act of silencing is described. Others' fear is second-hand |
 | "The concerns prove the policy was broken" | **REMOVED** | They raise the possibility. The merits are the sibling packet's question |
 

@@ -1,0 +1,23 @@
+{
+  "item": "congress-letters",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "garcia-krishnamoorthi-2025-08-06.pdf": {
+      "source_url": "https://krishnamoorthi.house.gov/sites/evo-subsites/krishnamoorthi.house.gov/files/evo-media-document/2025-08-06.garcia-krishnamoorthi-to-flock-re-lpr-tech-and-tracking.pdf",
+      "description": "House letter, 6 August 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "d3e201e6b4918da4c0c9b8a2d31bb0154dec40bfe2c2fb1cdc20aac915ecd9e5",
+      "bytes": 230399
+    },
+    "hawley.html": {
+      "source_url": "https://www.hawley.senate.gov/?p=7078",
+      "description": "Senate letter, August 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "49d244d84099c883ad3aa615043889c3cd394b6ec1de31557d39c16ba3f73a4c",
+      "bytes": 253333
+    }
+  }
+}

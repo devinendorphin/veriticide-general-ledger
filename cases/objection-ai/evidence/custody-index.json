@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 2,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 2
+  },
+  "items": [
+    {
+      "item_id": "press-reports",
+      "path": "press-reports",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "site-shell",
+      "path": "site-shell",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

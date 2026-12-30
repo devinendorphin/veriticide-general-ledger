@@ -1,0 +1,15 @@
+{
+  "item_id": "microsoft-reports",
+  "title": "Microsoft's 2020 pledge and its 2024 and 2026 report posts",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/",
+    "https://blogs.microsoft.com/on-the-issues/2024/05/15/microsoft-environmental-sustainability-report-2024/",
+    "https://blogs.microsoft.com/on-the-issues/?p=67696"
+  ],
+  "sha256_transcript": "1c2ddd285347d48b7729791a087e3d92d61e0296de0e952222842dc39a93dd2e",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

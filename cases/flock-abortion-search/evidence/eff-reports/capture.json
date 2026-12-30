@@ -1,0 +1,14 @@
+{
+  "item_id": "eff-reports",
+  "title": "Electronic Frontier Foundation reports, from public records and Flock logs",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it",
+    "https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down"
+  ],
+  "sha256_transcript": "4c915b15178dd45a2d545ca00702a2ec09c110931684a0f721c7c40bcb6bbe10",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

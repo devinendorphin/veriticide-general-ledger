@@ -1,0 +1,14 @@
+{
+  "item_id": "flock-statements",
+  "title": "Flock Safety's statement of 19 June 2025 and its announced changes",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://haveibeenflocked.com/blog/the-platform/flock-blog-statement-network-sharing.pdf",
+    "https://www.flocksafety.com/blog/ensuring-local-compliance"
+  ],
+  "sha256_transcript": "0d8b3b8ddfce58169ae0d4d955fc25e24420de69403c339d054dfc48ab92f361",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

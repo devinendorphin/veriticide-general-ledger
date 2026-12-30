@@ -1,0 +1,30 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 3,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 3
+  },
+  "items": [
+    {
+      "item_id": "anthropic-electricity",
+      "path": "anthropic-electricity",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "google-2026",
+      "path": "google-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "microsoft-reports",
+      "path": "microsoft-reports",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

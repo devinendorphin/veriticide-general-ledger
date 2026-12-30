@@ -1,0 +1,15 @@
+{
+  "item": "her-motion",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doc165.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.165.0.pdf",
+      "description": "Doc. 165, 30 October 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "6ba348e3f02bec7188a1a09422de4045fd8b2716c8176ab6598ef56834dd1ff3",
+      "bytes": 143617
+    }
+  }
+}

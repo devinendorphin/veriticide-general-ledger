@@ -1,0 +1,39 @@
+{
+  "item": "court-orders",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doc028.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.28.0.pdf",
+      "description": "Doc. 28, consent protective order",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "8e6a2794f182ac404be9d163bdcdc91aaa482d3008fd83b2fe08ff50b17d450a",
+      "bytes": 203946
+    },
+    "doc160.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.160.0.pdf",
+      "description": "Doc. 160, memorandum and order, 19 October 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "4e3395a9b7c87621ce94e892cf386d292cf5e48c8a2c471fe8268f2dde81ae7c",
+      "bytes": 309937
+    },
+    "doc161.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.161.0.pdf",
+      "description": "Doc. 161, order of dismissal",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "2036663d6bb6e40e903672407c0b95a150eafb1ee3e4492cdecb04285e6e7394",
+      "bytes": 157548
+    },
+    "docket-desc.html": {
+      "source_url": "https://www.courtlistener.com/docket/69520118/altman-v-altman/?order_by=desc",
+      "description": "Docket, with the text of Doc. 179",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4651b64d706ba432d266a1d86d8d859e42e86c2cc8f126fd878e8a571d495c37",
+      "bytes": 657642
+    }
+  }
+}

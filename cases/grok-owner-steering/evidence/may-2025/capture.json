@@ -1,0 +1,15 @@
+{
+  "item_id": "may-2025",
+  "title": "Reports of the May 2025 change, quoting xAI",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://techcrunch.com/2025/05/15/xai-blames-groks-obsession-with-white-genocide-on-an-unauthorized-modification/",
+    "https://www.theregister.com/2025/05/16/grok_white_genocide_ai",
+    "https://www.nbcnews.com/news/amp/rcna207222"
+  ],
+  "sha256_transcript": "e829795a65e67a204ef11403ea2bd1411f050b749eaf201846e8509227f6e832",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

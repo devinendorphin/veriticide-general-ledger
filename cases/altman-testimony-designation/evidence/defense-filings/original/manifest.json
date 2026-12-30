@@ -1,0 +1,23 @@
+{
+  "item": "defense-filings",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doc155.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.155.0.pdf",
+      "description": "Doc. 155, 16 October 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "40f19675d8f7208c9d5677b95286e62700a88e9cedba5eb828212393d9fcc794",
+      "bytes": 179203
+    },
+    "doc170.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.170.0.pdf",
+      "description": "Doc. 170, 13 November 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "c3b0eb3587212468b25d5b14c787c2e61d4a7e5a8af44a4a8032a187a7fcbbfc",
+      "bytes": 263469
+    }
+  }
+}

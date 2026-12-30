@@ -1,0 +1,14 @@
+{
+  "item_id": "congress-letters",
+  "title": "Letters to Flock from members of Congress",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://krishnamoorthi.house.gov/sites/evo-subsites/krishnamoorthi.house.gov/files/evo-media-document/2025-08-06.garcia-krishnamoorthi-to-flock-re-lpr-tech-and-tracking.pdf",
+    "https://www.hawley.senate.gov/?p=7078"
+  ],
+  "sha256_transcript": "1a216243cf7c86b6c1f3603a8c04caddedbf5f6a8debb12fbeb7a83f48992b40",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

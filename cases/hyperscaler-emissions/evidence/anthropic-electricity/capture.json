@@ -1,0 +1,13 @@
+{
+  "item_id": "anthropic-electricity",
+  "title": "Anthropic's pledge on electricity prices, for the symmetry table",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/news/covering-electricity-price-increases"
+  ],
+  "sha256_transcript": "153b0ac3a892300316e61389e7d631363badb0fe9e78e7ed22a4b26e585bbc54",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

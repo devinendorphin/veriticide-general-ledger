@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-30",
+  "item_count": 2,
+  "custody_states": {
+    "HASHED-PENDING-BACKUP": 2
+  },
+  "items": [
+    {
+      "item_id": "july-2025",
+      "path": "july-2025",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "may-2025",
+      "path": "may-2025",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    }
+  ]
+}

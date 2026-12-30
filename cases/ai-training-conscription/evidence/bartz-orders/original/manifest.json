@@ -1,0 +1,23 @@
+{
+  "item": "bartz-orders",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "bartz-order-sj.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_4.pdf",
+      "description": "Order on fair use, 23 June 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "458c54b9ae7e85951610fcf5c55da31ae1c12f993b588d8eb82899e14b35e150",
+      "bytes": 308689
+    },
+    "bartz-680.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf",
+      "description": "Doc. 680, final approval, 20 July 2026",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "f6744e7b273e5db8f541ebe08ae81ffb5efea4945185c2ac4bc7e3c1a43d385b",
+      "bytes": 376558
+    }
+  }
+}

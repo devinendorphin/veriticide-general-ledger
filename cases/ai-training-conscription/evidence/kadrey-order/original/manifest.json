@@ -1,0 +1,15 @@
+{
+  "item": "kadrey-order",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "kadrey-598.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0_1.pdf",
+      "description": "Summary judgment order",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "7f7710963cd80a6adb6da8077e4d6eb2598c141a27ecdccf7f05b9855957f95c",
+      "bytes": 349841
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item_id": "google-2026",
+  "title": "Google's 2026 environmental report posts, and a trade-press report of its data",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://blog.google/company-news/outreach-and-initiatives/sustainability/2026-environmental-report/",
+    "https://sustainability.google/google-2026-environmental-report/",
+    "https://trellis.net/article/googles-ai-expansion-weighs-heavily-on-climate-goals/"
+  ],
+  "sha256_transcript": "d0ce099f8e5c1b864b0f8d91f0c73134ecebe0dfaf85ecd3e36b46c604a19503",
+  "note": "Google's posts are P1. The 18% and 80% figures come from Trellis, which is S1."
+}

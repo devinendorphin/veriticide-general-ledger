@@ -1,0 +1,13 @@
+{
+  "item_id": "kadrey-order",
+  "title": "Kadrey v. Meta, N.D. Cal. No. 3:23-cv-03417, Doc. 598, 25 June 2025",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0_1.pdf"
+  ],
+  "sha256_transcript": "ca0ae4082e46152046992875b50cf3b4531572021eea1bd0b29fea4f92e405de",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

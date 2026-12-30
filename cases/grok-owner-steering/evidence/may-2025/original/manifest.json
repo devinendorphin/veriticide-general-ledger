@@ -1,0 +1,31 @@
+{
+  "item": "may-2025",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "techcrunch-may.html": {
+      "source_url": "https://techcrunch.com/2025/05/15/xai-blames-groks-obsession-with-white-genocide-on-an-unauthorized-modification/",
+      "description": "TechCrunch, 15 May 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e7095e0f6d6b458f42beee790af4db74ede6771795315e572c2e051b392d32ea",
+      "bytes": 237430
+    },
+    "theregister.html": {
+      "source_url": "https://www.theregister.com/2025/05/16/grok_white_genocide_ai",
+      "description": "The Register",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e696dc3f6eeb897e5540d99387d4c1fee57b61d8a844a1f423a8d172fb43803c",
+      "bytes": 194362
+    },
+    "nbc-grok.html": {
+      "source_url": "https://www.nbcnews.com/news/amp/rcna207222",
+      "description": "NBC News / CNBC",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "dd33dd4067e88a863f1a0189931b0fe2792166bcc53288b6e3f063d14fa365fc",
+      "bytes": 375690
+    }
+  }
+}

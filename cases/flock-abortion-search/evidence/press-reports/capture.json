@@ -1,0 +1,15 @@
+{
+  "item_id": "press-reports",
+  "title": "404 Media on the same records, and Fortune on Flock's funding and data terms",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.404media.co/a-texas-cop-searched-license-plate-cameras-nationwide-for-a-woman-who-got-an-abortion/",
+    "https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/",
+    "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/"
+  ],
+  "sha256_transcript": "22c0dc13780b409246f7a8b92c73c2fd5480cab878b2ba989cd4fb497ed3d31c",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

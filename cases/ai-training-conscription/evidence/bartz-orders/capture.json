@@ -1,0 +1,14 @@
+{
+  "item_id": "bartz-orders",
+  "title": "Bartz v. Anthropic, N.D. Cal. No. 3:24-cv-05417: summary judgment order and final approval",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_4.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf"
+  ],
+  "sha256_transcript": "8fd0c9c6ad71224d46fef4ace46aa2048224d05e751554dbbd285d36072e9229",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

@@ -2,17 +2,17 @@
 
 ## The defenses, at their strongest
 
-**"One unhappy former employee."** One, under oath, who led the relevant team, and who volunteers facts that hurt his own account.
+**"One unhappy former employee."** One, under oath, who led the relevant team, and who volunteers facts that hurt the account.
 
-**"He was heard. He was not agreed with."** This may be the whole truth. It would still leave §7.1's records to be produced.
+**"Sharma was heard, and not agreed with."** This may be the whole truth. It would still leave §7.1's records to be produced.
 
-**"He never used the formal channel."** Possible. The declaration does not say he filed a §7.1 report. If he did not, the charge narrows to whether raising it with the Chief Safety Officer should have counted.
+**"The formal channel was never used."** Possible. The declaration does not say a §7.1 report was filed. If none was, the charge narrows to whether raising it with the Chief Safety Officer should have counted.
 
 **"Emojis are how a large company acknowledges a memo."** Conceded as custom. The memo asked for four structural changes.
 
 ## What survives
 
-A written promise to document, and a sworn statement by the person best placed to see the document that he never did.
+A written promise to document, and a sworn statement by the person best placed to see the document, who says it was never shown.
 
 **Weakest joint:** the formal channel. Nothing held shows it was used.
 
