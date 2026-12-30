@@ -1,0 +1,15 @@
+{
+  "item_id": "drafters-account",
+  "title": "The drafter of version 3.0 explains it, and what staff had said before",
+  "grade": "P2 for the drafter and the staff member, on their own views. *Transformer* is S1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3",
+    "https://www.lesswrong.com/posts/Np5Q3Mhz2AiPtejGN/we-re-not-ready-thoughts-on-pausing-and-responsible-scaling-4",
+    "https://www.transformernews.ai/p/anthropic-voluntary-pause-commitment-responsible-scaling-policy-rsp-pentagon"
+  ],
+  "sha256_transcript": "5fc25301be1c9e52eb14512fcc4dcb5bd81cae0fc610e5f4326627090d67909d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

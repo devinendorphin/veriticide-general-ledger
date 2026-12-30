@@ -1,0 +1,65 @@
+[
+  {
+    "file": "anthropic-rsp-v3.4.pdf",
+    "source_url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+    "sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+    "bytes": 304755,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "risk-report-2026-08.pdf",
+    "source_url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+    "sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+    "bytes": 4569677,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "metr-review-2026-11-05.html",
+    "source_url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
+    "sha256": "71a2ccebe25dca4dcee00880580a9e78d71f124790cf48a07a6094e69caef41c",
+    "bytes": 88973,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "metr-acceleration-2026-11-05.html",
+    "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "sha256": "1ce8a77df79b568ee279792a1758cd8696de9b6d24362f4beb8c1b87cd2333a1",
+    "bytes": 182902,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "internal-review-excerpts-2026-12-02.pdf",
+    "source_url": "https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf",
+    "sha256": "80b90be4cad1cf4e8664068b3f5bcd7da2c93048dfc74b4cdcd8f98edb93597a",
+    "bytes": 238716,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gizmodo-2026-11.html",
+    "source_url": "https://gizmodo.com/anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered-2000840253",
+    "sha256": "85a6a5b11a16ea9510cf49a600fbcaef08bdb50657a1ec198a16029c7237e296",
+    "bytes": 227844,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "independent-ai-2026-11-29.html",
+    "source_url": "https://theindependentai.com/news/2026-11-29/anthropic-part-9-threshold-imminently-to-met",
+    "sha256": "99a532fe9f25ebf964077a93bca5d0f323dca3f012992e61e984d9b73b790929",
+    "bytes": 73664,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "ceo-essay-2026-11.html",
+    "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+    "bytes": 106321,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "ai-rd-risk-update-2026-12-10.pdf",
+    "source_url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "sha256": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+    "bytes": 2748076,
+    "captured_at": "2026-12-30"
+  }
+]

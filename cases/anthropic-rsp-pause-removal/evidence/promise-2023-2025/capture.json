@@ -1,0 +1,18 @@
+{
+  "item_id": "promise-2023-2025",
+  "title": "How Anthropic put the promise, and what later versions dropped",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+    "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+    "https://www.anthropic.com/news/uk-ai-safety-summit",
+    "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+    "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy",
+    "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
+  ],
+  "sha256_transcript": "385f22025d3898e378919224bb666379c41a71303da19fb171452b0de84abadc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

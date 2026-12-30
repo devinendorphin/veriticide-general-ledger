@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 5,
+  "item_count": 9,
   "custody_states": {
-    "VERIFIED": 5
+    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP": 4
   },
   "items": [
     {
@@ -27,6 +28,20 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "drafters-account",
+      "path": "drafters-account",
+      "held": "this packet",
+      "grade": "P2 for the drafter and the staff member, on their own views. *Transformer* is S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "outside-checks-2026",
+      "path": "outside-checks-2026",
+      "held": "this packet",
+      "grade": "P1 for what was filed and promised. The complaint is allegation. The index is S1, expert opinion",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "outside-reading",
       "path": "outside-reading",
       "held": "this packet",
@@ -34,11 +49,25 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "promise-2023-2025",
+      "path": "promise-2023-2025",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "rsp-v3-announcement",
       "path": "rsp-v3-announcement",
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "threshold-crossed-2026",
+      "path": "threshold-crossed-2026",
+      "held": "this packet",
+      "grade": "P1 for Anthropic's documents. METR is P2. Gizmodo and *The Independent AI* are S1 and S2",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }

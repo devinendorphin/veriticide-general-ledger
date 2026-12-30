@@ -1,0 +1,30 @@
+[
+  {
+    "file": "states-complaint-2026-12-16.pdf",
+    "source_url": "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+    "sha256": "36c76b55952bae7fe9363bde3b894207aa3bf7cbcf46454ee3e18cc793e8334c",
+    "bytes": 677413,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fli-safety-index-2026-07.pdf",
+    "source_url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf",
+    "sha256": "51c01a49ab9064f0e7f02adbbfe6e8033793960bd3129629ad8f500e4c2b3940",
+    "bytes": 2496062,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "seoul-commitments-2024.html",
+    "source_url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+    "sha256": "af3bd03df57f50b9bd108929137e94edc880c92b0ca7ff4db1226a5ff1083772",
+    "bytes": 81551,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "anthropic-commitments-page.html",
+    "source_url": "https://www.anthropic.com/transparency/voluntary-commitments",
+    "sha256": "36f8a2eefedee58088db2183a2a524cdfddb266667c1c8712deb46bcd045b6bb",
+    "bytes": 384972,
+    "captured_at": "2026-12-30"
+  }
+]

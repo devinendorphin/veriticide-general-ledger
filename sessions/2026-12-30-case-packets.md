@@ -50,6 +50,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The AI training packet's v0.2 left OpenAI out and understated Anthropic's duty.** It said no record on OpenAI was held, when OpenAI's own brief had been public since September 2026. It said Anthropic must destroy its copies of the listed works, when the settlement covers every LibGen and Pirate Library Mirror file. It missed three filings about Anthropic from November and December 2026.
 - **The OpenAI safety-commitments packet's v0.2 stopped in 2025.** It left out OpenAI's 2026 return to asking for binding rules, which favors OpenAI. It said Anthropic's leaving terms had not been captured, when they were on a public page, which favored Anthropic. It held both versions of OpenAI's framework and did not notice that the dedicated team had gone from the second.
 - **The OpenAI agent-intrusions packet's v0.3 missed California's lawsuit of 16 November 2026**, the main live case on its subject. Added in v0.3.1.
+- **The Anthropic pause packet's v0.2 favored Anthropic, on its central point.** It quoted the 10 December 2026 update from the policy page and did not say that Anthropic had crossed the threshold. It listed the 2023 text as not obtained, when it was on Anthropic's site and calls the limits "binding constraints". It said the thresholds near at hand did not call for a pause, and left out the old rule's next one. It also missed the delay Anthropic chose, which favors Anthropic.
 
 ## Next
 

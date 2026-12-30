@@ -73,3 +73,5 @@
 *v0.2, 2026-12-30. Captured articles reread in full. The leaving agreements are now the second part of the charge, because they explain why the evidence on the pledge is anonymous. Officers named by the sources are recorded. A second report is added. Facts in OpenAI's favor are added.*
 
 *v0.3, 2026-12-30. Extended to the end of 2026. The second charge is new, and rests on two documents version 0.2 already held and had not compared. Version 0.2 stopped in 2025, so it left out OpenAI's return to asking for binding rules, which is in its favor. It said that Anthropic's own leaving terms had not been captured. They were public, and `03` now has them. California's lawsuit and *The New Yorker*'s figures are added.*
+
+*v0.3.1, 2026-12-30. The symmetry table adds a second promise Anthropic dropped without listing it. The charge is unchanged.*

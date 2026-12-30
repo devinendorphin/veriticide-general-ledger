@@ -1,0 +1,21 @@
+{
+  "item_id": "threshold-crossed-2026",
+  "title": "The threshold is crossed, November–December 2026",
+  "grade": "P1 for Anthropic's documents. METR is P2. Gizmodo and *The Independent AI* are S1 and S2",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+    "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+    "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf",
+    "https://gizmodo.com/anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered-2000840253",
+    "https://theindependentai.com/news/2026-11-29/anthropic-part-9-threshold-imminently-to-met",
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://www.anthropic.com/dec-2026-aird-risk-update"
+  ],
+  "sha256_transcript": "9eee0b047791ada193ce0957e88c19ea5a8eea13160303d1c46402cae2a637a5",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

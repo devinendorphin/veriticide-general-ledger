@@ -1,0 +1,16 @@
+{
+  "item_id": "outside-checks-2026",
+  "title": "Outside checks: the states, a safety index, and a promise to governments",
+  "grade": "P1 for what was filed and promised. The complaint is allegation. The index is S1, expert opinion",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+    "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital-14-Jul.pdf",
+    "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+    "https://www.anthropic.com/transparency/voluntary-commitments"
+  ],
+  "sha256_transcript": "4cc320b26340feb5bfd5fa89e12c57d59f847946c9413ff5b8428459a203e3bc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

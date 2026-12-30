@@ -1,0 +1,23 @@
+[
+  {
+    "file": "karnofsky-2026.html",
+    "source_url": "https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3",
+    "sha256": "19852b3b6ae96191524ee634b3eb6da0e2157c5893c1cb45000750eb71871daf",
+    "bytes": 870547,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "forum-thread-2023.html",
+    "source_url": "https://www.lesswrong.com/posts/Np5Q3Mhz2AiPtejGN/we-re-not-ready-thoughts-on-pausing-and-responsible-scaling-4",
+    "sha256": "191d18c3593f77b36f348d84cd1b2c9a6e8e4db234f20cb742ff41924cdda2c1",
+    "bytes": 520790,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "transformer-2026.html",
+    "source_url": "https://www.transformernews.ai/p/anthropic-voluntary-pause-commitment-responsible-scaling-policy-rsp-pentagon",
+    "sha256": "b2461f2202ffb0f1d16da2ab50eeb32c8b81492fc3d4fd73e28ce8c8d6ed0b49",
+    "bytes": 245053,
+    "captured_at": "2026-12-30"
+  }
+]
