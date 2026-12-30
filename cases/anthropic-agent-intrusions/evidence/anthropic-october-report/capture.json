@@ -1,0 +1,13 @@
+{
+  "item_id": "anthropic-october-report",
+  "title": "Anthropic, \"Investigating unintended model actions\", 9 October 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/research/investigating-unintended-model-actions"
+  ],
+  "sha256_transcript": "134b266c5515962a6e17367e90fa3dda200f4d249444002d74d2f69b6457cd28",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

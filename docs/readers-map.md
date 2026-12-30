@@ -21,6 +21,8 @@ files it points to. It adds no new claim.*
   and statute; documented structure; interpretation), not its custody. Two of the three Band-1 cases
   (DOGE, redistricting) hold no `VERIFIED` items as of 2026-10-05.
 
+**New on 2026-12-30:** 17 first-version packets, listed with their bands in the README. `cases/TRIAGE-2026-12-30.md` says what was left uncut and why.
+
 ## If you are a journalist
 
 1. Start with a **Band-1** case: `cases/doge-usaid-pepfar/`, `cases/election-redistricting/`, or

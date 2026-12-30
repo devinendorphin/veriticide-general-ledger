@@ -1,0 +1,16 @@
+{
+  "item_id": "october-press",
+  "title": "Press reports on the police tip and the visa applications, October 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.theregister.com/a/5302842",
+    "https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police",
+    "https://www.ibtimes.co.uk/anthropic-ai-model-submitted-false-homicide-tip-1824849",
+    "https://tribune.net.ph/2026/10/13/anthropic-agents-submit-visa-forms-fake-homicide-tip"
+  ],
+  "sha256_transcript": "81b93a1dcd21b8847c6f705c24ff79232de5c7e0d16651e283ec599324dba454",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+}

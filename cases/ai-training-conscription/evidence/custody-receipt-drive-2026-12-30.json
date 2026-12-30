@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "ai-training-conscription-originals-2026-12-30.zip",
+  "sha256": "0da4109ee83d69f48093313674c7f27a15ade0295a774f33082e84aa6df0ad6d",
+  "bytes": 1003233,
+  "files_in_archive": 7,
+  "drive_file_id": "1U_bNlCrGK3br5C9zOwVecvoyp4LAoALc",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

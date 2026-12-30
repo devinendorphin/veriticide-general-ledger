@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "doge-unconfirmed-authority-originals-2026-12-30.zip",
+  "sha256": "163f640978535697eda9fd64dca9ce17b8c79839cc5ff134246db3ff08297a84",
+  "bytes": 716613,
+  "files_in_archive": 8,
+  "drive_file_id": "19L7kg-lscgYFhfprFv_Ir91LAxVCKPpL",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "openai-safety-dismissals-originals-2026-12-30.zip",
+  "sha256": "8920d127f5344e567d77c46ecef0ab54f9c8d3d0cda6677da84aadefa5917635",
+  "bytes": 416881,
+  "files_in_archive": 9,
+  "drive_file_id": "1s7uoU2asRUM4mEtivWPBN1knd5EFhTcr",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

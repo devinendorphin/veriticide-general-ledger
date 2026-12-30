@@ -53,14 +53,31 @@ material before meeting the widest framing.
 | Anthropic / ASL-3 narrowing | `cases/anthropic-asl3-narrowing/` | Cluster 2, Entry 2.12 (sibling TD-011) — the security standard behind the Claude Opus 4 launch, narrowed eight days before it and called "a minor revision"; charges the narrowing, the unannounced timing and **three questions the published record leaves open**; **Tier 4 declined, Tier 3 not met**; concealment, motive and safety of the launch not charged. Drafted by a Claude model about its maker; v0.2, corrected after one outside read | 5 VERIFIED (2 in shared stores) |
 | DOJ / Epstein survivor re-exposure | `cases/epstein-survivor-unredaction/` | Pattern Registry Entry 16 (Redaction Inversion) — Tier 3+4; the protective apparatus turned to expose survivors while shielding enablers; charges the **structure** (intent conceded open); strict **no-reproduction rule**; annex 07 records Thiel/Valar as a counter-instance to leg B | 0 VERIFIED · 4 HASHED-PENDING-BACKUP |
 | Prediction markets / reality-pricing engine | `cases/prediction-markets/` | Pattern Registry Entry 20 (The Reality-Pricing Engine) — Tier 4; the forecast/cause collapse, and the protective wall over the statute's flagged contract categories stood down after the Venezuela insider bet was on the record; charges the architecture (INSTRUMENT) and the CFTC permissive posture; **concedes intent** and charges only the two already-operating mechanisms | 0 VERIFIED · 8 LOCATOR-VERIFIED |
+| Fossil fuel / climate doubt | `cases/fossil-climate-suppression/` | Cluster 9A, TB-010, TC-004A — Tier 4; an industry told by its own scientists that the mechanism was established wrote down public uncertainty as the goal (1998 plan). Tier 5 named and not charged | 0 VERIFIED · 7 HASHED-PENDING-BACKUP |
+| Inspector General removals | `cases/inspector-general-removals/` | TD-007 — Tier 4, correction-environment form; removals without the notice the law requires, conceded in court. The President's removal power is not contested | 0 VERIFIED · 6 HASHED-PENDING-BACKUP |
+| DOGE / who held the power | `cases/doge-unconfirmed-authority/` | TB-004, TC-009 — Tier 4, correction-environment form; one account for the public and another for the courts. The Appointments Clause question is left to judges | 0 VERIFIED · 2 HASHED-PENDING-BACKUP |
+| Gender-care bans / who drafted them | `cases/gender-care-ban-drafting/` | Cluster 5, TB-009, TC-007 — Tier 3 candidate, not found; national groups wrote the bills, recruited witnesses and asked that the drafting stay out of the press | 0 VERIFIED · 7 HASHED-PENDING-BACKUP |
+| OpenAI / agent intrusions | `cases/openai-agent-intrusions/` | Entries 7-B, 7-L, 7-P, 7-R — Tier 1–2; Hugging Face and the Australian Medicare portal, with 84 days from event to notice | 1 VERIFIED (shared stores) · 4 HASHED-PENDING-BACKUP |
+| Anthropic / agent intrusions | `cases/anthropic-agent-intrusions/` | Entries 7.5 (section 4), 7-D, 7-H — Tier 1–2; the same test as the OpenAI packet and the same demand. Tier 4 not charged, because Anthropic reported them itself | 2 VERIFIED (shared stores) · 2 HASHED-PENDING-BACKUP |
+| AI training / pirated books | `cases/ai-training-conscription/` | Conduct-leg rows 6–7, TE-001 — Tier 2; court findings on Anthropic and Meta. Training itself was held a fair use in one case, and the packet says so | 0 VERIFIED · 2 HASHED-PENDING-BACKUP |
+| OpenAI / safety commitments | `cases/openai-safety-commitments/` | Conduct-leg record, Entry 7.3 — Tier 4 candidate, held at missing accountability; the 20% compute pledge has no public report | 0 VERIFIED · 5 HASHED-PENDING-BACKUP |
+| Anthropic / pause commitment dropped | `cases/anthropic-rsp-pause-removal/` | Entry 7.2, TB-002, TC-002 — accountability case, Tier 4 declined; a public promise ended on a forecast before it came due. The Pentagon link is removed | 2 VERIFIED (shared stores) · 2 HASHED-PENDING-BACKUP |
+| Flock / abortion search | `cases/flock-abortion-search/` | Cluster 8, TC-005 — Tier 1, with Tier 4 a candidate for the uncorrected public account; sworn records contradict it | 0 VERIFIED · 4 HASHED-PENDING-BACKUP |
+| Anthropic / silent safeguards | `cases/anthropic-silent-safeguards/` | Entry 2.1, corrected — Tier 1, Tier 4 declined; answers weakened without notice, reversed within two days | 0 VERIFIED · 3 HASHED-PENDING-BACKUP |
 
 **Band 3 — interpretive, deliberately restrained (filed to demonstrate the protocol's limits)**
 
 | Case | Path | Drawn from | Custody |
 |---|---|---|---|
 | CTF-1 corpus (verdict declined) | `cases/ctf1-corpus/` | Cluster 3 + Track D TD-006 — individual-scale, high-variance; **declines the account verdict**, charges only documented acts; cannot reach VERIFIED **by design** | 6 SCREENSHOT-HELD |
+| OpenAI / safety dismissals | `cases/openai-safety-dismissals/` | TD-012 — Tier 4 candidate; three researchers dismissed on grounds the company will not state. Retaliation is not charged. The three are not named | 0 VERIFIED · 3 HASHED-PENDING-BACKUP |
+| Anthropic / internal dissent | `cases/anthropic-internal-dissent/` | TD-011 — no tier charged; one sworn account set against a written promise to investigate and document | 3 VERIFIED (shared stores) |
+| xAI / Grok owner steering | `cases/grok-owner-steering/` | Entries 2.5, 2.5a — Tier 4 candidate; two admitted hidden instructions and a habit of looking up its owner's views. Direction from the top is not shown | 0 VERIFIED · 2 HASHED-PENDING-BACKUP |
+| Objection.ai | `cases/objection-ai/` | Cluster 1, TD-003 — INSTRUMENT, Tier 1 attempted; a paid integrity score for reporters. No shown victim | 0 VERIFIED · 2 HASHED-PENDING-BACKUP |
+| Google and Microsoft / 2030 pledges | `cases/hyperscaler-emissions/` | Cluster 9B, TB-011 — accountability case, Tier 4 declined; their own strong disclosure is the evidence | 0 VERIFIED · 3 HASHED-PENDING-BACKUP |
+| Altman v. Altman / her testimony | `cases/altman-testimony-designation/` | TD-009 — no tier charged and **no position on the allegations**; who may release an accuser's own sworn account | 0 VERIFIED · 3 HASHED-PENDING-BACKUP |
 
-*Custody counts read from each `evidence/custody-index.json` as of 2026-10-05 (Anthropic / ASL-3: 2026-12-30). Only `VERIFIED`
+*Custody counts read from each `evidence/custody-index.json` as of 2026-10-05 (Anthropic / ASL-3 and the 17 packets cut on 2026-12-30: 2026-12-30). Only `VERIFIED`
 (hashed original + off-platform second custodian + confirmed real content) is tribunal-grade;
 `HASHED-PENDING-BACKUP` is an in-repo integrity record only. If a count here disagrees with the
 index, the index governs.*
@@ -71,6 +88,8 @@ index, the index governs.*
 - **xAI / Boxtown** is the exemplar of the **Forum-Now toggle** (Protocol §7-bis): soft vehicles active now (preservation, FOIA, the live permit docket, EPA Region 4 review), hard vehicles held dormant behind stated preconditions — its hard vehicle is not hypothetical (SELC's suit already instances it), so the packet supports that suit without asserting step two. The toggle is now **rolled out to every case** — each `00-charge-theory.md` carries its own Forum-Now block (tailored per case: e.g. redistricting records the *Rucho*-foreclosed federal partisan forum; DOGE routes around the fired IGs to GAO; Epstein confines standing to survivors; CTF-1 is OFF by design).
 - **Redistricting** holds two CONTROL lines (*Allen v. Milligan* 2023; openly-avowed partisan maps like California Prop 50) so it cannot collapse into a partisan complaint; **doctrinal intent is left open**, only operator-level intent (the Hofeller study, the Lewis "10–3" target) is charged.
 - **CTF-1** is the deliberate outlier: it preserves the account's affirmative counter-register beside the specimens, concedes the instrument element is weak, and declares the operator a participant in the corpus — filed to show the protocol's restraint.
+
+- **The 17 packets cut on 2026-12-30** are first versions (v0.1) with no outside read. Band placement is the analyst's. What was left uncut, and why, is in `cases/TRIAGE-2026-12-30.md`.
 
 Start at `cases/doge-usaid-pepfar/README.md`.
 

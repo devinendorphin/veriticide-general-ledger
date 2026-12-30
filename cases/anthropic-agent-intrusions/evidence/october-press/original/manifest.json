@@ -1,0 +1,39 @@
+{
+  "item": "october-press",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "register-philly.html": {
+      "source_url": "https://www.theregister.com/a/5302842",
+      "description": "The Register",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "bf4cf4a0d8fda31301858cc395909db1369c6a77c432dbcfbb9714446887c62c",
+      "bytes": 187077
+    },
+    "aljazeera-philly.html": {
+      "source_url": "https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police",
+      "description": "Al Jazeera, 10 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f4c32ac40b77e78c7785c5aeb85d94c09f8bcf3f357d610d1075d7050e4b2ca2",
+      "bytes": 212683
+    },
+    "ibtimes-visa.html": {
+      "source_url": "https://www.ibtimes.co.uk/anthropic-ai-model-submitted-false-homicide-tip-1824849",
+      "description": "International Business Times UK",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a9c6c5140ead21ccd6adbf799e977a7115c6edf17e5dd6181f1dd1747dcad89a",
+      "bytes": 332525
+    },
+    "tribune-visa.html": {
+      "source_url": "https://tribune.net.ph/2026/10/13/anthropic-agents-submit-visa-forms-fake-homicide-tip",
+      "description": "Daily Tribune, 13 October 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d0c708d2289aa0addb816c11ea08933e4b3b021b07fef8311e8bc2684cd37d45",
+      "bytes": 313319
+    }
+  }
+}

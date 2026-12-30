@@ -1594,3 +1594,15 @@ SPECIMEN stands.
 **Limits.** Live copies of 2026-12-30. The system card was corrected after launch.
 
 **Scope.** Custody only. No grade, classification or claim changes. All five items in the packet are now `VERIFIED`.
+
+## 2026-12-30 (cases) — 17 case packets cut from the ledger
+
+**Instruction (Endorphin):** "Okay. Whatever in the ledger can be made into a case, make into a case. Don't stop at one case, do them all, get it as complete as you can. You have my authorization to make copies of whatever materials you need for the case, for the evidence, and report back with the various cases, and we'll go one by one on them."
+
+**Done.** Packets, evidence captures and a triage of what was not cut (`cases/TRIAGE-2026-12-30.md`). Quotes in each item's transcript were matched by script to the captured text, or read by eye from a scan where the locator says so.
+
+**Ledger corrections found while cutting.** Dated notes at Cluster 1, Entries 2.1, 7.2 and 7-D, Cluster 9, TB-002, TB-004, TB-009, TB-010, TC-002, TC-004A, TC-005, TC-007, TC-009 and TD-009. Earlier text was left in place.
+
+**Custody.** New items are `HASHED-PENDING-BACKUP`. Twelve archives of originals went to Drive and were read back with matching hashes. Four were over the connector's size limit and have no second custodian. `anthropic-internal-dissent` holds no new originals. No promotion was made.
+
+**Analyst calls, open to the operator.** Band placement. Tiers declined or held as candidates. Cutting Anthropic's agent incidents as well as OpenAI's. Leaving the complaint out of the Altman packet.

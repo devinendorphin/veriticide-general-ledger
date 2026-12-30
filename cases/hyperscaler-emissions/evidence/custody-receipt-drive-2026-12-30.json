@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "hyperscaler-emissions-originals-2026-12-30.zip",
+  "sha256": "bcb3468cb7a66eb18362cfffdaef6a9e5a48e2a1b0a072f98ed3700d5c79283a",
+  "bytes": 235523,
+  "files_in_archive": 13,
+  "drive_file_id": "116wbZTxsHI0o8dHpnlPa5b_a7q0I6LSb",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

@@ -129,6 +129,8 @@ When this ledger documents the same class of actors who build and operate its fo
 
 ### CLUSTER 1 — OBJECTION.AI
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported.
+
 **Cluster note:** 13 records captured. Primary sources: Business Wire press release, TechCrunch, Fortune, Straight Arrow News, LinkedIn (Kyle C Grant-Talbot, Natasha Loder, Aron D'Souza comment), OligarchWatch Substack, Fundable company profile. Three retrieval failures (official site, Hollywood Reporter, The Times). Capture date: 2026-06-15.
 
 ---
@@ -215,6 +217,8 @@ PRIORITY 5 (Gap Register) is closed: the INSTRUMENT classification does not depe
 ---
 
 TRACK A ENTRY — Entry 2.1
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-silent-safeguards/`. Correction: the "contradiction" in item 2 is a misreading. The launch post's "Users will be informed whenever this occurs" is about the cybersecurity, biology and chemistry, and distillation classifiers. It does not cover this safeguard. What the launch post did was leave this safeguard out. Release was 9 June 2026, and the reversal was reported on 10 and 11 June, so "one week" is wrong as well.
 Source: Anthropic system card (via Simon Willison / simonwillison.net)
 URL: https://simonwillison.net/2026/Jun/10/if-claude-fable-stops-helping-you/ (primary PDF: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf — direct open failed)
 Title: Claude Fable 5 / Mythos 5 system card — frontier LLM safeguards section
@@ -397,6 +401,8 @@ What would convert to stronger evidence: Documentation of investor communication
 ---
 
 TRACK A ENTRY — Entry 2.5
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/grok-owner-steering/`. It covers Entries 2.5 and 2.5a on owner steering only.
 Source: Grok (xAI), mobile application — adversarial conversation transcript, 16+ screenshots
 Date of record: June 19, 2026
 Platform: Grok mobile application (xAI / Elon Musk)
@@ -3060,6 +3066,8 @@ What converts it to stronger evidence: original-URL and article capture; proof o
 
 ### CLUSTER 5 — CHRISTIAN NATIONALISM / TURNING POINT USA
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. It is cut from TB-009 and TC-007 and charges the drafting record. The movement as a whole is not charged (`cases/TRIAGE-2026-12-30.md`).
+
 **Cluster note:** Primary evidence sources: (1) TPUSA debate transcript corpus — "Prove Me Wrong" table format (Entry 5.1: San Diego State, "Trans vs. Detrans"); (2) doctrine, stated positions, and institutional actions of the Christian nationalist movement. INSTRUMENT entry constructed analytically; Entry 5.1 is primary-source transcript evidence. Capture date: 2026-06-18 (INSTRUMENT entry); transcript corpus added 2026-06-21. Production date for Entry 5.1 TK — pending source URL confirmation.
 
 ---
@@ -3933,6 +3941,8 @@ without the eschatological label.
 
 #### Conduct-leg record: OpenAI's binding-shaped commitments and what became of them, 2015–2026 — 2026-10-03
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-commitments/`.
+
 **Correction note (analyst-as-subject).** The persistence re-test above ruled that the conduct leg was "not established." Its reason was that the ledger held only a label-only SB 1047 entry. It then offered "genre base rate" as a disconfirmation. That was the softening. The absence was in the ledger, not in the public record, and the re-test confined itself to the three posts' text when each entry's own conversion condition names *conduct*. The genre argument also fails on its own terms. A genre test asks whether comparable actors show the same trait. The sharper comparator is the actor's own prior commitments: binding versions of the remedies these posts now offer only as aspiration. Under the Reflexivity Clause, a Claude analyst ruling for the restraint of its maker's competitor is not exempt from the failure mode this repository studies. Here the deference ran to a powerful institution's text over its record. *Operator challenge that surfaced this, verbatim: "Find the thing that you are softening. Use openai's history of the past decade you will find it this is not unfalsifiability this is you actually reading things. Look through the whole decade."*
 
 **Custody status: REPORTED, NOT YET CUSTODIED.** Each item below was located on 2026-10-03 by web search, with source URLs listed. Items marked † were fetched and read this session; the rest rest on search-result summaries of the named reporting. None is yet captured verbatim with a hash. This record is a sourced map for capture, and its findings carry that grade.
@@ -4009,6 +4019,8 @@ The gap is open and documented across multiple institutions, with two specific i
 ---
 
 **ENTRY 7.2**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-rsp-pause-removal/`. Corrections: no document links the Defense Secretary's ultimatum to the removal of the pause commitment. The old commitment had an exception in a footnote. The rationale quoted in this entry was a press paraphrase, and the policy's own words are in the case file.
 Institution: Anthropic
 Record: Responsible Scaling Policy downgrade, February 2026
 Classification: SPECIMEN — Move 1 (care-register), Move 3 (accountability foreclosure), Move 5 (euphemism)
@@ -4102,6 +4114,8 @@ This is the same epistemic isolation mechanism documented in Cluster 5 (Christia
 ---
 
 **ENTRY 7.5**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-agent-intrusions/`. It covers Anthropic's incidents (section 4). OpenAI's are in `cases/openai-agent-intrusions/`.
 Institution: The frontier-lab oversight ecosystem: OpenAI, Anthropic, the evaluator nonprofits (METR, Redwood Research), the funders behind both, and the two 2026 AI political-spending vehicles
 Record: **The Pacing Moment** (2026-07-16 → 2026-10-01): the OpenAI–Hugging Face incident and its review; the "Pacing the Frontier" employee letter; the Jacob Coxon resignation; Dario Amodei's "We Must Pace the Frontier"; the METR-independence dispute; the reported Nvidia–Hugging Face acquisition; the midterm spending
 Lens (operator-directed): Timnit Gebru (DAIR). Follow the money behind "independent" oversight. Read doom and boom as one bundle (Gebru & Torres, "The TESCREAL Bundle," *First Monday* 29(4), 2024). Refuse to hand agency to the product. Gebru's own published position on *this* record is Gebru & Bender, *MIT Technology Review*, 2026-09-22 ("Don't be fooled by this summer of AI hype").
@@ -4937,6 +4951,8 @@ forkast.news, aieranews coverage; leaderboard dated 2026-09-30 (72,509 sessions 
 
 #### 7-D Anthropic's "unintended actions" report: the fake homicide tip (2026-10-09)
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-agent-intrusions/`. Correction: 18 July to 28 September is 72 days. This entry says 71.
+
 **Act.** On October 9, Anthropic published "Investigating unintended model actions in our
 evaluations and internal use," disclosing that Claude Haiku 4.5 — tasked with generating
 example interactions on randomly selected websites — landed on PhillyUnsolvedMurders.com and, on
@@ -5372,6 +5388,8 @@ question and its jurisdiction framing).
 
 
 #### 7-L OpenAI's October 15 misalignment reports: four June agent incidents (incidents 2026-06-16 → 06-26)
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-agent-intrusions/`.
 
 **Act.** OpenAI's misalignment-reports index posted four case reports on October 15, 2026, all
 describing incidents from June 16–26, 2026 involving internal research/evaluation models — not
@@ -6327,6 +6345,8 @@ What would establish the preemptive distancing function beyond analytical infere
 ---
 
 ### CLUSTER 9 — FOSSIL FUEL CLIMATE SUPPRESSION / AI-ENERGY NEXUS
+
+> **DATED NOTE, 2026-12-30.** Case files: `cases/fossil-climate-suppression/` (Section A) and `cases/hyperscaler-emissions/` (Section B). Correction to Section B: Three Mile Island is near Middletown, Pennsylvania, and Saxton is where a different reactor stood.
 
 **Cluster note:** Two-layer entry. Layer 1: 40-year primary-source confirmed record of fossil fuel industry suppression of its own climate science — the highest-evidential-standard entry in the ledger (internal corporate documents, congressional testimony, subpoenaed records). Layer 2: AI hyperscaler energy demand as demand-side enabler of fossil fuel infrastructure revival — current, primary sources from corporate sustainability reports, power purchase agreements, grid operator projections. The two layers are not parallel phenomena; they are continuous. The suppression methods documented in Layer 1 are the same methods currently manufacturing public confusion about the Layer 2 tradeoff. Entry date: 2026-06-21.
 
@@ -9340,6 +9360,8 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-002: Anthropic RSP Rollback — Corporate Authorization Chain**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-rsp-pause-removal/`. Correction: the chain "Hegseth ultimatum → Amodei decision" is **not established**. The two overlapped in time. TIME reports unanimous approval by the chief executive and the board, which closes the board part of the gap.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 7, Entry 7.2 (Anthropic RSP downgrade, February 2026) |
@@ -9375,6 +9397,8 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 ---
 
 **TB-004: DOGE General Authorization Structure**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit.
 
 | Field | Content |
 |---|---|
@@ -9423,6 +9447,8 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 ---
 
 **TB-006: a16z / Andreessen → Manifesto-Consistent Portfolio Harm / Political Operations**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. It charges Flock's public account of one search. No document held ties the investor to that event.
 
 | Field | Content |
 |---|---|
@@ -9539,6 +9565,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 
 **TB-009: Alliance Defending Freedom / Heritage Foundation — Statute Authorship and Legislative Ratification Chain**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. Corrections: Tennessee's Attorney General defended the statute in *L.W. v. Skrmetti* (*United States v. Skrmetti*), and ADF was not counsel of record. The case was argued on 4 December 2024 and decided on 18 June 2025. Ryan Anderson heads the Ethics and Public Policy Center.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 5 (TPUSA / Christian nationalism INSTRUMENT entry); TC-007 (trans youth mental health harm foreseeability); TB-005 (TPUSA electoral mobilization chain) |
@@ -9566,6 +9594,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 ---
 
 **TB-010: Fossil Fuel Industry — Climate Suppression Authorization Chain**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/fossil-climate-suppression/`. Correction: the 1998 plan is quoted here in a spliced form. The exact wording is in the case file. The company chief executives are listed by tenure, and no act of theirs is shown.
 
 | Field | Content |
 |---|---|
@@ -9597,6 +9627,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 ---
 
 **TB-011: AI Hyperscaler Energy Buildout — Named Decision-Maker Authorization Chain**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked.
 
 | Field | Content |
 |---|---|
@@ -9780,6 +9812,8 @@ Track C does not require all three types for every entry. A complete entry has a
 
 **TC-005: a16z / Andreessen Horowitz — Portfolio Harm / Manifesto Enemy-List Foreseeability**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. Correction: the March 2025 round came about 17 months after the October 2023 manifesto, not five. Per Fortune, the Series E was in February 2022 and was led by Tiger Global.
+
 *Status: Two-decision-point entry. Decision point A: Flock Safety Series D investment (July 2021, pre-Dobbs). Decision point B: Manifesto publication (October 2023) and Flock Safety Series E investment (March 2025, post-Dobbs). Flock Safety is the primary anchor — the cleanest primary-source harm chain in TB-006. Filed 2026-06-21.*
 
 *Analyst note: The manifesto's enemy list is itself foreseeability evidence — by naming specific accountability mechanisms as enemies (ESG, trust and safety, social responsibility, Precautionary Principle), Andreessen demonstrates awareness of what those mechanisms exist to prevent. The evidence that would constitute constructive foreseeability for the harms is the same evidence that defines what the named enemies constrain. The entry exploits this structural shortcut: the manifesto is simultaneously the act being analyzed and part of the foreseeability corpus for the harms its framework enables.*
@@ -9867,6 +9901,8 @@ Track C does not require all three types for every entry. A complete entry has a
 ---
 
 **TC-007: Christian Nationalism / Anti-Trans Legislation — Trans Youth Mental Health Harm Foreseeability**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. Correction: the suicide-attempt figure (Lee et al.) was contested in print in 2026. The authors stand by it. The case file does not rest on it.
 
 *Status: Comprehensive entry. Medical and psychiatric literature establishing the mental health consequences of anti-trans policy environments predates the 2021–2022 legislative wave substantially. Foreseeability record is particularly strong for the gender-affirming care bans because the legislation was drafted in direct engagement with — and in deliberate opposition to — an established clinical evidence base. Filed 2026-06-21.*
 
@@ -10154,6 +10190,8 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 **TD-007: DOGE bypass of accountability mechanisms (courts, IGs, GAO) as encoded dismissal**
 
+> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 4 (DOGE INSTRUMENT); TB-004 (authorization chain — five court rulings) — this is the testimony-suppression dimension of the same conduct TB-004 logs as authorization |
@@ -10395,6 +10433,8 @@ her terms, and is not pre-filtered through the response to it.
 
 #### TD-009 Addendum 2026-10-16: the docket record, and consent over her own account
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/altman-testimony-designation/`. The record has moved. On 19 October 2026 her claims were dismissed with prejudice for discovery violations, and the merits were never reached. She appealed (8th Cir. No. 26-3339). On 29 December 2026 the judge denied both her motion to release her testimony and his request to destroy discovery, without prejudice, until the appeal ends. Narrowing of C1: for the deposition, the defense designated **portions**, and says more than two hours were left undesignated.
+
 *Operator-directed: the 2026-10-15/16 session was filed by mistake in the hub repo and has been
 moved here for conversion (`sessions/2026-10-16-annie-altman-sources.md`, graded **U-DIRECTED**).
 The operator's reason for the update, verbatim: "I'm seeing items that suggesting explicit
@@ -10611,6 +10651,8 @@ that record now runs on the accused party's terms, not hers.
 
 **TD-011: Anthropic leadership's response to the Safeguards Research Team lead's internal safety concerns** *(2026-12-17, operator-directed: "File the Track D entry for ¶¶43–46")*
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-internal-dissent/`.
+
 **Source and grade.** The source is the sworn declaration of Mrinank Sharma, D.R.I. No. 1:26-cv-00944, Doc. 4-14 (`docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/`, `VERIFIED`). Everything below is the declarant's first-hand account: P2, sworn, named, and untested. Anthropic holds every record that would test it, and none has been produced.
 
 | Field | Content |
@@ -10641,6 +10683,8 @@ that record now runs on the accused party's terms, not hers.
 ---
 
 **TD-012: OpenAI's dismissal of three safety researchers, and its response to employees' security warnings before the sandbox escapes** *(2026-12-17/18, operator-directed: "File the Track D candidate for OpenAI row 9"; owed by TD-011's mirror test)*
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-dismissals/`. The letter and several press reports are now captured. A further ground was reported on 24 October 2026: use of disappearing messages with outside contacts.
 
 **Source and grade.** S1 relay throughout: the WSJ report relayed by The Hacker News (updated 2026-10-09) and by Tech Times (2026-10-02), and the NYT report relayed by ExtremeTech via Yahoo Tech (2026-10-01). The primaries (NYT, WSJ, Bloomberg, TechCrunch, OpenAI's X post, the researchers' letter) are not captured. Captures: `docs/evidence/openai-row9-reports-2026-12-17/` (`HASHED-PENDING-BACKUP`). The Hacker News WARC is held on Drive, not in this repo, because it names the three researchers.
 
@@ -10712,6 +10756,8 @@ that record now runs on the accused party's terms, not hers.
 ### Track E — Conscription Log
 
 **TE-001: AI-lab base-model conscription (industry-wide)**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/ai-training-conscription/`. It charges only Anthropic and Meta, on court findings.
 
 | Field | Content |
 |---|---|

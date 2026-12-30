@@ -106,3 +106,7 @@ cases/grok-owner-steering/evidence/*/original/*
 cases/altman-testimony-designation/evidence/*/original/*
 !cases/altman-testimony-designation/evidence/*/original/manifest.json
 !cases/altman-testimony-designation/evidence/*/original/sha256sums.txt
+
+cases/anthropic-agent-intrusions/evidence/*/original/*
+!cases/anthropic-agent-intrusions/evidence/*/original/manifest.json
+!cases/anthropic-agent-intrusions/evidence/*/original/sha256sums.txt
