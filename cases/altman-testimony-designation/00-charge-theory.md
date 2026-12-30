@@ -2,14 +2,14 @@
 
 ## The charge
 
-**Confidentiality orders exist to protect whoever's private matters come up. Here the person testifying does not want the protection.** The order lets any party designate. It puts the burden of justifying a designation on the party that made it. With the case dismissed and on appeal, that
-burden has not been tested on the disputed passages.
+**Confidentiality orders exist to protect whoever's private matters come up. Here the person testifying does not want the protection.** The order's text lets a "Producing Party" designate, and leaves each such party free to disclose its own material. It lists deposition testimony among that material. The judge read it to let the other side designate too. She asked him to reconsider. The order puts the burden of justifying a designation on the party that made it. With the case dismissed and on appeal, that burden has not been tested on the disputed passages.
 
 ## What the disconfirming tests removed
 
 | Candidate charge | Result | Why |
 |---|---|---|
 | "He had her whole deposition sealed" | **REMOVED** | Portions, and part of the opening has already been published |
+| "She agreed to this" (a point v0.1 conceded to the defense) | **NARROWED** | She agreed to the order. Whether its words allow this was disputed until the judge ruled |
 | "The designations are illegal" | **REMOVED** | On 2 October the judge rejected the argument that only the producing party may designate |
 | "The court silenced her" | **REMOVED** | The court left the question open and invited renewal after the appeal |
 | "The dismissal shows the claims were false" | **REMOVED** | It rests on discovery failures. The judge said the merits could no longer be reached |
@@ -22,11 +22,12 @@ burden has not been tested on the disputed passages.
 |---|---|---|---|
 | 1 | Designating the accusatory portions confidential over her objection | Withholding, by lawful procedure | Doc. 170; docket [P1] |
 | 2 | Describing them in the same filing as "false" while opposing their release | Discrediting testimony the public cannot read | Doc. 170 [P1] |
-| 3 | Asking that discovery materials be destroyed after dismissal | Burial (**requested, denied without prejudice**) | Doc. 155; Doc. 179 [P1; docket text] |
+| 3 | Asking that she certify destruction of her own deposition video and transcripts within three days of dismissal, when the order put destruction after the last appeal | Burial (**requested, denied without prejudice**) | Doc. 155; Doc. 179 [P1; docket text] |
+| 3a | Asking that the restrictions outlast the case | Withholding, by lawful procedure (**granted**, 29 December 2026) | Same |
 
 ## Authorization chain
 
-The defendant, through counsel, under a consent order entered by the court.
+The defendant, through counsel, under a consent order as the judge construed it on 2 October 2026.
 
 ## Elements (Art. II(3))
 
@@ -35,7 +36,7 @@ The defendant, through counsel, under a consent order entered by the court.
 | (a) Instrument | No | One case |
 | (b) Conscription | No | — |
 | (c) Legibility | Yes, for the passages | The public hears a denial and cannot read what is denied |
-| (d) Mental element | **U** | The stated reason is privacy and reputation |
+| (d) Mental element | **U** | The stated reasons are his reputation and "deeply personal" content |
 
 **Protected interest:** a person's say over their own testimony. **Respondent:** the defendant, as designating party.
 

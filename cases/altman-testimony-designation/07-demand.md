@@ -8,6 +8,6 @@
 
 1. Withdraw the designation from every passage in which she describes only her own experience.
 2. For any passage kept back, state whose privacy it protects.
-3. Withdraw the request that discovery be destroyed.
+3. Withdraw the request that she destroy the recording and transcripts of her own testimony.
 
 **What would satisfy this demand:** a passage-by-passage reason, or release.

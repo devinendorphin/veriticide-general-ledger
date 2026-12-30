@@ -10,3 +10,12 @@ Doc. 170, 13 November 2026. <https://storage.courtlistener.com/recap/gov.uscourt
 - her counsel, as quoted: "Everything is going to be made public. It's her statement."
 - scope: "designated only the portions of the deposition that relate to"
 - publicity: "publicity is not a proper use of discovery"
+- the judge at the 2 October hearing, as quoted: "adjustments . . . to the protective order"
+- the harm claimed: "Defendant faces concrete reputational risk from unrestricted disclosure"
+- what she may still do: "Plaintiff remains free to talk about her (false) allegations publicly."
+- no earlier challenge to particular passages: "At no point while this dispute was pending did Plaintiff challenge the grounds for the particular defense designations."
+- her counsel at the deposition, as quoted: "If your client fears these statements, then there’s a way we can resolve this."
+## `doc155.pdf`
+
+Doc. 155, 16 October 2026. <https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.155.0.pdf>
+- what is to be destroyed, by whom and when: "to require Plaintiff to certify that she has destroyed all confidential and highly confidential discovery (including all videos and transcripts of her deposition) within three days of dismissal of this case"
