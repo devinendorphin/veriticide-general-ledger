@@ -1,5 +1,8 @@
 # CUSTODY RECEIPT: Anthropic's launch documents · Drive second custodian · 2026-12-30 (UTC)
 
+> **Later the same day:** on the operator's instruction ("yes, promote the three PDFs to verified"), the item was promoted to `VERIFIED` after a content check. The
+> text below is kept as the state at the time of the receipt.
+
 *Per-file SHA-256, MD5, sizes and Drive ids: `custody-receipt-drive-2026-12-30-launch-documents.json`.*
 
 - **Operator instruction:** "yes, back up the three PDFs to my Google Drive".

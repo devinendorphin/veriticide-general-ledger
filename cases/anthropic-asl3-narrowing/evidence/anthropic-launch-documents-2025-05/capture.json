@@ -3,9 +3,11 @@
   "title": "Anthropic's ASL-3 activation report, Claude 4 system card, and RSP v2.2 redline",
   "grade": "P1 (the respondent's own published documents)",
   "track": "A / counter-evidence",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": "https://www.anthropic.com/activating-asl3-report",
   "sha256_transcript": "ad4d8e239ff6642c5202eb2eca48914ab5b99934e9407f9f6b1d2a7b2123e6e1",
-  "note": "Page bytes are kept out of the public repo (.gitignore). Second custodian: the operator's Google Drive, read back with matching hashes 2026-12-30 (../custody-receipt-drive-2026-12-30-launch-documents.json). Not promoted. These are live copies of 2026-12-30, not copies from May 2025. Captured after an outside read (GPT-6.3 Astra) found the activation report missing from this packet."
+  "note": "Page bytes are kept out of the public repo (.gitignore). Second custodian: the operator's Google Drive, read back with matching hashes 2026-12-30 (../custody-receipt-drive-2026-12-30-launch-documents.json). These are live copies of 2026-12-30, not copies from May 2025. Captured after an outside read (GPT-6.3 Astra) found the activation report missing from this packet.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"yes, promote the three PDFs to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30-launch-documents.json); (3) content: all three open as the named documents, every quoted passage was matched in the named file, and the redline shows both footnote 11 edits. Limits: live copies of 2026-12-30, not of May 2025; the system card carries corrections of July and September 2025; the activation report was read in full, the other two only for the passages used. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

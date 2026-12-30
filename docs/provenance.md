@@ -1584,3 +1584,13 @@ SPECIMEN stands.
 **Decision (Endorphin):** "yes, back up the three PDFs to my Google Drive".
 
 **Done.** Five files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30-launch-documents.md`. Custody state unchanged; promotion is a separate decision.
+
+## 2026-12-30 (custody) — ASL-3 case file: Anthropic's launch documents promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote the three PDFs to verified".
+
+**Basis.** Bytes hashed; Drive copy read back with matching hashes; every quoted passage matched in the named file. Recorded in the item's `capture.json`.
+
+**Limits.** Live copies of 2026-12-30. The system card was corrected after launch.
+
+**Scope.** Custody only. No grade, classification or claim changes. All five items in the packet are now `VERIFIED`.
