@@ -7,4 +7,4 @@
 - **Read back:** yes. The downloaded copy matched the hash above, and each file in it matched its own.
 - **Not on Drive:** `does-injunction-opinion.pdf` (15.5 MB) and `government-exhibits.pdf` (12.1 MB). Each is over the connector's upload limit of about 7 MB. Both are public court filings; the addresses and hashes are in `usaid-two-decisions/original/manifest.json`.
 
-**Custody state is unchanged.** Both items remain `HASHED-PENDING-BACKUP`. `usaid-two-decisions` cannot be promoted until its two large files have a second custodian.
+**`role-under-oath` was promoted to `VERIFIED`** later the same day by Endorphin's decision ("Yes, mark it verified"). `usaid-two-decisions` remains `HASHED-PENDING-BACKUP` and cannot be promoted until its two large files have a second custodian.

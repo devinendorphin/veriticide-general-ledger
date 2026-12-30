@@ -2,8 +2,8 @@
   "generated": "2026-12-30",
   "item_count": 5,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 3,
-    "VERIFIED": 2
+    "HASHED-PENDING-BACKUP": 2,
+    "VERIFIED": 3
   },
   "items": [
     {
@@ -32,7 +32,7 @@
       "path": "role-under-oath",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "usaid-two-decisions",
