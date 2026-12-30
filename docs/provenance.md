@@ -1468,3 +1468,10 @@ sources are updated. Errors are logged in the entry by the direction each one ra
 **Custody.** The two UK AISI PDFs are `HASHED-PENDING-BACKUP` in `docs/evidence/pacing-moment-uk-aisi-technical-reports-2026-12-30/`.
 
 **Open.** No outside read of the corrected text. METR's separate alignment assessment and Anthropic's December 10 alignment risk update are unread.
+
+## 2026-12-30 (custody) — Entry 7.5: UK AISI technical reports backed up to Drive
+
+**Decision (Endorphin):** "Yes please", in answer to an offer to back up the two UK AISI PDFs to Google Drive.
+
+**Done.** Four files (two PDFs, manifest, sums) uploaded, read back and matched: `docs/evidence/custody-receipt-drive-2026-12-30-uk-aisi-technical-reports.md`.
+The item stays `HASHED-PENDING-BACKUP`. Not promoted.
