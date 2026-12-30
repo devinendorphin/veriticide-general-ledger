@@ -13,4 +13,4 @@
 - **Read back:** yes. All four downloads matched the hashes above, and each file inside matched its own. The HHS report was over the upload limit, so it was cut in two; the parts joined in order (`part00`, `part01`) match the original.
 - **Not kept anywhere by this project:** the full committee recording (SHA-256 `709591d9a2cdffda50729b5a848584fa9c6f19ef75f1f857ac75c3f69882987f`) and the full 6 May 2022 transcript. Both hold families' private matters. Only the exchanges relied on are kept.
 
-This receipt does not promote anything. All 13 items stay `HASHED-PENDING-BACKUP` until Endorphin decides.
+**12 of the 13 were promoted to `VERIFIED`** later the same day by Endorphin's decision ("Yes please"). `committee-asks-sponsor` stays `HASHED-PENDING-BACKUP`: its wording is machine-transcribed and one voice is not identified.

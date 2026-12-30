@@ -3,7 +3,7 @@
   "title": "What the groups said in public about their role (evidence for the defense)",
   "grade": "S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://www.breitbart.com/politics/2020/03/07/georgia-bill-would-make-child-transgender-surgeries-drugs-illegal/",
@@ -16,5 +16,7 @@
     "https://womensliberationfront.org/news/south-dakotas-vulnerable-child-protection-act-passes-committee"
   ],
   "sha256_transcript": "4fdb11f796ed8bd9f63e6f053989cfcb1a9062df6bad9adf5488cadf663990fe",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 11 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
