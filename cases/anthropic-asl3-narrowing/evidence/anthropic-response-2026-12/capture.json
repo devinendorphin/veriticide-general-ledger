@@ -1,0 +1,11 @@
+{
+  "item_id": "anthropic-response-2026-12",
+  "title": "Anthropic's public response to the declarations and the suit; docket status",
+  "grade": "S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates",
+  "track": "D / counter",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/29/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+  "sha256_transcript": "47f54b765da0493cc7f4d1fdb921408a22e1feeefbbfd3cd5afa41c6286e7f1d",
+  "note": "Third-party page bytes are kept out of the public repo (.gitignore) and exist only in the capturing session until backed up; the repo tracks hashes, sizes, URLs and the quoted passages. No second custodian yet."
+}

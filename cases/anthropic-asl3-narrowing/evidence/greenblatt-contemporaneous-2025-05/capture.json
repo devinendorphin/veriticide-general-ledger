@@ -1,0 +1,11 @@
+{
+  "item_id": "greenblatt-contemporaneous-2025-05",
+  "title": "Ryan Greenblatt's public criticism of RSP v2.2, the day after the Claude Opus 4 launch",
+  "grade": "P1 as a dated public post; its content is outside expert opinion (S2)",
+  "track": "A / C (contemporaneous recognition; counter-evidence in part)",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": "https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=duteJTXboAyQmvHfb",
+  "sha256_transcript": "3bf53ab9714b94da08c6123cf92b9a9204d956add4cf08faaa351e89180d204c",
+  "note": "Third-party page bytes are kept out of the public repo (.gitignore) and exist only in the capturing session until backed up; the repo tracks hashes, sizes, URLs and the quoted passages. No second custodian yet."
+}
