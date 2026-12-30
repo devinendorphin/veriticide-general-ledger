@@ -1475,3 +1475,12 @@ sources are updated. Errors are logged in the entry by the direction each one ra
 
 **Done.** Four files (two PDFs, manifest, sums) uploaded, read back and matched: `docs/evidence/custody-receipt-drive-2026-12-30-uk-aisi-technical-reports.md`.
 The item stays `HASHED-PENDING-BACKUP`. Not promoted.
+
+## 2026-12-30 (custody) — Entry 7.5: UK AISI technical reports promoted to VERIFIED
+
+**Decision (Endorphin):** "yes, promote the two UK AISI reports to verified".
+
+**Basis.** Original bytes hashed; Google Drive copy read back with matching hashes (`docs/evidence/custody-receipt-drive-2026-12-30-uk-aisi-technical-reports.md`);
+both sources checked and found to hold real, complete content. Recorded in `docs/evidence/pacing-moment-uk-aisi-technical-reports-2026-12-30/capture.json`.
+
+**Scope.** Those two sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.
