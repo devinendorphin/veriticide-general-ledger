@@ -17,3 +17,5 @@ METR: executive summary in full, plus the passages on patching and the early-202
 
 **Second update, 2026-12-30.** While the second outside review was checked, these were read further: Anthropic, October 23: all but parts of the
 experiment sections. UK AISI's later investigation: in full. METR: also the redaction, compensation and pilot-comparison passages.
+
+**Third update, 2026-12-30.** METR's Anthropic assessment and Anthropic's October 23 post have now been read in full.
