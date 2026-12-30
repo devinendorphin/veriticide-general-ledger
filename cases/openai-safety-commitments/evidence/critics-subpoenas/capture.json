@@ -3,11 +3,13 @@
   "title": "Fortune on OpenAI's subpoenas to nonprofit critics, October 2025",
   "grade": "S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://fortune.com/2025/10/10/a-3-person-policy-non-profit-that-worked-on-californias-ai-safety-law-is-publicly-accusing-openai-of-intimidation-tactics/"
   ],
   "sha256_transcript": "737cdb46a55c85b53258bde9abd54da1c81d1af4d2a37dd17f9fced486a7c48f",
-  "note": "Held for the open question only."
+  "note": "Held for the open question only.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 1 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

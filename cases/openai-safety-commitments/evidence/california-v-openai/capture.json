@@ -3,7 +3,7 @@
   "title": "*People v. OpenAI Foundation*, 16 November 2026, and OpenAI's 2025 agreement with the state",
   "grade": "P1 for what was filed and agreed. The complaint is allegation. NBC is S1",
   "track": "E",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
@@ -14,5 +14,7 @@
     "https://companyscope.io/register/air-2026-025"
   ],
   "sha256_transcript": "1e120f5811bf63e8de6abb001d425ec0a73e84e5b8c69486ca47b1e4f01bf84d",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 19 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

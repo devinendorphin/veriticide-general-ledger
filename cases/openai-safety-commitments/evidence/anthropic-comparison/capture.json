@@ -3,7 +3,7 @@
   "title": "The same two tests, put to Anthropic",
   "grade": "P1 for Anthropic's co-founder and its policies; P2 for a former employee",
   "track": "E",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed",
@@ -12,5 +12,7 @@
     "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
   ],
   "sha256_transcript": "8d6803dd2f4960bbe261c61007251d1385687fba3eb660e986c82592e577a6b7",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 7 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
