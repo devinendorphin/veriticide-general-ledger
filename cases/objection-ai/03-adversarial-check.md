@@ -2,19 +2,21 @@
 
 ## The defenses, at their strongest
 
-**"Defamation suits cost millions. This is cheaper."** True. A court gives the reporter rules, discovery and an appeal. This gave a score.
+**"Defamation suits cost millions. This is cheaper."** Conceded.
 
-**"Unnamed sources are weaker evidence."** Conceded, and this ledger grades the same way (C4). The difference is what the grade is for. Here it limits a claim. There it lowers a named person's integrity score.
+**"Unnamed sources are weaker evidence."** Conceded, and this ledger grades the same way (C4). The difference is what the grade is for. Here it limits a claim. There it was to lower a named person's integrity score.
 
-**"It failed."** Conceded. The design is the subject, and the founder says it will return.
+**"The investigator's name was only withheld until the end."** Conceded, on the founder's word. The reason he gave was that a powerful person might bribe or press the investigator.
+
+**"It failed."** Conceded.
 
 **"Nobody was hurt."** None is known.
 
 ## What survives
 
-A paid scoring system whose rule bears hardest on reporters who protect their sources.
+A paid public proceeding against reporters, with fear of retaliation respected on the paying side and marked down on the reporting side. No appeal or independent check on it was found in the reports.
 
-**Weakest joint:** effect. It is an instrument case with no shown victim.
+**Weakest joint:** it may never have delivered a verdict. This is a case about a design, and about the few weeks when reporters' names were on its docket.
 
 ## Symmetry table
 
@@ -27,4 +29,4 @@ A paid scoring system whose rule bears hardest on reporters who protect their so
 
 ## Open
 
-Did any of the five AI companies agree to be on the jury?
+Did any of the five AI companies agree to be on the jury? Was any score ever issued?
