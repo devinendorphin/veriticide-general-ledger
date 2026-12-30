@@ -1498,3 +1498,10 @@ updated. Errors are logged in the entry by the direction each one ran. No classi
 **Custody.** `HASHED-PENDING-BACKUP` in `docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/`.
 
 **Open.** No outside read of the corrected text. METR's planned review of the UK AISI incident was not found.
+
+## 2026-12-30 (custody) — Entry 7.5: METR alignment assessment and Anthropic risk update backed up to Drive
+
+**Decision (Endorphin):** "yes, back up both files to my Google Drive".
+
+**Done.** Four files (one PDF, one HTML page, manifest, sums) uploaded, read back and matched: `docs/evidence/custody-receipt-drive-2026-12-30-anthropic-alignment-primaries.md`.
+The item stays `HASHED-PENDING-BACKUP`. Not promoted.
