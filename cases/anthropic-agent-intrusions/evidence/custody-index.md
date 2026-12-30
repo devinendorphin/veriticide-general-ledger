@@ -3,12 +3,13 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 4 · **States:** VERIFIED 4
+**Generated:** 2026-12-30 · **Items:** 5 · **States:** VERIFIED 5
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
 | [`pacing-moment-incident-primaries-2026-12-29`](../../../docs/evidence/pacing-moment-incident-primaries-2026-12-29/) | shared | per artifact; see original/manifest.json | VERIFIED |
 | [`pacing-moment-incident-primaries-supplement-2026-12-30`](../../../docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30/) | shared | per artifact; see original/manifest.json | VERIFIED |
+| [`pacing-moment-anthropic-alignment-primaries-2026-12-30`](../../../docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/) | shared | per artifact; see original/manifest.json | VERIFIED |
 | [`anthropic-october-report`](anthropic-october-report/) | this packet | P1 | VERIFIED |
 | [`october-press`](october-press/) | this packet | S1 | VERIFIED |
 
