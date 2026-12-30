@@ -1516,3 +1516,10 @@ both sources checked and found to hold real content. Recorded in `docs/evidence/
 **Limit.** METR's page loads its charts as separate image files. Those files were not captured, so the custody copy holds METR's full text but not its charts.
 
 **Scope.** Those two sources only. No source grade, classification or claim changes. The rest of Entry 7.5 stays `SESSION-HELD`.
+
+## 2026-12-30 (custody) — Entry 7.5: page figures saved
+
+**Decision (Endorphin):** "yes, save the chart images and back them up to Drive".
+
+**Done.** 247 figures from seven pages saved, hashed and copied to Drive: `docs/evidence/pacing-moment-page-figures-2026-12-30/`. The three earlier stores now
+say that their web pages do not hold images. `HASHED-PENDING-BACKUP`; the Drive copies were not read back. No claim changes.

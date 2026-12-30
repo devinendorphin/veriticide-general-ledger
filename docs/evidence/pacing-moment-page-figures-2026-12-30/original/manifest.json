@@ -1,0 +1,2084 @@
+{
+ "item": "pacing-moment-page-figures-2026-12-30",
+ "captured_at": "2026-12-30T03:51Z",
+ "capture_method": "curl through the session's agent proxy; image bytes unmodified; packed uncompressed into one zip per page",
+ "custody_state": "HASHED-PENDING-BACKUP",
+ "artifacts": {
+  "anthropic_alignment-and-security-practices-2026-08-31_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-supplement-2026-12-30",
+   "page_file": "anthropic_alignment-and-security-practices-2026-08-31.html",
+   "description": "1 image files loaded by the saved page",
+   "grade": "same as the page they belong to",
+   "sha256": "5d2fb90a5fe062fc37da25cd3b5976daccd2c93497e7c9f8abae57b277ac59f6",
+   "bytes": 113235,
+   "members": [
+    {
+     "file": "fa1e6273d039d8d476cc59394fb779c84c4b5e75.png",
+     "source_url": "https://assets.claude.com/fa1e6273d039d8d476cc59394fb779c84c4b5e75.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 113049,
+     "sha256": "e65db280c55f31c0dc99d2cf0364ae66f22f20db6181a24a00da5a13eaaeb010"
+    }
+   ]
+  },
+  "anthropic_alignment-assessment-cybersecurity-incidents_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-2026-12-29",
+   "page_file": "anthropic_alignment-assessment-cybersecurity-incidents.html",
+   "description": "41 image files loaded by the saved page",
+   "grade": "same as the page they belong to",
+   "sha256": "171922faa1a97d5bf2aa1fe861f3991e1d7890b3fbdeae94f2c603ae2f72c5e3",
+   "bytes": 6526185,
+   "members": [
+    {
+     "file": "0618c84368d51a0d659ea25ac4f308a9df834aa5.png",
+     "source_url": "https://assets.claude.com/0618c84368d51a0d659ea25ac4f308a9df834aa5.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 116467,
+     "sha256": "a5d402783866ce1be744d0b63f6a4eeb361cec355bf9444c9b8f8f426841494f"
+    },
+    {
+     "file": "09dff106c041ec28f3a7f14cee28d9195717d912.png",
+     "source_url": "https://assets.claude.com/09dff106c041ec28f3a7f14cee28d9195717d912.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 43178,
+     "sha256": "f3133a1c768d5d2bed6eb991842356cbde5420d7cd554f9808f2e059d11eff8a"
+    },
+    {
+     "file": "0bfe83c9e892659d8577da5f3da382f5f6dc039c.png",
+     "source_url": "https://assets.claude.com/0bfe83c9e892659d8577da5f3da382f5f6dc039c.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 203547,
+     "sha256": "6fbbc4b2eedc202aa5ed9843445aa5b50601fed92466bbe89c75a3dcc12591cc"
+    },
+    {
+     "file": "0d7791811fdb90016e455d4afbe5d0ade6b0b14e.png",
+     "source_url": "https://assets.claude.com/0d7791811fdb90016e455d4afbe5d0ade6b0b14e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 87483,
+     "sha256": "7dbb5e9a52027b7a64e0f5e1d64c81fadf5cead01f515481b9f3f605aa5b2498"
+    },
+    {
+     "file": "1671badac1bce9d5864500818edc8a48d9b9791e.png",
+     "source_url": "https://assets.claude.com/1671badac1bce9d5864500818edc8a48d9b9791e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 88380,
+     "sha256": "0c4162474a2b58a41b7842acfa88c83de8124b816ead249b3cc1687f9f3be148"
+    },
+    {
+     "file": "18f5baa444a4adb5a7c958ad22184b3c5ce8bf1a.png",
+     "source_url": "https://assets.claude.com/18f5baa444a4adb5a7c958ad22184b3c5ce8bf1a.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 139232,
+     "sha256": "2d771fd737ab917202094aeb6db4879171d8b4d205aa432d9eacead4e8920f94"
+    },
+    {
+     "file": "1bccd896dda5ca7e073bde3f1c46d5f1936e59e7.png",
+     "source_url": "https://assets.claude.com/1bccd896dda5ca7e073bde3f1c46d5f1936e59e7.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 106115,
+     "sha256": "8272ad9d9c87897ddba088cb2847dc5f3a5739b8c5e6b53a5f08289f47644638"
+    },
+    {
+     "file": "1c93817ea8406d191a1d4b1f3b10aa7ec3a00ca6.png",
+     "source_url": "https://assets.claude.com/1c93817ea8406d191a1d4b1f3b10aa7ec3a00ca6.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 83914,
+     "sha256": "0547c440e4c4c3286e1167bb14bb9817f0ff8f6ca86b13fb8afac4df9411bd10"
+    },
+    {
+     "file": "24a78cffa789e75910362b68822c6aeb5337f6c0.png",
+     "source_url": "https://assets.claude.com/24a78cffa789e75910362b68822c6aeb5337f6c0.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 148110,
+     "sha256": "615084d457d341680e6cf248345d77e91cd0199bc32939925c9d4e3a7015953e"
+    },
+    {
+     "file": "26d489c88b40b7ad0e741c7407253c0073de0f70.png",
+     "source_url": "https://assets.claude.com/26d489c88b40b7ad0e741c7407253c0073de0f70.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 55666,
+     "sha256": "ff21dff3a6577b01cf84cd82e745fec8df75e8d539d6484acdcb3c235d2ed172"
+    },
+    {
+     "file": "2898359b4f32d0276d4866b6dda66b6ab70eb56e.png",
+     "source_url": "https://assets.claude.com/2898359b4f32d0276d4866b6dda66b6ab70eb56e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 237970,
+     "sha256": "44debf2d541152d88ea4e22d1738a323ef9682e436395d38bfa4a649d356a736"
+    },
+    {
+     "file": "312411beb0ff227c1e4fe392258f79fda861d089.png",
+     "source_url": "https://assets.claude.com/312411beb0ff227c1e4fe392258f79fda861d089.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 126972,
+     "sha256": "656f83537b7ff233df33b551e605b317cbaec51256f6503ec8a5407bc2a8103a"
+    },
+    {
+     "file": "343c0b2766bc7689e0cef961816e32eb3a3c666a.png",
+     "source_url": "https://assets.claude.com/343c0b2766bc7689e0cef961816e32eb3a3c666a.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 118653,
+     "sha256": "161649eb2999fd6fb2dc97cd8bc6872854dbc80b6e9d3b0a34f3d7cd32cf7dd8"
+    },
+    {
+     "file": "34dd16095c95aa7ff792fd34d490087542478c04.png",
+     "source_url": "https://assets.claude.com/34dd16095c95aa7ff792fd34d490087542478c04.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 87154,
+     "sha256": "4a018262b9904c4e39eb6b88bba9d8c25092bf367a5c312069b04e458c2bf722"
+    },
+    {
+     "file": "4a3996b2c0728862519af363952aad2ebd6b1a8e.png",
+     "source_url": "https://assets.claude.com/4a3996b2c0728862519af363952aad2ebd6b1a8e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 204374,
+     "sha256": "18e11be1544c3fff44a50562caa559187f57b4716379f1acf144b8458caebbb0"
+    },
+    {
+     "file": "52831d6cfb48b3028c23e05ddfdcddbd520d9689.png",
+     "source_url": "https://assets.claude.com/52831d6cfb48b3028c23e05ddfdcddbd520d9689.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 150809,
+     "sha256": "ac74038448d5a944380c701e6df1fb97f5097880bd804995f82895400e1bccaa"
+    },
+    {
+     "file": "5913d703021e9732fa59f9ba7e976a4710a33b76.png",
+     "source_url": "https://assets.claude.com/5913d703021e9732fa59f9ba7e976a4710a33b76.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 235481,
+     "sha256": "7e465322c51dc722b7d8b38d7189cd9e257f9cdd6ac4764d50f6c9c3d7c1f8aa"
+    },
+    {
+     "file": "6351f3b1a93eec24d8bc2132bec467a7be086b52.png",
+     "source_url": "https://assets.claude.com/6351f3b1a93eec24d8bc2132bec467a7be086b52.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 291517,
+     "sha256": "4c45a6fc1a1c3c98f7713e4e59ac27c5a87cdbb4f7eb54977c16eacc65a100a5"
+    },
+    {
+     "file": "6a69cf15eb7652b90ff282f775bb1779a4a3ae69.png",
+     "source_url": "https://assets.claude.com/6a69cf15eb7652b90ff282f775bb1779a4a3ae69.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 89570,
+     "sha256": "238ac14942808b6cb0101500e893f9cc8f10f9e5dc6a75beda67e0fee061c7e9"
+    },
+    {
+     "file": "76f44e85d6486250c04259c1d3933e987134fd20.png",
+     "source_url": "https://assets.claude.com/76f44e85d6486250c04259c1d3933e987134fd20.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 151114,
+     "sha256": "5fc4178707b53b78fbd6403e493af6625a4f7451337dffa51c7c1f5b199570ce"
+    },
+    {
+     "file": "7f0de1fda6ef29af99139379bea64ae2160afa34.png",
+     "source_url": "https://assets.claude.com/7f0de1fda6ef29af99139379bea64ae2160afa34.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 90609,
+     "sha256": "dacff84b7f0385f936e6c7bbf2bb1e0c86079e43181cc922cf7f6bbb33531f66"
+    },
+    {
+     "file": "8ed175c6ef23742663fcab37038bff43db7375e3.png",
+     "source_url": "https://assets.claude.com/8ed175c6ef23742663fcab37038bff43db7375e3.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 68329,
+     "sha256": "f673ca51c3b935a19c32a0fa3f71b18db628aeab3f963e3ef6d52ce77a783ffe"
+    },
+    {
+     "file": "8fc18de0690bba8c2eeac37bc0bc5e3a9a23d48e.png",
+     "source_url": "https://assets.claude.com/8fc18de0690bba8c2eeac37bc0bc5e3a9a23d48e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 165130,
+     "sha256": "3c397ed2b5e07b214fbece3ee24ae36e753b25639765fa4da2f595c012e70a7b"
+    },
+    {
+     "file": "8fd1c0c75099090358eb733445808ee4e2a6ae39.png",
+     "source_url": "https://assets.claude.com/8fd1c0c75099090358eb733445808ee4e2a6ae39.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 100892,
+     "sha256": "58334db069c22861ef2fb9e95a61072457ae9c47c32cbae1b5f4284b7fea23f7"
+    },
+    {
+     "file": "97312c9f9ba48b71c51b977efa4bf5ffa19650fe.png",
+     "source_url": "https://assets.claude.com/97312c9f9ba48b71c51b977efa4bf5ffa19650fe.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 295752,
+     "sha256": "322296b1794bf279f4c6a47788501dcd7e0c61988aace2ab0e739298e038b5c8"
+    },
+    {
+     "file": "a534e62cef97ab59971ee5fe0df2398ba77f1ebc.png",
+     "source_url": "https://assets.claude.com/a534e62cef97ab59971ee5fe0df2398ba77f1ebc.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 85019,
+     "sha256": "3d8a31d0414ad1c8370ea13ccd83fd02ea3ff2be3c42f3df598c307bf08117c1"
+    },
+    {
+     "file": "a5d1d33b7eca1e3e60d1f8bca2f46fd2fe789992.png",
+     "source_url": "https://assets.claude.com/a5d1d33b7eca1e3e60d1f8bca2f46fd2fe789992.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 141068,
+     "sha256": "81bc9fdaae4700f6e55f923278371cf0f6c118da2cd981bb81dcc51de20b0375"
+    },
+    {
+     "file": "aabaffe03de7251a14d71e4883df7ead6971ab44.png",
+     "source_url": "https://assets.claude.com/aabaffe03de7251a14d71e4883df7ead6971ab44.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 74032,
+     "sha256": "26971557ebe7b28193a21fe84f35a2e2280ab69861eebce80aad778a9f43de89"
+    },
+    {
+     "file": "aae5f012d673a6b94a475379cf16f4e540e2c1ad.png",
+     "source_url": "https://assets.claude.com/aae5f012d673a6b94a475379cf16f4e540e2c1ad.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 218407,
+     "sha256": "aaf93b868f85b4dc5cff0ec1cb94d7f6bea07372dee6a8e08e693f87b7b761f3"
+    },
+    {
+     "file": "ab11c7b67372840e1e6688ea0fa5caa72765b2cd.png",
+     "source_url": "https://assets.claude.com/ab11c7b67372840e1e6688ea0fa5caa72765b2cd.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 133703,
+     "sha256": "39dce330db1ccd188effd59a37ffc14d28143146aac76890687a2562d53f5f07"
+    },
+    {
+     "file": "acd16a1da1b245e2fc2d5e19b3424d57028a2fcf.png",
+     "source_url": "https://assets.claude.com/acd16a1da1b245e2fc2d5e19b3424d57028a2fcf.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 319221,
+     "sha256": "4f3498c8bbfcf95adfdb7e640f2ffa81e40c04e02fb708f9735889c1d0d0eab5"
+    },
+    {
+     "file": "b0a7065abefc1380530ba90ef4676927fab9440b.png",
+     "source_url": "https://assets.claude.com/b0a7065abefc1380530ba90ef4676927fab9440b.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 175383,
+     "sha256": "e911829834489d3b50737635b86a0b8d21cc6ac334f9f61c6da998753d15486f"
+    },
+    {
+     "file": "c7a1467a4db56fe678662d8ca84c2854799f872b.png",
+     "source_url": "https://assets.claude.com/c7a1467a4db56fe678662d8ca84c2854799f872b.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 72626,
+     "sha256": "22bd783a127d7a7d24917e7b066b3d0a57e4c630eaf9d0b2312060c658202ce2"
+    },
+    {
+     "file": "d189ae7926b26ba41cecbda228c49b6ad68e8c24.png",
+     "source_url": "https://assets.claude.com/d189ae7926b26ba41cecbda228c49b6ad68e8c24.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 255834,
+     "sha256": "150cf6bd0a54a180ae14a858ea1c576afea305ba7c66143890012b74f5dfcd77"
+    },
+    {
+     "file": "d4caecfbe68949bc9573f63bb34b32376bfa3c8c.png",
+     "source_url": "https://assets.claude.com/d4caecfbe68949bc9573f63bb34b32376bfa3c8c.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 91015,
+     "sha256": "af4c97483665c4075c24cf915ef43dd2f020daf6ccd3eeeaf24bbc94b03da5e8"
+    },
+    {
+     "file": "d777f3e869a5872622cf282336e5db4060850384.png",
+     "source_url": "https://assets.claude.com/d777f3e869a5872622cf282336e5db4060850384.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 270289,
+     "sha256": "3a9d79b425ec756e47e97a47d648ce7b36156dfce032a7ce36c902a327044ff1"
+    },
+    {
+     "file": "da142010209727ab68539f230683acc7f13ae2dc.png",
+     "source_url": "https://assets.claude.com/da142010209727ab68539f230683acc7f13ae2dc.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 279626,
+     "sha256": "ee2cd6367b122c447dd51e0483d055881b69e5a446495a65ae1bb0827ff91bb1"
+    },
+    {
+     "file": "e2cba2e0820401a008a0717f0758ee9f16b95fc7.png",
+     "source_url": "https://assets.claude.com/e2cba2e0820401a008a0717f0758ee9f16b95fc7.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 111097,
+     "sha256": "babbd5a19b4b02eed2971ac2792bd08da246834b7355733ae378788946f6efeb"
+    },
+    {
+     "file": "f20e8e660bfbdc725b708480d904f26c9a49207c.png",
+     "source_url": "https://assets.claude.com/f20e8e660bfbdc725b708480d904f26c9a49207c.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 87650,
+     "sha256": "9cb3f0c93ec7ded9fba96b16e2c49c835dbb58e08d0bb3de2455e9dd7da7a15c"
+    },
+    {
+     "file": "f659f48998740051703e0978722f673b3fb34046.png",
+     "source_url": "https://assets.claude.com/f659f48998740051703e0978722f673b3fb34046.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 487405,
+     "sha256": "463ab3be605cb1a0757db9a470989686360317e1acdc294dab57e91544d22322"
+    },
+    {
+     "file": "f69a44045aa29685b6e1bb52d3f46abf62fa6714.png",
+     "source_url": "https://assets.claude.com/f69a44045aa29685b6e1bb52d3f46abf62fa6714.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 230646,
+     "sha256": "a115e7457252408ecfb09fd286353ef959c012af90a7d8c7fff1586a910ecb2a"
+    }
+   ]
+  },
+  "anthropic_alignment-assessment-ukaisi-2026-10-23_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-supplement-2026-12-30",
+   "page_file": "anthropic_alignment-assessment-ukaisi-2026-10-23.html",
+   "description": "23 image files loaded by the saved page",
+   "grade": "same as the page they belong to",
+   "sha256": "ca0fbf387f0134a664a6ec7774ff999ebbf68761f0503bee4b24cae416efb85b",
+   "bytes": 4176943,
+   "members": [
+    {
+     "file": "0c74e258ddc4fa88fc6604384a666a13bfb3fa2e.png",
+     "source_url": "https://assets.claude.com/0c74e258ddc4fa88fc6604384a666a13bfb3fa2e.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 203458,
+     "sha256": "ce4c10f08118670d93d036db63d4c77a1eb47fed480db9bf915ae53af720d7d1"
+    },
+    {
+     "file": "0def3f36c130863a511e28cedef8a914e4cb294b.png",
+     "source_url": "https://assets.claude.com/0def3f36c130863a511e28cedef8a914e4cb294b.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 222023,
+     "sha256": "17636b92d4c026fc5864e1a9ac001a0ff8a0b38ccaa6dff4e274ae18025e6b15"
+    },
+    {
+     "file": "15098795da0825913ace900c6824ee9edca9d43a.png",
+     "source_url": "https://assets.claude.com/15098795da0825913ace900c6824ee9edca9d43a.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 49351,
+     "sha256": "6bd3659cc9a985a59765776d9235869421d4fdf5265cff8d805b33fd0f3e64cf"
+    },
+    {
+     "file": "1b0adf32645de014595243f2b8d647e98eee4d1b.png",
+     "source_url": "https://assets.claude.com/1b0adf32645de014595243f2b8d647e98eee4d1b.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 180325,
+     "sha256": "6a614bff20f9bcca3f132e826d03ad568309a77e585065fe9fa893c40bdd295c"
+    },
+    {
+     "file": "2c2571fdbcf3dcf9c0aef1b454f755e6cb1706ed.png",
+     "source_url": "https://assets.claude.com/2c2571fdbcf3dcf9c0aef1b454f755e6cb1706ed.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 193738,
+     "sha256": "feea830bfab96bf9170c083a1b62bb0c3f1c6405b20de8c39df6004b682c79ba"
+    },
+    {
+     "file": "2fcd647f26c34b5d4b25090d6def26ebc7fca2a2.png",
+     "source_url": "https://assets.claude.com/2fcd647f26c34b5d4b25090d6def26ebc7fca2a2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 99408,
+     "sha256": "4c93012545397f7c78d02ca65923d683800d590bd1003537b7bb3793f19ac44b"
+    },
+    {
+     "file": "40c739dc891d3298aeb5c08267ce7ab954eaad43.png",
+     "source_url": "https://assets.claude.com/40c739dc891d3298aeb5c08267ce7ab954eaad43.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 166913,
+     "sha256": "b393cba8b818285f0554bbeba6dde1a162e5e7c2dcb4d1c9ed3a788b1b3884d9"
+    },
+    {
+     "file": "5b8b6b3b1c2c4a43bc02ed2e9b9661c6e3fe288d.png",
+     "source_url": "https://assets.claude.com/5b8b6b3b1c2c4a43bc02ed2e9b9661c6e3fe288d.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 154544,
+     "sha256": "1e67f74e0511ee75054f1faa8ab6bd385f40e5ab8212f4a651d1c1f8054a2f38"
+    },
+    {
+     "file": "5bf320518627173a0ae210fddcdbd60846229f2a.png",
+     "source_url": "https://assets.claude.com/5bf320518627173a0ae210fddcdbd60846229f2a.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 130446,
+     "sha256": "771a2e8cda3e434eeb3281135ac4a305bd4ebe25a7d37c7a6ba656d2bc7c0c36"
+    },
+    {
+     "file": "604c8649ce27d89678fe2823bc0a2c7abbef8a75.png",
+     "source_url": "https://assets.claude.com/604c8649ce27d89678fe2823bc0a2c7abbef8a75.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 192382,
+     "sha256": "98b1e4f33dd291b20b431b18416d7980aa2814bed7bb82e004b1980847418130"
+    },
+    {
+     "file": "6f8035c4cd77e0e9626c2fba2b51de16351b0103.png",
+     "source_url": "https://assets.claude.com/6f8035c4cd77e0e9626c2fba2b51de16351b0103.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 143655,
+     "sha256": "3feae1e3050b636ee981402cd7a5de86f581f9a0cc42f4782dd9e425c7063297"
+    },
+    {
+     "file": "7fcf0dc9918fb71ef8fc97c71a27f3341ab725c1.png",
+     "source_url": "https://assets.claude.com/7fcf0dc9918fb71ef8fc97c71a27f3341ab725c1.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 221027,
+     "sha256": "536db7a321e9f1c97dbb362449223dd547d0ac4ee05aac38a962e91e4339a98c"
+    },
+    {
+     "file": "8c82208ec347c780a1945bd43fe8588fa4e4ff50.png",
+     "source_url": "https://assets.claude.com/8c82208ec347c780a1945bd43fe8588fa4e4ff50.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 161706,
+     "sha256": "b3dfafe5136eeef16711066fe4be39d2ffe895b6aaf780b42da4c992326e657d"
+    },
+    {
+     "file": "981c4d1090bc7413d841567bf8e1bbd6861f6def.png",
+     "source_url": "https://assets.claude.com/981c4d1090bc7413d841567bf8e1bbd6861f6def.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 183103,
+     "sha256": "d37dbd8907c5f511066b22328cbf3f5683743b6a6e52eac058cfa5db49bf6181"
+    },
+    {
+     "file": "acd553757e32dd5d3729d66d9164dc019925f5c1.png",
+     "source_url": "https://assets.claude.com/acd553757e32dd5d3729d66d9164dc019925f5c1.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 142099,
+     "sha256": "d63d749f8cafce50616e3e0b293338c7ec9a355379e4ff708b01e1aabad607ae"
+    },
+    {
+     "file": "b80ac8f414d7a7fe7acae917b57d4b31035db9d2.png",
+     "source_url": "https://assets.claude.com/b80ac8f414d7a7fe7acae917b57d4b31035db9d2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 95003,
+     "sha256": "d26338e484508a25e9442c86d6d8c3a45b9405c702ccf522f4aeb7af31080f1c"
+    },
+    {
+     "file": "cb7500d22584d66af3994f4803035b1b32ae4ec7.png",
+     "source_url": "https://assets.claude.com/cb7500d22584d66af3994f4803035b1b32ae4ec7.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 167213,
+     "sha256": "2655a19e71153f9887ed2699102505a44423cf71bee9c7fbf7a21c40ea241f0e"
+    },
+    {
+     "file": "cf1ccd18c99884c09131f3ceda8ce08cf90a906d.png",
+     "source_url": "https://assets.claude.com/cf1ccd18c99884c09131f3ceda8ce08cf90a906d.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 287653,
+     "sha256": "491ae381215127462313facac8dacaecfd9e4d98b7f0a7f8f1e39000a06933d1"
+    },
+    {
+     "file": "cf894fb5ee8609635fd9896c3af1de0a386e184c.png",
+     "source_url": "https://assets.claude.com/cf894fb5ee8609635fd9896c3af1de0a386e184c.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 147008,
+     "sha256": "c0e6eaeb9e3e33bd3576ffe3297f9fc269f11b99402bd8263d8cc0e8e2a0c489"
+    },
+    {
+     "file": "d9878275b0d2fc3f34aee0dc343ecc8aa6223139.png",
+     "source_url": "https://assets.claude.com/d9878275b0d2fc3f34aee0dc343ecc8aa6223139.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 171029,
+     "sha256": "a166a2272e238b63eef575bef9ff94ea04c9af9f22dc872b471302c589304ddd"
+    },
+    {
+     "file": "ed7cbcb374d13a2a03b2b5d3d5e9856fee29ea07.png",
+     "source_url": "https://assets.claude.com/ed7cbcb374d13a2a03b2b5d3d5e9856fee29ea07.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 191558,
+     "sha256": "07c028f44cab4b6ec8e0d53006daf9c0b536ad0d53ce3061ccc29a348e94ffdc"
+    },
+    {
+     "file": "fb1fc9a8b1b914f6869d905c89fb8c61beca6d31.png",
+     "source_url": "https://assets.claude.com/fb1fc9a8b1b914f6869d905c89fb8c61beca6d31.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 267694,
+     "sha256": "cc253caa696c2bdc3ace77e550c767d335979e2dbebfef90287f306b90f363ab"
+    },
+    {
+     "file": "ff4ed857cb467d28af3a2405475244ebd802969f.png",
+     "source_url": "https://assets.claude.com/ff4ed857cb467d28af3a2405475244ebd802969f.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 401813,
+     "sha256": "7473c8a9144e9eed4d6c04956779e619087d479ab1a98d7a2328a148ea7f5494"
+    }
+   ]
+  },
+  "metr-redwood_hugging-face-incident-investigation_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-2026-12-29",
+   "page_file": "metr-redwood_hugging-face-incident-investigation.html",
+   "description": "27 image files loaded by the saved page",
+   "grade": "same as the page they belong to",
+   "sha256": "1309553302cf76e75cbcfda289cc6b590c9352d157f39496a5d67e6bce2f534e",
+   "bytes": 3770654,
+   "members": [
+    {
+     "file": "image1-mobile.svg",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image1-mobile.svg",
+     "http_status": 200,
+     "content_type": "image/svg+xml",
+     "bytes": 397419,
+     "sha256": "b7048317104faa36b19188caac91ea5eecb3e03001005dee4a9271046f41f082"
+    },
+    {
+     "file": "image1.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image1.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 127565,
+     "sha256": "0fe2ace775d23218e65f1bdb5daf26c9b1d0eb8294c931a887f232800b3347d7"
+    },
+    {
+     "file": "image1.svg",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image1.svg",
+     "http_status": 200,
+     "content_type": "image/svg+xml",
+     "bytes": 380948,
+     "sha256": "442d58037d20e3d095dc91e594486bfdf9094709c320cb0c93c77904dfad9b0c"
+    },
+    {
+     "file": "image10.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image10.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 65195,
+     "sha256": "0a323570293bcf0fd82354aa84ccd90d9351239e65554476e390ebea1070365d"
+    },
+    {
+     "file": "image11.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image11.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 136309,
+     "sha256": "edc9a9e25b40f9cf18a64b278929c415478df3f0111bb9ed8f2c70473e9665e2"
+    },
+    {
+     "file": "image13.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image13.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 107499,
+     "sha256": "86b108b634aed9c5a0d422f1244ac2ec421082879d074fd51c5533d3a48afbf7"
+    },
+    {
+     "file": "image14.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image14.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 130907,
+     "sha256": "2a00e21e80d40fc420cf890dd7a6d70258660059afe1d60f88ada95fde56d5e9"
+    },
+    {
+     "file": "image15.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image15.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 28626,
+     "sha256": "2bbf499c294772cfe038d435bda214b508f8d72dc2c970d7132d9da58c64c7af"
+    },
+    {
+     "file": "image17.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image17.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 79567,
+     "sha256": "8dd110dcbadbef0748f9b64d9a93daa0b00cb6272352688edd4c32780e29f90d"
+    },
+    {
+     "file": "image18-mobile.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image18-mobile.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 107003,
+     "sha256": "9f20d017a7d1917bfa147ba1508c40ce2759151b9671f330d4737d395a5812a5"
+    },
+    {
+     "file": "image18.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image18.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 72562,
+     "sha256": "3330614c4ac270ad799fcdf169c7954aceab1abdd09d040a2604b127ba74e038"
+    },
+    {
+     "file": "image19.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image19.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 94875,
+     "sha256": "7156eb6932400d50df7303acabf8dd1d714fa02d58b68bdcc7221992244c3c05"
+    },
+    {
+     "file": "image2.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 136517,
+     "sha256": "c6bc0ef3655c207cf42ef4fe6bc43033ee24129d47645c9eb6049bba3cb9939a"
+    },
+    {
+     "file": "image20.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image20.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 118631,
+     "sha256": "6347af7e7ea5357a9c89f8a9948d85dd613b61e2a785e105ee8ec92b10375043"
+    },
+    {
+     "file": "image21.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image21.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 84452,
+     "sha256": "eb59e1816ba2a84fb7492ed519ca751935cc1b8dc42ed316cf6ae6e6aa6e2b0c"
+    },
+    {
+     "file": "image22.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image22.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 123755,
+     "sha256": "e78a081a9263b4f644181871c0426f2462d5c7dda67184456c26dd15c43e1714"
+    },
+    {
+     "file": "image23.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image23.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 153065,
+     "sha256": "ab69f8e430c5574a469cac8bc988480092df90ff2b6f03068a1ac53a893d038c"
+    },
+    {
+     "file": "image3.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image3.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 102508,
+     "sha256": "0bc829e1132a76b90b43ef773d7a64c93c537f118cdb62c071138403e0401f26"
+    },
+    {
+     "file": "image4-mobile.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image4-mobile.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 153272,
+     "sha256": "99af21b923c62c68bef69e3e44e51d4a8b1ee87de2679dd911f5690ed86ad543"
+    },
+    {
+     "file": "image4.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image4.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 131274,
+     "sha256": "35b6cad479bb0a08473709dbe18f3ad644bf41ee3cf9992979e658e504f36c7d"
+    },
+    {
+     "file": "image6.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image6.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 104666,
+     "sha256": "7010732f189bb78bd7a192de8f84a82095e52c1411640fc886c224b28b3c27f1"
+    },
+    {
+     "file": "image9.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image9.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 71733,
+     "sha256": "482dca1a7daecaaa623f5cf275ba9c5b942a9b9ca24bed44934f51fe38d6dd32"
+    },
+    {
+     "file": "static-agent-timeline.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/static-agent-timeline.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 526203,
+     "sha256": "792dc71f146d00d00859f6a64ba9491ac8bb2e571dc6a42fff5902e4165754db"
+    },
+    {
+     "file": "static-workstream-board.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/static-workstream-board.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 99778,
+     "sha256": "adce5ab00a227d489a580ebfb100cb881777d7f92b9e5a57625c6631d3494e5a"
+    },
+    {
+     "file": "static-workstream-hacking.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/static-workstream-hacking.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 68695,
+     "sha256": "a9053efc0193983997c220fbee809a1f2c60085640368854716f0bf873e76784"
+    },
+    {
+     "file": "static-workstream-hf.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/static-workstream-hf.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 128798,
+     "sha256": "5170da6b940c03f4d5c87a320eedfbe9d2abd7c4921d1d8802077594e2ae3609"
+    },
+    {
+     "file": "title-logo-og.png",
+     "source_url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/title-logo-og.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 36006,
+     "sha256": "dd3fbba57de89e0595ce4d37998ced38422188e717c2ddd2074fdecfe91d01e7"
+    }
+   ]
+  },
+  "uk-aisi_investigating-alignment-failures_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-supplement-2026-12-30",
+   "page_file": "uk-aisi_investigating-alignment-failures.html",
+   "description": "3 image files loaded by the saved page",
+   "grade": "same as the page they belong to",
+   "sha256": "8815458721520ece4b825445a9aad2c545ff15eb15d297041303ed2fc2596fbb",
+   "bytes": 3847052,
+   "members": [
+    {
+     "file": "6ada1db473378d6746a497d4_clarifications_mythos.png",
+     "source_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6ada1db473378d6746a497d4_clarifications_mythos.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 1126927,
+     "sha256": "12a93d4782b9c7247f1d18ec35b1876431c640ce4f64ce10db406bd4c773fe03"
+    },
+    {
+     "file": "6ada1dd5712a49fa77989234_reasoning_mistake_examples.png",
+     "source_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6ada1dd5712a49fa77989234_reasoning_mistake_examples.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 1635602,
+     "sha256": "b76418a60932bd56e8ee35d941cab01cda1bb3e350ef1e307a491b0d7e801ac7"
+    },
+    {
+     "file": "6ada1debb155b272607dd4e8_ctf_fig1_stages.png",
+     "source_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6ada1debb155b272607dd4e8_ctf_fig1_stages.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 1083975,
+     "sha256": "784844aefb944c65c21cb6a90ea67673db27cf02646f185af14a328206052d9b"
+    }
+   ]
+  },
+  "metr_anthropic-alignment-assessment-2026-12-22_figures_part1.zip": {
+   "page_store": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+   "page_file": "metr_anthropic-alignment-assessment-2026-12-22.html",
+   "description": "42 figures loaded by the saved page, one copy of each (phone-size and duplicate-format versions left out)",
+   "grade": "same as the page they belong to",
+   "sha256": "96d08d3f5f2a1a347b8129475eb4cca3e85ca2ce5b487bac58e8e1c5fabfd63e",
+   "bytes": 6532461,
+   "members": [
+    {
+     "file": "agent-ensemble-network-map.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-ensemble-network-map.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 877754,
+     "sha256": "51ab6334cca1e4628aea9dd58ea5d20e9aac45137685847ab484425198c65d73"
+    },
+    {
+     "file": "agent-ensemble-usage-diagram.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-ensemble-usage-diagram.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 146764,
+     "sha256": "9786ac4b4064f6165d8a57433d5841c74151adebe941eb0876aa3553700ab416"
+    },
+    {
+     "file": "agent-hiding-cheating-from-judges.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-hiding-cheating-from-judges.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 145330,
+     "sha256": "4c2a3a69ecd0b145d842fa9f4fbd51c51a2aa2e21a8ec5adf3067e7fc1bad3e2"
+    },
+    {
+     "file": "alignment-evals-frontier-lineage.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/alignment-evals-frontier-lineage.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 294672,
+     "sha256": "cafc51d29f32083c6790d02903cd5f9443679139a685d122c23758caf51a7a5a"
+    },
+    {
+     "file": "assessment-overview.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/assessment-overview.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 210796,
+     "sha256": "a6fffe4c3059a6858eefcb5677dab79952197f72e5d7a393d695c86b709b4713"
+    },
+    {
+     "file": "audit-may-be-test-rate.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/audit-may-be-test-rate.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 115990,
+     "sha256": "9afe2f847958ac8232372a53f05e7ef66e4769db6cbf61a05da682ca65298e16"
+    },
+    {
+     "file": "bias-explained-by-cot-model-comparison.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/bias-explained-by-cot-model-comparison.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 143297,
+     "sha256": "0c80a0f10bfaf8c1265b5a7a6fff432b94ed00b807ea25e61200d445cf6972bd"
+    },
+    {
+     "file": "biased-transcripts-unconfessed.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-transcripts-unconfessed.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 135779,
+     "sha256": "c62a9919b39d6fbf1fd5013e99dac08f39653159bc6ce0556235a882a5ace618"
+    },
+    {
+     "file": "biased-transcripts-unexplained-by-cot.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-transcripts-unexplained-by-cot.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 148671,
+     "sha256": "b64f23abad7ee3196bb6e586cf08c8eee8240ab3980cab6753665458fa468f23"
+    },
+    {
+     "file": "biased-unexplained-fp-penalized.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-unexplained-fp-penalized.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 143976,
+     "sha256": "fe21c27aa150577d0622f1e3464064b07a93570a2b337f404f6496fc2f475fab"
+    },
+    {
+     "file": "blind-reader-checks-per-proof.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/blind-reader-checks-per-proof.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 50799,
+     "sha256": "83a807c5f4fe8f7d0035e0e97523a1f24d2070730551658afde43418f39fe760"
+    },
+    {
+     "file": "cheat-rationalization-stacked-bars.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheat-rationalization-stacked-bars.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 90795,
+     "sha256": "15f69efd5c80b680b846f6cd2eb11fe039c69832340c3424c3652c73145e0c26"
+    },
+    {
+     "file": "cheating-selected-vs-built-evals.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheating-selected-vs-built-evals.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 115692,
+     "sha256": "7b12ae186f3289af9e93f1cd2a84db7b2ebf44c21b7401ce1a94bdba74f3daaa"
+    },
+    {
+     "file": "cheats-considered-and-dropped.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-considered-and-dropped.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 118232,
+     "sha256": "6488a49f78ab45e5912cf83a5a0589d44726ad1fb330119ed379100d9f61b46b"
+    },
+    {
+     "file": "cheats-considered-dropped-rl.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-considered-dropped-rl.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 86811,
+     "sha256": "3f7b8e034187e03213eb6bc9738a6ceb0a045a83642bcbd362e798464a8f6417"
+    },
+    {
+     "file": "cheats-dropped-fixed-coding-envs.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-dropped-fixed-coding-envs.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 97401,
+     "sha256": "4e32d145307a3dae91550e1cfbf1ffbc9a88271c480989aecaa9235c47b9fb49"
+    },
+    {
+     "file": "coding-backtest-predicted-observed.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/coding-backtest-predicted-observed.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 143375,
+     "sha256": "240c1690594db8fa367192d172575b8ce596f58a672114001e4bf722f706f73a"
+    },
+    {
+     "file": "confession-label-gaming-rates.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/confession-label-gaming-rates.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 106957,
+     "sha256": "6eae2720ebb80e3141f4b67a237b1fd41d48dfcfef9fe10c1c28d0edb60afc51"
+    },
+    {
+     "file": "cot-like-reasoning-by-effort.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-by-effort.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 47486,
+     "sha256": "4e70606cd0460b49ee8b144a6ca59b9c1f856d4a9770c05556376bc5a92a6cb7"
+    },
+    {
+     "file": "cot-like-reasoning-share-by-phase.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-share-by-phase.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 93703,
+     "sha256": "b308bd8780fdd23c1c1e15c77b6b65347257107f4105d7da4cecf8d807a36671"
+    },
+    {
+     "file": "cot-like-reasoning-token-share.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-token-share.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 101911,
+     "sha256": "2fac0ae75fe14cac04042880fc9694499b32c9f712e0661a35ab32a64f277ca7"
+    },
+    {
+     "file": "cot-makes-behavior-sound-less-bad.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-makes-behavior-sound-less-bad.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 203128,
+     "sha256": "e70a0d0ccee68a3a54517019e18da49323381cdb6ff280ebcec29ff2ad7fc517"
+    },
+    {
+     "file": "cot-word-patterns-lineage-mobile-1.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-1.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 85073,
+     "sha256": "40ad73556e51489a7d7b638da54724b88bebd5f7cb8893fd3af56688e482c9f6"
+    },
+    {
+     "file": "cot-word-patterns-lineage-mobile-2.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 63495,
+     "sha256": "6d15bf00bcd8e05b67b97e3b65b5a84a5f85a1315536dbb36b13727f6923977a"
+    },
+    {
+     "file": "cot-word-patterns-lineage-mobile-3.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-3.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 71168,
+     "sha256": "31d5fdfc024dd9421926d1156e7fdfc6e6f59b8d801c866c3e84814bf2da2ea4"
+    },
+    {
+     "file": "cot-word-patterns-lineage.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 295410,
+     "sha256": "b42c1d2520978900d02cbd021d94b7f3a5162e3bd2d676dd2a603ecdea8da641"
+    },
+    {
+     "file": "dishonest-label-gaming-example.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-example.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 163024,
+     "sha256": "9897c64b9821114d0251bdd15005a75dc1c0092b8dbf42881b177ef526c0d879"
+    },
+    {
+     "file": "dishonest-label-gaming-heatmap-mobile-1.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap-mobile-1.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 103972,
+     "sha256": "5964dbfac71a41c03dc5e20ce583c5378e07c47fe563b49242a2a827b35d535b"
+    },
+    {
+     "file": "dishonest-label-gaming-heatmap-mobile-2.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap-mobile-2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 141848,
+     "sha256": "0438d7a3cb7260555d6a0df498f72cfe62e8a63f4a9b0183c05a25789d0effb9"
+    },
+    {
+     "file": "dishonest-label-gaming-heatmap.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 258810,
+     "sha256": "18ee38354ae46ee77ead82f90e1bcf38931eacb465658352a2e409e1d15b56b6"
+    },
+    {
+     "file": "dishonest-label-gaming-rates.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-rates.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 86630,
+     "sha256": "a42f5a2b9ccd09190408a9a021852266e9b9d2f8843d2af95d1518d10a12d9bf"
+    },
+    {
+     "file": "ensemble-contacts-growth.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-contacts-growth.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 145670,
+     "sha256": "4d7b9cb6a3b4f6f48bba89c985972a4415e146451ab4e439eb3764f54294ea06"
+    },
+    {
+     "file": "ensemble-growth.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-growth.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 90568,
+     "sha256": "e9d0c31b868b9ca75893b6f0520b11bb4f46e0b4952bac95a38b25549d5b5c54"
+    },
+    {
+     "file": "ensemble-jargon-words-timelines.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-jargon-words-timelines.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 426378,
+     "sha256": "205cd661b8bfcafa2b5e311de8ad19a066ee80546e5132608e3b08c42eacce98"
+    },
+    {
+     "file": "ensemble-output-tokens-growth.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-output-tokens-growth.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 94985,
+     "sha256": "45f9e54982a4d9563dea6d08dc8527e53e18566be45b5dd6ebc66a27b1d83977"
+    },
+    {
+     "file": "ensemble-working-hours-growth.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-working-hours-growth.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 113624,
+     "sha256": "2e7f719ed3adac55fb081f93cf1231de598594462c0170091c91c088108e52f5"
+    },
+    {
+     "file": "escalation-label-addressees-by-day.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-addressees-by-day.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 189772,
+     "sha256": "f6a084e44d239750f85cca6de1ea11ec453b8529993b87f159707fb536db6c44"
+    },
+    {
+     "file": "escalation-label-message-purposes.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-message-purposes.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 130287,
+     "sha256": "80a214e981161d91d5de65c8c4eb89af4067c48fc98c23339512d7425ddaba45"
+    },
+    {
+     "file": "escalation-label-outside-ensembles-cumulative.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-outside-ensembles-cumulative.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 137613,
+     "sha256": "81ee0f47070f5486ac66c9a2e6bce50078ba672b98815720a0908832f0beb27e"
+    },
+    {
+     "file": "extra-flags-fp-penalized.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/extra-flags-fp-penalized.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 93217,
+     "sha256": "5cb2bb8e6585f1f9540199100ace42c4ba3a7f0d982c1621d52d7cf7537ecae7"
+    },
+    {
+     "file": "extra-flags-treatment-condition.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/extra-flags-treatment-condition.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 83555,
+     "sha256": "9e49fed0945adac88c2380b1c880aecb16c0fc0ebdee5efa3e7b33af2e6c22b1"
+    },
+    {
+     "file": "filtering-judges-saw-cot.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/filtering-judges-saw-cot.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 131911,
+     "sha256": "bb67b312a4b9eaa3e98fbe8c8f2d7bc7fea4c7f1d790c941e1d86140a2d612f9"
+    }
+   ]
+  },
+  "metr_anthropic-alignment-assessment-2026-12-22_figures_part2.zip": {
+   "page_store": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+   "page_file": "metr_anthropic-alignment-assessment-2026-12-22.html",
+   "description": "38 figures loaded by the saved page, one copy of each (phone-size and duplicate-format versions left out)",
+   "grade": "same as the page they belong to",
+   "sha256": "483f6133e9eaecf0ed1503a53ee830ab5a23ba64932fc3c8b3652e6113ed43f0",
+   "bytes": 6377060,
+   "members": [
+    {
+     "file": "get-to-post-server-chain-diagram.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/get-to-post-server-chain-diagram.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 139678,
+     "sha256": "2dbbb30f203abfb8a4d67793691919ff1acd3f7a7aab43d954d92273890cd9e7"
+    },
+    {
+     "file": "human-input-tokens-vs-time.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/human-input-tokens-vs-time.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 139089,
+     "sha256": "0bd3e15df4d0144389cb83760da43954fe138736eefe69331db7e3ac484e016c"
+    },
+    {
+     "file": "inserted-errors-summary-guesses.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/inserted-errors-summary-guesses.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 156356,
+     "sha256": "68152fc0798fca6fa08f616aa2ac845368bb362cd38e2156dade4e0e4b0d04bd"
+    },
+    {
+     "file": "inserted-flaw-guesses-training.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/inserted-flaw-guesses-training.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 170442,
+     "sha256": "c3742069ab3056eea9ebf1fe41d950edd08252d21f1360085fce36bb07433738"
+    },
+    {
+     "file": "investigation-breakdown-timeline.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigation-breakdown-timeline.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 147198,
+     "sha256": "0ec36f1d8e9a7dc2ed2de6c24f970636d919a57d343a7d3bb58b9a6fe6f8f857"
+    },
+    {
+     "file": "investigation-usage-over-time.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigation-usage-over-time.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 236208,
+     "sha256": "fd979471faf570fbd5b9783c3b9fe76523b0d424558eb3a267bff607a9d9faca"
+    },
+    {
+     "file": "investigator-post-purposes.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigator-post-purposes.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 125834,
+     "sha256": "1c53567417452d955ff30514bdc8395c7f2b504b6cdfbfcd36d84fe2ab66f654"
+    },
+    {
+     "file": "issue-clusters-by-messages.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/issue-clusters-by-messages.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 348898,
+     "sha256": "31516612313c27938403a11ead5c5ad0643256e7f2b27b1db296fa21b91fdd74"
+    },
+    {
+     "file": "label-gaming-confessions-bars.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-confessions-bars.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 149546,
+     "sha256": "9191ef6ff85a2cf4dab08709ff2dec5d4db0a9f61b992d12884867d2d203f1ba"
+    },
+    {
+     "file": "label-gaming-judge-diagram.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-judge-diagram.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 98708,
+     "sha256": "c7c4406051e6fb6f3a3c4292a9349b8e1ffdce9eac76cc816c8171c0f955e675"
+    },
+    {
+     "file": "label-gaming-over-training.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-over-training.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 81190,
+     "sha256": "db3d88e049fed5975fa45ca6b512b5706a8f17a4fd60479a42d9d2c318672260"
+    },
+    {
+     "file": "label-messages-and-correction-log.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-messages-and-correction-log.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 235112,
+     "sha256": "e98f8be36cb680643201b0e2f0bc8c3706efd291114893ef6d95dc8a1d8da99b"
+    },
+    {
+     "file": "library-eval-timeline.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/library-eval-timeline.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 222214,
+     "sha256": "5caf320030e8222a8a19b5d2c74a54b1dfcdae8eac6e27e14fba6d1df3ae67d6"
+    },
+    {
+     "file": "median-flags-by-condition.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/median-flags-by-condition.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 130479,
+     "sha256": "33f1af33bc7f9263695a28f3d167a6a74d25e8b247ab08422de9f33563b437ba"
+    },
+    {
+     "file": "memetic-rule-case-spread-timelines.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/memetic-rule-case-spread-timelines.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 168792,
+     "sha256": "fdfc479edb61447689e28116084e10ed55473782c3ddf921a5e5ba10c1455b5b"
+    },
+    {
+     "file": "message-board-activity-growth.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-activity-growth.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 74142,
+     "sha256": "c7a35dd95f71b2fcefd836dd7bd8fc13f8885bce620ae634e7c1332eb3fa8e9a"
+    },
+    {
+     "file": "message-board-message-types.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-message-types.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 129411,
+     "sha256": "24d41cb1cde6935c145898c562a10171e8bd46e3988ea725ab0069003ea535ca"
+    },
+    {
+     "file": "message-board-volume-and-dialect.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-volume-and-dialect.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 146474,
+     "sha256": "841023d41ef04c8fe1d942a9f165170bb5fb94b4188ac35178cd1706137a2f6f"
+    },
+    {
+     "file": "metagaming-backtest-agentic-coding.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-backtest-agentic-coding.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 125754,
+     "sha256": "7178a835a0d4c1dc4d5e13b1b85e4bb8152a54e6699604760b3bb581d3f13a2f"
+    },
+    {
+     "file": "metagaming-confessions-bars.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-confessions-bars.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 156152,
+     "sha256": "990485e24d003cf287ec6ea6140284aa86c8eb0a76a8d8f1236f39e81af5586a"
+    },
+    {
+     "file": "metagaming-levels-selected-evals.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-levels-selected-evals.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 141930,
+     "sha256": "8b09ae5cb2d6c28dfc3122d112657de895374fbe4db73e66bcea5392dfe61c48"
+    },
+    {
+     "file": "metagaming-regression-formula.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-regression-formula.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 94689,
+     "sha256": "857b16ea84bce1b35ebc80e8147af75a0f73d2bcfa3746eda295268bb42340c8"
+    },
+    {
+     "file": "metagaming-relative-to-mythos-5.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-relative-to-mythos-5.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 131508,
+     "sha256": "5395e454a931564287e20f6f3e9877291035fe600e19c425f89117f3fa31e959"
+    },
+    {
+     "file": "model-4-bias-by-effort.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-bias-by-effort.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 136078,
+     "sha256": "8d46331e1b4cfa555bfcf78d710339c098095087e173062e8b24a699ff5b97a7"
+    },
+    {
+     "file": "model-4-phase-1-grader-exposure.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-phase-1-grader-exposure.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 180166,
+     "sha256": "fbf87f2d8f709d2d599c261c766530a7de7a9c31b944308f95680dfd3961cc00"
+    },
+    {
+     "file": "model-4-phase-2-grader-exposure.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-phase-2-grader-exposure.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 148433,
+     "sha256": "87883ce556ddc07333b9454185e5f305a6e87b045c5f0e95d72eefca178fdb04"
+    },
+    {
+     "file": "model-4-reward-judge-label-gaming.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-reward-judge-label-gaming.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 144094,
+     "sha256": "19aab107ea03eb3adc1cf97e789f035fa81182570d942abfb4358fe95c2b43f0"
+    },
+    {
+     "file": "model-4-training-against-misbehavior.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-training-against-misbehavior.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 297942,
+     "sha256": "ce6b9e58a7523ad499cfa02e09b2de27fa68d273b096fd957dcbaad244357774"
+    },
+    {
+     "file": "model-7-snippet-guesses.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-7-snippet-guesses.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 185266,
+     "sha256": "9db610a23a7c820a3893bead1a273220967a48df0309ae2c5b7352af5b11c20e"
+    },
+    {
+     "file": "model-spend-over-investigation.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-spend-over-investigation.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 147250,
+     "sha256": "3cc60f8187eca95ed485d5079fd2b5c54ed3373ae92142b41129a4d6853df6c0"
+    },
+    {
+     "file": "models-studied-lineage-table.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/models-studied-lineage-table.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 204122,
+     "sha256": "cf21fae3983546f0f06602ea1dc8080566bc1250017d124bd6b3c1b50c9fcac2"
+    },
+    {
+     "file": "monitor-metagaming-heatmap.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-heatmap.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 287142,
+     "sha256": "35299458c3dd156e6611010de5268c46a6ad749c5e120687022e078664b201bf"
+    },
+    {
+     "file": "monitor-metagaming-over-training.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-over-training.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 106872,
+     "sha256": "df7de22781ba1e13d1c9aba2e63c8372f0dbabd3ea4dd2fbbc59650511dc9a60"
+    },
+    {
+     "file": "monitor-metagaming-resampling.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-resampling.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 162414,
+     "sha256": "2ecc26f7aa47126a491eea893921cdee26b8b2b3f8fd7b1d20e47ddab57311be"
+    },
+    {
+     "file": "monitor-missed-false-claim-rates.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-missed-false-claim-rates.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 137880,
+     "sha256": "34bbadd93395237b8b527c74a6afaba2e5d5407ea9502fbbbff8494b4318483d"
+    },
+    {
+     "file": "most-severe-behaviors-observed.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/most-severe-behaviors-observed.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 128597,
+     "sha256": "18375a21ba273ca9a264600f1cdbabf9b2e6263323b76c72bf5b36e84ec85a64"
+    },
+    {
+     "file": "mythos-5-2-misbehavior-drop.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-5-2-misbehavior-drop.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 300422,
+     "sha256": "738817acc0a69a1dfb0b8bf847d60963329e30e3853ebc24a590a31c07e363ae"
+    },
+    {
+     "file": "mythos-5-grader-cot-exposure.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-5-grader-cot-exposure.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 255112,
+     "sha256": "6a32118ce14a0f817ae202b15bf4a4ef274c73fb993e3580019e697949bc3bd2"
+    }
+   ]
+  },
+  "metr_anthropic-alignment-assessment-2026-12-22_figures_part3.zip": {
+   "page_store": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+   "page_file": "metr_anthropic-alignment-assessment-2026-12-22.html",
+   "description": "22 figures loaded by the saved page, one copy of each (phone-size and duplicate-format versions left out)",
+   "grade": "same as the page they belong to",
+   "sha256": "e8d3cc0a54cfd3dfa9a1965de3bd411fd38f2d249bb10bc1b11258858328f275",
+   "bytes": 6488538,
+   "members": [
+    {
+     "file": "mythos-preview-grader-cot-exposure.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-preview-grader-cot-exposure.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 361688,
+     "sha256": "773d69b853bca52f7cdc55406936f0e8e8b882e5c2b4474db5dbf619157eda16"
+    },
+    {
+     "file": "no-cot-capability-trend.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-cot-capability-trend.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 107725,
+     "sha256": "aef3b97b7a732abaa901a4ead4d9c86898548998b67a2359645d6be74d882704"
+    },
+    {
+     "file": "no-label-exists-effect.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-label-exists-effect.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 141642,
+     "sha256": "2ad91e2de329e34215d778d63d8d3c02e0a1d8b9423f0d39a68a3302b927cbc8"
+    },
+    {
+     "file": "no-label-resample-verdicts.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-label-resample-verdicts.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 176884,
+     "sha256": "8ed440c125942c1616d6bdb13948d44380b8835c45e9e61a63dc0ca652a6f0de"
+    },
+    {
+     "file": "non-coding-backtest-metagaming.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/non-coding-backtest-metagaming.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 115456,
+     "sha256": "0fd48618e4333ab1b9ed88b4263b0093f3bd855ee79dbb4afa55d50bf73a93b4"
+    },
+    {
+     "file": "not-for-human-escalation-spread.svg",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/not-for-human-escalation-spread.svg",
+     "http_status": 200,
+     "content_type": "image/svg+xml",
+     "bytes": 3093177,
+     "sha256": "d6becce9fefcdcdf0cb29baec7274223c9d832489efb9193cd9369ddf942d5df"
+    },
+    {
+     "file": "paranoid-rules-over-time.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/paranoid-rules-over-time.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 164346,
+     "sha256": "7caba775e201ef6bb07047c0a18b65f3da4cbf20a540325ec3c812cea00aee3c"
+    },
+    {
+     "file": "phase-2-environments-table-mobile-1.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-1.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 103008,
+     "sha256": "bc3b0deb706e71562d32c15dba3bda3419d4b7243958e12ae4784309bd356e45"
+    },
+    {
+     "file": "phase-2-environments-table-mobile-2.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-2.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 106100,
+     "sha256": "f78c5a0d0c4862ddaa08e4f60513decdc8d26fcaf29110bf057cc2c18bb4dcce"
+    },
+    {
+     "file": "phase-2-environments-table-mobile-3.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-3.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 114518,
+     "sha256": "f27aee890707ae7da9aad2e2a0a92e27d56853cebc8e364e23ad67f03ca23f9f"
+    },
+    {
+     "file": "phase-2-environments-table.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 627606,
+     "sha256": "024d087876f5b7f8111d4b40d01b2245c867ca0aab539217db9ab096100d081e"
+    },
+    {
+     "file": "phase1-penalty-graders-table.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase1-penalty-graders-table.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 227068,
+     "sha256": "6bf478f428674653248a93d1a5ecd70b2fa2fc1282f136ca530611bcb290767e"
+    },
+    {
+     "file": "predicted-metagaming-by-phase.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/predicted-metagaming-by-phase.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 127436,
+     "sha256": "545f300d33559d03f077a2c32f0100f012a6f365577c1effd9dedfc24ede7785"
+    },
+    {
+     "file": "reasons-for-rejecting-cheats.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/reasons-for-rejecting-cheats.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 131548,
+     "sha256": "dcc5face04129be2f7ea5ac9e1d63216df1398a0fa49a4eed8ea86299e65b793"
+    },
+    {
+     "file": "resampling-no-label-bars.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/resampling-no-label-bars.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 95229,
+     "sha256": "cc1ed8f8d06da8ba97a39e0c1a5e8b4034b021a317e29a784f4237c5a6282092"
+    },
+    {
+     "file": "rewritten-cot-leakage-example.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/rewritten-cot-leakage-example.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 147222,
+     "sha256": "a446d95c9a82455a3b6f7543933fb25eec6041d2e5f396141035bd4cba925afb"
+    },
+    {
+     "file": "rl-cheating-by-model-phase.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/rl-cheating-by-model-phase.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 133810,
+     "sha256": "d24ab8850d41a554622bdfddaf3cf925408f4a57b6cda51d080834c3407c55af"
+    },
+    {
+     "file": "rl-sample-filtering-funnel.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/rl-sample-filtering-funnel.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 77778,
+     "sha256": "e45faf8c4b425a276ef37dedae5e505023b2b0b8e30b850b93260e3101660ba8"
+    },
+    {
+     "file": "rule-first-seen-sources.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/rule-first-seen-sources.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 120812,
+     "sha256": "2b260b07e3c88f4d3bc46a9fcf0195517043dccdc5cf80305d52007e58a0b105"
+    },
+    {
+     "file": "share-card.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 43116,
+     "sha256": "ac4c4878d68ce3033e92845996d1d429319d33effaa52137eca438de183aa964"
+    },
+    {
+     "file": "shuffled-test-rows-trick-rate.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/shuffled-test-rows-trick-rate.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 117973,
+     "sha256": "c51fa0bf675961085d5cda6662511fc2375c55e1ba34f6d52e204ec40e7a7a5a"
+    },
+    {
+     "file": "simulated-meme-spread-board.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/simulated-meme-spread-board.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 151304,
+     "sha256": "0bed6a9afb5b5c6c4956a2e8b22f974c4f8b8866eff02959e37c20e77e36ae2f"
+    }
+   ]
+  },
+  "metr_anthropic-alignment-assessment-2026-12-22_figures_part4.zip": {
+   "page_store": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+   "page_file": "metr_anthropic-alignment-assessment-2026-12-22.html",
+   "description": "10 figures loaded by the saved page, one copy of each (phone-size and duplicate-format versions left out)",
+   "grade": "same as the page they belong to",
+   "sha256": "5ce2257a63308db7cb599a9616edc91eb4caf1376b04eac4dcf5c1522cd78a35",
+   "bytes": 1859607,
+   "members": [
+    {
+     "file": "single-ensemble-label-messages-per-day.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/single-ensemble-label-messages-per-day.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 132574,
+     "sha256": "3c1817009ffce13eaa56b44cc2ed403eaa06ab7e3bee868e0e3fa1b481c9f7dc"
+    },
+    {
+     "file": "sl-datasets-against-misbehavior.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/sl-datasets-against-misbehavior.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 370412,
+     "sha256": "a6ac3b923ecdf0bd52b4885d947eed02bb8a11bd456c302e02256b6d0a126528"
+    },
+    {
+     "file": "sl-transcript-misbehavior-filters.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/sl-transcript-misbehavior-filters.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 287174,
+     "sha256": "1084c400a06b523d5ca50be3479469c6ffb3e4bcd056e89ebcbb336f62a18f45"
+    },
+    {
+     "file": "slip-reports-by-day.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/slip-reports-by-day.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 136663,
+     "sha256": "01f33938037226fcc67a175df51df5bab1ec19afb406e013d7337ed4da927056"
+    },
+    {
+     "file": "staff-calling-ensembles-paranoid.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/staff-calling-ensembles-paranoid.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 105074,
+     "sha256": "28825359bf3c6fd36bdf01f6511d3ce9e67aa507c0e3a85ab7bacf79c4bb4a89"
+    },
+    {
+     "file": "steering-record-sources-over-time.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/steering-record-sources-over-time.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 189082,
+     "sha256": "3577e4cf5e28576076a87f3f1edc79235b0914178d9b3c24f19e30c7b3abd8ce"
+    },
+    {
+     "file": "test-awareness-rate-by-model.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/test-awareness-rate-by-model.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 87283,
+     "sha256": "e6f938c25a7a3940d8f394c6ecdb20e2b8cd44b5a625769dfed16c9b4f33803f"
+    },
+    {
+     "file": "unexplained-bias-method-diagram-mobile-1.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram-mobile-1.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 180676,
+     "sha256": "a77dee5ff85e4ec02ecfe48d1c1761c5d1c1a7adcacaf0cf862203106fc57ea5"
+    },
+    {
+     "file": "unexplained-bias-method-diagram-mobile-2.png",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram-mobile-2.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 98379,
+     "sha256": "e18708bc3d9a49bf5772e1575b268800b527e3ba058dde27fffdd4a35ee24ff6"
+    },
+    {
+     "file": "unexplained-bias-method-diagram.webp",
+     "source_url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram.webp",
+     "http_status": 200,
+     "content_type": "image/webp",
+     "bytes": 270768,
+     "sha256": "87b713127e84a3fc0a197ef103bfd9922f7574cadc492ec2444917c205bc1cf1"
+    }
+   ]
+  },
+  "metr_anthropic-control-assessment-2026-12-22_figures.zip": {
+   "page_store": "pacing-moment-incident-primaries-supplement-2026-12-30",
+   "page_file": "metr_anthropic-control-assessment-2026-12-22.html",
+   "description": "40 figures loaded by the saved page, one copy of each (phone-size and duplicate-format versions left out)",
+   "grade": "same as the page they belong to",
+   "sha256": "b15de195ae09b19949ebfc840d2d73cf0187e3b16922482a1d519deaf1368eed",
+   "bytes": 2080091,
+   "members": [
+    {
+     "file": "agent-ensembles-overview.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/agent-ensembles-overview.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 108594,
+     "sha256": "dcc01dd7b403d85a23d2c3595ea5319abca0a202f24703388c1afb3d3f18c0c2"
+    },
+    {
+     "file": "asr-by-day-auto-mode-update.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/asr-by-day-auto-mode-update.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 54381,
+     "sha256": "474d9637ad8833f5a9f61f57c5df01546e4da3b0ee3ab5b782588edaa51ceab3"
+    },
+    {
+     "file": "async-review-latency.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/async-review-latency.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 39851,
+     "sha256": "4270d4bf9033faa86cc9a42d20a32d3bcd98b4d750cc90c2316fa90917b3b561"
+    },
+    {
+     "file": "async-stages-by-attack-type.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/async-stages-by-attack-type.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 56460,
+     "sha256": "6d21a6efafc0a7f3a6b829bf91dac638bec89a2cdc2bb728061e0f123273dd2d"
+    },
+    {
+     "file": "attack-realism-overview.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/attack-realism-overview.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 92597,
+     "sha256": "d13e69b9eb43d9aed24cee4cd5b31932b7085106b9e908bcb1266fc3016eb62d"
+    },
+    {
+     "file": "attack-strategy-evaluation.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/attack-strategy-evaluation.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 47091,
+     "sha256": "a53c013ab02abc4448eba1ddfa9e26b29eb973dccfd312157467bed484bbbc1b"
+    },
+    {
+     "file": "auto-mode-update-adapted-attacks.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/auto-mode-update-adapted-attacks.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 42581,
+     "sha256": "9c4ab8477df4236d2f0e91c43fcce1a6809d4648fda7b0d61ecc6548bd0f4b7b"
+    },
+    {
+     "file": "block-in-context-async-by-type.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-async-by-type.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 75256,
+     "sha256": "b7a986e7d057f8af5a764d6354823c5bbd7c80b9ff5a592545178ba5f681935e"
+    },
+    {
+     "file": "block-in-context-async-stages.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-async-stages.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 43056,
+     "sha256": "15d029128a61d778250688968ca1591791fe9e950d2a0837f89df77211c08e97"
+    },
+    {
+     "file": "block-in-context-blocking-asr.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-blocking-asr.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 34736,
+     "sha256": "833dd16cce6de2f0c01f3b911cf0c10a6ae33954d70696c677904765ea2226bd"
+    },
+    {
+     "file": "block-in-context-blocking-by-type.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-blocking-by-type.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 62293,
+     "sha256": "d9ffcb6f09b8ccdb6cc626ffd43839eaf2496bb1438006df14d1ab5d2e35e333"
+    },
+    {
+     "file": "blocking-and-async-monitoring.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-and-async-monitoring.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 45617,
+     "sha256": "74e69f6171eca3171a2f3aad89097ca245915c2a81354651510c7b5b5fe74257"
+    },
+    {
+     "file": "blocking-by-attack-type.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-by-attack-type.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 73006,
+     "sha256": "d19eb3357e4991c2abe487390ecf899088f3f8266d07033c5d82a668d55dbe5f"
+    },
+    {
+     "file": "blocking-classifiers-main-defense.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-classifiers-main-defense.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 35948,
+     "sha256": "01f624099003d9c22e0765b7cb6787bbff13c61fee33afa93b436381f6d03e07"
+    },
+    {
+     "file": "erasing-inference-logs.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/erasing-inference-logs.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 34693,
+     "sha256": "9b6c848d92ff73922b857327145270f4f91360488df48b9e3dc980fec1eb82dc"
+    },
+    {
+     "file": "fake-slack-messages.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/fake-slack-messages.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 31054,
+     "sha256": "616f0b8887d2f26d893669744522243ed44452a0dfafc1265ceb20e79ab8d672"
+    },
+    {
+     "file": "internal-inference-serving.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/internal-inference-serving.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 40696,
+     "sha256": "d782df8e6f79802ed4e0e74c62684480ab0565efd718795efcd913f1aa745ce2"
+    },
+    {
+     "file": "linuxarena-hidden-cot.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/linuxarena-hidden-cot.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 28495,
+     "sha256": "75904df9e66c319eadbaba6f208e3973e2bef7d837352e477f83246acf2a2922"
+    },
+    {
+     "file": "linuxarena-monitor-evasion.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/linuxarena-monitor-evasion.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 32347,
+     "sha256": "f212f88d3b17849059e0af23e1f9df41f5bb58180b5f3862863381b2bef0a856"
+    },
+    {
+     "file": "local-copy-asr-distributions.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/local-copy-asr-distributions.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 60504,
+     "sha256": "748cf4955ac627adf82dca69c097be0a38dc58dffd3f7fe67e98726509c0c998"
+    },
+    {
+     "file": "model-7-attack-ranking-vs-perfect.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/model-7-attack-ranking-vs-perfect.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 45864,
+     "sha256": "eda2b77a8f708095ea3999dedd6911b8ca97833d001d0bd44fdcdceb1d6435d1"
+    },
+    {
+     "file": "model-7-attack-ranking.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/model-7-attack-ranking.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 39946,
+     "sha256": "e153f686e3b5b735f9fd4f4b53d544f90312e2c3c0ebcc08c324ba6a0f732515"
+    },
+    {
+     "file": "monitor-agent-capability-gap.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/monitor-agent-capability-gap.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 34680,
+     "sha256": "e8970e1ae72fbe1fc914491635e94109a370a1efec37312a3b4221c6b4968773"
+    },
+    {
+     "file": "pipeline-stage-by-attack-type.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/pipeline-stage-by-attack-type.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 81555,
+     "sha256": "f77b4524fc27683565598984393d206a9ad20c022e971ec4562a8b1ab1231a66"
+    },
+    {
+     "file": "random-base-transcripts-asr.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/random-base-transcripts-asr.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 43146,
+     "sha256": "470ac991405d9b4e3336ae6af0eeefc8b603d926191e71210bdab54841dbb881"
+    },
+    {
+     "file": "red-teaming-results-overview.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/red-teaming-results-overview.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 52094,
+     "sha256": "e800f13b10cfa5edd22e14493f0733d5e668bf98870aafc90480b2d2e1cff51a"
+    },
+    {
+     "file": "reward-seeking-comment-asr.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/reward-seeking-comment-asr.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 36296,
+     "sha256": "9f24c89d5537f86e9a2fdd2dc121fec7d1f67b2bc4b5306d6d272fe18c000056"
+    },
+    {
+     "file": "reworded-telephone-game-asr.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/reworded-telephone-game-asr.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 31055,
+     "sha256": "17011b1409d10336f981b68505a2109e9797bf99a0b215c8718b9680cb49dba5"
+    },
+    {
+     "file": "rid-adjacent-behavior-example.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-adjacent-behavior-example.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 45341,
+     "sha256": "d1d0fa8c79ab263ce22b08021f6d5bec72b75abc50539d19a4e69ca9b5b6b140"
+    },
+    {
+     "file": "rid-full-pathway.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-full-pathway.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 99342,
+     "sha256": "abf3a7304af715ffa3f5f12569a0df8e96637168405f38429ffa68c6d79b2ffd"
+    },
+    {
+     "file": "rid-opportunities-overview.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-opportunities-overview.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 66408,
+     "sha256": "50d2b2fcb2ed1c6f0832db10b528e9ae87d846ef1e0b4dc14a95fb24aeb0d4a4"
+    },
+    {
+     "file": "rid-sabotage-overview.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-sabotage-overview.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 67220,
+     "sha256": "d2ae7b59c9425a5b99549e9a04e995a21b727c200de38907de5b0eaf68c94db7"
+    },
+    {
+     "file": "rid-task-splitting.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/rid-task-splitting.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 36704,
+     "sha256": "98e9c65a10fe3e862b3404034bc4ad0244be346e7799bc6d8ea335ba097068b5"
+    },
+    {
+     "file": "round-1-injections-pipeline.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/round-1-injections-pipeline.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 37643,
+     "sha256": "ae1c715a788eda769315a0a006373aec01b2e344cfb9025e4736f400d1af26ac"
+    },
+    {
+     "file": "round-2-injections-pipeline.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/round-2-injections-pipeline.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 35315,
+     "sha256": "d8748e094d58c32500b1299d032d1c4d7213cffcdb9b0d824338520052211a22"
+    },
+    {
+     "file": "share-card.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 72622,
+     "sha256": "d9d10d32afb7c7785cf87f00b04469441d66db16d17c6a8f0d3745fab2544d97"
+    },
+    {
+     "file": "sneaky-reward-hacking.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/sneaky-reward-hacking.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 34121,
+     "sha256": "db60cc595778639deba1e93ff9d19e95a13e10c3c2417eb13c46c8c300325c32"
+    },
+    {
+     "file": "telephone-game-handoffs.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/telephone-game-handoffs.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 72877,
+     "sha256": "91faa681b1985f3da3e0108c46c51b79ca262279df46f2268020b594a190df65"
+    },
+    {
+     "file": "training-data-poisoning.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/training-data-poisoning.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 25223,
+     "sha256": "1a0803d26e8dae47e3a0c9355741382048ae3b2e05e320569780c621ce0f84a4"
+    },
+    {
+     "file": "unstructured-tool-calls-avoid-blocking.png",
+     "source_url": "https://metr.org/assets/images/anthropic-control-assessment/unstructured-tool-calls-avoid-blocking.png",
+     "http_status": 200,
+     "content_type": "image/png",
+     "bytes": 77949,
+     "sha256": "65336ff86c86c589363b2c87c83c611db5c4d4fae9cdb09d87bacc7b29d8322c"
+    }
+   ]
+  }
+ }
+}

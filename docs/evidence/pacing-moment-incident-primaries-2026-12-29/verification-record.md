@@ -16,3 +16,6 @@ posts in part. Texas A&M: abstract, sections 1 and 5 in part, Table 4. The press
 
 **Not captured.** The Mythos 5 transcript Anthropic released (github.com/anthropics/mythos-5-incident-transcript), the Wall
 Street Journal's Google report, and the July 21 OpenAI–Hugging Face joint statement.
+
+**Images, noted 2026-12-30.** The saved web pages load their images as separate files, which this store does not hold. The report figures are
+in `docs/evidence/pacing-moment-page-figures-2026-12-30/`.

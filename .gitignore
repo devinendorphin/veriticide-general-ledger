@@ -32,3 +32,8 @@ docs/evidence/pacing-moment-uk-aisi-technical-reports-2026-12-30/original/*
 docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/original/*
 !docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/original/manifest.json
 !docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30/original/sha256sums.txt
+
+# Entry 7.5 page figures (2026-12-30): only the integrity record is tracked.
+docs/evidence/pacing-moment-page-figures-2026-12-30/original/*
+!docs/evidence/pacing-moment-page-figures-2026-12-30/original/manifest.json
+!docs/evidence/pacing-moment-page-figures-2026-12-30/original/sha256sums.txt

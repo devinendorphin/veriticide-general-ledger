@@ -19,3 +19,6 @@ METR: executive summary in full, plus the passages on patching and the early-202
 experiment sections. UK AISI's later investigation: in full. METR: also the redaction, compensation and pilot-comparison passages.
 
 **Third update, 2026-12-30.** METR's Anthropic assessment and Anthropic's October 23 post have now been read in full.
+
+**Images, noted 2026-12-30.** The saved web pages load their images as separate files, which this store does not hold. The report figures are
+in `docs/evidence/pacing-moment-page-figures-2026-12-30/`.
