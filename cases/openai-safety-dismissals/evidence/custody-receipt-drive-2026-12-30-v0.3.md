@@ -9,4 +9,4 @@
 - **Read back:** yes. The archive hash matched, and all 18 originals matched their own.
 - **Private content:** the originals name the three researchers and others. One address that contains a name is kept only in the archive.
 
-This receipt does not promote anything. The 5 items stay `HASHED-PENDING-BACKUP` until Endorphin decides.
+**All 5 were promoted to `VERIFIED`** later the same day by Endorphin's decision ("Yes please").
