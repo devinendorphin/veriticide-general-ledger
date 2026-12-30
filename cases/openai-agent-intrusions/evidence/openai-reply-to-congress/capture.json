@@ -1,0 +1,13 @@
+{
+  "item_id": "openai-reply-to-congress",
+  "title": "OpenAI's letter to Representatives Casar and Matsui, 31 August 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://drive.google.com/file/d/1mapFqQUAbXJsLbbOnzib6nAg8Ic1zM2V/view?usp=sharing"
+  ],
+  "sha256_transcript": "967f72006d4761ee833ec269df05d9623f0dbee4bdbe3db5df40b581b93df7ba",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

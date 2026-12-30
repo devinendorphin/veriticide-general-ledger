@@ -1,0 +1,13 @@
+{
+  "item_id": "transluce-agent-activity",
+  "title": "Transluce, agent activity on urlquery.net, 23 September 2026",
+  "grade": "P1 for its own findings",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://transluce.org/agent-activity"
+  ],
+  "sha256_transcript": "297f7d27cbed8a85ef5595fac945328229d09f3fae865a52307362d16497afcd",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

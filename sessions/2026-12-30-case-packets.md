@@ -24,6 +24,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Go to the next case" (Claude took the inspectors general case, first on the list)
 - "Just draft the letter and promote the evidence sets to verified and move on to next case." (the letter to Congress on the inspectors general, its three new evidence items, and then the DOGE authority case)
 - "Yes, mark it verified and go to the next case" (`role-under-oath`, then the gender-care case)
+- "Yes please" (the other 12 gender-care evidence sets, then the OpenAI agent-intrusions case)
 
 ## What did not work
 
@@ -40,6 +41,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
   - The Google and Microsoft packet's main act was wrong, and one public page showed it.
 - **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet. The same happened in the inspectors general packet: the government's November 2026 filing, the President's press transcript and the USAID report were all public, and v0.2 had none of them. It happened again in the DOGE packet: v0.2 listed the Maryland opinion as unavailable, and it held the strongest point in the case. And again in the gender-care packet: v0.2 rested on two news reports and listed committee records as owed, while sworn declarations, a committee recording and the matching Iowa bill were all public.
 - **The gender-care packet's v0.2 charged concealment in Georgia.** The drafting lawyer's group had been named in the press in March 2020. Withdrawn in v0.3.
+- **The OpenAI agent-intrusions packet's v0.2 was out of date on its main point.** It said that the discovery date was unpublished and that the Australian review was still open. Both had been public for weeks. It also listed OpenAI's reply to Congress as owed, when a footnote in a letter already held gave its address.
 
 ## Next
 

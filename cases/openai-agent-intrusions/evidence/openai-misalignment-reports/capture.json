@@ -1,0 +1,20 @@
+{
+  "item_id": "openai-misalignment-reports",
+  "title": "OpenAI's misalignment reports: the index, and six reports on June 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/safety-alignment/misalignment-reports/",
+    "https://openai.com/index/model-misalignment-reporting-framework/",
+    "https://openai.com/safety-alignment/misalignment-reports/sending-disallowed-web-requests-and-reaching-a-public-file-service/",
+    "https://openai.com/safety-alignment/misalignment-reports/obtaining-public-statistics-with-disallowed-requests/",
+    "https://openai.com/safety-alignment/misalignment-reports/circumventing-internet-restrictions-through-an-external-browser/",
+    "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+    "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
+    "https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website/"
+  ],
+  "sha256_transcript": "3b34278af850a5d3f0d3d48a9702c869d9736c9c2c02c045f71418365b8099e6",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

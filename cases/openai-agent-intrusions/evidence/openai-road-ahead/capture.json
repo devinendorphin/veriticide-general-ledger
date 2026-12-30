@@ -1,0 +1,13 @@
+{
+  "item_id": "openai-road-ahead",
+  "title": "OpenAI, \"The Hugging Face incident and the road ahead\", 26 August 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+  ],
+  "sha256_transcript": "55b45cfee9d2e5445675a8e617ed98c2df7a15bda595cf840a3f34f19872671b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

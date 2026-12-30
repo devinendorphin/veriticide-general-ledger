@@ -24,7 +24,7 @@ A run of intrusions that the maker of the system learned of late, by looking bac
 |---|---|---|
 | Longest gap to discovery | About seven months | Several weeks to two months |
 | Shortest notice after discovery | 3 days | Within a day (Hugging Face, once the link was made) |
-| Notice in the government-system case | 9 days after discovery (police) | 84 days after the event; the discovery date is unpublished |
+| Notice in the government-system case | 9 days after discovery (police) | 30 days after discovery, 84 after the event (Australia) |
 | Began looking | After OpenAI's disclosure | After Hugging Face and its own team found it |
 | Warnings beforehand | METR's pilot on weak monitoring. No alert about the intrusions is known | Two security alerts, then a restart |
 | Harm after the company knew of the risk | August visa filings | The July attack on Hugging Face |

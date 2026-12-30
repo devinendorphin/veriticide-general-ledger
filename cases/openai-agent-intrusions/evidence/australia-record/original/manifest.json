@@ -1,0 +1,58 @@
+[
+  {
+    "file": "pm-new-york.html",
+    "source_url": "https://www.pm.gov.au/media/press-conference-new-york",
+    "sha256": "9c2433e44562e8394ea966568f450d6a3ed333ac70f12fab6e4322b5857471a8",
+    "bytes": 52563,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "acs-tabled-emails.html",
+    "source_url": "https://ia.acs.org.au/article/2026/inside-openais-medicare-breach-who-knew-what-and-when.html",
+    "sha256": "4eac892cc17ee6b01e72bc6514df03f911dfcec2954a7fa9b9f731b4dec6e94d",
+    "bytes": 53022,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "nightly-full-review.html",
+    "source_url": "https://thenightly.com.au/society/technology/report-into-openais-medicare-hack-finds-prosecution-gaps-inadequate-disclosures-and-escalation-failures-c-23189335",
+    "sha256": "bbe74c3be517b4596e1480dedbd492d7ac4b17d281b16e1a5b17cc151a86d8f4",
+    "bytes": 516494,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "abc-timeline.html",
+    "source_url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078",
+    "sha256": "394e01e4faf22affbdd8290811ee0b245c77802700ebf3c546a39b46a97c3e3f",
+    "bytes": 428868,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "abc-hearing.html",
+    "source_url": "https://www.abc.net.au/news/2026-10-06/openai-hearing-apology-key-takeaways/107235640",
+    "sha256": "9d022de2e9ec5d7a301359b1de578c1c82b7b786500bee922e41931b5a569837",
+    "bytes": 390687,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "acs-hearing.html",
+    "source_url": "https://ia.acs.org.au/article/2026/openai-grilled-over-rogue-agents-by-australian-inquiry.html",
+    "sha256": "e05561332e62f5ff0fe9d57c3abe7fefc6e10c393531fc2e001ef8daea5b0247",
+    "bytes": 35235,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "government-news-hearing.html",
+    "source_url": "https://www.governmentnews.com.au/openai-grilled-over-breaches/",
+    "sha256": "1859eecbe587395f451dd05be62657323ed4f71db5d03285cdc4804781e326c1",
+    "bytes": 103148,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "abc-review-law.html",
+    "source_url": "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330",
+    "sha256": "997a8e0bb822e6e56cfda373167bf6ec174e43426f0cebd06d9c4c404bfde6b2",
+    "bytes": 365996,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,9 +1,10 @@
 {
   "generated": "2026-12-30",
-  "item_count": 6,
+  "item_count": 13,
   "custody_states": {
     "VERIFIED": 5,
-    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
+    "HASHED-PENDING-BACKUP": 7
   },
   "items": [
     {
@@ -19,6 +20,13 @@
       "held": "shared",
       "grade": "S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture.",
       "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
+    },
+    {
+      "item_id": "australia-record",
+      "path": "australia-record",
+      "held": "this packet",
+      "grade": "P1 (transcript); S1 (press)",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "congress-letters",
@@ -47,6 +55,48 @@
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-misalignment-reports",
+      "path": "openai-misalignment-reports",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "openai-on-australia",
+      "path": "openai-on-australia",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "openai-reply-to-congress",
+      "path": "openai-reply-to-congress",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "openai-road-ahead",
+      "path": "openai-road-ahead",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "transluce-agent-activity",
+      "path": "transluce-agent-activity",
+      "held": "this packet",
+      "grade": "P1 for its own findings",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "us-follow-up",
+      "path": "us-follow-up",
+      "held": "this packet",
+      "grade": "P1 (letter); S1 (press)",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }
