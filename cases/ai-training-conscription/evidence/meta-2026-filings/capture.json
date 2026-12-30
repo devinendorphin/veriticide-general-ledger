@@ -3,7 +3,7 @@
   "title": "Meta: the publishers' complaint, the authors' new motion, and an order, March–December 2026",
   "grade": "P1 for what was filed and ordered. The complaint and motion are one side's account",
   "track": "E",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://publishers.org/wp-content/uploads/2026/05/2026-05-05-Complaint.pdf",
@@ -11,5 +11,7 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/03/Kadrey-v-Meta-Order-Granting-Motion-for-Leave-3-25-26.pdf"
   ],
   "sha256_transcript": "51c37b9ac500deb70203bf69c2a013751fcec111911da825cae0d0e280e7f9bb",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these six sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 8 quoted passage(s) matched in the named file. The quote from the December 2026 motion was read by eye from the page image. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

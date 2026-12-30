@@ -2,8 +2,7 @@
   "generated": "2026-12-30",
   "item_count": 8,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 6,
-    "VERIFIED": 2
+    "VERIFIED": 8
   },
   "items": [
     {
@@ -11,7 +10,7 @@
       "path": "anthropic-stipulation",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "bartz-orders",
@@ -25,14 +24,14 @@
       "path": "bartz-settlement-agreement",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "concord-v-anthropic",
       "path": "concord-v-anthropic",
       "held": "this packet",
       "grade": "P1 for what was filed and ordered. The complaint is allegation",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "kadrey-order",
@@ -46,21 +45,21 @@
       "path": "meta-2026-filings",
       "held": "this packet",
       "grade": "P1 for what was filed and ordered. The complaint and motion are one side's account",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "openai-authors-case",
       "path": "openai-authors-case",
       "held": "this packet",
       "grade": "P1 for what each filed and what the judge ordered. The authors' statement is one side's account, citing exhibits not held",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "what-the-papers-said",
       "path": "what-the-papers-said",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

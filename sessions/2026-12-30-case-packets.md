@@ -27,6 +27,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (the other 12 gender-care evidence sets, then the OpenAI agent-intrusions case)
 - "Yes please" (the 7 OpenAI evidence sets, then the Anthropic agent-intrusions case)
 - "Yes please" (the 4 Anthropic evidence sets, then the AI training case)
+- "Yes please" (the 6 AI training evidence sets, then the OpenAI safety commitments case)
 
 ## What did not work
 
