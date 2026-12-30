@@ -1,0 +1,23 @@
+[
+  {
+    "file": "house-letter-10-29.pdf",
+    "source_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/openai-employee-firing_cyber-security-follow-up_0.pdf",
+    "sha256": "4e8bdc5cb1aba5d7b4eda632460b073c1399fd64846c630ffc4c9469079089db",
+    "bytes": 1036853,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "senate-letters-12-23.pdf",
+    "source_url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf",
+    "sha256": "6fd06b863dee7534b9491c927638ce90c3dac33076e86465954b937f8243f006",
+    "bytes": 1017857,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "states-complaint-12-16.pdf",
+    "source_url": "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
+    "sha256": "36c76b55952bae7fe9363bde3b894207aa3bf7cbcf46454ee3e18cc793e8334c",
+    "bytes": 677413,
+    "captured_at": "2026-12-30"
+  }
+]

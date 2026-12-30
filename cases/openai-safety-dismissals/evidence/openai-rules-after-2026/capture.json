@@ -1,0 +1,15 @@
+{
+  "item_id": "openai-rules-after-2026",
+  "title": "What OpenAI published after the dismissals: assessors, and rules for staff",
+  "grade": "P1",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+    "https://openai.com/index/openai-raising-concerns-policy/",
+    "https://cdn.openai.com/policies/openai-raising-concerns-policy.pdf"
+  ],
+  "sha256_transcript": "4a14a9b26a3d4c869f85ddfb84ac0cd51f91487a6c71505d9e0192c0ce383ebc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

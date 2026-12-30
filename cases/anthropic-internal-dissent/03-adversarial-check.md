@@ -23,7 +23,7 @@ A written promise to document, and a sworn statement by the person best placed t
 | Question | Anthropic | OpenAI (`cases/openai-safety-dismissals/`) |
 |---|---|---|
 | Adverse employment act | None documented | Three dismissals |
-| Best evidence | One sworn declaration | A public letter, unsworn |
+| Best evidence | One sworn declaration | Three sworn declarations, and a public letter |
 | Company's answer | General denial in litigation | Category of misconduct, no policy named |
 | Written promise that bears on it | RSP §7.1 | None held here |
 

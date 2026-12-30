@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 3,
+  "item_count": 8,
   "custody_states": {
     "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
+    "HASHED-PENDING-BACKUP": 5,
     "VERIFIED": 2
   },
   "items": [
@@ -14,6 +15,20 @@
       "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
     },
     {
+      "item_id": "anthropic-comparison-2026",
+      "path": "anthropic-comparison-2026",
+      "held": "this packet",
+      "grade": "P1 for Anthropic's post; the Digg page is S2, relaying one unnamed former employee",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "congress-and-states-2026",
+      "path": "congress-and-states-2026",
+      "held": "this packet",
+      "grade": "P1 for each letter and filing. Their factual claims are their own",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "dismissals-press",
       "path": "dismissals-press",
       "held": "this packet",
@@ -21,11 +36,32 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "openai-rules-after-2026",
+      "path": "openai-rules-after-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "press-and-law-2026",
+      "path": "press-and-law-2026",
+      "held": "this packet",
+      "grade": "S1; the California page is P1; Captain Compliance is S2",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "researchers-letter",
       "path": "researchers-letter",
       "held": "this packet",
       "grade": "P2",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "sworn-declarations-2026",
+      "path": "sworn-declarations-2026",
+      "held": "this packet",
+      "grade": "P1 as court filings; the content is sworn first-hand testimony, P2",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }

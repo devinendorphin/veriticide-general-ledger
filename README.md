@@ -70,7 +70,7 @@ material before meeting the widest framing.
 | Case | Path | Drawn from | Custody |
 |---|---|---|---|
 | CTF-1 corpus (verdict declined) | `cases/ctf1-corpus/` | Cluster 3 + Track D TD-006 — individual-scale, high-variance; **declines the account verdict**, charges only documented acts; cannot reach VERIFIED **by design** | 6 SCREENSHOT-HELD |
-| OpenAI / safety dismissals | `cases/openai-safety-dismissals/` | TD-012 — Tier 4 candidate; three researchers dismissed on grounds the company will not state. Retaliation is not charged. The three are not named | 2 VERIFIED · 1 HASHED-PENDING-BACKUP |
+| OpenAI / safety dismissals | `cases/openai-safety-dismissals/` | TD-012 — Tier 4 candidate; three researchers dismissed, with no rule named in public and, by one sworn account, no written reasons. All three have given sworn declarations. Retaliation is not charged. The three are not named | 2 VERIFIED · 6 HASHED-PENDING-BACKUP (1 in a shared store) |
 | Anthropic / internal dissent | `cases/anthropic-internal-dissent/` | TD-011 — no tier charged; one sworn account set against a written promise to investigate and document | 4 VERIFIED (shared stores) |
 | xAI / Grok owner steering | `cases/grok-owner-steering/` | Entries 2.5, 2.5a — Tier 4 candidate; two hidden instructions, then an open change after its owner complained about its answers, then a habit of looking up its owner's views. An order for any one answer is not shown | 2 VERIFIED |
 | Objection.ai | `cases/objection-ai/` | Cluster 1, TD-003 — INSTRUMENT, Tier 1 attempted; paid public cases against named reporters. No published verdict or score was found, and no victim is shown | 1 VERIFIED · 1 HASHED-PENDING-BACKUP |

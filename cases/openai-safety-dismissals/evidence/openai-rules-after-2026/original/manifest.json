@@ -1,0 +1,23 @@
+[
+  {
+    "file": "openai-embedded-11-16.html",
+    "source_url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+    "sha256": "7a689b3464cd9453b1366a91d8f61e6510034413a9cc88f9040ed45b81482ead",
+    "bytes": 417231,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-raising-concerns-page.html",
+    "source_url": "https://openai.com/index/openai-raising-concerns-policy/",
+    "sha256": "78bacf26d8a22d62a328b181191c2ace6e1b7bf1fdc978b17a67fbd62cac643f",
+    "bytes": 320370,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-raising-concerns-policy-10-30.pdf",
+    "source_url": "https://cdn.openai.com/policies/openai-raising-concerns-policy.pdf",
+    "sha256": "1dae1b4f8fcf4de1f4c267cf27919051fadc244c3b6c8691a84daf45fafad1a5",
+    "bytes": 231086,
+    "captured_at": "2026-12-30"
+  }
+]

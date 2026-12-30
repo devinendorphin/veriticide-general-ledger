@@ -1,0 +1,14 @@
+{
+  "item_id": "anthropic-comparison-2026",
+  "title": "The comparison: Anthropic, leaks, and staff who talk to outside evaluators",
+  "grade": "P1 for Anthropic's post; the Digg page is S2, relaying one unnamed former employee",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+    "https://digg.com/ai/n1ovjchf"
+  ],
+  "sha256_transcript": "6ffd382c14dc62826b5891ac3d3c56a1d6842431374ea19bed4f0d27c3fdf325",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

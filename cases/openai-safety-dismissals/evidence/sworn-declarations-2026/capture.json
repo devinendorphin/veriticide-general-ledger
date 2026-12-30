@@ -1,0 +1,15 @@
+{
+  "item_id": "sworn-declarations-2026",
+  "title": "Sworn declarations of the three dismissed researchers, November 2026",
+  "grade": "P1 as court filings; the content is sworn first-hand testimony, P2",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.13.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.9.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.15.pdf"
+  ],
+  "sha256_transcript": "394ee9c69739e5b58cf4c83bca2c76b038a37c081b1c0e02b952533e3e5ada81",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
