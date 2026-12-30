@@ -3,7 +3,7 @@
   "title": "How Anthropic put the promise, and what later versions dropped",
   "grade": "P1",
   "track": "E",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
@@ -14,5 +14,7 @@
     "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
   ],
   "sha256_transcript": "385f22025d3898e378919224bb666379c41a71303da19fb171452b0de84abadc",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 14 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

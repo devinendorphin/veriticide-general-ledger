@@ -29,6 +29,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (the 4 Anthropic evidence sets, then the AI training case)
 - "Yes please" (the 6 AI training evidence sets, then the OpenAI safety commitments case)
 - "Yes please" (the 11 OpenAI safety commitments evidence sets, then the Anthropic pause case)
+- "Yes please" (the 4 Anthropic pause evidence sets, then the Anthropic silent-safeguards case)
 
 ## What did not work
 

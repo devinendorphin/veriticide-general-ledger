@@ -11,4 +11,4 @@
 - **Held in:** Google Drive, `the veriticide suite/docs-evidence/capture-2026-12-30-case-packets/`. The permissions of both files were read: private to the owner.
 - **Read back:** yes. Both downloads matched the hashes above, and all 22 originals inside matched their own.
 
-This receipt does not promote anything. The items stay `HASHED-PENDING-BACKUP` until Endorphin decides.
+**All 4 were promoted to `VERIFIED`** later the same day by Endorphin's decision ("Yes please").
