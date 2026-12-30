@@ -3,7 +3,7 @@
   "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-anthropic-alignment-primaries/",
   "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
   "uploaded_at": "2026-12-30T03:48Z",
-  "readback_at": "2026-12-30T03:48Z",
+  "readback_at": "2026-12-30T03:49Z",
   "upload_method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
   "readback_method": "Google Drive connector download_file_content by file ID; bytes saved locally; SHA-256, MD5 and length computed from them and compared with the local originals",
   "totals": {
