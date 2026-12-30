@@ -1,0 +1,16 @@
+{
+  "item_id": "police-and-state-statements",
+  "title": "The Philadelphia police statement and the federal response, 9–10 October 2026",
+  "grade": "P1 for the police statement (printed in full by 6abc); S1 for the rest",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243/",
+    "https://www.cbsnews.com/news/philadelphia-police-anthropic-ai-false-homicide-tip/",
+    "https://abcnews.com/US/anthropic-ai-model-made-false-tip-unsolved-philly/story?id=137190087",
+    "https://www.spokesman.com/stories/2026/oct/10/white-house-demands-transparency-after-anthropics-/"
+  ],
+  "sha256_transcript": "d2b1704c5be97a5b54c3f30ab1a90c2c820fec03a56b49d95718a2affa089a47",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

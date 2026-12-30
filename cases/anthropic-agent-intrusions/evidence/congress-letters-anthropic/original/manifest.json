@@ -1,0 +1,37 @@
+[
+  {
+    "file": "casar-letter.pdf",
+    "source_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents.pdf",
+    "sha256": "6fa0c17b031cac0cfc3a06d54649ddf9dcbc0ae1833abb225381ddf9149266df",
+    "bytes": 1031832,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "casar-followup.pdf",
+    "source_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/anthropic-follow-up-letter.pdf",
+    "sha256": "df67c38813d6887a7682d2b7d4f3a9e21cba5fdb0a949e23b6c4bed052bddd6a",
+    "bytes": 252633,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "casar-release.html",
+    "source_url": "https://casar.house.gov/media/press-releases/casar-responds-openai-anthropic-demands-greater-transparency-about-major",
+    "sha256": "1d10d830323ae41148ea56b27e9a4f52d61dcdc9288a4ea4ecb83e5a61a18873",
+    "bytes": 47750,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "blunt-rochester-letter.pdf",
+    "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/260806_Letter_Anthropic_Security_Incidents_Final.pdf",
+    "sha256": "fd6a77d32f41efd4737266d66a3cd5698966c1c5b0e18a44d69ead0c21a9c338",
+    "bytes": 153010,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gottheimer-letter.pdf",
+    "source_url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/09/Letter-to-AI-Companies-on-Hacking-Incidents_final.pdf",
+    "sha256": "f0902eaf2163990fe4260ba71d2b6eac207e927969a2780af544b94638e94f7b",
+    "bytes": 290521,
+    "captured_at": "2026-12-30"
+  }
+]

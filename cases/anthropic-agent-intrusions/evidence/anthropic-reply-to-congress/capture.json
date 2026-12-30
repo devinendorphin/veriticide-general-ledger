@@ -1,0 +1,14 @@
+{
+  "item_id": "anthropic-reply-to-congress",
+  "title": "Anthropic's letter to Representative Casar and members of Congress, 24 August 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://drive.google.com/file/d/1AI7pCaa_s6cb_jRBHVonGa50OjUyBqkQ/view?usp=drive_link"
+  ],
+  "sha256_transcript": "e79a88174a88884411893e8b2469f3e050a1eae7b4b9684e701fda862e1a45e9",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+}

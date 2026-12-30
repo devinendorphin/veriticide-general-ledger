@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-30",
-  "item_count": 5,
+  "item_count": 9,
   "custody_states": {
-    "VERIFIED": 5
+    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP": 4
   },
   "items": [
     {
@@ -34,11 +35,39 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "anthropic-reply-to-congress",
+      "path": "anthropic-reply-to-congress",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "australian-testimony",
+      "path": "australian-testimony",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "congress-letters-anthropic",
+      "path": "congress-letters-anthropic",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "october-press",
       "path": "october-press",
       "held": "this packet",
       "grade": "S1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "police-and-state-statements",
+      "path": "police-and-state-statements",
+      "held": "this packet",
+      "grade": "P1 for the police statement (printed in full by 6abc); S1 for the rest",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }

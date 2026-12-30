@@ -1,0 +1,30 @@
+[
+  {
+    "file": "6abc-police-statement.html",
+    "source_url": "https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243/",
+    "sha256": "7a554cfa02818c64d8d45fc8a0fb2a10b09c9388990dc2457546fc64601b7ef8",
+    "bytes": 274112,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "cbs-police.html",
+    "source_url": "https://www.cbsnews.com/news/philadelphia-police-anthropic-ai-false-homicide-tip/",
+    "sha256": "4546d4a0d80ae51ad5fd0e107edec32d8cec800a06e440e89703c3d91bc88fdc",
+    "bytes": 643570,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "abcnews-police.html",
+    "source_url": "https://abcnews.com/US/anthropic-ai-model-made-false-tip-unsolved-philly/story?id=137190087",
+    "sha256": "6c10b8e440e42fc101a79d8cca0f56f61b8db72dd2ea87c5b074d56f326ec72a",
+    "bytes": 171024,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "inquirer-white-house.html",
+    "source_url": "https://www.spokesman.com/stories/2026/oct/10/white-house-demands-transparency-after-anthropics-/",
+    "sha256": "b3ba3f5168262e8e637e6b6e3a9e4bec587757d07d1909e5fd396ddceb48d5a4",
+    "bytes": 154765,
+    "captured_at": "2026-12-30"
+  }
+]

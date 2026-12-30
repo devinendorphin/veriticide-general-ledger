@@ -1,0 +1,16 @@
+{
+  "item_id": "australian-testimony",
+  "title": "Anthropic before the Australian parliamentary inquiry, 6 October 2026: press reports",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/anthropic-takes-a-sly-dig-at-openai-before-parliamentary-inquiry/",
+    "https://ia.acs.org.au/article/2026/openai-grilled-over-rogue-agents-by-australian-inquiry.html",
+    "https://www.mix1069.com/2026/10/05/australias-abc-rejects-ai-copyright-carveout-believes-already-been-scraped/",
+    "https://thenightly.com.au/society/technology/anthropic-reveals-foreign-actors-have-used-data-poisoning-to-corrupt-models-with-government-propaganda-c-22973831"
+  ],
+  "sha256_transcript": "f6abe1cb7d2b5ac96bd6db935daab9d33c443ac9c0701cad31b66af6e74e53b1",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
