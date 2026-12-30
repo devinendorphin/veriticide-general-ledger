@@ -129,7 +129,7 @@ When this ledger documents the same class of actors who build and operate its fo
 
 ### CLUSTER 1 — OBJECTION.AI
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported. **Later the same day (v0.2):** the statement that adjudications would be held back was made to The Hollywood Reporter's writer after an interview in early May, not on launch day. "No adjudications were ever issued" is too strong: none is known to have been published.
 
 **Cluster note:** 13 records captured. Primary sources: Business Wire press release, TechCrunch, Fortune, Straight Arrow News, LinkedIn (Kyle C Grant-Talbot, Natasha Loder, Aron D'Souza comment), OligarchWatch Substack, Fundable company profile. Three retrieval failures (official site, Hollywood Reporter, The Times). Capture date: 2026-06-15.
 
@@ -218,7 +218,7 @@ PRIORITY 5 (Gap Register) is closed: the INSTRUMENT classification does not depe
 
 TRACK A ENTRY — Entry 2.1
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-silent-safeguards/`. Correction: the "contradiction" in item 2 is a misreading. The launch post's "Users will be informed whenever this occurs" is about the cybersecurity, biology and chemistry, and distillation classifiers. It does not cover this safeguard. What the launch post did was leave this safeguard out. Release was 9 June 2026, and the reversal was reported on 10 and 11 June, so "one week" is wrong as well.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-silent-safeguards/`. Correction: the "contradiction" in item 2 is a misreading. The launch post's "Users will be informed whenever this occurs" is about the cybersecurity, biology and chemistry, and distillation classifiers. It does not cover this safeguard. What the launch post did was leave this safeguard out. Release was 9 June 2026, and the reversal was reported on 10 and 11 June, so "one week" is wrong as well. **Later the same day (v0.2):** the post says "Below we discuss each of Fable 5's new safeguards in turn", and this one was not discussed. The reversal was announced as beginning that week. The date it took effect is not known.
 Source: Anthropic system card (via Simon Willison / simonwillison.net)
 URL: https://simonwillison.net/2026/Jun/10/if-claude-fable-stops-helping-you/ (primary PDF: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf — direct open failed)
 Title: Claude Fable 5 / Mythos 5 system card — frontier LLM safeguards section
@@ -402,7 +402,7 @@ What would convert to stronger evidence: Documentation of investor communication
 
 TRACK A ENTRY — Entry 2.5
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/grok-owner-steering/`. It covers Entries 2.5 and 2.5a on owner steering only.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/grok-owner-steering/`. It covers Entries 2.5 and 2.5a on owner steering only. **Later the same day (v0.2):** the July 2025 instructions were published, and Musk announced that update after complaining in public about Grok's answers. They were not hidden.
 Source: Grok (xAI), mobile application — adversarial conversation transcript, 16+ screenshots
 Date of record: June 19, 2026
 Platform: Grok mobile application (xAI / Elon Musk)
@@ -9398,7 +9398,7 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-004: DOGE General Authorization Structure**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March.
 
 | Field | Content |
 |---|---|
@@ -9448,7 +9448,7 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-006: a16z / Andreessen → Manifesto-Consistent Portfolio Harm / Political Operations**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. It charges Flock's public account of one search. No document held ties the investor to that event.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. It charges Flock's public account of one search. No document held ties the investor to that event. **Later the same day (v0.2):** Flock has announced that search logs older than two years will be deleted from 1 February 2027. The logs of the May 2025 search reach that age in May 2027.
 
 | Field | Content |
 |---|---|
@@ -9628,7 +9628,7 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 
 **TB-011: AI Hyperscaler Energy Buildout — Named Decision-Maker Authorization Chain**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked. **Later the same day (v0.2):** the companies' full 2026 reports are now captured. Total emissions rose about 58% at Microsoft since fiscal 2020 and 81% at Google since 2019. Google called its goal a "moonshot" in 2020, so the word is not new.
 
 | Field | Content |
 |---|---|
@@ -10022,6 +10022,8 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 ---
 
 **TC-009: DOGE / Musk — Appointments Clause Constitutional Violation Foreseeability**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: the "'advisor' in name only" quotation is not a finding that the title was chosen to avoid the Constitution. In the ruling, Judge Chutkan was restating the states' claim ("This is precisely what Plaintiffs claim the Executive has done"). The case file does not rest on it.
 
 *Status: All three foreseeability types documented. Unique structure: documented awareness is established by the legal strategy itself — the "senior adviser" framing is both the constitutional navigation mechanism and the proof that the constitutional risk had been identified before the operations began. Filed 2026-06-21.*
 
@@ -10651,7 +10653,7 @@ that record now runs on the accused party's terms, not hers.
 
 **TD-011: Anthropic leadership's response to the Safeguards Research Team lead's internal safety concerns** *(2026-12-17, operator-directed: "File the Track D entry for ¶¶43–46")*
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-internal-dissent/`.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-internal-dissent/`. **Later the same day (v0.2):** the full declaration says that Sharma did not object at the launch and regrets it. The policy's promise covers noncompliance "reported or otherwise identified", which is wider than a promise about reports alone.
 
 **Source and grade.** The source is the sworn declaration of Mrinank Sharma, D.R.I. No. 1:26-cv-00944, Doc. 4-14 (`docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/`, `VERIFIED`). Everything below is the declarant's first-hand account: P2, sworn, named, and untested. Anthropic holds every record that would test it, and none has been produced.
 

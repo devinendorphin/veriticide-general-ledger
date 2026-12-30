@@ -1620,3 +1620,17 @@ SPECIMEN stands.
 **Not covered.** The four packets with no second custodian (`anthropic-silent-safeguards`, `fossil-climate-suppression`, `gender-care-ban-drafting`, `openai-safety-commitments`), and two shared stores with their own custody records: `openai-row9-reports-2026-12-17` and the Inspector General item borrowed from `doge-usaid-pepfar`.
 
 **Scope.** Custody only. No grade, tier, classification or claim changes.
+
+## 2026-12-30 (revision) — 16 case packets reread against held evidence, v0.1 to v0.2
+
+**Instruction (Endorphin):** "Actually why don't you go to all of the other 16 cases and look at the held evidence and reshape the cases as need be."
+
+**Done.** For each packet, the repo was searched for what it already held on the subject, and the captured originals were read again on the points charged. Each README footer says what changed. Limits on what was read are stated there and in the matrices.
+
+**Charges removed or narrowed on the evidence.** The largest: the "commitment redescribed as an aspiration" act in `hyperscaler-emissions`; "three hidden episodes" in `grok-owner-steering`; "scored reporters" in `objection-ai`; "told everyone late" in `openai-agent-intrusions`; a court finding on the adviser title in `doge-unconfirmed-authority`.
+
+**New captures.** `flock-abortion-search/audit-log-retention`, `hyperscaler-emissions/earlier-statements` and `hyperscaler-emissions/full-reports-2026`. All are `HASHED-PENDING-BACKUP`. The first two have Drive copies, read back with matching hashes. The third is 30 MB and has none.
+
+**Ledger.** Dated notes were extended at Cluster 1, Entries 2.1 and 2.5, TB-004, TB-006, TB-011 and TD-011, and one was added at TC-009.
+
+**Not verification.** The same model drafted and reread them.

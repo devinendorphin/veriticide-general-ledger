@@ -6,7 +6,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 
 | Area | Change |
 |---|---|
-| `cases/` | 17 new packets at v0.1. The list, and what was not cut, is in `cases/TRIAGE-2026-12-30.md` |
+| `cases/` | 17 new packets, first cut at v0.1, then all reread against held evidence and revised (fossil v0.3, the other 16 v0.2). The list, and what was not cut, is in `cases/TRIAGE-2026-12-30.md` |
 | `ledger/ledger.md` | Dated notes linking each entry to its packet, with corrections where cutting found an error |
 | Google Drive | 12 archives of originals, read back with matching hashes. 4 were over the connector's limit |
 | Custody | 32 items in 12 packets promoted to `VERIFIED`. One held back |
@@ -18,6 +18,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Mark as verified" (in answer to whether to promote the evidence in the 12 cases backed up to Drive)
 - "Start with the fossil fuel case"
 - "Did you check out transcripts from the frontline three part series about this?"
+- "Actually why don't you go to all of the other 16 cases and look at the held evidence and reshape the cases as need be."
 
 ## What did not work
 
@@ -26,7 +27,14 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **Some sources refused the container,** including OpenAI's alignment site, the EFF's affidavit page and Amazon's report. Each packet lists what it is owed.
 - **The fossil packet's v0.1 left out the primer's statement that claims of a detected human impact "are unjustified".** Claude found it on a full read. v0.2 adds it and narrows the charge. The other 16 packets have had no such read.
 - **The fossil packet missed evidence the repo already held.** The FRONTLINE transcript was captured on 18 November 2026 at Endorphin's direction. Claude cut the packet from `ledger/ledger.md` and the web without searching `docs/evidence/`. Endorphin's question found it. Fixed in v0.3.
+- **The same fault ran through the other 16.** Most first versions missed something that was already in the folder. Several errors favored the case, and several favored the respondent. Examples:
+  - The OpenAI intrusions packet cited a congressman's letter where OpenAI's own report was held.
+  - The Altman packet said a judge had denied both requests. Part of the defense's was granted.
+  - The packet on Anthropic's agents left out a failed stop command. The one on silent safeguards gave an end date that nobody has published.
+  - The Grok packet said that no direction from the top was shown, while holding reports of the owner's public campaign to change it.
+  - The Google and Microsoft packet's main act was wrong, and one public page showed it.
+- **Two full reports were listed as "owed" when they were one link away.** They became the best evidence in that packet.
 
 ## Next
 
-Go through the cases one by one with Endorphin.
+Go through the cases one by one with Endorphin. The Flock case has a date on it: old search logs start to be deleted on 1 February 2027.

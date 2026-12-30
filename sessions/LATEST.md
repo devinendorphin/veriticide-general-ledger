@@ -7,7 +7,7 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 
 ## Project state
 
-- **Case packets:** 28 in `cases/`. 17 are new, v0.1, with no outside read. 32 items in 12 of them are `VERIFIED` (custody only). `objection-ai/site-shell` was held back as a page shell.
+- **Case packets:** 28 in `cases/`. 17 are new (fossil v0.3, the others v0.2), all reread against held evidence, with no outside read. 32 items in 12 of them were promoted to `VERIFIED` (custody only). Three captures added in the reread are `HASHED-PENDING-BACKUP`; two of them have Drive copies. `objection-ai/site-shell` was held back as a page shell.
 - **Four archives have no second custodian** (over the Drive connector's size limit): `anthropic-silent-safeguards`, `fossil-climate-suppression`, `gender-care-ban-drafting`, `openai-safety-commitments`. Hashes are in each `05-custody-manifest.md`.
 
 - **Entry 7.5 (2026 "rogue AI" incidents): stable.** Four Gemini reviews are filed and applied. 20 sources are `VERIFIED` (custody only). Section 4c is new in form and has had no outside read. That is recorded, not queued.
@@ -24,8 +24,9 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 
 1. **Go through the 17 new cases one by one with Endorphin.**
    - *Why:* it is what Endorphin asked for next ("we'll go one by one on them").
-   - *Done:* `fossil-climate-suppression` revised to v0.3. *Next:* `inspector-general-removals`.
-   - *Lesson from the first:* reading the source in full found a passage that helped the respondent and that v0.1 had left out. Do that for each packet. Also search `docs/` and `docs/evidence/` for what the repo already holds on the subject: the FRONTLINE transcript was there and was missed.
+   - *Done:* every packet reread and revised. Each README footer says what changed. *Next:* discussion, in whatever order Endorphin picks.
+   - **Deadline:** Flock has said it will delete search logs older than two years from **1 February 2027**. The logs of the search in `cases/flock-abortion-search/` reach two years in May 2027. The preservation request there is model text and has not been sent.
+   - *Lesson from the first:* reading the source in full found a passage that helped the respondent and that v0.1 had left out. That was done for each packet. For any new packet, do it before v0.1. Also search `docs/` and `docs/evidence/` for what the repo already holds on the subject: the FRONTLINE transcript was there and was missed.
 2. **Check the docket in *Rhode Island v. OpenAI Foundation* (D.R.I. No. 1:26-cv-00944) for Anthropic's and OpenAI's responses**, due 2026-12-30.
    - *Why:* several packets name it as a live forum. A mirror search page on 2026-12-30 showed no Anthropic response. A later try was refused.
 3. **Read Anthropic's Mythos 5.1/5.2 cards and DeepMind's Gemini 4 Argon report.**
