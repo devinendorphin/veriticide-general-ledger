@@ -1,0 +1,16 @@
+[
+  {
+    "file": "flock-audit-log-retention.html",
+    "source_url": "https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention",
+    "sha256": "85b6ad6f609f4a569217733058a2ac074d062c29385fc0faecde1db190c868ce",
+    "bytes": 176342,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "404media-audit-logs.html",
+    "source_url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+    "sha256": "52f029bd0a80da2e2e00dfdc4113c6e78d90cbd071f28dfa2392ad399e88e3ac",
+    "bytes": 55899,
+    "captured_at": "2026-12-30"
+  }
+]

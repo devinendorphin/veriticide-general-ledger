@@ -1,10 +1,18 @@
 {
   "generated": "2026-12-30",
-  "item_count": 4,
+  "item_count": 5,
   "custody_states": {
+    "HASHED-PENDING-BACKUP": 1,
     "VERIFIED": 4
   },
   "items": [
+    {
+      "item_id": "audit-log-retention",
+      "path": "audit-log-retention",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
     {
       "item_id": "congress-letters",
       "path": "congress-letters",

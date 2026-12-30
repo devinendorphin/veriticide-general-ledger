@@ -2,7 +2,9 @@
 
 *Model text for whoever has standing to send it. **NOT SERVED.***
 
-**To:** Flock Safety.
+**To:** Flock Safety. Copy to any agency whose cameras were searched on 9 May 2025, which can export and keep its own copy.
+
+**Urgent. Suspend the deletion** of search logs due to begin on 1 February 2027, at least for any log whose stated reason mentions abortion, pregnancy or miscarriage, until the inquiries are closed.
 
 **Preserve** the logs of both searches, all communication with the sheriff's office, and the June 2025 audit.
 
