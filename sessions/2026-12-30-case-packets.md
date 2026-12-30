@@ -19,6 +19,8 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Start with the fossil fuel case"
 - "Did you check out transcripts from the frontline three part series about this?"
 - "Actually why don't you go to all of the other 16 cases and look at the held evidence and reshape the cases as need be."
+- "Start with the Flock case"
+- "Yes, draft both records requests"
 
 ## What did not work
 

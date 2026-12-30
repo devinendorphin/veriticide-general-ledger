@@ -8,7 +8,7 @@
 
 **"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "a missing person, not a suspect".
 
-**"The officer who ran the search says it was for welfare."** He does, in a report written after the controversy began. It is the best evidence for Flock's account. It should be read beside the affidavit, the case number and the words typed into the log on the day.
+**"The officer who ran the search says it was for welfare."** He does, in a report written after the controversy began. It is the best evidence for Flock's account. It should be read beside the affidavit, the case number and the words typed into the log on the day. EFF adds that the event was more than two weeks old when deputies were called, which is hard to square with an emergency.
 
 **"The towns opted in."** Conceded, for those that knew what they were joining. One Illinois police department says it did not.
 

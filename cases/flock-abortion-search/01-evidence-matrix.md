@@ -9,6 +9,8 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | 3 | The affidavit calls it a "death investigation" of a "non-viable fetus" | Same, quoting the affidavit | S1 for a P1 record |
 | 3a | Both searches carried the death investigation's case number | Same | S1 |
 | 3b | The sergeant's report was written almost a month later, and omits the logged reason | Same | S1 for a P1 record |
+| 3c | The records undercut a medical emergency: the event was more than two weeks old when deputies were called | EFF, on the records | S1 |
+| 3d | The death investigation stayed open until mid-June 2025, past the first news reports | Same | S1 |
 | 4 | Prosecutors were consulted and said she could not be charged | Same | S1 |
 | 5 | Flock said she was searched for as a missing person and was never under criminal investigation | Flock | P1 |
 | 5a | In June 2025 Flock said search logs are "preserved permanently". In December 2026 it announced deletion after two years | Flock, both | P1 |

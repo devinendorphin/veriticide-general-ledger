@@ -12,4 +12,4 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 
 **Not relied on.** The sheriff's unrelated criminal charges. Any detail about the woman beyond what the charge needs. The held reports contain more, and it is left out on purpose.
 
-**Owed.** The affidavit and incident report in original form (EFF's file pages could not be reached). Flock's audit and its method.
+**Owed.** The affidavit and incident report in original form (EFF's file pages could not be reached). EFF does not say what proceeding the affidavit was filed for. Draft requests are in `08-records-requests.md`, not sent. Flock's audit and its method.

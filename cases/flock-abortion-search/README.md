@@ -34,6 +34,7 @@ Not charged: that Flock ordered or knew the purpose of the search, that it knew 
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
 | 07 | Step-one demand (model text; **not served**) | `07-demand.md` |
+| 08 | Records requests, drafts (**not sent**) | `08-records-requests.md` |
 | — | Evidence and canonical index | `evidence/` |
 
 ## What this packet is
@@ -45,3 +46,5 @@ Not charged: that Flock ordered or knew the purpose of the search, that it knew 
 *v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
 
 *v0.2, 2026-12-30. The held reports were read in full, and Flock's December 2026 deletion notice was found and captured. Added: the sergeant's welfare report, the visible logs, Flock's correction on another subject, and the deletion dates.*
+
+*v0.2.1, 2026-12-30. Two facts from the held EFF report were added against the welfare account. v0.2 had left them out. Draft records requests added.*

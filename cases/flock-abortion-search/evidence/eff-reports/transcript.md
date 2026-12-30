@@ -18,3 +18,5 @@ EFF, 7 October 2025. <https://www.eff.org/deeplinks/2025/10/flock-safety-and-tex
 - chief executive, to Forbes, as quoted: "this is everything’s working as it should be"
 - limit: "We did not reach out to Flock for comment on this article"
 - length: "The death investigation was open for more than a month."
+- against a medical emergency: "the abortion had occurred more than two weeks before deputies were called to investigate"
+- when the case closed: "The death investigation was only marked closed in mid-June"
