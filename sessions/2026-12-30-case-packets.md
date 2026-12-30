@@ -9,11 +9,13 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 | `cases/` | 17 new packets at v0.1. The list, and what was not cut, is in `cases/TRIAGE-2026-12-30.md` |
 | `ledger/ledger.md` | Dated notes linking each entry to its packet, with corrections where cutting found an error |
 | Google Drive | 12 archives of originals, read back with matching hashes. 4 were over the connector's limit |
+| Custody | 32 items in 12 packets promoted to `VERIFIED`. One held back |
 | README, readers' map, provenance | Updated |
 
 ## Endorphin's words this session
 
 - "Okay. Whatever in the ledger can be made into a case, make into a case. Don't stop at one case, do them all, get it as complete as you can. You have my authorization to make copies of whatever materials you need for the case, for the evidence, and report back with the various cases, and we'll go one by one on them."
+- "Mark as verified" (in answer to whether to promote the evidence in the 12 cases backed up to Drive)
 
 ## What did not work
 

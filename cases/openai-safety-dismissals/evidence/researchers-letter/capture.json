@@ -3,11 +3,13 @@
   "title": "Letter from the three dismissed researchers, published 8 October 2026",
   "grade": "P2",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "withheld: the address contains the name of a person this packet does not name; it is kept with the private original"
   ],
   "sha256_transcript": "ed5b4bef0d0aa8df70515032ae32bdfcea25e7f1811a71985bb6e3febc9280f4",
-  "note": "A public first-hand account. It is quoted without the signatories' names."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

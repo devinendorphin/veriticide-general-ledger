@@ -2,7 +2,8 @@
   "generated": "2026-12-30",
   "item_count": 2,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 1,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -10,7 +11,7 @@
       "path": "press-reports",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "site-shell",

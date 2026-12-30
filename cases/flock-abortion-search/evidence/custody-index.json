@@ -2,7 +2,7 @@
   "generated": "2026-12-30",
   "item_count": 4,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 4
+    "VERIFIED": 4
   },
   "items": [
     {
@@ -10,28 +10,28 @@
       "path": "congress-letters",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "eff-reports",
       "path": "eff-reports",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "flock-statements",
       "path": "flock-statements",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "press-reports",
       "path": "press-reports",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

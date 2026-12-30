@@ -3,12 +3,14 @@
   "title": "Docs. 155 and 170, the defendant's motion and opposition",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.155.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.170.0.pdf"
   ],
   "sha256_transcript": "1c8f264de60efcc3678084ee989310318332ffefacdd296e24a5068bbf7207fd",
-  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

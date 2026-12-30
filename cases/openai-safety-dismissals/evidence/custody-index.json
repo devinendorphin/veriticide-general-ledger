@@ -3,7 +3,7 @@
   "item_count": 3,
   "custody_states": {
     "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 2
   },
   "items": [
     {
@@ -18,14 +18,14 @@
       "path": "dismissals-press",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "researchers-letter",
       "path": "researchers-letter",
       "held": "this packet",
       "grade": "P2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

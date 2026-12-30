@@ -3,7 +3,7 @@
   "title": "Orders of the district court, and the docket",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.28.0.pdf",
@@ -12,5 +12,7 @@
     "https://www.courtlistener.com/docket/69520118/altman-v-altman/?order_by=desc"
   ],
   "sha256_transcript": "1e260a9c4862cd4759e124bd65671ed94d2065b522efe3c24db067085ee7bb1c",
-  "note": "The docket page is a public mirror, read on 30 December 2026."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. Doc. 179 is held as docket text on a public mirror, not as the order itself. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

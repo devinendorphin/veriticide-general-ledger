@@ -7,7 +7,7 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 
 ## Project state
 
-- **Case packets:** 28 in `cases/`. 17 are new, v0.1, with no outside read. New evidence is `HASHED-PENDING-BACKUP`. Promotion has not been decided.
+- **Case packets:** 28 in `cases/`. 17 are new, v0.1, with no outside read. 32 items in 12 of them are `VERIFIED` (custody only). `objection-ai/site-shell` was held back as a page shell.
 - **Four archives have no second custodian** (over the Drive connector's size limit): `anthropic-silent-safeguards`, `fossil-climate-suppression`, `gender-care-ban-drafting`, `openai-safety-commitments`. Hashes are in each `05-custody-manifest.md`.
 
 - **Entry 7.5 (2026 "rogue AI" incidents): stable.** Four Gemini reviews are filed and applied. 20 sources are `VERIFIED` (custody only). Section 4c is new in form and has had no outside read. That is recorded, not queued.

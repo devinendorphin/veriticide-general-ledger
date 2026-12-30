@@ -2,8 +2,7 @@
   "generated": "2026-12-30",
   "item_count": 4,
   "custody_states": {
-    "VERIFIED": 2,
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 4
   },
   "items": [
     {
@@ -25,14 +24,14 @@
       "path": "outside-reading",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "rsp-v3-announcement",
       "path": "rsp-v3-announcement",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

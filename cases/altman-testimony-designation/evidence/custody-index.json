@@ -2,7 +2,7 @@
   "generated": "2026-12-30",
   "item_count": 3,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 3
+    "VERIFIED": 3
   },
   "items": [
     {
@@ -10,21 +10,21 @@
       "path": "court-orders",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "defense-filings",
       "path": "defense-filings",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "her-motion",
       "path": "her-motion",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

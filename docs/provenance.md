@@ -1606,3 +1606,17 @@ SPECIMEN stands.
 **Custody.** New items are `HASHED-PENDING-BACKUP`. Twelve archives of originals went to Drive and were read back with matching hashes. Four were over the connector's size limit and have no second custodian. `anthropic-internal-dissent` holds no new originals. No promotion was made.
 
 **Analyst calls, open to the operator.** Band placement. Tiers declined or held as candidates. Cutting Anthropic's agent incidents as well as OpenAI's. Leaving the complaint out of the Altman packet.
+
+## 2026-12-30 (custody) — 32 items in 12 of the new case packets promoted to VERIFIED
+
+**Question put to the operator:** whether to mark the evidence in the 12 cases backed up to Drive as `VERIFIED`, or to decide case by case.
+
+**Decision (Endorphin):** "Mark as verified".
+
+**Basis.** Bytes hashed. Drive copies read back with matching hashes. Every file in the read-back copies opens as the named document, and all 109 quoted passages were matched again in those copies.
+
+**Held back.** `objection-ai/site-shell`. The page is a JavaScript shell that shows only its title, and `docs/custody-status-2026-07-02.md` holds such captures back.
+
+**Not covered.** The four packets with no second custodian (`anthropic-silent-safeguards`, `fossil-climate-suppression`, `gender-care-ban-drafting`, `openai-safety-commitments`), and two shared stores with their own custody records: `openai-row9-reports-2026-12-17` and the Inspector General item borrowed from `doge-usaid-pepfar`.
+
+**Scope.** Custody only. No grade, tier, classification or claim changes.
