@@ -1523,3 +1523,14 @@ both sources checked and found to hold real content. Recorded in `docs/evidence/
 
 **Done.** 247 figures from seven pages saved, hashed and copied to Drive: `docs/evidence/pacing-moment-page-figures-2026-12-30/`. The three earlier stores now
 say that their web pages do not hold images. `HASHED-PENDING-BACKUP`; the Drive copies were not read back. No claim changes.
+
+## 2026-12-30 (latest, third outside review) — Entry 7.5: Gemini's second read of the Anthropic part applied
+
+**Decision (Endorphin):** relayed Gemini's review of the packet they had asked for.
+
+**Source.** `docs/external-review-2026-12-30-entry-7-5-anthropic-section-round-2.md`, verbatim with disposition.
+
+**Changed.** Thirteen findings applied; five not accepted or accepted in part, with the source words. The autumn material is now section 4c, apart from the
+summer incidents. No classification changes.
+
+**Open.** Section 4c has not had an outside read.
