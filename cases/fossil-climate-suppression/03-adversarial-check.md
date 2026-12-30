@@ -8,7 +8,7 @@
 
 **"Dropping a section is ordinary editing."** Possible. The minutes, as quoted, give no reason and say the ideas might go in a later paper. What is recorded is the effect: the coalition's own answer to the contrarian theories left the primer.
 
-**"The plan was a leaked draft and was never carried out."** Whether it was funded and carried out is undetermined. The charge is on the written design and on the paid columns, which did run.
+**"The plan was a leaked draft and was never carried out."** Those behind it are reported to have said it was never implemented, and nothing held shows that it was. The charge is on the written design and on the paid columns, which did run.
 
 **"Advocacy is protected speech."** Conceded for opinion about a treaty. The question for a forum is whether statements of fact to consumers and officials contradicted what the speaker knew.
 
@@ -18,7 +18,7 @@
 
 A dated written acknowledgement, a dated written goal of public uncertainty from a team that shared members with the acknowledging coalition, and a measured gap between internal and paid statements.
 
-**Weakest joint:** what the plan meant by "uncertainties". The coalition's scientists reported some real ones, and the plan can be read as pointing at those. No record held shows its authors discussing the gap.
+**Weakest joint:** what the plan meant by "uncertainties". The coalition's scientists reported some real ones, and the plan can be read as pointing at those. No record held shows its authors discussing the gap. **What narrows it:** API, which convened the 1998 team, had told chief executives in 1989 both what was agreed and that uncertainty was the message for policymakers. That shows the institution kept the two apart. It does not show what the 1998 authors had in mind.
 
 **Joint closed since v0.1, at S1.** v0.1 said no document linked the 1995 primer to a 1998 author. One does: Gehri is listed at the meeting that reviewed the primer, and is named in the plan. The link covers one person. For Randol, Kneiss and Walker it is not shown.
 

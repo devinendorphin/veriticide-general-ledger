@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 8 · **States:** HASHED-PENDING-BACKUP 8
+**Generated:** 2026-12-30 · **Items:** 9 · **States:** HASHED-PENDING-BACKUP 9
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | [`congress-2024-report`](congress-2024-report/) | this packet | S1 | HASHED-PENDING-BACKUP |
 | [`exxon-1982-primer`](exxon-1982-primer/) | this packet | P1 | HASHED-PENDING-BACKUP |
 | [`exxon-communications-studies`](exxon-communications-studies/) | this packet | S1 | HASHED-PENDING-BACKUP |
+| [`frontline-2022`](frontline-2022/) | this packet | S1 | HASHED-PENDING-BACKUP |
 | [`gcc-1995-primer`](gcc-1995-primer/) | this packet | P1 | HASHED-PENDING-BACKUP |
 | [`gcc-1996-minutes-reports`](gcc-1996-minutes-reports/) | this packet | S1 | HASHED-PENDING-BACKUP |
 | [`suncor-v-boulder`](suncor-v-boulder/) | this packet | P1 | HASHED-PENDING-BACKUP |

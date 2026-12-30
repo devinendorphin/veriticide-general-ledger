@@ -20,6 +20,7 @@
 | # | Act | Move | Source |
 |---|---|---|---|
 | 1 | Restricting the 1982 primer to staff, with controlled use outside | Concealment (partial) | Exxon cover letter, 12 Nov 1982 [P1] |
+| 1a | The 1989 briefing to chief executives: a consensus stated inside, and "uncertainty" as the message for policymakers | Move 4: the settled part is known and the unsettled part is the message | Yosie, reading the document on FRONTLINE [S1] |
 | 2 | The 1995 primer: the mechanism "cannot be denied"; the contrarian theories unconvincing | — (this is the knowledge, not the act) | GCC draft [P1] |
 | 2a | Dropping the section that rebutted the contrarian theories, January 1996 | Concealment: the finding against the industry's public argument stays internal | Minutes, quoted in one watchdog report and described in a second [S1] |
 | 3 | Defining victory as recognized "uncertainties" | Move 4, unfalsifiable overlay: any remaining uncertainty counts as success | Plan, page 1 [P1] |

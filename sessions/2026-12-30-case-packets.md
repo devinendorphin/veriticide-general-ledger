@@ -17,6 +17,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Okay. Whatever in the ledger can be made into a case, make into a case. Don't stop at one case, do them all, get it as complete as you can. You have my authorization to make copies of whatever materials you need for the case, for the evidence, and report back with the various cases, and we'll go one by one on them."
 - "Mark as verified" (in answer to whether to promote the evidence in the 12 cases backed up to Drive)
 - "Start with the fossil fuel case"
+- "Did you check out transcripts from the frontline three part series about this?"
 
 ## What did not work
 
@@ -24,6 +25,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **Anthropic's agent incidents were first listed as a "candidate" while OpenAI's were cut.** The evidence was the same quality. Claude caught it while writing the triage and cut the packet (`cases/anthropic-agent-intrusions/`).
 - **Some sources refused the container,** including OpenAI's alignment site, the EFF's affidavit page and Amazon's report. Each packet lists what it is owed.
 - **The fossil packet's v0.1 left out the primer's statement that claims of a detected human impact "are unjustified".** Claude found it on a full read. v0.2 adds it and narrows the charge. The other 16 packets have had no such read.
+- **The fossil packet missed evidence the repo already held.** The FRONTLINE transcript was captured on 18 November 2026 at Endorphin's direction. Claude cut the packet from `ledger/ledger.md` and the web without searching `docs/evidence/`. Endorphin's question found it. Fixed in v0.3.
 
 ## Next
 

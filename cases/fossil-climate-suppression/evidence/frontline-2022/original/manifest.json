@@ -1,0 +1,31 @@
+{
+  "item": "frontline-2022",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "part1.html": {
+      "source_url": "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-one-denial-redxh6/",
+      "description": "THIRTEEN (WNET), Part One: Denial, with transcript",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a044b2abdccbfd151310e88ad6b61f2ffdcdffd263a0f842cbce3ec7f11d5e2b",
+      "bytes": 136702
+    },
+    "part2.html": {
+      "source_url": "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-two-doubt-wbrjhi/",
+      "description": "THIRTEEN (WNET), Part Two: Doubt, with transcript",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "637210dfff407e874f3d234c6584ca62e287af54ccd2f126d285cb9a26279b46",
+      "bytes": 112130
+    },
+    "part3.html": {
+      "source_url": "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-three-delay-nte18d/",
+      "description": "THIRTEEN (WNET), Part Three: Delay, with transcript",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "bd819f475bbf6c824cabe87a32de937b4be8bd87bb65667fe18dbbf3bb92ee42",
+      "bytes": 108437
+    }
+  }
+}
