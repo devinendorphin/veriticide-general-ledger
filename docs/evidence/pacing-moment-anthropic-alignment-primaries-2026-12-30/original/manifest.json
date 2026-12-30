@@ -1,0 +1,24 @@
+{
+  "item": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "artifacts": {
+    "metr_anthropic-alignment-assessment-2026-12-22.html": {
+      "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "description": "METR, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, 2026-12-22 (HTML)",
+      "grade": "primary (P1; outside evaluator, on agreed terms)",
+      "http_status": 200,
+      "sha256": "4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa",
+      "bytes": 1080806
+    },
+    "anthropic_alignment-risk-update-2026-12-10.pdf": {
+      "source_url": "https://www.anthropic.com/dec-2026-alignment-risk-update (redirects to https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf)",
+      "description": "Anthropic, December 2026 Alignment Risk Update, 2026-12-10, changelog 2026-12-21 (82 PDF pages)",
+      "grade": "primary (P1, interested party)",
+      "http_status": 200,
+      "sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "bytes": 5637997
+    }
+  }
+}

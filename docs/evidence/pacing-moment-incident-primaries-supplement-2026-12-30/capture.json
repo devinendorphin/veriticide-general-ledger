@@ -1,0 +1,36 @@
+{
+  "item_id": "pacing-moment-incident-primaries-supplement-2026-12-30",
+  "title": "Six sources added when the Entry 7.5 addendum was revised after outside review",
+  "source_urls": [
+    "https://research.meta.ai/blog/addressing-third-party-testing-misconfiguration-muse-spark-1-1",
+    "https://www.anthropic.com/news/improving-alignment-security-efforts",
+    "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+    "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+    "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  ],
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified; HTTP 200 for all six. No WARC.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-30",
+  "grade": "per artifact; see original/manifest.json",
+  "custody_state": "VERIFIED",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records only (original/manifest.json, sha256sums.txt)",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-incident-primaries-supplement: original bytes, 8 files, read back 2026-12-30 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30-pacing-moment-supplement.json)"
+  ],
+  "content_check": {
+    "checked_at": "2026-12-30",
+    "method": "text extracted from each hashed file; title, canonical link where present, length and a mid-document passage checked; scanned for block, login and error-page markers",
+    "results": {
+      "meta_muse-spark-1-1-retrospective-2026-08-14.html": "932 words",
+      "anthropic_alignment-and-security-practices-2026-08-31.html": "3,894 words",
+      "anthropic_alignment-assessment-ukaisi-2026-10-23.html": "8,962 words",
+      "uk-aisi_incident-report-2026-08-04.html": "2,886 words; carries the site banner \"Please enable javascript for this website\"; checked: the article text is complete through the page footer",
+      "uk-aisi_investigating-alignment-failures.html": "1,607 words; carries the site banner \"Please enable javascript for this website\"; checked: the article text is complete through the page footer",
+      "metr_anthropic-control-assessment-2026-12-22.html": "42,726 words"
+    }
+  },
+  "verified_at": "2026-12-30T00:43:47Z",
+  "verified_basis": "Operator-authorized (Endorphin: \"yes, promote the six sources to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes; (3) content confirmed real for all six (content_check). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "custody_note": "VERIFIED is a custody state. It says these are the bytes served on 2026-12-30, not that the statements in them are true. Source grades are unchanged. The two Anthropic pages were modified on 2026-11-13, after publication; earlier versions are not held. original/manifest.json still reads HASHED-PENDING-BACKUP because it records the state at capture and its hash must match the Drive copy; this file holds the current state."
+}

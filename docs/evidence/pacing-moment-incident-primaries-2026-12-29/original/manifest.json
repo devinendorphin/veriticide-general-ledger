@@ -1,0 +1,77 @@
+{
+  "item": "pacing-moment-incident-primaries-2026-12-29",
+  "captured_at": "2026-12-29",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "artifacts": {
+    "openai_hugging-face-incident-technical-report.pdf": {
+      "source_url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+      "description": "OpenAI, Hugging Face Incident Technical Report",
+      "grade": "primary (interested party)",
+      "sha256": "dd635cf6e5f39f0e1f646f08c36549090d77156ed89cbd3d733ed496648cae9c",
+      "bytes": 521159
+    },
+    "metr-redwood_hugging-face-incident-investigation.html": {
+      "source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "description": "METR and Redwood Research, brief independent investigation, 2026-08-26",
+      "grade": "primary (review on terms agreed with OpenAI)",
+      "sha256": "799ec51e3386ca55e5c62a0670e523af96cc0f6f13832a4e6c7fb4e2a06ef3cd",
+      "bytes": 444655
+    },
+    "anthropic_cybersecurity-eval-incidents-2026-07-30.html": {
+      "source_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "description": "Anthropic, three cybersecurity-evaluation incidents, 2026-07-30",
+      "grade": "primary (interested party; the analyst's maker)",
+      "sha256": "0307fbb48e3b22329bcc166447c65d0d8c833457c30df16362626d0c39e61897",
+      "bytes": 197096
+    },
+    "anthropic_alignment-assessment-cybersecurity-incidents.html": {
+      "source_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "description": "Anthropic, alignment assessment of four incidents, 2026-09-09",
+      "grade": "primary (interested party; the analyst's maker)",
+      "sha256": "76a641e96dce866597ab1b189ed72b2c5896e2dd98de2ece26c53d4e26f2a11f",
+      "bytes": 563641
+    },
+    "anthropic_unintended-model-actions-2026-10-09.html": {
+      "source_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "description": "Anthropic, unintended model actions, 2026-10-09 (corrected 2026-10-12)",
+      "grade": "primary (interested party; the analyst's maker)",
+      "sha256": "9e314226a4083a1def19537cb081e5d20145b702b5fb7a9f645536e374f9e49b",
+      "bytes": 191508
+    },
+    "arxiv_2611.26553v3_rogue-ai-replication.pdf": {
+      "source_url": "https://arxiv.org/pdf/2611.26553",
+      "description": "Wang et al. (Texas A&M), ROGUE-AI, v3, 2026-12-19",
+      "grade": "primary (preprint)",
+      "sha256": "9653e2e4b5547fa11c0854a7fe251b5e3c814f5f0c5b243ddcef210bd5fd96da",
+      "bytes": 542134
+    },
+    "yahoo-tech_gemini-three-companies.html": {
+      "source_url": "https://tech.yahoo.com/cybersecurity/articles/googles-gemini-ai-hacked-3-114244884.html",
+      "description": "Google Gemini / Irregular incident",
+      "grade": "secondary",
+      "sha256": "47bf663a018155f0ed10dac2a5bd594a037767455582b0274baa5cddebf0ee45",
+      "bytes": 567934
+    },
+    "cnn_meta-ai-hacking-2026-08-05.html": {
+      "source_url": "https://www.cnn.com/2026/08/05/tech/meta-ai-hacking",
+      "description": "Meta / Irregular incident, 2026-08-05",
+      "grade": "secondary",
+      "sha256": "c9020380e05f5a94c2d90284c22b14ce89de959c4d567face6050034c365ce9e",
+      "bytes": 6004058
+    },
+    "jfrog_zero-day-security-findings.html": {
+      "source_url": "https://jfrog.com/blog/jfrog-and-openai-collaboration-on-zero-day-security-findings/",
+      "description": "JFrog on the Artifactory zero-days",
+      "grade": "primary (interested party)",
+      "sha256": "1a9b992b590bb0ed8eee9e836c1be7c184b3bfdc69f7cd4d032705f1bbcaa8f0",
+      "bytes": 318493
+    },
+    "emerald-book_dec-2526-2.html": {
+      "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+      "description": "Emerald Book, 'Not One Case', 2026-12-25",
+      "grade": "primary for its own argument; no author, links or citations",
+      "sha256": "91572c7e55bf757f2d8518d7275510207edda368d64c3ec1d076fddc6886f2a8",
+      "bytes": 296160
+    }
+  }
+}

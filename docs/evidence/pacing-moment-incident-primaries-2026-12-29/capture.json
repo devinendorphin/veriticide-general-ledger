@@ -1,0 +1,44 @@
+{
+  "item_id": "pacing-moment-incident-primaries-2026-12-29",
+  "title": "Primaries and press accounts for the 2026-12-29 addendum to Ledger Entry 7.5",
+  "source_urls": [
+    "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+    "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+    "https://www.anthropic.com/research/investigating-unintended-model-actions",
+    "https://arxiv.org/pdf/2611.26553",
+    "https://tech.yahoo.com/cybersecurity/articles/googles-gemini-ai-hacked-3-114244884.html",
+    "https://www.cnn.com/2026/08/05/tech/meta-ai-hacking",
+    "https://jfrog.com/blog/jfrog-and-openai-collaboration-on-zero-day-security-findings/",
+    "https://emeraldbook.org/news/dec-2526-2/"
+  ],
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified. No WARC. HTTP status codes were not recorded in the manifest.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-29",
+  "grade": "per artifact; see original/manifest.json",
+  "custody_state": "VERIFIED",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records only (original/manifest.json, sha256sums.txt)",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-29-pacing-moment-incident-primaries: original bytes, 12 files, read back 2026-12-30 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30-pacing-moment-incident-primaries.json)"
+  ],
+  "content_check": {
+    "checked_at": "2026-12-30",
+    "method": "text extracted from each hashed file; title, canonical link or PDF metadata, length and a mid-document passage checked; scanned for block, login and error-page markers",
+    "results": {
+      "openai_hugging-face-incident-technical-report.pdf": "38 pages, 14,498 words",
+      "metr-redwood_hugging-face-incident-investigation.html": "32,206 words; the one '404' string hit is quoted agent text, not an error page",
+      "anthropic_cybersecurity-eval-incidents-2026-07-30.html": "3,399 words",
+      "anthropic_alignment-assessment-cybersecurity-incidents.html": "16,479 words",
+      "anthropic_unintended-model-actions-2026-10-09.html": "3,220 words",
+      "arxiv_2611.26553v3_rogue-ai-replication.pdf": "21 pages, 16,961 words",
+      "yahoo-tech_gemini-three-companies.html": "1,200 words; the page's canonical link is Quartz (qz.com), so this is a syndicated copy",
+      "cnn_meta-ai-hacking-2026-08-05.html": "1,419 words",
+      "jfrog_zero-day-security-findings.html": "2,378 words",
+      "emerald-book_dec-2526-2.html": "1,686 words"
+    }
+  },
+  "verified_at": "2026-12-30T00:22:21Z",
+  "verified_basis": "Operator-authorized (Endorphin: \"yes, promote the ten sources to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes; (3) content confirmed real for all ten (content_check). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "custody_note": "VERIFIED is a custody state. It says these are the bytes served on 2026-12-29, not that the statements in them are true. Source grades are unchanged: Google and Meta still rest on press accounts, and the company reports are by interested parties."
+}

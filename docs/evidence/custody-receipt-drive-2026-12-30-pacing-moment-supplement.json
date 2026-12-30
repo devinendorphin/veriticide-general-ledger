@@ -1,0 +1,122 @@
+{
+  "receipt": "custody-receipt-drive-2026-12-30-pacing-moment-supplement",
+  "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-incident-primaries-supplement/",
+  "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+  "uploaded_at": "2026-12-30T00:36Z",
+  "readback_at": "2026-12-30T00:36Z",
+  "upload_method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
+  "readback_method": "Google Drive connector download_file_content by file ID; bytes saved locally; SHA-256, MD5 and length computed from them and compared with the local originals",
+  "totals": {
+    "items": 1,
+    "files": 8,
+    "matched_files": 8
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Off-platform second custodian established with readback. Promotion to VERIFIED is a separate decision and was not made.",
+  "files": [
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/anthropic_alignment-and-security-practices-2026-08-31.html",
+      "drive_file_id": "1L7SwzsRZV6eaCDs1rhf59Ve54ucE9JGh",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 218022,
+      "sha256": "cfc0c4caa4fcd5cb42c29b7e48cb1ebd651c84446af1926b49deb1066ca43047",
+      "md5": "1869d4926b63d888dbd3b40d25a6837a",
+      "readback_bytes": 218022,
+      "readback_sha256": "cfc0c4caa4fcd5cb42c29b7e48cb1ebd651c84446af1926b49deb1066ca43047",
+      "readback_md5": "1869d4926b63d888dbd3b40d25a6837a",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/anthropic_alignment-assessment-ukaisi-2026-10-23.html",
+      "drive_file_id": "1YBT-A-ESgLy_xbd3RneFSGWBjWGE__0O",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 326965,
+      "sha256": "c69e798ffd86b66599711bd507888878979084e86f6030b91fe56761cbcd39f2",
+      "md5": "3acfe1b3b2905d83a8dde7b21a29fb52",
+      "readback_bytes": 326965,
+      "readback_sha256": "c69e798ffd86b66599711bd507888878979084e86f6030b91fe56761cbcd39f2",
+      "readback_md5": "3acfe1b3b2905d83a8dde7b21a29fb52",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/manifest.json",
+      "drive_file_id": "1tkj5_Jtecyejgduz7hpJN2x79wiU1mev",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 2949,
+      "sha256": "f0ce0e79e44ede6ef027149d1a176d7278c3e380144b90082bb64dd4e3d91fb1",
+      "md5": "b2af43d21c1de70c9721aa383e45f073",
+      "readback_bytes": 2949,
+      "readback_sha256": "f0ce0e79e44ede6ef027149d1a176d7278c3e380144b90082bb64dd4e3d91fb1",
+      "readback_md5": "b2af43d21c1de70c9721aa383e45f073",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/meta_muse-spark-1-1-retrospective-2026-08-14.html",
+      "drive_file_id": "1LXDitpT2PxPhM5W2IPQBvoM95LqLxyeZ",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 129233,
+      "sha256": "284186799fc4e0ee0e41def076b86b3a2b41ed00738438a87f975201de888faf",
+      "md5": "cba2b61562fccaa261f6ddea75ba214a",
+      "readback_bytes": 129233,
+      "readback_sha256": "284186799fc4e0ee0e41def076b86b3a2b41ed00738438a87f975201de888faf",
+      "readback_md5": "cba2b61562fccaa261f6ddea75ba214a",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/metr_anthropic-control-assessment-2026-12-22.html",
+      "drive_file_id": "1hbcxcnTY-QILW3-hPFeJ6P-kfD-kUf-R",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 443793,
+      "sha256": "0b54571c73cf867295273aab068c0d8d17fbfb4a57bde71dfbb1af909f8ce503",
+      "md5": "f3f459de27981250ee62957e33dde904",
+      "readback_bytes": 443793,
+      "readback_sha256": "0b54571c73cf867295273aab068c0d8d17fbfb4a57bde71dfbb1af909f8ce503",
+      "readback_md5": "f3f459de27981250ee62957e33dde904",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/sha256sums.txt",
+      "drive_file_id": "1fE0LLWg2aPi5n0WFkCK8ewGdBzSDnuJ5",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 695,
+      "sha256": "2a34f7bcfa8facb804738a055ce142af3989083cd31d8fd74357a84b433d0999",
+      "md5": "cc04b08a8c4016e4002ad2d6c13d4c81",
+      "readback_bytes": 695,
+      "readback_sha256": "2a34f7bcfa8facb804738a055ce142af3989083cd31d8fd74357a84b433d0999",
+      "readback_md5": "cc04b08a8c4016e4002ad2d6c13d4c81",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/uk-aisi_incident-report-2026-08-04.html",
+      "drive_file_id": "1B9SYnX8uOOMFpKvSFyYFvrT-yA0j_Am_",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 42603,
+      "sha256": "c46f3bae1c9715d9c7ea8c2e4ada4faf09cdb19f8f28054d686fc2d7f072380d",
+      "md5": "34a51c24510d2943a9787e452beadf47",
+      "readback_bytes": 42603,
+      "readback_sha256": "c46f3bae1c9715d9c7ea8c2e4ada4faf09cdb19f8f28054d686fc2d7f072380d",
+      "readback_md5": "34a51c24510d2943a9787e452beadf47",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "file": "original/uk-aisi_investigating-alignment-failures.html",
+      "drive_file_id": "16KwPMVj6Bri3ACkY_NSbahDAapnSeTIk",
+      "drive_folder_id": "1hzHmNyAgL9By0l9VEfX-Q1BRtEYc2blr",
+      "local_bytes": 34675,
+      "sha256": "149c93f7d615127e6d41381490afc14a82b95892d43e47579f53c3d5e465b5e9",
+      "md5": "e150998d1a81ca88e3f4cc56f9040cff",
+      "readback_bytes": 34675,
+      "readback_sha256": "149c93f7d615127e6d41381490afc14a82b95892d43e47579f53c3d5e465b5e9",
+      "readback_md5": "e150998d1a81ca88e3f4cc56f9040cff",
+      "matched": true
+    }
+  ]
+}

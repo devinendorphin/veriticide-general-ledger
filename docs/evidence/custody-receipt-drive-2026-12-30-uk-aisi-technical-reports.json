@@ -1,0 +1,70 @@
+{
+  "receipt": "custody-receipt-drive-2026-12-30-uk-aisi-technical-reports",
+  "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-uk-aisi-technical-reports/",
+  "drive_folder_id": "1glsi9SGu0m62b_MUoDbwp19jycsQt8Tm",
+  "uploaded_at": "2026-12-30T03:39Z",
+  "readback_at": "2026-12-30T03:39Z",
+  "upload_method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
+  "readback_method": "Google Drive connector download_file_content by file ID; bytes saved locally; SHA-256, MD5 and length computed from them and compared with the local originals",
+  "totals": {
+    "items": 1,
+    "files": 4,
+    "matched_files": 4
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Off-platform second custodian established with readback. Promotion to VERIFIED is a separate decision and was not made.",
+  "files": [
+    {
+      "item": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+      "file": "original/manifest.json",
+      "drive_file_id": "12vZBw5vkX9U4WJHx3m4WlZPornfsPunA",
+      "drive_folder_id": "1glsi9SGu0m62b_MUoDbwp19jycsQt8Tm",
+      "local_bytes": 1315,
+      "sha256": "5a64c3ecbbef275b3f48b97764d6aa5051e5c099262f88c2dd90e0fe6fc1d009",
+      "md5": "7bc100193caf51af6558ca905a3fad38",
+      "readback_bytes": 1315,
+      "readback_sha256": "5a64c3ecbbef275b3f48b97764d6aa5051e5c099262f88c2dd90e0fe6fc1d009",
+      "readback_md5": "7bc100193caf51af6558ca905a3fad38",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+      "file": "original/sha256sums.txt",
+      "drive_file_id": "1IKpHqrk-RhgS31o-o0ZO6q0b29iR3VBq",
+      "drive_folder_id": "1glsi9SGu0m62b_MUoDbwp19jycsQt8Tm",
+      "local_bytes": 255,
+      "sha256": "1628834eb85f5a03fdc426176c9740b1bfa3f3f816f7682b41a237b7207775fd",
+      "md5": "6b8e1e874a4ec3619c655375175307f5",
+      "readback_bytes": 255,
+      "readback_sha256": "1628834eb85f5a03fdc426176c9740b1bfa3f3f816f7682b41a237b7207775fd",
+      "readback_md5": "6b8e1e874a4ec3619c655375175307f5",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+      "file": "original/uk-aisi_alignment-investigation-mythos-5_arxiv-2611.10030v1.pdf",
+      "drive_file_id": "1VH64fUww5OQWc3WQgoFFp3I0kNUXYOE0",
+      "drive_folder_id": "1glsi9SGu0m62b_MUoDbwp19jycsQt8Tm",
+      "local_bytes": 4259782,
+      "sha256": "6117c1f8d59e5fba0dfe62147b23908020d6f37e18b4427e97bc877827585ce9",
+      "md5": "91fe232f7be2364e8f5db1baf6d16309",
+      "readback_bytes": 4259782,
+      "readback_sha256": "6117c1f8d59e5fba0dfe62147b23908020d6f37e18b4427e97bc877827585ce9",
+      "readback_md5": "91fe232f7be2364e8f5db1baf6d16309",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+      "file": "original/uk-aisi_security-incident-INC-2026-07-28-01-2026-08-04.pdf",
+      "drive_file_id": "1i5-mbWlca2qSfuH_0s6z1B2kRv9fj4d1",
+      "drive_folder_id": "1glsi9SGu0m62b_MUoDbwp19jycsQt8Tm",
+      "local_bytes": 1048375,
+      "sha256": "b64590f61dad20fb812ee08b360a57a0feeaebd4257cc98b0e4ca43ed70a28e9",
+      "md5": "8e235bf4a56d5e9feba6ee76c544ce02",
+      "readback_bytes": 1048375,
+      "readback_sha256": "b64590f61dad20fb812ee08b360a57a0feeaebd4257cc98b0e4ca43ed70a28e9",
+      "readback_md5": "8e235bf4a56d5e9feba6ee76c544ce02",
+      "matched": true
+    }
+  ]
+}

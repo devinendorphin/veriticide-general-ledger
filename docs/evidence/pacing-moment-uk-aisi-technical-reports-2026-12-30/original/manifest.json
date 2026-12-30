@@ -1,0 +1,24 @@
+{
+  "item": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "artifacts": {
+    "uk-aisi_security-incident-INC-2026-07-28-01-2026-08-04.pdf": {
+      "source_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf",
+      "description": "UK AI Security Institute, Security Incident INC-2026-07-28-01, 2026-08-04 (35 PDF pages)",
+      "grade": "primary (the evaluator, reporting on its own test)",
+      "http_status": 200,
+      "sha256": "b64590f61dad20fb812ee08b360a57a0feeaebd4257cc98b0e4ca43ed70a28e9",
+      "bytes": 1048375
+    },
+    "uk-aisi_alignment-investigation-mythos-5_arxiv-2611.10030v1.pdf": {
+      "source_url": "https://arxiv.org/pdf/2611.10030v1",
+      "description": "UK AI Security Institute, Alignment Investigation of Mythos 5's Behaviour in UK AISI's July 2026 Security Incident, arXiv 2611.10030v1, 2026-11-05 (49 pages)",
+      "grade": "primary (the evaluator, reporting on its own test)",
+      "http_status": 200,
+      "sha256": "6117c1f8d59e5fba0dfe62147b23908020d6f37e18b4427e97bc877827585ce9",
+      "bytes": 4259782
+    }
+  }
+}

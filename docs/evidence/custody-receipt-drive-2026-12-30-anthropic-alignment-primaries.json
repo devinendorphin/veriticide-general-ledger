@@ -1,0 +1,70 @@
+{
+  "receipt": "custody-receipt-drive-2026-12-30-anthropic-alignment-primaries",
+  "drive_path": "the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-anthropic-alignment-primaries/",
+  "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
+  "uploaded_at": "2026-12-30T03:48Z",
+  "readback_at": "2026-12-30T03:49Z",
+  "upload_method": "Google Drive connector create_file, one call per file; each upload referenced the local file by its sha256; disableConversionToGoogleType=true",
+  "readback_method": "Google Drive connector download_file_content by file ID; bytes saved locally; SHA-256, MD5 and length computed from them and compared with the local originals",
+  "totals": {
+    "items": 1,
+    "files": 4,
+    "matched_files": 4
+  },
+  "custody_status": "HASHED-PENDING-BACKUP",
+  "custody_effect": "Off-platform second custodian established with readback. Promotion to VERIFIED is a separate decision and was not made.",
+  "files": [
+    {
+      "item": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "file": "original/manifest.json",
+      "drive_file_id": "1YUKvTui0tzgjO1lGMAsECPEHGmoz-czb",
+      "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
+      "local_bytes": 1271,
+      "sha256": "83f05ed6cb0d7cce8ef05f4c265d81de06784a7f3ca14072ec80204f50e5431f",
+      "md5": "c63185dc7e4ebd29c2931ad96b5a88c6",
+      "readback_bytes": 1271,
+      "readback_sha256": "83f05ed6cb0d7cce8ef05f4c265d81de06784a7f3ca14072ec80204f50e5431f",
+      "readback_md5": "c63185dc7e4ebd29c2931ad96b5a88c6",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "file": "original/sha256sums.txt",
+      "drive_file_id": "1NC6Yldu64VSwtAvKu9JnXqvNzDZ-444B",
+      "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
+      "local_bytes": 231,
+      "sha256": "6c7f236d0819b2cef0c1e1c9d6b8d6444ecc1b594ae80c9795ea3de9c9dc9249",
+      "md5": "085ae5a3d0d6a217f6a9541ce626f770",
+      "readback_bytes": 231,
+      "readback_sha256": "6c7f236d0819b2cef0c1e1c9d6b8d6444ecc1b594ae80c9795ea3de9c9dc9249",
+      "readback_md5": "085ae5a3d0d6a217f6a9541ce626f770",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "file": "original/anthropic_alignment-risk-update-2026-12-10.pdf",
+      "drive_file_id": "1BVLtcInRI4eXIO-gV1g5oTTTvH2J22M3",
+      "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
+      "local_bytes": 5637997,
+      "sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "md5": "0a79204e1582902f44e5d3cf44618cee",
+      "readback_bytes": 5637997,
+      "readback_sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "readback_md5": "0a79204e1582902f44e5d3cf44618cee",
+      "matched": true
+    },
+    {
+      "item": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "file": "original/metr_anthropic-alignment-assessment-2026-12-22.html",
+      "drive_file_id": "1qau0698Yz1PolhFMtgoRwgajL_Ly2_Ax",
+      "drive_folder_id": "1Ed1wEiHw_ATmRXQtrmHENCxNxgB4omTa",
+      "local_bytes": 1080806,
+      "sha256": "4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa",
+      "md5": "099ff252b35c32a75820a4c3b9974d89",
+      "readback_bytes": 1080806,
+      "readback_sha256": "4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa",
+      "readback_md5": "099ff252b35c32a75820a4c3b9974d89",
+      "matched": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "item_id": "pacing-moment-uk-aisi-technical-reports-2026-12-30",
+  "title": "Two UK AISI technical reports read for Entry 7.5, section 4a",
+  "source_urls": [
+    "https://arxiv.org/pdf/2611.10030v1",
+    "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf"
+  ],
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified; HTTP 200 for both. No WARC.",
+  "captured_by": "Claude Code session (operator: Endorphin)",
+  "captured_at": "2026-12-30",
+  "grade": "per artifact; see original/manifest.json",
+  "custody_state": "VERIFIED",
+  "custodians": [
+    "devinendorphin/veriticide-general-ledger (git): integrity records only (original/manifest.json, sha256sums.txt)",
+    "Google Drive: the veriticide suite/docs-evidence/capture-2026-12-30-pacing-moment-uk-aisi-technical-reports: original bytes, 4 files, read back 2026-12-30 with SHA-256, MD5 and byte count matching (../custody-receipt-drive-2026-12-30-uk-aisi-technical-reports.json)"
+  ],
+  "content_check": {
+    "checked_at": "2026-12-30",
+    "method": "hashes re-checked; text extracted from each hashed PDF; title, publisher, date, page count, length and last page checked; scanned for block, login and error-page markers; both had been read in full for the entry",
+    "results": {
+      "uk-aisi_alignment-investigation-mythos-5_arxiv-2611.10030v1.pdf": "49 pages, 19,744 words, complete through the last page",
+      "uk-aisi_security-incident-INC-2026-07-28-01-2026-08-04.pdf": "35 PDF pages, 18,219 words, complete through the last page"
+    }
+  },
+  "verified_at": "2026-12-30T03:41:29Z",
+  "verified_basis": "Operator-authorized (Endorphin: \"yes, promote the two UK AISI reports to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes; (3) content confirmed real for both (content_check). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "custody_note": "VERIFIED is a custody state. It says these are the bytes served on 2026-12-30, not that the statements in them are true. Source grades are unchanged. original/manifest.json still reads HASHED-PENDING-BACKUP because it records the state at capture and its hash must match the Drive copy; this file holds the current state."
+}

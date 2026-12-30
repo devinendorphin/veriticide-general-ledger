@@ -1,0 +1,56 @@
+{
+  "item": "pacing-moment-incident-primaries-supplement-2026-12-30",
+  "captured_at": "2026-12-30",
+  "capture_method": "curl through the session's agent proxy; response bytes unmodified",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "artifacts": {
+    "meta_muse-spark-1-1-retrospective-2026-08-14.html": {
+      "source_url": "https://research.meta.ai/blog/addressing-third-party-testing-misconfiguration-muse-spark-1-1",
+      "description": "Meta, retrospective on the Muse Spark 1.1 evaluation, 2026-08-14",
+      "grade": "primary (interested party)",
+      "http_status": 200,
+      "sha256": "284186799fc4e0ee0e41def076b86b3a2b41ed00738438a87f975201de888faf",
+      "bytes": 129233
+    },
+    "anthropic_alignment-and-security-practices-2026-08-31.html": {
+      "source_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
+      "description": "Anthropic, Improving our alignment and security practices, 2026-08-31 (page modified 2026-11-13)",
+      "grade": "primary (interested party; the analyst's maker)",
+      "http_status": 200,
+      "sha256": "cfc0c4caa4fcd5cb42c29b7e48cb1ebd651c84446af1926b49deb1066ca43047",
+      "bytes": 218022
+    },
+    "anthropic_alignment-assessment-ukaisi-2026-10-23.html": {
+      "source_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+      "description": "Anthropic, alignment assessment of the UK AISI incident, 2026-10-23 (page modified 2026-11-13)",
+      "grade": "primary (interested party; the analyst's maker)",
+      "http_status": 200,
+      "sha256": "c69e798ffd86b66599711bd507888878979084e86f6030b91fe56761cbcd39f2",
+      "bytes": 326965
+    },
+    "uk-aisi_incident-report-2026-08-04.html": {
+      "source_url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "description": "UK AISI, incident report, 2026-08-04",
+      "grade": "primary (reporting on its own evaluation)",
+      "http_status": 200,
+      "sha256": "c46f3bae1c9715d9c7ea8c2e4ada4faf09cdb19f8f28054d686fc2d7f072380d",
+      "bytes": 42603
+    },
+    "uk-aisi_investigating-alignment-failures.html": {
+      "source_url": "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
+      "description": "UK AISI, investigation of alignment failures in the incident",
+      "grade": "primary",
+      "http_status": 200,
+      "sha256": "149c93f7d615127e6d41381490afc14a82b95892d43e47579f53c3d5e465b5e9",
+      "bytes": 34675
+    },
+    "metr_anthropic-control-assessment-2026-12-22.html": {
+      "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "description": "METR, assessment of Anthropic's agent control and monitoring systems, 2026-12-22",
+      "grade": "primary (review on terms agreed with Anthropic)",
+      "http_status": 200,
+      "sha256": "0b54571c73cf867295273aab068c0d8d17fbfb4a57bde71dfbb1af909f8ce503",
+      "bytes": 443793
+    }
+  }
+}
