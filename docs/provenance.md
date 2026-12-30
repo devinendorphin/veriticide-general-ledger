@@ -1548,3 +1548,10 @@ No classification changes.
 **Analyst calls, open to the operator.** Placement in Band 2. Tier 4 declined on the Palantir precedent. The instrument element left unresolved.
 
 **Open.** No outside read. The two new sources are not backed up. The docket after 2026-12-30 was not reachable.
+
+## 2026-12-30 (custody) — ASL-3 case file: two new sources backed up to Drive
+
+**Decision (Endorphin):** "yes, back up both new sources to my Google Drive".
+
+**Done.** Nine files uploaded, read back and matched. Receipt: `cases/anthropic-asl3-narrowing/evidence/custody-receipt-drive-2026-12-30.md`. Supersedes "not backed up" in the entry above.
+Custody state unchanged; promotion is a separate decision.

@@ -9,6 +9,6 @@
 | Greenblatt post | `HASHED-PENDING-BACKUP` | Site API record, page and a third-party thread copy, hashed | The page has been edited since first posting (2025-05-24). The X originals were refused |
 | Anthropic response, docket status | `HASHED-PENDING-BACKUP` | Two news pages, hashed | The company statement is held as Reuters quotes it. The docket itself is not held |
 
-**The last two exist only as hashes and quoted passages in this repo.** The page bytes sit in the session that captured them and are lost with it unless they are backed up.
+**The last two are in this repo only as hashes and quoted passages.** The page bytes are in the operator's Google Drive, read back with matching hashes on 2026-12-30 (`evidence/custody-receipt-drive-2026-12-30.md`).
 
-**To reach `VERIFIED`:** copy the five files to the operator's Drive, read them back, match the hashes, and get the operator's authorization.
+**To reach `VERIFIED`:** confirm the content of both items and get the operator's authorization.

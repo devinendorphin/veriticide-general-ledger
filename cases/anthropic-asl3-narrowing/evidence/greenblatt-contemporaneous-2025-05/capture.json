@@ -7,5 +7,5 @@
   "captured_at": "2026-12-30",
   "source_url": "https://www.lesswrong.com/posts/FG54euEAesRkSZuJN/ryan_greenblatt-s-shortform?commentId=duteJTXboAyQmvHfb",
   "sha256_transcript": "3bf53ab9714b94da08c6123cf92b9a9204d956add4cf08faaa351e89180d204c",
-  "note": "Third-party page bytes are kept out of the public repo (.gitignore) and exist only in the capturing session until backed up; the repo tracks hashes, sizes, URLs and the quoted passages. No second custodian yet."
+  "note": "Third-party page bytes are kept out of the public repo (.gitignore); the repo tracks hashes, sizes, URLs and the quoted passages. Second custodian: the operator's Google Drive, read back with matching hashes 2026-12-30 (../custody-receipt-drive-2026-12-30.json). Not promoted."
 }
