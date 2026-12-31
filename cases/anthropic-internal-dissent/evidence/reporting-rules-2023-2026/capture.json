@@ -3,7 +3,7 @@
   "title": "Anthropic's rules for staff concerns about its safety policy, 2023–2026",
   "grade": "P1",
   "track": "D",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
@@ -18,5 +18,7 @@
     "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"
   ],
   "sha256_transcript": "34262700051317f3238708082556ca7d02b9f0b87e623781020a648943aca178",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 21 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

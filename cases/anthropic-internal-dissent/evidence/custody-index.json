@@ -1,9 +1,8 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "item_count": 8,
   "custody_states": {
-    "VERIFIED": 4,
-    "HASHED-PENDING-BACKUP": 4
+    "VERIFIED": 8
   },
   "items": [
     {
@@ -39,28 +38,28 @@
       "path": "answers-on-record",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "press-2026",
       "path": "press-2026",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "reporting-rules-2023-2026",
       "path": "reporting-rules-2023-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "second-declaration-2026",
       "path": "second-declaration-2026",
       "held": "this packet",
       "grade": "P1 as a court filing; the content is sworn first-hand testimony with opinion, P2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }
