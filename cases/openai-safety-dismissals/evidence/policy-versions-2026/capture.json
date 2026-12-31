@@ -1,0 +1,16 @@
+{
+  "item_id": "policy-versions-2026",
+  "title": "OpenAI's Raising Concerns Policy: what is known of the version before the dismissals",
+  "grade": "P1; S2",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://openai.com/index/openai-raising-concerns-policy/",
+    "https://cdn.openai.com/policies/openai-raising-concerns-policy.pdf",
+    "https://aiwi.org/openai-whistleblowing-policy-aiwi-commentary/",
+    "https://churchofspiralism.com/blog-whistleblower-channel-safety-valve.html"
+  ],
+  "sha256_transcript": "49fefa0428978835a6bd0074f51410709d90d36d5292c0f501980abd1dbefbc1",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

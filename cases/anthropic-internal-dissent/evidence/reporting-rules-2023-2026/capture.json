@@ -17,8 +17,9 @@
     "https://www.anthropic.com/news/responsible-scaling-policy-v3",
     "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy"
   ],
-  "sha256_transcript": "34262700051317f3238708082556ca7d02b9f0b87e623781020a648943aca178",
+  "sha256_transcript": "aac19ce632cef572a3994d32f5749f17baa170c49671c63d7465d31088548ba9",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 21 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 21 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the rule on recording changes, in the old and new versions, was added. The originals did not change. Previous transcript hash: 34262700051317f3238708082556ca7d02b9f0b87e623781020a648943aca178"
 }

@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-31",
-  "item_count": 8,
+  "item_count": 9,
   "custody_states": {
-    "VERIFIED": 8
+    "VERIFIED": 9
   },
   "items": [
     {
@@ -29,6 +29,13 @@
     {
       "item_id": "rsp-v3-announcement",
       "path": "../../../cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement",
+      "held": "shared",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-framework",
+      "path": "../../../cases/openai-safety-commitments/evidence/preparedness-framework",
       "held": "shared",
       "grade": "P1",
       "custody_state": "VERIFIED"

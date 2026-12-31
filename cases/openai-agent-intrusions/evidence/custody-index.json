@@ -1,9 +1,10 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 13,
+  "generated": "2026-12-31",
+  "item_count": 15,
   "custody_states": {
-    "VERIFIED": 12,
-    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1
+    "VERIFIED": 13,
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -21,11 +22,25 @@
       "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
     },
     {
+      "item_id": "sworn-declarations-2026",
+      "path": "../../../cases/openai-safety-dismissals/evidence/sworn-declarations-2026",
+      "held": "shared",
+      "grade": "P1 as court filings; the content is sworn first-hand testimony, P2",
+      "custody_state": "VERIFIED"
+    },
+    {
       "item_id": "australia-record",
       "path": "australia-record",
       "held": "this packet",
       "grade": "P1 (transcript); S1 (press)",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "australian-review-2026-11",
+      "path": "australian-review-2026-11",
+      "held": "this packet",
+      "grade": "S2",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "congress-letters",

@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-31 · **Items:** 8 · **States:** VERIFIED 8
+**Generated:** 2026-12-31 · **Items:** 9 · **States:** VERIFIED 9
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | [`anthropic-rsp-primaries-2026-12-17`](../../../docs/evidence/anthropic-rsp-primaries-2026-12-17/) | shared | P1 (the subject's own published documents) | VERIFIED |
 | [`anthropic-response-2026-12`](../../../cases/anthropic-asl3-narrowing/evidence/anthropic-response-2026-12/) | shared | S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates | VERIFIED |
 | [`rsp-v3-announcement`](../../../cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement/) | shared | P1 | VERIFIED |
+| [`preparedness-framework`](../../../cases/openai-safety-commitments/evidence/preparedness-framework/) | shared | P1 | VERIFIED |
 | [`answers-on-record`](answers-on-record/) | this packet | P1 | VERIFIED |
 | [`press-2026`](press-2026/) | this packet | S1 | VERIFIED |
 | [`reporting-rules-2023-2026`](reporting-rules-2023-2026/) | this packet | P1 | VERIFIED |

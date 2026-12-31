@@ -15,8 +15,9 @@
     "https://www.governmentnews.com.au/openai-grilled-over-breaches/",
     "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330"
   ],
-  "sha256_transcript": "7a587f70c7db786eabab4934f3d673a45a4660b466cb68eec2bdbf7f8075564a",
+  "sha256_transcript": "bf83123172b6ce06d739a869d06a6e1c639b2a62bd2542f6186587ab61c952cd",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
-  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these seven sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 23 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these seven sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 23 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the day-by-day record of what the agency did and what OpenAI supplied was added. The originals did not change. Previous transcript hash: 7a587f70c7db786eabab4934f3d673a45a4660b466cb68eec2bdbf7f8075564a"
 }

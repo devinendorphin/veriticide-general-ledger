@@ -8,9 +8,10 @@
   "source_url": [
     "https://www.anthropic.com/research/investigating-unintended-model-actions"
   ],
-  "sha256_transcript": "7d8152434ec187b412cc314c3fda7d6935f09b2471779e7ee1686f3c58a745e9",
+  "sha256_transcript": "33c8e1abeeebc6bee8873de8c3d48a26c26650b1b47073550cd320909bac5655",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the condition on the internet cut-off, the reason for withholding names, and an outside discovery were added. The originals did not change. Previous transcript hash: 7d8152434ec187b412cc314c3fda7d6935f09b2471779e7ee1686f3c58a745e9"
 }

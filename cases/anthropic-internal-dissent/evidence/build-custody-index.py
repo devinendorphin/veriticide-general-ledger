@@ -4,7 +4,8 @@ Reads this packet's own items (*/capture.json) and any shared ledger stores it r
 Shared items are read in place, never copied: their own capture.json governs."""
 import datetime, glob, json, os
 
-SHARED = ["docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14", "docs/evidence/anthropic-rsp-primaries-2026-12-17", "cases/anthropic-asl3-narrowing/evidence/anthropic-response-2026-12", "cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement"]
+SHARED = ["docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14", "docs/evidence/anthropic-rsp-primaries-2026-12-17", "cases/anthropic-asl3-narrowing/evidence/anthropic-response-2026-12", "cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement",
+          "cases/openai-safety-commitments/evidence/preparedness-framework"]
 ROOT = "../../../"
 rows = [(ROOT + s, "shared") for s in SHARED] + [(os.path.dirname(p), "this packet") for p in sorted(glob.glob("*/capture.json"))]
 items = []

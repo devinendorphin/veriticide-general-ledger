@@ -1,0 +1,14 @@
+{
+  "item_id": "australian-review-2026-11",
+  "title": "The Australian government's own review, November 2026, as relayed",
+  "grade": "S2",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://blog.gridinsoft.com/australia-openai-medicare-incident-review/",
+    "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident"
+  ],
+  "sha256_transcript": "79db2ddd63bdb9a7bd5e204d85ac9943907c1418b4c78a84b077d8c3ab98d40c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

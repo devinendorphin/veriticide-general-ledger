@@ -1,0 +1,21 @@
+{
+  "item": "australian-review-2026-11",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "gridinsoft-review-2026-11-22.html": {
+      "source_url": "https://blog.gridinsoft.com/australia-openai-medicare-incident-review/",
+      "description": "A security company's summary of the review, 22 November 2026",
+      "http_status": 200,
+      "sha256": "bc12784e8a0025fe32c9a3b87c435c1c2d30d5be8709a933401ada3a5d8c2496",
+      "bytes": 207153
+    },
+    "search-extracts-pmc-2026-12-31.txt": {
+      "source_url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+      "description": "What a search limited to pmc.gov.au returned about the review; the site refused automated access",
+      "http_status": 200,
+      "sha256": "6d9cc08ceddf954254d33835bda88b19ccb126455887e04cbfe0a43f9387419b",
+      "bytes": 2408
+    }
+  }
+}

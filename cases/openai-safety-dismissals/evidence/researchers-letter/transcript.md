@@ -13,4 +13,7 @@ Letter: OpenAI cannot make AI safe on its own. (withheld: the address contains t
 - page 2: "If conduct that was considered normal last month now constitutes grounds for sudden dismissal, everyone at OpenAI is left guessing where the line is."
 - page 3: "Our firing should not be used as a pretext for stepping away from those partnerships."
 - page 2, on policy: "internal policies were being developed in real time"
+- page 2, the whole sentence: "the Hugging Face incident investigation was without precedent and internal policies were being developed in real time"
+- page 2, on the rules that did exist: "made every effort to act within OpenAI’s policies as they then stood"
+- page 2, on a board memo: "This was never raised with us, so we have had no chance to respond to what we believe is a mistaken assumption."
 - page 2, on materials shared outside: "took care to remove sensitive details from materials before sharing them"
