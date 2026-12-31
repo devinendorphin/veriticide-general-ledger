@@ -1,0 +1,58 @@
+[
+  {
+    "file": "rigzone-2026-06-23.html",
+    "source_url": "https://www.rigzone.com/news/chevron_wins_20year_contract_to_power_microsoft_data_center-23-jun-2026-183971-article/",
+    "sha256": "328fb6f0c5793900b8620a9a8db5f2817bcd8bf34a087218ff7dc6aadf51e21a",
+    "bytes": 122449,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "mgrid-2026-12-17.html",
+    "source_url": "https://mgrid.org/2026/12/17/texas-grants-air-permits-for-chevrons-2-67-gw-microsoft-gas-plant-a-month-before-a-new-governor-takes-office/",
+    "sha256": "bb5d5987c28df2c8825fd4ed9ce70ecb83bbfc90147b57c575dce8f5bec46faf",
+    "bytes": 130313,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "chron-2026-12.html",
+    "source_url": "https://www.yahoo.com/news/us/articles/texas-lawmakers-push-pause-permits-114501029.html",
+    "sha256": "bd0b4d8f18dffa23bf48a425e636ef53b32050fc49dd8945e6a1ec06ad676022",
+    "bytes": 513929,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "texas-rule-55-211.html",
+    "source_url": "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-55-211",
+    "sha256": "f4cd7fa3918c86e68f3235a29ac08b14db279841dd2b3b4d96183c2cd2430e34",
+    "bytes": 39922,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "cleanview-google.html",
+    "source_url": "https://cleanview.co/reports/google-power-strategy",
+    "sha256": "5a43d82d0ec9ea7ade0f7156052d6d7fef8ee2d43c83e4002e1c8301105bd01c",
+    "bytes": 161395,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "heatmap-hourly-goal.html",
+    "source_url": "https://heatmap.news/climate/microsoft-hourly-matching",
+    "sha256": "6aeae301550263ecaebd0f989af106272f8f5533025457b44c57b8d2372cab38",
+    "bytes": 374113,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "heatmap-removal-pause.html",
+    "source_url": "https://heatmap.news/carbon-removal/microsoft-carbon-removal-pause",
+    "sha256": "12389dbbd5e602c7787416abd60e0985f3ccc293a3115b740f08faa169cd8d7d",
+    "bytes": 353139,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "trellis-removals.html",
+    "source_url": "https://trellis.net/article/the-math-behind-microsofts-plan-to-pause-carbon-removal-purchases/",
+    "sha256": "71503384a234683e9134a267aba80cf0362ab6d7edd1be4c801535fe4b7873bc",
+    "bytes": 147922,
+    "captured_at": "2026-12-30"
+  }
+]

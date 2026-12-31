@@ -1,0 +1,44 @@
+[
+  {
+    "file": "grist-anthropic-ipo.html",
+    "source_url": "https://grist.org/accountability/anthropic-alignment-ai-fossil-fuels-climate-change/",
+    "sha256": "a0e59f6cdcc088c86eadc3f5c3120d7b8e94f0619fce55ef8fd5feb00cc2627b",
+    "bytes": 230786,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fortune-2026-11-10.html",
+    "source_url": "https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/",
+    "sha256": "fc71bab714120e6db40a7e154c613e101eb0cc878963010617d5212ffe8e0091",
+    "bytes": 461262,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "aibrief-anthropic-gas.html",
+    "source_url": "https://dailyaibrief.com/news/report-anthropic-mapped-us-power-demand-natural-gas-lsjDX6Is",
+    "sha256": "cb56dee6853319df9ed12e580b98375aeba92be15710b894db274344159b5eed",
+    "bytes": 67333,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "anthropic-s1-review.html",
+    "source_url": "https://azvai.com/en/is-claude-sustainable/",
+    "sha256": "e15b0da05c96cbc53762efdd7af2575f2aac5eed65299c39fdee00d93f75b58c",
+    "bytes": 182006,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "california-deadline.html",
+    "source_url": "https://www.legal500.com/intelligence/united-states/environment/ca-sb-253-as-november-10-deadline-approaches-carb-issues-letter-to-potentially-covered-entities-plaintiffs-remind-ninth-circuit-of-pending-decision",
+    "sha256": "3488b4368daf58b0f1d12e94e8cd087a8d8c72b264e314f5c2fe66e30e7b9461",
+    "bytes": 252135,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "disclosure-dataset.html",
+    "source_url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+    "sha256": "41c2f4f7e2bd12ae1b90ec85ecb5468a15e0689ed28b4e4653771283a5dc7b84",
+    "bytes": 181652,
+    "captured_at": "2026-12-30"
+  }
+]

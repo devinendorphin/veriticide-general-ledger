@@ -1,0 +1,51 @@
+[
+  {
+    "file": "alphabet-8k-2026-06.pdf",
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/5b3a11ad-7679-4e18-b910-97cdd89a98c6.pdf",
+    "sha256": "07b489ae213e489d5620c025a0e5eda32eee1b8b7708b29205f32c7122f2208e",
+    "bytes": 198983,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "trillium-2026-q2.pdf",
+    "source_url": "https://cdn.prod.website-files.com/681120f50e685f61ba5a4695/6a4c871e97c48fec5bcae6cb_2026%20Q2%20Advocacy%20Impact%20Report.pdf",
+    "sha256": "92179f9dde5d0fbce5ae78964289f165a1a8e76a9a44c5fae36976c12c1d7fa7",
+    "bytes": 1886913,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alphabet-votes-table.html",
+    "source_url": "https://sec-api.io/insights/alphabet-s-2026-annual-meeting-the-vote-that-was-settled-before-it-started",
+    "sha256": "83307215b6815b6a25b165e1c9ad52bcb0cf1b1e5ee9b10e7af6723b62bde0d4",
+    "bytes": 341777,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "microsoft-meeting-summary.html",
+    "source_url": "https://www.boardroomalpha.com/meetings/msft-2026-annual-meeting",
+    "sha256": "6c67abc8d241f7116af87ec93192bac96635655d15692765f0d65fccb8195ad3",
+    "bytes": 240145,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "microsoft-proposal.html",
+    "source_url": "https://openboardroom.org/company/MSFT",
+    "sha256": "5c9181a8c26fae97e9984a783daa4f8b2b2b5c71af512990c6d86baf0ccd0f5b",
+    "bytes": 56073,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "microsoft-vote.html",
+    "source_url": "https://proxyvotesnow.com/upcoming/microsoft-corp/2026-12-08",
+    "sha256": "790f33bce214f92849f57976b947849547650bf7803b06df31996f3f62912489",
+    "bytes": 42392,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "microsoft-meeting-news.html",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/microsoft-defends-ai-spending-revenue-191241332.html",
+    "sha256": "516f0a233de022947f8dc7199a7afa713c569f1c57d9e72e90d4fd07140d7a7f",
+    "bytes": 998657,
+    "captured_at": "2026-12-30"
+  }
+]

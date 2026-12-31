@@ -1,0 +1,18 @@
+{
+  "item_id": "ai-lab-disclosure-2026",
+  "title": "What Anthropic and OpenAI disclose about emissions, late 2026",
+  "grade": "S1 for Grist and Fortune; S2 for the rest",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://grist.org/accountability/anthropic-alignment-ai-fossil-fuels-climate-change/",
+    "https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/",
+    "https://dailyaibrief.com/news/report-anthropic-mapped-us-power-demand-natural-gas-lsjDX6Is",
+    "https://azvai.com/en/is-claude-sustainable/",
+    "https://www.legal500.com/intelligence/united-states/environment/ca-sb-253-as-november-10-deadline-approaches-carb-issues-letter-to-potentially-covered-entities-plaintiffs-remind-ninth-circuit-of-pending-decision",
+    "https://openbutterfly.com/research/ai-environmental-disclosure"
+  ],
+  "sha256_transcript": "299bafbe6d3f0df09f1dccedbfaba3cd7c98fa65fadecc822ccc7a3cd942ffee",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

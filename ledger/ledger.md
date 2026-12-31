@@ -9634,7 +9634,7 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 
 **TB-011: AI Hyperscaler Energy Buildout — Named Decision-Maker Authorization Chain**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked. **Later the same day (v0.2):** the companies' full 2026 reports are now captured. Total emissions rose about 58% at Microsoft since fiscal 2020 and 81% at Google since 2019. Google called its goal a "moonshot" in 2020, so the word is not new.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked. **Later the same day (v0.2):** the companies' full 2026 reports are now captured. Total emissions rose about 58% at Microsoft since fiscal 2020 and 81% at Google since 2019. Google called its goal a "moonshot" in 2020, so the word is not new. **2026-12-31 (v0.3):** Microsoft's 2024 report said its supply-chain emissions were "not yet on track", and its 2025 chart showed the 2030 target. Its 2026 report has neither. Both boards opposed shareholder requests for more disclosure in 2026. Microsoft signed a 20-year contract for power from a new gas plant in June 2026.
 
 | Field | Content |
 |---|---|

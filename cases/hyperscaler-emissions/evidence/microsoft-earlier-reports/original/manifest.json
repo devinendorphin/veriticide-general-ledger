@@ -1,0 +1,16 @@
+[
+  {
+    "file": "msft-2024-full.pdf",
+    "source_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2024-Environmental-Sustainability-Report.pdf",
+    "sha256": "7d4872c7b4a64b4bf9bac1af440a1d124a449d595cf49a1d62d510130db593cc",
+    "bytes": 20024685,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "msft-2025-full.pdf",
+    "source_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report.pdf",
+    "sha256": "7c20672f907103daa14a0c10c1ed8407f693108ad1869836ae348bc7c397aad9",
+    "bytes": 20773620,
+    "captured_at": "2026-12-30"
+  }
+]

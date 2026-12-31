@@ -1,0 +1,19 @@
+{
+  "item_id": "shareholder-votes-2026",
+  "title": "Shareholders asked both companies about their climate goals in 2026",
+  "grade": "P1 for the Alphabet filing; P2 for Trillium; S2 for the rest",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/5b3a11ad-7679-4e18-b910-97cdd89a98c6.pdf",
+    "https://cdn.prod.website-files.com/681120f50e685f61ba5a4695/6a4c871e97c48fec5bcae6cb_2026%20Q2%20Advocacy%20Impact%20Report.pdf",
+    "https://sec-api.io/insights/alphabet-s-2026-annual-meeting-the-vote-that-was-settled-before-it-started",
+    "https://www.boardroomalpha.com/meetings/msft-2026-annual-meeting",
+    "https://openboardroom.org/company/MSFT",
+    "https://proxyvotesnow.com/upcoming/microsoft-corp/2026-12-08",
+    "https://finance.yahoo.com/technology/ai/articles/microsoft-defends-ai-spending-revenue-191241332.html"
+  ],
+  "sha256_transcript": "7f4d2fef99770628ae52b2fdc02900f7759a4140fa58272288ec9b4d46759ded",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

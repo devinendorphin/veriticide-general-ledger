@@ -1,11 +1,18 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 5,
+  "generated": "2026-12-31",
+  "item_count": 9,
   "custody_states": {
-    "VERIFIED": 3,
-    "HASHED-PENDING-BACKUP": 2
+    "HASHED-PENDING-BACKUP": 6,
+    "VERIFIED": 3
   },
   "items": [
+    {
+      "item_id": "ai-lab-disclosure-2026",
+      "path": "ai-lab-disclosure-2026",
+      "held": "this packet",
+      "grade": "S1 for Grist and Fortune; S2 for the rest",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
     {
       "item_id": "anthropic-electricity",
       "path": "anthropic-electricity",
@@ -28,6 +35,13 @@
       "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
+      "item_id": "gas-and-goals-2026",
+      "path": "gas-and-goals-2026",
+      "held": "this packet",
+      "grade": "S1; S2 for the mgrid page; P1 for the rule",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "google-2026",
       "path": "google-2026",
       "held": "this packet",
@@ -35,11 +49,25 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "microsoft-earlier-reports",
+      "path": "microsoft-earlier-reports",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "microsoft-reports",
       "path": "microsoft-reports",
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "shareholder-votes-2026",
+      "path": "shareholder-votes-2026",
+      "held": "this packet",
+      "grade": "P1 for the Alphabet filing; P2 for Trillium; S2 for the rest",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }
