@@ -1,0 +1,42 @@
+{
+  "item": "county-epa-letters-2024",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "r-0816.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-16.pdf",
+      "description": "Health department to EPA Region 4, 16 August 2024",
+      "http_status": 200,
+      "sha256": "15e0fcc7e4d4b7b7f5a3bf15d27f000f6b55f0d1d2181664f5058594a8e23f58",
+      "bytes": 342568
+    },
+    "r-0830.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-30-with-selc-letter.pdf",
+      "description": "Health department to EPA Region 4, 30 August 2024",
+      "http_status": 200,
+      "sha256": "e9df882b64dc3b7fb86c63f25a6119874703565e42d81a9be177cc7a7a9bdc4d",
+      "bytes": 580205
+    },
+    "r-94-7.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.7.pdf",
+      "description": "EPA Region 4 to the health department, 1 November 2024 (court exhibit)",
+      "http_status": 200,
+      "sha256": "dc3179445e5c8cf2b10f53eb070fa880bb5ead68496c700607ed441a26cc5a09",
+      "bytes": 112006
+    },
+    "r-emails.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-and-shelby-county-emails-generator-list-2024-11.pdf",
+      "description": "Emails, November 2024",
+      "http_status": 200,
+      "sha256": "e04bb0b52e5c967d22d1b530c00f8fe209436469cba7b86b3d6c1f73a250cddd",
+      "bytes": 291226
+    },
+    "r-draft.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-draft-response-comment-notifications-2025-01-to-03.pdf",
+      "description": "EPA notices of comments on a draft answer, January to March 2025",
+      "http_status": 200,
+      "sha256": "353ac3885d9e386c9d434577c173395abb05af202382a638465fffd0a8ec1a29",
+      "bytes": 554585
+    }
+  }
+}

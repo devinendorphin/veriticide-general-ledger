@@ -1,0 +1,15 @@
+{
+  "item_id": "board-hearing-december-2025",
+  "title": "The appeal hearing, 15 December 2025",
+  "grade": "S1",
+  "track": "no ruling on the law",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://tri-statedefender.com/xai-permit-upheld-after-intense-shelby-county-air-pollution-control-board-hearing/12/19/",
+    "https://www.memphisflyer.com/xai-permit-appeal-dismissed/",
+    "https://www.selc.org/news/inside-memphis-fight-against-xai/"
+  ],
+  "sha256_transcript": "f47ff67192015c9677ed5b2d25ad17f493605437ee1fc913266d71279be0fd4c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

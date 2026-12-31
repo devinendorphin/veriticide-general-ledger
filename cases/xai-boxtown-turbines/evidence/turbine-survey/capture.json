@@ -6,17 +6,18 @@
   "captured_at": "2026-06-30T00:00:00Z",
   "bears_date": "2025-05-19",
   "grade": "S1 + ADV (SELC aerial/thermal imagery)",
-  "track": "instrument scale \u2014 'dozens'; count CONTESTED; May removals (CONTROL)",
+  "track": "instrument scale — 'dozens'; count CONTESTED; May removals (CONTROL)",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "5077718929aa6f3494930e88389e04219228734a385987df39f1065b2ed5c026",
+  "sha256_transcript": "501ce2e9b55363bd4fd63954d3b98f6cb3297f024fe6006cf70b5164362fa482",
   "custodians": [
-    "devinendorphin/veriticide-general-ledger (git) \u2014 integrity records",
-    "Internet Archive / Wayback (Save Page Now) \u2014 1 snapshot(s), independent third party",
-    "Google Drive: the veriticide suite/case-evidence/xai-boxtown-turbines (https://drive.google.com/drive/folders/1dEYYxVV5ijNEtyd16yNFm0vuggPryKj4) \u2014 custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
+    "devinendorphin/veriticide-general-ledger (git) — integrity records",
+    "Internet Archive / Wayback (Save Page Now) — 1 snapshot(s), independent third party",
+    "Google Drive: the veriticide suite/case-evidence/xai-boxtown-turbines (https://drive.google.com/drive/folders/1dEYYxVV5ijNEtyd16yNFm0vuggPryKj4) — custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s) (WARC+body, document-only). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "Presence VERIFIED; exact count PARTIAL. Removals credited as mitigation.",
   "promoted_at": "2026-06-30T19:51:12.915772Z",
   "verified_at": "2026-07-02T08:56:09.961937Z",
-  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive."
+  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 5077718929aa6f3494930e88389e04219228734a385987df39f1065b2ed5c026"
 }

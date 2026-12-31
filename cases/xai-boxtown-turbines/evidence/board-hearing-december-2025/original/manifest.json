@@ -1,0 +1,28 @@
+{
+  "item": "board-hearing-december-2025",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "tsd.html": {
+      "source_url": "https://tri-statedefender.com/xai-permit-upheld-after-intense-shelby-county-air-pollution-control-board-hearing/12/19/",
+      "description": "Tri-State Defender, 19 December 2025",
+      "http_status": 200,
+      "sha256": "e03d1140eac2ef9f526946c46bcde4d5d3e637554f5721e96f2d42c2cbe3f723",
+      "bytes": 291293
+    },
+    "flyer.html": {
+      "source_url": "https://www.memphisflyer.com/xai-permit-appeal-dismissed/",
+      "description": "Memphis Flyer, 16 December 2025",
+      "http_status": 200,
+      "sha256": "63013f9a41431dbaf5514d1325bdd948ae2c8eabf1b3f8eefb3edc526d1627a7",
+      "bytes": 272212
+    },
+    "selcinside.html": {
+      "source_url": "https://www.selc.org/news/inside-memphis-fight-against-xai/",
+      "description": "SELC timeline",
+      "http_status": 200,
+      "sha256": "737dd8b4b46c1f66b8a958aa497b200c07696dadad58da11b211ae566f4a6447",
+      "bytes": 173072
+    }
+  }
+}

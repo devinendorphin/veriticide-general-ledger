@@ -1,0 +1,17 @@
+{
+  "item_id": "county-epa-letters-2024",
+  "title": "What the county and EPA wrote to each other, August 2024 to March 2025",
+  "grade": "P1",
+  "track": "what the officials knew",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-16.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-30-with-selc-letter.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.7.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-and-shelby-county-emails-generator-list-2024-11.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-draft-response-comment-notifications-2025-01-to-03.pdf"
+  ],
+  "sha256_transcript": "c6038f9e9dff6957647803a5545e19fd79d0b08d551bccd240de8905bbfb523f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

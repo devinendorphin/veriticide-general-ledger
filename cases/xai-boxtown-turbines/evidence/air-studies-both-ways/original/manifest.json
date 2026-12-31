@@ -1,0 +1,49 @@
+{
+  "item": "air-studies-both-ways",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "uofm.pdf": {
+      "source_url": "https://memphistn.gov/wp-content/uploads/2026/09/PZ-xAI-impacts-on-air-quality-in-Southwest-Memphis_Memphis-City-Council.pdf",
+      "description": "University of Memphis slides to the City Council, 15 September 2026",
+      "http_status": 200,
+      "sha256": "bdf07bdd0f5375f730f0fb165b2e70498f65a09d873b943dc67eec446af0fdfc",
+      "bytes": 2688563
+    },
+    "space.html": {
+      "source_url": "https://www.space.com/astronomy/earth/air-quality-analysis-reveals-minimal-changes-after-xai-data-center-opens-in-pollution-burdened-memphis-neighborhood",
+      "description": "The same team, October 2025",
+      "http_status": 200,
+      "sha256": "09ff54c90b611e149959e7c4ef6f0009096ccaf7abae0b57f0fe82c73b90707b",
+      "bytes": 1755053
+    },
+    "time.html": {
+      "source_url": "https://time.com/7308925/elon-musk-memphis-ai-data-center/",
+      "description": "TIME, with University of Tennessee analysis, August 2025",
+      "http_status": 200,
+      "sha256": "5a52ef39e5cfb8e885d41e5e982dba78fc214676afbba602ef52d38e5f48c6de",
+      "bytes": 659100
+    },
+    "mlk.html": {
+      "source_url": "https://mlk50.com/2025/07/03/flawed-air-quality-test-leaves-community-twisting-in-the-wind/",
+      "description": "MLK50, 3 July 2025, on the city test",
+      "http_status": 200,
+      "sha256": "769f49d058b23dc93ef05574d7feef86ffee1fc380aa27ff1615a8aac64cbec1",
+      "bytes": 281212
+    },
+    "tc.html": {
+      "source_url": "https://techcrunch.com/2025/06/25/air-quality-tests-around-xais-memphis-data-center-raise-questions/",
+      "description": "TechCrunch, 25 June 2025, on the city test",
+      "http_status": 200,
+      "sha256": "d20d70aae8ffc01b032cf0d3eaf860063b16e8ecb88dc5d4a2f5d91ef3e99a18",
+      "bytes": 234822
+    },
+    "mlk26.html": {
+      "source_url": "https://mlk50.com/2026/06/09/southwest-memphis-air-monitors-reveal-no-relief-from-elevated-pollution-researchers-find/",
+      "description": "MLK50, 9 June 2026, on community sensors",
+      "http_status": 200,
+      "sha256": "a492eda6a8172e6b1810cccfef89c2b2ae5d5db8dc3b1d9dca106f8f2e07fa7b",
+      "bytes": 276819
+    }
+  }
+}

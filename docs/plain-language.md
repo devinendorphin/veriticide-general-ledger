@@ -80,7 +80,7 @@ This is not theory. Here are real cases in the record:
 
 - **Redistricting.** Voting maps drawn to quietly cancel out the power of certain voters, with the intent hidden behind a claim of not knowing.
 
-- **Gas turbines next to a neighborhood.** Unpermitted gas turbines run beside a community already carrying heavy pollution, with a live clean-air permit record to check.
+- **Gas turbines near a neighborhood.** xAI ran gas turbines for about a year without an air permit, near a community already carrying heavy pollution. The county said that no permit was needed. It left out the part of the rule that said otherwise. Nobody was required to measure the air, and the case does not claim that anyone was made ill.
 
 - **Survivor re-exposure.** A system meant to protect people was turned around to expose the very survivors it should shield, while protecting the people who enabled the harm.
 

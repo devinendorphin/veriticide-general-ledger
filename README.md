@@ -40,7 +40,7 @@ material before meeting the widest framing.
 |---|---|---|---|
 | DOGE / USAID–PEPFAR | `cases/doge-usaid-pepfar/` | Ledger Cluster 4 — Tier 3; payments and safety checks shut off after written warnings of deaths, while the public was told that funding was back. Rebuilt 2026-12-31 after an outside read | 5 VERIFIED · 11 HASHED-PENDING-BACKUP · 1 LOCATOR-VERIFIED |
 | North Carolina's 2017 maps and what the court was told | `cases/election-redistricting/` | Pattern Registry Entry 17 — Tier 4 candidate. Rebuilt 2026-12-31 on a court's findings: maps largely drawn and scored for party strength before the leaders told a federal court that drafting lay ahead. The earlier charge, against Supreme Court doctrine, is withdrawn | 0 VERIFIED · 18 HASHED-PENDING-BACKUP |
-| xAI / Boxtown turbines | `cases/xai-boxtown-turbines/` | Cluster 9 / pattern brief S-2 — Tier 1–3; unpermitted gas turbines beside an EJ community; a live Clean Air Act permit record; **deliberately not inflated to Tier 4** | 9 VERIFIED · 2 HASHED-PENDING-BACKUP |
+| xAI's gas turbines near Boxtown, Memphis | `cases/xai-boxtown-turbines/` | Cluster 9 / pattern brief S-2 — no tier claimed. xAI ran up to 35 turbines for about a year with no air permit, and the county's legal reason left out the part of the rule against it. Rebuilt 2026-12-31: two sites had been mixed, and "Tier 1–3" and shown harm are withdrawn | 9 VERIFIED · 10 HASHED-PENDING-BACKUP |
 
 **Band 2 — structure-documented, hardest joint conceded on the record**
 
@@ -85,7 +85,7 @@ index, the index governs.*
 **How the notable packets are built:**
 
 - The two **USAID** cases are siblings: DOGE charges how the withdrawal was carried out (Tier 3); Rubio charges what Congress was told about it (Tier 4). They share an evidence store, so neither corroborates the other.
-- **xAI / Boxtown** is the exemplar of the **Forum-Now toggle** (Protocol §7-bis): soft vehicles active now (preservation, FOIA, the live permit docket, EPA Region 4 review), hard vehicles held dormant behind stated preconditions — its hard vehicle is not hypothetical (SELC's suit already instances it), so the packet supports that suit without asserting step two. The toggle is now **rolled out to every case** — each `00-charge-theory.md` carries its own Forum-Now block (tailored per case: e.g. redistricting records the *Rucho*-foreclosed federal partisan forum; DOGE routes around the fired IGs to GAO; Epstein confines standing to survivors; CTF-1 is OFF by design).
+- **xAI / Boxtown** was the first case with a **Forum-Now** block (Protocol §7-bis). It had treated a lawsuit about xAI's Mississippi plant as its own next step. That was wrong, and it was corrected on 2026-12-31. The toggle is now **rolled out to every case** — each `00-charge-theory.md` carries its own Forum-Now block (tailored per case: e.g. redistricting records the *Rucho*-foreclosed federal partisan forum; DOGE routes around the fired IGs to GAO; Epstein confines standing to survivors; CTF-1 is OFF by design).
 - **Redistricting** holds two CONTROL lines (*Allen v. Milligan* 2023; openly-avowed partisan maps like California Prop 50) so it cannot collapse into a partisan complaint; **doctrinal intent is left open**, only operator-level intent (the Hofeller study, the Lewis "10–3" target) is charged.
 - **CTF-1** is the deliberate outlier: it preserves the account's affirmative counter-register beside the specimens, concedes the instrument element is weak, and declares the operator a participant in the corpus — filed to show the protocol's restraint.
 

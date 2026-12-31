@@ -1,0 +1,14 @@
+{
+  "item_id": "county-answers-2025-06",
+  "title": "What the county told the lawyers and EPA in June 2025",
+  "grade": "P1",
+  "track": "what the officials said",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-response-to-selc-comments-2025-06-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-nonroad-2025-06-09.pdf"
+  ],
+  "sha256_transcript": "e44f7a62000d86a9770886e352fe41a2a77dd3216ef35077bdf67cf852b0a118",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

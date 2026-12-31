@@ -1,0 +1,15 @@
+{
+  "item_id": "permit-01156-01pc",
+  "title": "The permit itself, the review behind it, and an earlier order by the same office",
+  "grade": "P1",
+  "track": "the permit",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-air-permit-01156-01pc-2025-07-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-permit-evaluation-01156-01pc-2025-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-planters-gin-cease-order-2021-12-20.pdf"
+  ],
+  "sha256_transcript": "e263ad73938e51877bdbbeaf44f476ddec5d9e28d249c0b47047968fb159738b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

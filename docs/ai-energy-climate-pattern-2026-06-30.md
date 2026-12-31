@@ -22,6 +22,7 @@ The claim is built to be losable: if the burden instances were isolated, or the 
 - Emissions: NOₓ (smog precursor) and formaldehyde. Sited beside **Boxtown**, a majority-Black, already pollution-overburdened community; local cancer risk reported at **~4× the national average** (advocacy-cited, via EPA air-toxics data — **flagged as advocacy-sourced, not independently re-derived here**).
 - Southern Environmental Law Center lawsuit filed.
 - Status: **VERIFIED** (SELC, DCD, Fox13 Memphis, TIME, NCRC). The cancer-risk multiple: **PARTIAL — advocacy-cited.**
+- **Dated note, 2026-12-31** (from the recheck of `cases/xai-boxtown-turbines/`). Four corrections. **(1)** No lawsuit was found over the Memphis site. The groups appealed the permit to a county board, which dismissed the appeal as moot. The lawsuit is about xAI's plant in Southaven, Mississippi. **(2)** The cancer figure comes from a University of Memphis study of 2013. It is older than xAI. **(3)** Harm from these turbines has not been measured. One university study found no significant worsening, and another found higher peaks that it could not pin on xAI. **(4)** "Harm pathway" and "genuine knife" below should be read with that limit. What holds is that up to 35 turbines were run with no air permit.
 
 **S-3 — Coal/gas lock-in driven by datacenter load.**
 - **15** announced coal-plant retirements **postponed** (those plants emitted ~**65 Mt** GHG in 2023); DOE issued 2025 emergency orders keeping ~**8 coal units (>17 GW)** running; **>100 GW** of new gas-fired capacity announced in recent years.

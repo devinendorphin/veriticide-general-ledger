@@ -23,3 +23,9 @@ Also: https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-da
 (SELC, party-primary for its Clean Air Act claims re: the unpermitted turbines and the "nonroad
 engine" exemption theory. The Inside Climate News URL remains the secondary locator of record but
 returned empty to automated capture; the SELC page is the held original-form artifact.)
+
+**Dated note, 2026-12-31.** **Three quotes above are withdrawn as quotes.** The Inside Climate News page is now held. It does not contain the passages above that say the county "wrongly claimed", that the turbines may run "24 hours a day", or that risks are "four times the national average". They were a paraphrase in quotation marks. The page does say "More than 2,000 comments", most of them opposed.
+
+- **"Non-attainment" is wrong.** The area had readings above the ozone limit. EPA has not given it that legal status.
+- **The held SELC page is mostly about the second data center**, in Mississippi (`southaven-separate-site`).
+- For the count, the county's words and the permit, see `turbine-counts-and-claims`, `county-answers-2025-06` and `permit-01156-01pc`.

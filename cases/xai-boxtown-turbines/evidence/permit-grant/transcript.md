@@ -13,3 +13,5 @@ Bears date: 2025-07-03 · Grade: S1 (embeds P1: the SCHD permit)
 Authorization-chain node (matrix item 2): the permitting authority (SCHD) and the date/scope of the
 permanent permit. The "backup only / state-of-the-art controls / negligible impact" characterization is
 logged here as the operator/agency frame (Move 5/6), not as established fact (controls efficacy = OPEN).
+
+**Dated note, 2026-12-31.** The permit is now held (`permit-01156-01pc`). It has no rule that limits the turbines to backup use.

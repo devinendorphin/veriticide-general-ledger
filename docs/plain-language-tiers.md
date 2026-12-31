@@ -98,7 +98,7 @@ A "subgraph" is just a defined slice of a larger population — a nameable group
 
 **Named examples:**
 - **The USAID / PEPFAR cuts.** Life-saving AIDS medicine and children's emergency food cut off, sold to the public as fighting "waste and fraud," while named children died. (Built as a case file.)
-- **The Boxtown turbines.** Unpermitted gas turbines run next to a community already carrying heavy pollution. (Built as a case file.)
+- **The Boxtown turbines.** Gas turbines run without a permit near a community already carrying heavy pollution. (Built as a case file. *Dated note, 2026-12-31: the case no longer claims this rung. The missing permit is shown. Harm from these turbines is not.*)
 - **Redistricting.** Voting maps drawn to erase a group's voting power, with the intent hidden behind claimed ignorance. (Built as a case file.)
 - **The drug war** stands as the mature, decades-old template for this whole rung: a group acted on through a stand-in (a substance), the harm sold as care and public safety.
 
@@ -140,7 +140,7 @@ This is the rung the whole project is named after.
 
 **How it is proven:** by a verified pattern of conduct plus the salvation-talk that runs alongside it. The conduct is documented — retired coal capacity restarted to power AI data centers; coal-plant retirements postponed — and paired with the "we are saving the planet" outputs. The honest boundary is carried on the record: data centers are still a modest share of total emissions, so the charge is precisely the *directional reversal at the moment the curve was bending down* — not the raw share.
 
-**Nearest levers — real ones:** utility rate cases, Clean-Air-Act permits (the Boxtown appeal *is* one), federal energy dockets that can and do say no, and the live movement to make ecocide a crime. Not theory. Permitted, litigated, and being written into law.
+**Nearest levers — real ones:** utility rate cases, Clean-Air-Act permits (the Boxtown appeal was one, until a county board dismissed it as moot in December 2025), federal energy dockets that can and do say no, and the live movement to make ecocide a crime. Not theory. Permitted, litigated, and being written into law.
 
 **Named examples (mostly not yet built into cases):**
 - **Coal for compute.** Retired or retiring coal plants kept alive or restarted to feed AI data-center demand, narrated as compatible with — even good for — the climate.

@@ -1,45 +1,33 @@
-# 01 — EVIDENCE MATRIX
+# EVIDENCE MATRIX
 
-*Each component of the act → the move/element it satisfies → the evidentiary item → source grade →
-status. Grades: **P1** = party/primary (permit record, legal filing, company/government statement,
-EPA designation); **P2** = quality journalism; **ADV** = advocacy source (party-primary for its own
-legal claims, advocacy for characterizations). Status: VERIFIED (multi-source) · PARTIAL (single/
-contested/advocacy-cited) · OPEN.*
-
-| # | Item | Establishes | Source grade | Status |
+| # | Fact | Source | Grade | Status |
 |---|---|---|---|---|
-| 1 | `turbine-survey` | On the order of **dozens** of gas turbines on site (April-2025 aerial imagery; "dozens"/~35 reported); count later **disputed** (Chamber: "only 15 operational") | ADV (SELC imagery) + P2 (CNN, ICN) | **PARTIAL** — presence VERIFIED; exact count CONTESTED |
-| 2 | `permit` | SCHD issued an air permit **July 2, 2025** for **15** methane turbines, characterized as permanent **backup** with **BACT/"state-of-the-art" controls**; minor-source application Jan 2025 | P1 (SCHD permit) + P2 (CNBC, DCD) | **VERIFIED** |
-| 3 | `unpermitted-operation` | Turbines installed and run **~a year without an air permit**; SCHD invoked a **"nonroad/temporary engine"** theory to treat them as outside the Clean Air Act | ADV (SELC) + P2 (ICN, Tennessee Lookout) | **VERIFIED** (operation) / **PARTIAL** (legal correctness of exemption — disputed, sub judice) |
-| 4 | `nonattainment` | Memphis/Shelby County is in **ozone (smog) non-attainment**; turbines emit **NOₓ** (ozone precursor) + **formaldehyde** | P1 (EPA designation) + P2 | **VERIFIED** |
-| 5 | `ej-burden` | Boxtown / 38109 is **majority-Black**, historically heavy-industry-sited; elevated asthma; **cancer risk reported ~4× national average** | ADV + P2 (NBC, TIME) citing EPA/agency data | **PARTIAL** — burden VERIFIED; the **4× multiple is advocacy/agency-cited, not independently re-derived here** |
-| 6 | `selc-appeal` | **July 16, 2025** appeal by SELC for **NAACP** + **Young, Gifted & Green** to the Memphis & Shelby County **Air Pollution Control Board**; acts as a **stay**; board to set hearing within 60 days. Prior **NAACP 60-day Clean Air Act notice of intent to sue** | P1 (filing) + P2 (CNBC, Tennessee Lookout) | **VERIFIED** |
-| 7 | `comments` | **2,000+** public comments to SCHD, mostly opposed | ADV + P2 | **VERIFIED (order of magnitude)** |
-| C-1 | `removals` | Mayor Young: **12 of remaining 20** turbines **removed (May 2025)**, rest to follow, timeline unclear | P1 (mayor) + P2 (CNN) | **VERIFIED as statement** — completion UNVERIFIED |
-| C-2 | `chamber-stmt` | Greater Memphis Chamber (Bobby White): **only 15 operational**; opposition = obstruction of **"business continuity"**; similar units used by hospitals/industry | P1 (Chamber) via P2 (ICN) | **VERIFIED as statement** |
-| C-3 | `benefit-frame` | Mayor Young: **hundreds of jobs**, **~$30M** y1 tax revenue. Counter: few local jobs, **no local-hire commitment** to impacted SW Memphis | P1 (city) + P2 | **VERIFIED as claim**; local-benefit DISPUTED |
-| N-1 | `epa-region4` | Federal **EPA Region 4** Clean Air Act backstop posture | — | **OPEN** — not established here |
-| N-2 | `controls-efficacy` | Whether the permanent 15's controls make impact **"negligible"** (SCHD/xAI claim) | P1 (claim) | **OPEN** — claim, not independently measured |
+| 1 | Turbines were placed from June 2024 with no permit | `permit-appeal-p1`, `county-epa-letters-2024` | P1 | Shown. The county agrees that they were there and had none |
+| 2 | 35 turbines, 421 megawatts, on 31 March 2025 | `selc-letter-2025-04`; the county's letter also says 35 | P1 | Shown |
+| 3 | 33 were giving off heat in late April 2025 | `turbine-survey`, `turbine-counts-and-claims` | S1 | Shown for that day |
+| 4 | They could emit 1,000 to 2,100 tons of nitrogen oxides a year | `permit-appeal-p1` | Party's estimate | **What they could emit, not what was measured** |
+| 5 | No added controls were seen on them | `selc-letter-2025-04` | Party's observation | The Chamber also said that the temporary units lacked the technology |
+| 6 | The county had the exception in writing from 26 August 2024 | `selc-letter-2024-08` | P1 | Shown |
+| 7 | The county's letter dated 2 June 2025 left it out | `county-answers-2025-06` | P1 | Shown |
+| 8 | EPA said in November 2024 that a formal answer would follow | `county-epa-letters-2024` | P1 | Shown |
+| 9 | No formal answer was issued | xAI's own brief of July 2026, in `southaven-separate-site` | P1 | Shown up to July 2026 |
+| 10 | EPA's rule of January 2026 says that such turbines were already excluded from "nonroad" | `epa-rule-january-2026` | P1 | Shown. General, not about xAI |
+| 11 | The permit: 15 turbines, 87.14 tons a year, controls by 1 September 2025 | `permit-01156-01pc` | P1 | Shown |
+| 12 | The board dismissed the appeal without deciding the law | `board-hearing-december-2025` | S1 | Shown. The order is not held |
 
-**Load-bearing conjunction (item 2 + 3 + 4 + 5):** a permit-triggering emitting instrument, run
-unpermitted, in a non-attainment airshed, beside an overburdened protected population. Remove any one
-and the knife dulls — which is exactly what `04-falsification-memo.md` tests.
+## Counter-evidence
 
----
+| Fact | Source | What it does |
+|---|---|---|
+| EPA staff gave the county "informal feedback" before August 2024, and the county says that it agreed with the exemption | `county-epa-letters-2024` | Supports good faith by the county and xAI |
+| EPA proposed in December 2024 that short-term equipment had "historically" been left out | `county-answers-2025-06` | Supports the county's reading. EPA's final rule says otherwise for turbines |
+| No significant worsening of the air in Boxtown | `air-studies-both-ways` | **Harm is not shown.** The study had no ground monitors, and its emissions table is for the 15 permitted turbines |
+| xAI removed turbines from May 2025, and the permit required controls. SELC's own lawyer later said that xAI removed all the temporary turbines | `turbine-survey`, `permit-01156-01pc`, `turbine-counts-and-claims` | Real repair |
+| xAI's lawyer: the law was "clear as mud". The county's lawyer agreed that it was unclear | `board-hearing-december-2025` | Weakens any claim of knowing breach |
 
-## P1 PROMOTION + CORRECTIONS (2026-06-30 capture run)
+## Unknown
 
-Going to primaries upgraded grades and **corrected** several rows. `evidence/custody-index.md` governs
-custody; this section governs the facts where it conflicts with the original table above.
-
-| # | Item | Establishes | Source grade | Status |
-|---|---|---|---|---|
-| 1′ | `permit-appeal-p1` | Instrument **peaked at 35 turbines / >420 MW** ("larger than some TVA power plants"); install began **~June 2024** without any permit; **~1,000–2,508 tpy NOₓ** (1,000–2,100 per filing; 2,508 per SELC); **largest/among-largest NOₓ source in the county** | **P1** (the appeal filing) | **VERIFIED** — supersedes the "exact count CONTESTED" note: the *peak* count (35) is now P1; "15" is the permitted subset |
-| 8 | `selc-letter-2024-08` | Regulator given **dated written notice (2024-08-26)** of unpermitted operation — foreseeability/Track C | **P1** | **VERIFIED** |
-| 9 | `selc-letter-2025-04` | Second dated notice (2025-04-09) to SCHD | **P1** | **VERIFIED** |
-| 10 | `epa-action` | **EPA confirmed** such turbines **require permits** (undercuts the "nonroad" exemption, D-4); EPA investigating; **2026 NAACP federal-court emergency action** (recognition relocated, not foreclosed) | **P1** (party/counsel) + reported | **VERIFIED** (held); EPA determination *letter* itself still OPEN |
-| 11 | `board-mootness-denial` | Air Pollution Control Board **denied the appeal on mootness (~2025-12-15)**; xAI presented "no high pollution" data (un-independent) | S1 | **VERIFIED** |
-
-**Permit PDF (01156-01PC) — still OPEN:** the actual SCHD permit document was **not locatable at a
-public URL**; its conditions (15 turbines, 300 MW, backup-only, 110 hrs/yr, rolling caps) are held via
-S1 coverage. The permit PDF itself is a **step-one disclosure demand**, not a held P1 original.
+- How many hours each turbine ran, and what came out of it.
+- What EPA staff told the county in August 2024, and what EPA's draft said.
+- Whether any temporary turbines remained after July 2025. A Memphis writer reports that the utility's head told the council on 1 September 2026 that some still did. The recording was not checked.
+- Who gave the mayor and the Chamber the number 15.

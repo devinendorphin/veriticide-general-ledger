@@ -1,0 +1,42 @@
+{
+  "item": "turbine-counts-and-claims",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "ee.html": {
+      "source_url": "https://www.eenews.net/articles/elon-musks-xai-in-memphis-35-gas-turbines-no-air-pollution-permits/",
+      "description": "E&E News, May 2025",
+      "http_status": 200,
+      "sha256": "495d58de487b4b1fcd1aacbe378ce4772143730e199e2ab1029a5fd3c2c62b87",
+      "bytes": 108682
+    },
+    "techpol.html": {
+      "source_url": "https://www.techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis/",
+      "description": "Interview with an SELC lawyer",
+      "http_status": 200,
+      "sha256": "ecd3a10875b0dea9bbbc68abff7d3cc6b9100dfb31f37378cc8836798ddcf0e7",
+      "bytes": 213248
+    },
+    "propub.html": {
+      "source_url": "https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging",
+      "description": "ProPublica and MLK50",
+      "http_status": 200,
+      "sha256": "8a3d22708cba1794d21c501ca584ba80cdf0e48eb7c67692dd9ba31eab532024",
+      "bytes": 365660
+    },
+    "flyer2.html": {
+      "source_url": "https://www.memphisflyer.com/xai-responds-to-selcs-permit-appeal/",
+      "description": "xAI statement, July 2025",
+      "http_status": 200,
+      "sha256": "3ef9e4d0c91cc532579a7c660900af98a0a83d8daf077496111bd77aa2f79c57",
+      "bytes": 269550
+    },
+    "nbc.html": {
+      "source_url": "https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242",
+      "description": "NBC News, 15 May 2025",
+      "http_status": 200,
+      "sha256": "ee34dfd3356f47b55decb340c942d6767e28e11f798520557f4234dbf571d376",
+      "bytes": 496812
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "item_id": "southaven-separate-site",
+  "title": "The Mississippi plant is a different site",
+  "grade": "P1",
+  "track": "kept apart from this case",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://naacp.org/sites/default/files/documents/1%20-%20Complaint.pdf",
+    "https://www.selc.org/wp-content/uploads/2026/10/135-Opinion-and-Order.pdf",
+    "https://www.localmemphis.com/article/news/local/judge-denies-xais-motion-to-dismiss-naacps-lawsuit-against-use-of-temporary-gas-turbines-at-southaven-plant/522-ce936e55-ca33-4743-a725-b95c7ea27422",
+    "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.0.pdf"
+  ],
+  "sha256_transcript": "a80b9abc10bb365682ed56d7b8c0fd196bf5e33b04cf47b20221cf629d3e6bf8",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

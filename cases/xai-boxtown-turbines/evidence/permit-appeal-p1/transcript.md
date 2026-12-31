@@ -17,3 +17,5 @@ Bears date: 2025-07-15 · Grade: P1 (the legal filing itself)
 The P1 original of the appeal: the instrument scale (peaked 35 turbines / 420+ MW), the unpermitted
 predicate (install began ~June 2024), and the NOx magnitude (1,000-2,100 tpy per the filing). Upgrades
 appeal-challenge from secondary coverage to a held P1 document.
+
+**Dated note, 2026-12-31.** The letter is dated 16 July 2025. The file name says 15 July. The figure of 1,000 to 2,100 tons is SELC's calculation from the makers' data, for all 35 turbines running with no added controls. It is what they could emit, not what was measured.

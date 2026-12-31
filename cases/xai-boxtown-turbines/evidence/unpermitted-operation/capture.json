@@ -6,18 +6,19 @@
   "captured_at": "2026-06-30T00:00:00Z",
   "bears_date": "2025-07-17",
   "grade": "S1 (secondary; embeds P1 permit + SCHD determination)",
-  "track": "predicate / instrument \u2014 unpermitted operation + 'nonroad' exemption frame",
+  "track": "predicate / instrument — unpermitted operation + 'nonroad' exemption frame",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "87372c314bf66722dfc9241e2092ac98e1d43b580d03d379cddbd6f9b301945c",
+  "sha256_transcript": "5c0e6ee35263bc19721c26a3e7931996c78ef206da051199894aacf01e2d684e",
   "custodians": [
-    "devinendorphin/veriticide-general-ledger (git) \u2014 integrity records",
-    "Internet Archive / Wayback (Save Page Now) \u2014 2 snapshot(s), independent third party",
-    "Google Drive: the veriticide suite/case-evidence/xai-boxtown-turbines (https://drive.google.com/drive/folders/1dEYYxVV5ijNEtyd16yNFm0vuggPryKj4) \u2014 custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
+    "devinendorphin/veriticide-general-ledger (git) — integrity records",
+    "Internet Archive / Wayback (Save Page Now) — 2 snapshot(s), independent third party",
+    "Google Drive: the veriticide suite/case-evidence/xai-boxtown-turbines (https://drive.google.com/drive/folders/1dEYYxVV5ijNEtyd16yNFm0vuggPryKj4) — custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s) (WARC+body, document-only). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "The unpermitted-operation predicate; exemption legality sub judice.",
   "source_url_alt": "https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-data-center/",
   "promoted_at": "2026-06-30T19:51:12.915772Z",
   "verified_at": "2026-07-02T08:56:09.962171Z",
-  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 2 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive."
+  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 2 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 87372c314bf66722dfc9241e2092ac98e1d43b580d03d379cddbd6f9b301945c"
 }

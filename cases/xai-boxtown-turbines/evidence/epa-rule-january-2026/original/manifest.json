@@ -1,0 +1,21 @@
+{
+  "item": "epa-rule-january-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fr.html": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+      "description": "EPA final rule, 91 FR 1910, 15 January 2026",
+      "http_status": 200,
+      "sha256": "479dd8bc456ec48039f063c5bcc83a4fe8699cbe4a880f3c3fa563210cefd4d8",
+      "bytes": 752165
+    },
+    "r-comet.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/who-told-epa/comet-petition-epa-production-2026-epa-07703.pdf",
+      "description": "Petition of the Coalition of Mobile Electric Turbine Users, 8 December 2025",
+      "http_status": 200,
+      "sha256": "1921c75e7db9f74320890877b571bb826a69a6c91d922b6907f48474581bd03e",
+      "bytes": 1402106
+    }
+  }
+}
