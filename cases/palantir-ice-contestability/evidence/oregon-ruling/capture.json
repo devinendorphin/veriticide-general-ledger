@@ -1,0 +1,14 @@
+{
+  "item_id": "oregon-ruling",
+  "title": "M-J-M-A- v. Wamsley, 6:25-cv-02011 (D. Or.), rulings of 27 February and 2 November 2026",
+  "grade": "P1",
+  "track": "use in the field",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://innovationlawlab.org/sites/default/files/2026-02/MJMA%20Dkt%2088%20Opinion%20on%20PI.pdf",
+    "https://www.courthousenews.com/wp-content/uploads/2026/11/mjma-wamsley-order-nov-2.pdf"
+  ],
+  "sha256_transcript": "3778b1c639cac37c177f4dde7437968cc5cb1513c9a8d2b229ede498210e9b4f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

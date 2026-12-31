@@ -1,0 +1,13 @@
+{
+  "item_id": "congress-letter",
+  "title": "Thirty-three members of Congress to DHS and ICE, 14 April 2026",
+  "grade": "P1",
+  "track": "whether anyone can check",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://goldman.house.gov/sites/evo-subsites/goldman.house.gov/files/evo-media-document/final-april-2026-letter-to-dhs-ice-re-oversight-of-palantir-data-surveillance-contracts.pdf"
+  ],
+  "sha256_transcript": "459a7817254d3df6c98617c24b5ab9c94ff1b54ce1881f04f51efcb33fa302af",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

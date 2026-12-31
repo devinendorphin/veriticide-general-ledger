@@ -1,0 +1,15 @@
+{
+  "item_id": "dhs-ai-list",
+  "title": "The DHS list of AI uses: entry for ELITE (DHS-2578), and the rule it applies",
+  "grade": "P1",
+  "track": "what the public was told: DHS",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.dhs.gov/ai/use-case-inventory/ice",
+    "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+    "https://fedscoop.com/dhs-ai-inventory-mobile-fortify-palantir/"
+  ],
+  "sha256_transcript": "2f8c94835885efcce954f3478ad8cd7ca57765795d0e54401e38eee6d03233d9",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,0 +1,21 @@
+{
+  "item": "palantir-letter",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "palantir-to-eff-2026-03-06.pdf": {
+      "source_url": "https://www.eff.org/files/2026/04/20/response_letter_from_palantir_technologies_inc_6_march_2026_0.pdf",
+      "description": "Letter written for public release",
+      "http_status": 200,
+      "sha256": "21aa2a9229964e4cedfb81e16bad67db3dd1d1ad0c34aabb801cc5cf7f698981",
+      "bytes": 143220
+    },
+    "eff-to-palantir-2026-02-13.pdf": {
+      "source_url": "https://www.eff.org/files/2026/04/20/letter_from_cindy_cohn_electronic_frontier_foundation_feb._13_2026_0.pdf",
+      "description": "The letter it answers",
+      "http_status": 200,
+      "sha256": "c35f88e3b830240144219f499caf1a53803018d61eed10d27fd2b0f2c8e86303",
+      "bytes": 261542
+    }
+  }
+}

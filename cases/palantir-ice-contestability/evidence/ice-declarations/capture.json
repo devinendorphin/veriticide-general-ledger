@@ -1,0 +1,20 @@
+{
+  "item_id": "ice-declarations",
+  "title": "What ICE swore to the court about the January data, April to July 2026",
+  "grade": "P1",
+  "track": "what the court was told",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.4.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.3.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.167.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.172.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.2.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.181.1.pdf"
+  ],
+  "sha256_transcript": "ba8e78ae8da3ac6287f9ca207cc534ba79b439decdd1688c01db579d3040ea94",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

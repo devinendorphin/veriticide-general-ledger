@@ -7,3 +7,5 @@ Grade: ADV (advocacy aggregator of the charge) + Palantir position as reported
   **tools** while the agency decides, maintains a Privacy & Civil Liberties function, and that the
   official aim is to prioritize "violent criminals, gang members, visa overstays." Palantir's **verbatim**
   statement is a PENDING capture (company blog/press) — recorded here as position-as-reported.
+
+**Dated note, 2026-12-31.** This is an advocacy group's list. Palantir's own account is now held in full in its letter of 6 March 2026 (`palantir-letter`), and that is used instead.

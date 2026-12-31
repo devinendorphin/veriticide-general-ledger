@@ -1,0 +1,14 @@
+{
+  "item": "gao-taxpayer",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fedscoop-gao-2026-12-16.html": {
+      "source_url": "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/",
+      "description": "FedScoop on GAO-27-108684; GAO's own site refused the download",
+      "http_status": 200,
+      "sha256": "ecaabb01e01a0bece6d324cfdddab7d806370683f6cba475520806d1cf2faae5",
+      "bytes": 123380
+    }
+  }
+}

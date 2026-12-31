@@ -1,130 +1,62 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: PALANTIR'S ELITE TOOL AND WHAT WAS SAID ABOUT IT
 
-*The surveillance-substrate knife, narrowed: one contract (ImmigrationOS), one protected population
-(people subject to ICE targeting via fused error-prone data, incl. citizens/LPRs wrongly swept in),
-one authorization chain (ICE sole-source → Palantir), one harm pathway (probabilistic targeting →
-liberty deprivation with no contestable basis). Charged at the **contestability gap**, intent OPEN,
-**Tier 3 — Tier 4 explicitly declined** (recognition is live).*
+## The charge
 
----
+DHS, ICE and Palantir each gave an official account of ELITE that left out something their own records showed.
 
-## The charge, in one sentence
+**Protected interest:** the ability of a court, of Congress and of the people picked out to check a tool that helps decide where arrests are made. **Respondents:** DHS and ICE, for the public AI list and the court statements. Palantir, for its public letter only. No official is charged by name.
 
-**Palantir built and is being paid to operate ICE's deportation-targeting instrument — the
-"ImmigrationOS"/ICM/FALCON/ELITE data-fusion stack that aggregates tax, benefits, DMV, passport/visa,
-and license-plate data and emits probabilistic "where a removable person likely lives" scores used to
-direct apprehension — an instrument whose automated determinations are used to deprive people of
-liberty (arrest, detention, removal) while its data is documented to be error-laden and its confidence
-scores are, by report, insufficient to meet the constitutional standard they are used to satisfy,
-leaving the targeted population no adequate way to see or contest the basis of the determination.**
+## The acts
 
-The chargeable core is the **contestability gap**: not that the software "decides," but that it
-manufactures liberty-depriving outputs that the subject cannot inspect, correct, or contest.
-
-## The spine (order of proof)
-
-> Prove the **instrument** is real and operated by the respondent (the contracts; the named systems) ·
-> prove the **authorization chain** (ICE sole-source award → Palantir) · prove the **harm pathway**
-> (fused error-prone data → probabilistic targeting → arrest/detention/removal) · prove the
-> **contestability failure** (the determination's basis is unauditable/uncontestable by the subject;
-> confidence scores used beyond what they can bear) · **concede the attribution joint** (Palantir
-> builds; ICE decides) and **charge around it** at the contestability level · and **bound it**:
-> recognition is live (Congress, courts, press), so Tier 4 is declined.
-
-## The protected interest
-
-The **liberty and due-process viability** of a delineable population: people subject to ICE
-apprehension whose targeting is mediated by Palantir's fused-data instrument — including **U.S. citizens
-and lawful residents wrongly swept in** (ICE is documented to have detained/removed thousands of U.S.
-citizens; at least one is in active litigation). The group is delineated **downstream of the
-instrument's demonstrated/risked outputs**, not off any stated target list.
-
-## The act — documented components
-
-| # | Component | Move / Element | Item |
+| # | What was said | What the record shows | Evidence |
 |---|---|---|---|
-| 1 | **Instrument, real + operated:** the ICM vehicle (PIID 70CTD022FR0000170, **$150.7M**, Palantir←DHS/ICE, 2022→2027, **P1**); **ImmigrationOS** ($30M, Apr 2025) the reported enhancement under it; FALCON/ICM since 2013; ELITE probabilistic targeting; fuses IRS/SSA/DMV/passport/LPR data | Art. II(3)(a) Instrument | `contract`, `instrument-scope` |
-| 2 | **Authorization chain:** ICE/DHS sole-source award → Palantir; documented in federal records + congressional oversight letters | Track B (authorization) | `contract`, `oversight` |
-| 3 | **Harm pathway:** fused, **error-laden** data → probabilistic "likely lives here" scores → home entry/arrest/detention/removal | Tier 3 material/liberty harm | `contestability`, `harm` |
-| 4 | **Contestability failure:** confidence scores reported **insufficient to meet warrant standards**, used to justify entry/arrest; subject cannot inspect/correct the basis | Move 4 (unfalsifiable overlay) + Move 5 (proceduralism) | `contestability` |
-| + | **Benefit/safety reframe:** "prioritize violent criminals, gang members, visa overstays" | Move 6 (benefit reframe) | `instrument-scope`, `counter-register` |
+| 1 | **DHS, January 2026, still posted in December:** ELITE's "outputs are limited to normalized address data". It is not a "principal basis" for decisions that affect people, so it needs no extra safeguards | ICE officers had testified the month before that ELITE is a map of people and likelihoods that they use to choose where to go. ICE's own contract calls it a "targeting" tool. The entry does not mention the map or the score | `dhs-ai-list`; `oregon-ruling`; `elite-guide` |
+| 2 | **Palantir, 6 March 2026:** ELITE is for "specific individuals" and "not for mass prioritization" of locations | An officer had sworn that they pick denser areas. The user guide lets an officer draw a shape and see everyone in it. The letter Palantir was answering had told it about the testimony | `palantir-letter`; `elite-guide` |
+| 3 | **Palantir, the same letter:** other departments' data is "limited" and shared under agreements that permit it | Ten days earlier ICE had told Palantir staff to delete a Medicaid file. The letter does not say so | `palantir-letter`; `palantir-chat` |
+| 4 | **ICE, sworn, 9 April 2026:** the file went into one data platform, was deleted, and no other copies "were retained within ICE holdings" | The file had also gone to the ELITE team and Palantir by chat. One contractor had been allowed to keep a copy. More copies were found on 29 May and 17 June | `ice-declarations`; `palantir-chat` |
+| 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
 
-## The instrument (Art. II(3)(a))
+**Why act 1 matters.** Under the White House rules, AI marked high-impact must give people "a timely human review and a chance to appeal", when appropriate. Marking ELITE as low-impact removes that duty. The rules also say that a tool can be high-impact "whether there is or is not human oversight". Human review is one of the two reasons DHS gives.
 
-A genuine operational system, not a metaphor: a unified data-fusion + analytics + targeting platform
-Palantir is contractually paid to build and support. Contrast Boxtown (combustion hardware): here the
-instrument is **informational** — which is precisely why the charge is pitched at **contestability**,
-the harm proper to an informational instrument, rather than at emissions.
+## How intent is read here
 
-## The elements (Art. II(3))
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong)** — named systems, signed sole-source contracts, federal award record. |
-| (b) **Conscription** | **N/A** — not charged here (though the fused data is built from the subjects' own compelled records; noted, not charged). |
-| (c) **Legibility** | **Met** — the error-rate and civil-liberties risk of fused-database targeting were documented and raised (Congress, ACLU, EFF, press) before and during deployment. |
-| (d) **Mental element** | **Operator level: knowing operation** of the targeting instrument under contract; **intent to harm NOT asserted**. Charge is knowing operation of an uncontestable liberty-depriving instrument, not malice. |
+| Intended or known? | What points to it | What points away | Reading |
+|---|---|---|---|
+| **ICE uses ELITE to choose areas for arrests** | Sworn testimony; the user guide; the court's description | Officers also use it for single people | **Shown** |
+| **DHS knew that when it wrote the entry** | The testimony was given in a case against DHS and ICE. The tool's name and contract say "targeting" | The writers of the list may not have known of the testimony. The entry describes the AI part | **Strongly inferred** for the agency |
+| **Palantir knew of the area use when it denied that purpose** | It was told in writing on 13 February. It builds the tool | It speaks of purpose, and says misuse is always possible | **Shown that it had been told.** Whether it accepted that is not shown |
+| **ICE knew that Palantir had the file when it swore the April statement** | The chat came from the unit that the signer oversees, six weeks before | Names are blacked out. The signer says the statement rested on what others reported | **Shown** for the unit. **Open** for the signer |
+| **ICE left Palantir out on purpose** | None of the official's four sworn statements mentions it. The April brief said that they removed "the need for" fact-finding. In October the government declined to say more | It handed over the chat within days of the order. It reported its own later errors. By its account the judge saw no bad faith in April, before the chat was known | **Plausible, not shown** |
+| **To harm the people in the file** | — | ICE says the file never reached officers, and the chat supports that | **Not claimed** |
 
-## Tier placement — **bounded**
+**The strongest innocent reading.** A large agency lost track of copies of a file. An official swore to what staff had reported, then corrected it, more than once and at some cost. DHS's list covers only the part of ELITE that is AI, which reads addresses out of documents, and for that part the entry is right. Palantir described what the tool is meant for. **That reading leaves three things unexplained.** The entry says what ELITE's outputs are limited to, and it leaves out the map that officers use. Palantir offered assurances about shared data ten days after it was told to delete some. And in all four sworn statements filed about the file, the company that had received it was missing.
 
-- **Tier 3 — subgraph/material + liberty harm: MET (pending the per-case error record).** A delineable
-  population's liberty is mediated by an error-prone instrument with no adequate contest path.
-- **The contestability-gap register** (the cluster's named charge level — the Habermas inversion: a
-  system that forecloses the conditions of challenge) **is the heart of this case.**
-- **Tier 4 — veriticide proper: DECLINED.** Recognition **functions**: congressional oversight letters
-  (Menendez; Goldman/Wyden/Velázquez), ACLU/EFF documentation, NPR reporting, and active litigation all
-  name the harm contemporaneously. Charging Tier 4 here is the over-reach this project refuses.
+## What the tests removed
 
-## The respondent — and the hard joint (conceded)
+| Claim | Result | Why |
+|---|---|---|
+| Scores are used to satisfy the standard for a warrant | **REMOVED** | A news site's legal analysis. No court found it, and the article says the tool suits public places where no warrant is sought |
+| A named citizen was wrongly arrested because of this tool | **REMOVED** | The arrest was in 2017 |
+| ICE detained or removed 2,840 citizens | **REMOVED** | Misread. See `citizen-count` |
+| "Tier 3 met" | **REMOVED** | No arrest is traced to an ELITE error |
+| ImmigrationOS is known to combine tax, Social Security, driver and license-plate data | **NARROWED** | The source speaks of Palantir's systems in general |
+| Palantir's tool gives results that people cannot contest | **KEPT, NARROWED** | No notice or appeal is described anywhere held. DHS's exemption means none is required by the AI rules |
 
-**Respondent: Palantir** — as builder/operator of the instrument, charged at the contestability level.
+## Elements (Art. II(3))
 
-**The hard joint — attribution — conceded up front:** Palantir's defense is *"we provide the platform;
-ICE makes the decisions; we are a neutral tool."* This is the proceduralism/"only data processing"
-alibi (flagged in the project's reflexive specimen via IBM–Hollerith). The case **does not** claim
-Palantir intends or executes deportations. It charges that **building and operating an instrument that
-emits uncontestable liberty-depriving determinations is itself the act**, at the contestability level —
-the same way `cases/x-bot-swarm/` concedes its attribution joint and charges around it. The agency's
-co-responsibility is **not** thereby reduced; ICE is the wielder. This packet charges the
-instrument-maker's distinct contribution, intent open.
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes | ELITE, with its contract and user guide |
+| (b) Conscription | Noted, not charged | Health records given to get care were sent to a targeting team |
+| (c) Legibility | Yes | Testimony, two court cases, a public letter and a letter from Congress |
+| (d) Mental element | Rated above | Different for each respondent |
 
-## What this does NOT establish
+**Why Tier 4 is raised now.** The first version declined it because many people were already naming the harm. That is still true, and it rules out any claim that the public was blinded. The narrower form asks whether those who had to check the tool were given the facts. In three places they were not.
 
-- **Not Tier-4 veriticide** — recognition is live; declined in writing.
-- **Not intent to harm**, and **not that Palantir makes targeting decisions** (attribution conceded).
-- **Not that data-fusion/analytics is per se wrongful** — **CONTROL:** a system with auditable inputs,
-  published error rates, an effective subject-access/correction/appeal path, and use bounded to what
-  confidence scores can bear would **not** be this case. The charge is the **contestability gap**, not
-  software.
-- **Not a verdict** — step one: a basis to demand the contract, the data-source list, the error/audit
-  records, the confidence-score methodology, and an effective contest mechanism. Not a tribunal finding.
+## Forum now
 
-
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation demand** to Palantir and ICE/DHS for the ImmigrationOS/ICM data-source list, error
-  rates, and audit logs — before the record is contested.
-- **FOIA / Privacy Act** to DHS/ICE for the contract performance-work-statement (the P1 contract is
-  captured), the data-source inventory, the DPIA/PIA, and the subject-access/correction/appeal mechanism
-  (or documentation of its absence — the contestability gap itself).
-- **Congressional oversight** — the Goldman/Wyden/Velázquez and Menendez demands already on record.
-- **Independent audit** (GAO / DHS OIG) of the targeting system's error rates and contest path.
-- **Journalism-with-custody** — the evidence set with its hash chain.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **Individual APA / due-process litigation** by a wrongly-targeted person (a citizen/LPR swept in).
-  *Preconditions to flip:* an actually-harmed plaintiff with standing (the ACLU-SoCal citizen suit is a
-  real instance already in others' hands), final action, ripeness. *Register shift:* from "demand the
-  contract and contest mechanism" to "assert liberty deprivation on an uncontestable basis."
-- **Privacy Act civil action / FOIA-enforcement suit.** *Precondition:* agency denial + exhaustion.
-- **Tier-4 / tribunal — OFF (declined in writing; recognition is live).** *Precondition:* a forum in being
-  plus a Tier-4 showing this packet expressly declines to make.
-
----
-
-*Cross-reference: `ledger/ledger.md` Cluster 10 (Palantir / surveillance substrate; contestability-gap
-register; Habermas inversion). This page is the cold extract. Custody status: see `05`.*
+- **OPEN:** *California v. HHS* (ruling awaited); *M-J-M-A- v. Wamsley* (appeal pending); the records suit.
+- **AVAILABLE:** the DHS inspector general; the budget office, which can ask for DHS's reasons for the exemption; Congress.
+- **NOT ASSERTED:** perjury, contempt, or any crime.

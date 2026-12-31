@@ -6,14 +6,15 @@
   "captured_at": "2026-06-30T21:23:32.388541Z",
   "bears_date": "2025-00-00",
   "grade": "P1 (party press + court filing)",
-  "track": "harm specimen \u2014 U.S. citizen wrongful arrest",
+  "track": "harm specimen — U.S. citizen wrongful arrest",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "1b64a92f8aa1c11b56843393fe36a718f766544b2b27d575bdda68470ad3a7cc",
+  "sha256_transcript": "4018d3021d06862973ba93dad4cfa5d183231cc69915a41879936f7f7cc88b4f",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s); off-platform backup OPEN.",
   "notes": "Named contestability-failure instance (citizen wrongly seized).",
   "promoted_at": "2026-06-30T21:23:32.388541Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 1b64a92f8aa1c11b56843393fe36a718f766544b2b27d575bdda68470ad3a7cc"
 }

@@ -10,3 +10,8 @@ Grade: S1 + court testimony
 - The liberty-depriving determination rests on a score the subject cannot inspect or contest, used
   beyond the standard it can bear. (The reported "could say 100 percent, and it's wrong" line is filed
   PARTIAL in 01/02 and is NOT relied on.)
+
+**Dated note, 2026-12-31.** Checked against the court's opinion (`oregon-ruling`). Corrected:
+
+- The sentence about warrants is the **outlet's own legal analysis**. No court has said it, and nothing held shows ICE using a score to ask for a warrant. The outlet says the opposite: the tool suits operations in an area, in public places, where no judge is asked.
+- "The app could say 100 percent, and it's wrong" was filed as unconfirmed. It is sworn testimony, quoted in a letter from Congress (`congress-letter`). The court also found that leads are, "generally speaking", "not accurate".

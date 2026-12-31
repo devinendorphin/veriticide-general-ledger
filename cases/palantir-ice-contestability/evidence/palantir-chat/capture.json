@@ -1,0 +1,18 @@
+{
+  "item_id": "palantir-chat",
+  "title": "The January Medicaid data at Palantir: the chat, the answers and Palantir's statement",
+  "grade": "P1",
+  "track": "what was left out",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.2.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.204.5.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.206.0.pdf",
+    "https://www.kuow.org/npr-news/2026-07-17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir"
+  ],
+  "sha256_transcript": "66dda2118abeb64b0dd89df13ca3d4b1e073e966511c42eac1f15313a2bdf893",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

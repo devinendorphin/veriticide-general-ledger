@@ -1,20 +1,35 @@
-# 06 — TIMELINE
+# TIMELINE
 
-*Chronology of the documented record. Dates from P1/S1 sources in `02`. (~) marks approximate/single-
-sourced.*
-
-| Date | Event | Source grade |
+| Date | What happened | Item |
 |---|---|---|
-| **2013 (~)** | Palantir begins providing ICE with **FALCON** and **Investigative Case Management (ICM)**; used in workplace raids and large-scale enforcement | S1 |
-| **2007–2015** | ICE detains/removes **~2,840 U.S. citizens** (the error-and-database backdrop) | ADV/S1 |
-| **2022-09-26** | Base **ICM** delivery order to Palantir (PIID **70CTD022FR0000170**); total obligation grows to **$150,703,824.61** by 2026 (potential end 2027-09-26) | **P1** (USASpending API) |
-| **2025-04** | **ImmigrationOS** ($30M) added as a reported **enhancement under the ICM vehicle**; prototype due **2025-09-25**, full-capability target **2027** | S1 (Axios/AIC) |
-| **2025-05-01** | Axios/others report the contract and its targeting/self-deportation-tracking scope | S1 |
-| **2025 (mid)** | Congressional oversight: **Menendez** letter; **Goldman/Wyden/Velázquez** demand answers on ICE use of Palantir tech | **P1** |
-| **2025-09-30** | ICE awards Palantir **another ~$30M** for a "voluntary return" program | S1 (Forbes) |
-| **2025-12-09** | Reporting: Palantir contract for **another agency (USCIS)** that works with ICE | S1 (Fortune) |
-| **2026-01** | EFF report: ICE-used Palantir tool **feeds on Medicaid data** (PARTIAL); Biometric Update details **ELITE** probabilistic targeting + the **warrant-standard** problem; ICE agent testimony surfaces | ADV/S1 + testimony |
-| **2026-03-04** | NPR documents the ICE surveillance web and people caught in it | S1 |
-| **(open)** | The contract performance-work-statement, data-source list, error/audit records, confidence-score methodology, and any effective contest mechanism | OPEN — step-one demands |
-
-*Custody: capture run recorded in `05-custody-manifest.md` + `evidence/custody-index.md` (governs).*
+| 2020 | Palantir says it has declined work with ICE's removal branch because of concern for migrants' rights | `records-suit` |
+| 26 Sep 2022 | The present ICE contract with Palantir begins | `contract-record` |
+| Apr 2025 | ICE adds ImmigrationOS to it without seeking other bidders | `contract-record` |
+| Jun 2025 | ICE begins using ELITE, according to DHS | `harm-npr` |
+| 25 Sep 2025 | $29.9 million more, for work that includes ELITE | `elite-guide` |
+| 30 Oct 2025 | Arrests in Woodburn, Oregon | `oregon-ruling` |
+| 2–3 Dec 2025 | ICE officers testify about ELITE | `oregon-ruling` |
+| 29 Dec 2025 | California judge limits Medicaid sharing | `medicaid-orders` |
+| 7 Jan 2026 | ICE receives the Medicaid file. It later goes to the ELITE team and Palantir by chat | `ice-declarations`; `palantir-chat` |
+| 15 Jan 2026 | 404 Media reports on the user guide | `elite-guide` |
+| 28 Jan 2026 | DHS posts its AI list, with ELITE marked not high-impact | `dhs-ai-list` |
+| 13 Feb 2026 | The Electronic Frontier Foundation writes to Palantir about the testimony | `palantir-letter` |
+| 24 Feb 2026 | ICE tells Palantir staff to delete the Medicaid data | `palantir-chat` |
+| 27 Feb 2026 | Oregon judge: ELITE leads are "generally speaking" "not accurate" | `oregon-ruling` |
+| 6 Mar 2026 | Palantir's public letter | `palantir-letter` |
+| 9 Apr 2026 | ICE's first sworn account to the California judge | `ice-declarations` |
+| 14 Apr 2026 | 33 members of Congress write to DHS and ICE | `congress-letter` |
+| 27 May 2026 | The California judge orders records produced | `medicaid-orders` |
+| 29 May 2026 | ICE finds another copy | `ice-declarations` |
+| 4 Jun 2026 | ICE swears that a "comprehensive search" found no more. The records suit is filed the same day | `ice-declarations`; `records-suit` |
+| 5 Jun 2026 | The government hands over the chat that names Palantir | `palantir-chat` |
+| 9 Jun 2026 | The health department sends ICE the same file again, by mistake | `ice-declarations` |
+| 17 Jun 2026 | ICE finds copies held by six more users | `ice-declarations` |
+| 2 Jul 2026 | Written answer: the file went to "the ELITE Team and Palantir" | `palantir-chat` |
+| 8 Jul 2026 | ICE swears it cannot be sure that every copy has been found | `ice-declarations` |
+| 16–17 Jul 2026 | The states file the chat in court. Palantir says the file was purged | `palantir-chat` |
+| 8 Sep 2026 | California judge: no sharing "en masse" | `medicaid-orders` |
+| 23 Oct 2026 | The government's lawyer declines to say more about Palantir's use | `palantir-chat` |
+| 2 Nov 2026 | Oregon judge finds that ICE broke the order | `oregon-ruling` |
+| 11 Dec 2026 | Hearing in California. A ruling is awaited | `medicaid-orders` |
+| 16 Dec 2026 | Congress's auditors find "serious weaknesses" in how ICE protects tax records | `gao-taxpayer` |

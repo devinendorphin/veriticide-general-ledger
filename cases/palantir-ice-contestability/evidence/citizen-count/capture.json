@@ -1,0 +1,14 @@
+{
+  "item_id": "citizen-count",
+  "title": "The figure of 2,840 citizens, corrected",
+  "grade": "S1",
+  "track": "correction",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://tracreports.org/tracatwork/detail/A2831.html",
+    "https://www.americanimmigrationcouncil.org/blog/ice-deport-us-citizens/"
+  ],
+  "sha256_transcript": "2874a98342152192d2ee1e4ac27fc5e3a82c06c5a3662049464341fb78824163",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

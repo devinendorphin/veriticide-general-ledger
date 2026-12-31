@@ -6667,6 +6667,12 @@ Pattern Registry Entry 13 (Eschatological Capture): Palantir is the security-rat
 
 **SUPPLEMENTARY — PALANTIR DUE-PROCESS / CONTESTABILITY GAP REGISTER** *(added 2026-06-28; drawn from the Karp-adversary counterfactual-interview working session, 2026-06-28)*
 
+> **Dated note, 2026-12-31.** The case packet cut from this register was checked against original records and rebuilt (`cases/palantir-ice-contestability/`). Three things here change.
+>
+> 1. **The last column is wrong for ICE.** It says there is no recorded case of Palantir turning down paid work over civil liberties. Palantir wrote to Amnesty International in 2020 that it had "purposefully declined to take on contracts with ERO and CBP", because of concern about rights violations. (ERO is ICE's removal branch. CBP is the border agency.) Palantir now works for ERO.
+> 2. **"Classified/opaque" needs narrowing for ICE.** Officers have testified about the ELITE tool in open court, and a court has written about it. No notice or appeal for the people it points to was found.
+> 3. **The packet no longer rests on the gap alone.** It charges DHS, ICE and Palantir with official accounts of the tool that left out what their own records showed. That includes a Medicaid file that ICE passed to Palantir by chat.
+
 *Build rationale.* A Karp-shaped adversary defeats the weak charge ("Palantir is bad because surveillance/secrecy/power") and the tool/client/policy collapse ("you indict the wrench because you oppose the mechanic"). He does **not** as easily defeat the precise charge: **Palantir is an accountability-foreclosure architecture — charged at the level of missing contestability, not at the level of vibes.** The adversary's strongest concession is itself the build path: "if the accountability path is inadequate, repair the path; do not abolish the instrument." That concession converts the charge from atmospheric to procedural — it demands a per-deployment due-process register rather than a posture about secrecy. (It also forces the framework to distinguish *necessary secrecy* from *accountability foreclosure*: an intelligence service cannot be run as a town hall, and the adversarial check above already grants the legitimate-state-function reading; what follows tests whether any route survives by which the governed can contest being governed through the instrument.)
 
 *The register.* For each deployment class, the contestability question is the same nine-part test; a CONTROL/NULL entry for Palantir would require a documented "yes" with an independent audit path. As of entry date every cell is **structurally foreclosed or undisclosed**, by the classification architecture that is part of the product design rather than an incidental feature.
@@ -9572,6 +9578,8 @@ withdrawn.
 
 *Authorization type assessment:* DIRECT (signed government contract, DHS/ICE) + PERMISSIVE (no accountability requirements imposed by Congress on FALCON deployments despite documented civil liberties concerns raised in public record from at least 2017 forward). The gap between documented harm potential (immigration enforcement against populations not designated as security threats, cross-referenced against commercial data without judicial authorization) and the absence of any public accuracy or error-rate disclosure is the same accountability gap MOVE 5 (bureaucratic abstraction) and the classification architecture are designed to maintain.
 
+
+> **Dated note, 2026-12-31.** FALCON is an older tool. The one now used to find people for arrest is ELITE, paid for under contract 70CTD022FR0000170: $170,765,322.37 so far. The contract was open to bids in 2022 and drew one. The April 2025 addition was given to Palantir without competition. See `cases/palantir-ice-contestability/`.
 ---
 
 **Thread C — Army TITAN and DoD AI Targeting (2018–present)**

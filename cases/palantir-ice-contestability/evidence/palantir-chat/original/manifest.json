@@ -1,0 +1,49 @@
+{
+  "item": "palantir-chat",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "california-v-hhs-ecf-182-1.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.1.pdf",
+      "description": "Declaration of California's lawyer, 16 July 2026",
+      "http_status": 200,
+      "sha256": "84c9f88da00a51d9483b3a9c7843b0737bf0925fb516fdc8c4863907e19db487",
+      "bytes": 141155
+    },
+    "california-v-hhs-ecf-182-2.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.2.pdf",
+      "description": "Exhibit A: ICE chat of 24 February 2026 (an image)",
+      "http_status": 200,
+      "sha256": "f8be74920963d85b6851f583932d502ad6f2c853f92dbca8ac56c127548d5d6a",
+      "bytes": 193016
+    },
+    "california-v-hhs-ecf-182.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf",
+      "description": "The states' brief, 16 July 2026",
+      "http_status": 200,
+      "sha256": "8f0ab92bd2bbdc01dd685b2f7dc8f673c914ea2fdf7783e225c1d0525236dbd1",
+      "bytes": 369270
+    },
+    "california-v-hhs-ecf-204-5.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.204.5.pdf",
+      "description": "The government lawyer's email, 23 October 2026",
+      "http_status": 200,
+      "sha256": "e70c6d8c17d9c2d7bda29d5dc16138317c610cb23643d4fe83d49347837095e4",
+      "bytes": 190010
+    },
+    "california-v-hhs-ecf-206.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.206.0.pdf",
+      "description": "The government's reply brief, 25 November 2026",
+      "http_status": 200,
+      "sha256": "06b5018f64607a13b5a21b2284feabf12a63e3f2146d3a6fb67dae4f194d01fc",
+      "bytes": 296356
+    },
+    "npr-2026-07-17.html": {
+      "source_url": "https://www.kuow.org/npr-news/2026-07-17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir",
+      "description": "NPR, with Palantir's statement",
+      "http_status": 200,
+      "sha256": "ae8bbe3f3edf23e212d172acc60346ce7ef5ed2581d7bd8e37efb6c38b9b5a64",
+      "bytes": 158426
+    }
+  }
+}

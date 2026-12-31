@@ -1,0 +1,13 @@
+{
+  "item_id": "gao-taxpayer",
+  "title": "Congress's auditors on ICE and tax records, 16 December 2026",
+  "grade": "S1 (report of a P1)",
+  "track": "a second set of records",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/"
+  ],
+  "sha256_transcript": "457f8180d0fb3f41a39183a39cfa427a47b0e939552350f50843565a028924c4",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

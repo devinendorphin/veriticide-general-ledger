@@ -6,17 +6,18 @@
   "captured_at": "2026-06-30T21:23:32.388541Z",
   "bears_date": "2026-01-00",
   "grade": "ADV/S1 (EFF report)",
-  "track": "NULL/PARTIAL \u2014 Medicaid-data feed",
+  "track": "NULL/PARTIAL — Medicaid-data feed",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "377e22317b562e81d9ce1fdaacc7325343c493f4edd0b82c64e2655c674d069c",
+  "sha256_transcript": "b28b8b31fe5c952298080f7d86336540440001b054b74dd60ecc78d918c326d8",
   "custodians": [
-    "devinendorphin/veriticide-general-ledger (git) \u2014 integrity records",
-    "Internet Archive / Wayback (Save Page Now) \u2014 1 snapshot(s), independent third party",
-    "Google Drive: the veriticide suite/case-evidence/palantir-ice-contestability (https://drive.google.com/drive/folders/1RFsfNbY24BCftXkqj2tjFH9HhOD0NvDy) \u2014 custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
+    "devinendorphin/veriticide-general-ledger (git) — integrity records",
+    "Internet Archive / Wayback (Save Page Now) — 1 snapshot(s), independent third party",
+    "Google Drive: the veriticide suite/case-evidence/palantir-ice-contestability (https://drive.google.com/drive/folders/1RFsfNbY24BCftXkqj2tjFH9HhOD0NvDy) — custody receipt; raw original/* via operator rclone sync (backup-to-drive.sh)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s); off-platform backup OPEN.",
   "notes": "Reported expansion of data fusion; filed PARTIAL.",
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "verified_at": "2026-07-02T08:56:09.891235Z",
-  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive."
+  "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 377e22317b562e81d9ce1fdaacc7325343c493f4edd0b82c64e2655c674d069c"
 }

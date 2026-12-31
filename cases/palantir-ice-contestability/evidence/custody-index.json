@@ -1,20 +1,52 @@
 {
-  "generated": "2026-07-02",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 10,
+  "item_count": 22,
   "custody_states": {
+    "HASHED-PENDING-BACKUP": 18,
     "VERIFIED": 3,
-    "HASHED-PENDING-BACKUP": 6,
     "LOCATOR-VERIFIED": 1
   },
   "items": [
+    {
+      "item_id": "citizen-count",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "correction",
+      "source_url": [
+        "https://tracreports.org/tracatwork/detail/A2831.html",
+        "https://www.americanimmigrationcouncil.org/blog/ice-deport-us-citizens/"
+      ],
+      "sha256_transcript": "2874a98342152192d2ee1e4ac27fc5e3a82c06c5a3662049464341fb78824163"
+    },
+    {
+      "item_id": "congress-letter",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "whether anyone can check",
+      "source_url": [
+        "https://goldman.house.gov/sites/evo-subsites/goldman.house.gov/files/evo-media-document/final-april-2026-letter-to-dhs-ice-re-oversight-of-palantir-data-surveillance-contracts.pdf"
+      ],
+      "sha256_transcript": "459a7817254d3df6c98617c24b5ab9c94ff1b54ce1881f04f51efcb33fa302af"
+    },
     {
       "item_id": "contestability",
       "grade": "S1 (journalism) + court testimony",
       "custody_state": "VERIFIED",
       "track": "contestability failure \u2014 ELITE scores vs warrant standard",
       "source_url": "https://www.biometricupdate.com/202601/ice-using-data-and-probability-to-decide-where-to-detain-and-arrest-people",
-      "sha256_transcript": "b5b524a32dfafbafed92650691ef94023c6d92300f322e00313fbd35f0082af0"
+      "sha256_transcript": "27e642385dac8331722a797c358aab686ec115d6f3f59837d0bd2f655eef1e2d"
+    },
+    {
+      "item_id": "contract-record",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "the instrument",
+      "source_url": [
+        "https://iptp-production.s3.amazonaws.com/media/documents/2025.04.17_ICE_Limited_Sources_Justification_for_70CTD022FR0000170.pdf",
+        "https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730/"
+      ],
+      "sha256_transcript": "615f61764be3461d62f090ea2088516dfa329011558aca6df6f98ffc4bcf7f2f"
     },
     {
       "item_id": "contract",
@@ -22,7 +54,7 @@
       "custody_state": "VERIFIED",
       "track": "authorization/instrument \u2014 the ICE sole-source award",
       "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730",
-      "sha256_transcript": "ab9fbaace817627be5625d90410ab581257c46c43184a40cad72f8091449274d"
+      "sha256_transcript": "45fe4672d745813e416e46846139c79d84b1346f4eacdb202d02ca24a38c185f"
     },
     {
       "item_id": "counter-register",
@@ -30,7 +62,39 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "counter-register + charge aggregator",
       "source_url": "https://www.aclu.org/news/privacy-technology/palantir-deportation-roundup",
-      "sha256_transcript": "da0be6fc7761ad3842e7253cea4b545edcb0ef9879e2307e41d3fb7d0ed7306b"
+      "sha256_transcript": "bcb728f09987843cd6d973bdf4c2667134db347e80263b3903ee666ba6a60ff8"
+    },
+    {
+      "item_id": "dhs-ai-list",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "what the public was told: DHS",
+      "source_url": [
+        "https://www.dhs.gov/ai/use-case-inventory/ice",
+        "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+        "https://fedscoop.com/dhs-ai-inventory-mobile-fortify-palantir/"
+      ],
+      "sha256_transcript": "2f8c94835885efcce954f3478ad8cd7ca57765795d0e54401e38eee6d03233d9"
+    },
+    {
+      "item_id": "elite-guide",
+      "grade": "S1 + embedded P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "the instrument",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.156.5.pdf"
+      ],
+      "sha256_transcript": "2e1bf0b154c4680edd47564c0d215a172fdc6153b840cc05411126819e040646"
+    },
+    {
+      "item_id": "gao-taxpayer",
+      "grade": "S1 (report of a P1)",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "a second set of records",
+      "source_url": [
+        "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/"
+      ],
+      "sha256_transcript": "457f8180d0fb3f41a39183a39cfa427a47b0e939552350f50843565a028924c4"
     },
     {
       "item_id": "harm-citizen-suit",
@@ -38,7 +102,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "harm specimen \u2014 U.S. citizen wrongful arrest",
       "source_url": "https://www.aclusocal.org/press-releases/us-citizen-unlawfully-arrested-handcuffed-and-jailed-ice-sues-government/",
-      "sha256_transcript": "1b64a92f8aa1c11b56843393fe36a718f766544b2b27d575bdda68470ad3a7cc"
+      "sha256_transcript": "4018d3021d06862973ba93dad4cfa5d183231cc69915a41879936f7f7cc88b4f"
     },
     {
       "item_id": "harm-npr",
@@ -46,7 +110,24 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "harm pathway \u2014 people caught in the surveillance web",
       "source_url": "https://www.npr.org/2026/03/04/nx-s1-5717031/ice-dhs-immigrants-surveillance-confrontation-deportation-mobile-fortify",
-      "sha256_transcript": "849385241e31edf5c3cec0d738afc8d5f7b478dbfaea36993e8f47a53fce0c0d"
+      "sha256_transcript": "bda8b7114f8dfc41d8816fce0beb36a898cd4f96276aa6914bd1af83b4ab45c0"
+    },
+    {
+      "item_id": "ice-declarations",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "what the court was told",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.4.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.3.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.167.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.172.1.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.2.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.181.1.pdf"
+      ],
+      "sha256_transcript": "ba8e78ae8da3ac6287f9ca207cc534ba79b439decdd1688c01db579d3040ea94"
     },
     {
       "item_id": "instrument-scope",
@@ -54,7 +135,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "instrument scope \u2014 data fusion + functions",
       "source_url": "https://www.americanimmigrationcouncil.org/blog/ice-immigrationos-palantir-ai-track-immigrants/",
-      "sha256_transcript": "339a5f343e98b1fa8c2bd1836b9c78a986d1abcda10ac1c52b7484580735fd3b"
+      "sha256_transcript": "d7b029817054110739465e069a870477dd55146c6cf46e3de14baa0e1d173692"
     },
     {
       "item_id": "medicaid-feed",
@@ -62,7 +143,30 @@
       "custody_state": "VERIFIED",
       "track": "NULL/PARTIAL \u2014 Medicaid-data feed",
       "source_url": "https://www.eff.org/deeplinks/2026/01/report-ice-using-palantir-tool-feeds-medicaid-data",
-      "sha256_transcript": "377e22317b562e81d9ce1fdaacc7325343c493f4edd0b82c64e2655c674d069c"
+      "sha256_transcript": "b28b8b31fe5c952298080f7d86336540440001b054b74dd60ecc78d918c326d8"
+    },
+    {
+      "item_id": "medicaid-orders",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "the rule",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.148.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.171.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.196.0.pdf"
+      ],
+      "sha256_transcript": "7a94e02b4aed4db1ef0f351f73798bdc1264f66e560a1183c9c903abec9a1186"
+    },
+    {
+      "item_id": "oregon-ruling",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "use in the field",
+      "source_url": [
+        "https://innovationlawlab.org/sites/default/files/2026-02/MJMA%20Dkt%2088%20Opinion%20on%20PI.pdf",
+        "https://www.courthousenews.com/wp-content/uploads/2026/11/mjma-wamsley-order-nov-2.pdf"
+      ],
+      "sha256_transcript": "3778b1c639cac37c177f4dde7437968cc5cb1513c9a8d2b229ede498210e9b4f"
     },
     {
       "item_id": "oversight-goldman",
@@ -70,7 +174,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "recognition-live \u2014 Goldman/Wyden/Velazquez demand",
       "source_url": "https://goldman.house.gov/media/press-releases/goldman-wyden-velazquez-demand-answers-ice-use-palantir-developed-technologies",
-      "sha256_transcript": "bc5eda4060c94b7dd8d30bf935707497879d3797e9304b9273f2978124ea3e52"
+      "sha256_transcript": "e917cebdd540324a26fe236eccd7953f75135cec676e8d856cc54f4ab4d68fe0"
     },
     {
       "item_id": "oversight-menendez",
@@ -78,7 +182,22 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "authorization/foreseeability \u2014 congressional oversight",
       "source_url": "https://menendez.house.gov/imo/media/doc/palantir_letter.pdf",
-      "sha256_transcript": "ea43a123b5af7b1b4e419afc715e917c2fccfc26605d2c273afb3b73be0c950c"
+      "sha256_transcript": "2c9de23399af13bf882b40494b6df8be961425ea3391e3c8785e096e9e0ce42f"
+    },
+    {
+      "item_id": "palantir-chat",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "what was left out",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.1.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.2.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.204.5.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.206.0.pdf",
+        "https://www.kuow.org/npr-news/2026-07-17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir"
+      ],
+      "sha256_transcript": "66dda2118abeb64b0dd89df13ca3d4b1e073e966511c42eac1f15313a2bdf893"
     },
     {
       "item_id": "palantir-defense",
@@ -86,7 +205,28 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "counter-register (first-party) \u2014 the neutral-tool defense",
       "source_url": "https://blog.palantir.com/correcting-the-record-response-to-the-eff-january-15-2026-report-on-palantir-4b3a12536cd2",
-      "sha256_transcript": "63e5ac4f9a1fecc7fa58d03d4fda0777ba9f223e0b533d3a41944a3e8c3532ac"
+      "sha256_transcript": "f1a5856028846b0e248a9db95c4557d8af879d8b753b5f6a8f8b5350425f5d55"
+    },
+    {
+      "item_id": "palantir-letter",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "what the public was told: Palantir",
+      "source_url": [
+        "https://www.eff.org/files/2026/04/20/response_letter_from_palantir_technologies_inc_6_march_2026_0.pdf",
+        "https://www.eff.org/files/2026/04/20/letter_from_cindy_cohn_electronic_frontier_foundation_feb._13_2026_0.pdf"
+      ],
+      "sha256_transcript": "bbbf834a013ca1989fd529b9d430323362c74bedbc7bc1b432f5dfa2b5beca1f"
+    },
+    {
+      "item_id": "records-suit",
+      "grade": "P1 for the filing",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "whether anyone can check",
+      "source_url": [
+        "https://www.justfutureslaw.org/s/jfl-complaint-ice-1.pdf"
+      ],
+      "sha256_transcript": "30d82754b834bb259b4088db00a080229e48697170926dacc7e57b1a8615fb3b"
     }
   ]
 }

@@ -1,0 +1,63 @@
+{
+  "item": "ice-declarations",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "california-v-hhs-ecf-155-4.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.4.pdf",
+      "description": "Declaration of an ICE section chief, 9 April 2026",
+      "http_status": 200,
+      "sha256": "80dee6910a3bc9108d49405da6f1fca14c2071f59f2c4e98044e058131ae7086",
+      "bytes": 262752
+    },
+    "california-v-hhs-ecf-155.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.0.pdf",
+      "description": "The government's brief, 9 April 2026",
+      "http_status": 200,
+      "sha256": "6bc0e2e73541de668a637c6861d40bceea2946d0c05921e0215e9ba07590010d",
+      "bytes": 177956
+    },
+    "california-v-hhs-ecf-155-3.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.3.pdf",
+      "description": "Declaration of a Medicaid agency official, 9 April 2026",
+      "http_status": 200,
+      "sha256": "26d5da5a7c6ad9d0d6417d85ece318dd1af58565371d7eb45af841aaa4a2da36",
+      "bytes": 199623
+    },
+    "california-v-hhs-ecf-167.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.167.0.pdf",
+      "description": "Joint report, 11 May 2026",
+      "http_status": 200,
+      "sha256": "713da5ef724119e128b30473a777e04d43076f8917f6a9bb614bd89fdbce1539",
+      "bytes": 187130
+    },
+    "california-v-hhs-ecf-172-1.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.172.1.pdf",
+      "description": "Updated declaration, 4 June 2026",
+      "http_status": 200,
+      "sha256": "e73e772a92cdaf66ac6f8b4dd2d8adf2eadf1033279c3a614f2d2c11f7d89ae6",
+      "bytes": 149891
+    },
+    "california-v-hhs-ecf-180.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.0.pdf",
+      "description": "Notice to the court, 7 July 2026",
+      "http_status": 200,
+      "sha256": "344c0c8a9eef9f459bb1042d8f567b3106ce26cb29c6e775286eecdfa97e3add",
+      "bytes": 133320
+    },
+    "california-v-hhs-ecf-180-2.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.2.pdf",
+      "description": "Third declaration, 7 July 2026",
+      "http_status": 200,
+      "sha256": "edad9cd7c6cdacc6b8787359e565207e15545df6fa0194316d9ee918a7ddf1c2",
+      "bytes": 270636
+    },
+    "california-v-hhs-ecf-181-1.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.181.1.pdf",
+      "description": "Fourth declaration, 8 July 2026",
+      "http_status": 200,
+      "sha256": "5bb7ba6401f46e8867501621f1c4eb13c15e7ca51f15422a87ae67a1128ce395",
+      "bytes": 313389
+    }
+  }
+}

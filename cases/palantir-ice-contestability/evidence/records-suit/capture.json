@@ -1,0 +1,13 @@
+{
+  "item_id": "records-suit",
+  "title": "Just Futures Law v. DHS, 1:26-cv-01987 (D.D.C.), complaint of 4 June 2026",
+  "grade": "P1 for the filing",
+  "track": "whether anyone can check",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.justfutureslaw.org/s/jfl-complaint-ice-1.pdf"
+  ],
+  "sha256_transcript": "30d82754b834bb259b4088db00a080229e48697170926dacc7e57b1a8615fb3b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

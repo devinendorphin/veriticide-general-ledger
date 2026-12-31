@@ -1,0 +1,21 @@
+{
+  "item": "citizen-count",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "trac-at-work-a2831.html": {
+      "source_url": "https://tracreports.org/tracatwork/detail/A2831.html",
+      "description": "Syracuse University's TRAC, reprinting the Los Angeles Times",
+      "http_status": 200,
+      "sha256": "4576459e42f457003ce70ef90b7f25899823ac99790e1450db731eedae398509",
+      "bytes": 7662
+    },
+    "aic-ice-deport-us-citizens.html": {
+      "source_url": "https://www.americanimmigrationcouncil.org/blog/ice-deport-us-citizens/",
+      "description": "American Immigration Council",
+      "http_status": 200,
+      "sha256": "2787804385afe20166c8ae9acdd2d6326c04b515c32cbdcc7f3bbb1747f67e94",
+      "bytes": 222762
+    }
+  }
+}

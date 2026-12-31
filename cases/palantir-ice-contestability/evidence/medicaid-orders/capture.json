@@ -1,0 +1,15 @@
+{
+  "item_id": "medicaid-orders",
+  "title": "California v. HHS, 3:25-cv-05536 (N.D. Cal.): the limits on Medicaid data",
+  "grade": "P1",
+  "track": "the rule",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.148.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.171.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.196.0.pdf"
+  ],
+  "sha256_transcript": "7a94e02b4aed4db1ef0f351f73798bdc1264f66e560a1183c9c903abec9a1186",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

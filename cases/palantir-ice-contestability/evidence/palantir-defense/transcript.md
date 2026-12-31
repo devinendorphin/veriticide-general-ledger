@@ -13,3 +13,5 @@ This is the **D-1 neutral-tool defense in Palantir's own words** (03-adversarial
 strongest counter-register and is logged first-party, not second-hand. It does not close the
 contestability gap (a subject still cannot inspect/correct the determination) — but it is the
 respondent's actual position, preserved.
+
+**Dated note, 2026-12-31.** The page refused a fresh download, so these quotes could not be checked again. The packet now relies on Palantir's letter of 6 March 2026, which is held and says more (`palantir-letter`).
