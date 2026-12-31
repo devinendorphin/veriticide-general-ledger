@@ -1,0 +1,19 @@
+{
+  "item_id": "outside-tests-2025-2026",
+  "title": "Outside tests of Grok's political lean, for and against",
+  "grade": "S1; preprints and vendor posts, none peer-reviewed as held. Digg and abit are S2",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://arxiv.org/pdf/2609.23039",
+    "https://arxiv.org/pdf/2605.22771",
+    "https://www.promptfoo.dev/blog/grok-4-political-bias/",
+    "https://www.yahoo.com/news/politics/articles/study-finds-grok-stands-political-185334454.html",
+    "https://abit.ee/en/artificial-intelligence/study-grok-shows-bias-toward-elon-musk-but-only-in-russian",
+    "https://digg.com/tech/zwjldshw",
+    "https://platform.claude.com/docs/en/release-notes/system-prompts"
+  ],
+  "sha256_transcript": "a996676d78a135780dd0cfc40e214d72728678712267fc238b8309ea7ee6e556",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "file": "fortune-2025-02-24.html",
+    "source_url": "https://fortune.com/2025/02/24/xai-chief-engineer-blames-former-openai-employee-grok-blocks-musk-trump-misinformation",
+    "sha256": "35f9b6078caa103a10da6fc959ef6d01717a7f178ccab1b2fbfb1f670a355680",
+    "bytes": 455152,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gizmodo-2025-06-18.html",
+    "source_url": "https://gizmodo.com/elon-says-hes-working-to-fix-grok-after-ai-disagrees-with-him-on-right-wing-violence-2000617420",
+    "sha256": "659cf5592927b9ec1afe6ac783ac7c769b7168caa39bf6ebc4dbc2fe77255df6",
+    "bytes": 232843,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "willison-2025-07-12.html",
+    "source_url": "https://simonwillison.net/2025/Jul/12/grok/",
+    "sha256": "1bd8dc7e0879879f82a517dc96eaa19fda0f7e3893439364888672d244e1eabb",
+    "bytes": 15030,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "sfist-2025-09-02.html",
+    "source_url": "https://sfist.com/2025/09/02/report-groks-responses-have-indeed-been-getting-more-right-wing-just-like-elon-musk/",
+    "sha256": "2eabf1d69b8cb8bb2002007d6a05e942a46d7d18690f2d3b46ecc5f982af8ed9",
+    "bytes": 51193,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "heise-2025-09-03.html",
+    "source_url": "https://heise.de/-10629827",
+    "sha256": "7b9c2a1f4d07197e339d8b71e3e276a65c0d2dd5594ad51fe3efe31591bc6963",
+    "bytes": 203505,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "engadget-2025-11-20.html",
+    "source_url": "https://www.engadget.com/ai/elon-musk-blames-adversarial-prompting-after-grok-spewed-embarrassing-sycophantic-praise-235157807.html",
+    "sha256": "5605bf252a369551f6db84283dec977ae0ba05b2925e62b108e87087b31c3f85",
+    "bytes": 62648,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "foxnews-2026-03-02.html",
+    "source_url": "https://www.foxnews.com/politics/musk-xai-tout-newest-grok-update-as-only-non-woke-platform-citing-answers-to-key-questions.print",
+    "sha256": "75ac3bfc4ce8ae19ce640c3210b15dfc5c8b3f291e2223ea073dd80ed8580f1e",
+    "bytes": 154543,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "willison-grok-tag.html",
+    "source_url": "https://simonwillison.net/tags/grok/",
+    "sha256": "71ca22b89f1c596b5ba88c10fc7642ea256adfb38994295892df69f72346ecdd",
+    "bytes": 55133,
+    "captured_at": "2026-12-30"
+  }
+]

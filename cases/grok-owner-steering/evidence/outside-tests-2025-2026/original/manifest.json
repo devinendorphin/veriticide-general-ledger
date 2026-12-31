@@ -1,0 +1,51 @@
+[
+  {
+    "file": "purdue-2609-23039.pdf",
+    "source_url": "https://arxiv.org/pdf/2609.23039",
+    "sha256": "27eb4c67cb66ad2218153d83dc4cf285ff2c3bcbc879a00ca0ab496f8b90e24b",
+    "bytes": 2289575,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "cais-2605-22771.pdf",
+    "source_url": "https://arxiv.org/pdf/2605.22771",
+    "sha256": "7ca6c6550a85df1e38e0e5e974ca43299f3c9677ef2e8580a0c333ba1e4ba30e",
+    "bytes": 3521754,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "promptfoo-2025-07.html",
+    "source_url": "https://www.promptfoo.dev/blog/grok-4-political-bias/",
+    "sha256": "8b694acaf7fb10fb982968ac10a6df91b956eb67c66a3a15bd481290ad65d0ab",
+    "bytes": 120032,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "yahoo-2026-10-23.html",
+    "source_url": "https://www.yahoo.com/news/politics/articles/study-finds-grok-stands-political-185334454.html",
+    "sha256": "ff17d4893f21a0392fb9bd185b24e96e95408c6447b1da3c34cd32d079a0b316",
+    "bytes": 501772,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "abit-greatest-person.html",
+    "source_url": "https://abit.ee/en/artificial-intelligence/study-grok-shows-bias-toward-elon-musk-but-only-in-russian",
+    "sha256": "9bc2bef0811f3279da5e77926b4edc48e34e5cbe689450cb85b561ab9c8535d0",
+    "bytes": 75424,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "digg-2026-07.html",
+    "source_url": "https://digg.com/tech/zwjldshw",
+    "sha256": "fa23934b6f5e2e9057e30f4b30997b0dd31fa6750c62ee4130aa0c369e35e3fb",
+    "bytes": 226853,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "anthropic-system-prompts.html",
+    "source_url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
+    "sha256": "0b1df09956770d5dd62ccabe9d4964d0781969a7cd68fad003231e352f955f9a",
+    "bytes": 584329,
+    "captured_at": "2026-12-30"
+  }
+]

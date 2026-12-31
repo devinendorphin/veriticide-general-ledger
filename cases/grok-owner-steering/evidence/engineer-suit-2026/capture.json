@@ -1,0 +1,16 @@
+{
+  "item_id": "engineer-suit-2026",
+  "title": "A former xAI engineer's lawsuit and testimony about Grok's bias",
+  "grade": "P1 as a court filing; its content is allegation, P2",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://sanfordheisler.com/wp-content/uploads/2026/06/2026-06-09-Complaint-Kim-v.-xAI-and-SpaceX.pdf",
+    "https://betanyc.github.io/hearings-transcripts/council/2026-10-16-technology-ai/transcript/transcript-clean.txt",
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+    "https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/"
+  ],
+  "sha256_transcript": "5071122245d5f219987539984de86aab164a91c4d842ce9df72efe1fc456f73b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "kim-complaint.pdf",
+    "source_url": "https://sanfordheisler.com/wp-content/uploads/2026/06/2026-06-09-Complaint-Kim-v.-xAI-and-SpaceX.pdf",
+    "sha256": "67748701b54cdfcffe44772809a745bbb39435dab633dd2d0f3e777a894a0f00",
+    "bytes": 528117,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "nyc-hearing-2026-10-16.txt",
+    "source_url": "https://betanyc.github.io/hearings-transcripts/council/2026-10-16-technology-ai/transcript/transcript-clean.txt",
+    "sha256": "72f128fb51c85e869b4eb84e104a5dfc3d3dd8a7eb28971e9accd0c13cd65807",
+    "bytes": 110581,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "ri-doc-1.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+    "sha256": "5920898010259e3036e7a0f454f773f20a872952c22f24c3a369f3073f8b7f67",
+    "bytes": 686490,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fortune-2026-12-18.html",
+    "source_url": "https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/",
+    "sha256": "4eafb5e6e0148a4b74dbc26254b60a689ae0cf449be4e46a466113e938893e79",
+    "bytes": 462615,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -58,6 +58,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The Anthropic silent-safeguards packet's v0.2 missed things on both sides.** It held the system card and did not read its section on the model, which names these "competitive use safeguards" and says the model raised concerns before launch. It also said the end date was not known, when an Anthropic employee had given it in public, and left out Anthropic's admission of 18 December.
 - **The OpenAI safety-dismissals packet's v0.2 said no sworn evidence was held.** Three declarations had been public for two weeks. That favored OpenAI. It also wrote that OpenAI had asked to see messages with "the investigators", when the person was the suspected source of a press leak. That disfavored OpenAI. It gave the date as 1 October; the three were told on 30 September.
 - **The Anthropic internal-dissent packet's v0.2 rested on a promise that had been withdrawn.** The policy dropped it in February 2026, on a page the packet already cited. It also used a promotion as evidence against retaliation, and the promotion came before the memo at issue. Both favored Anthropic. It under-described two things that help Anthropic: the published internal review with written answers, and the stronger duties in the new policy.
+- **The Grok packet's v0.2 said that an instruction was removed, and it came back a week later.** xAI's public log shows it. That error favored xAI. The packet also called the February 2025 instruction hidden, when users could read it, and that error was against xAI.
 
 ## Next
 

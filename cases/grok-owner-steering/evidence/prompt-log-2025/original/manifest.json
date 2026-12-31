@@ -1,0 +1,16 @@
+[
+  {
+    "file": "grok-prompts.bundle",
+    "source_url": "https://github.com/xai-org/grok-prompts",
+    "sha256": "55ec942f6badfe460d888f7b09119d45c104995a0119f14748759b3cab51953b",
+    "bytes": 35414,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "grok-prompts-log.txt",
+    "source_url": "https://github.com/xai-org/grok-prompts",
+    "sha256": "aeb7f97d00475349dbba9e27f6c1868a6a4f01fb06b3ee4968d5b8f9f2885865",
+    "bytes": 96967,
+    "captured_at": "2026-12-30"
+  }
+]

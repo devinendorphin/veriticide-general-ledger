@@ -1,0 +1,16 @@
+{
+  "item_id": "model-cards-2025-2026",
+  "title": "xAI's own model cards, and what they say about political bias",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://data.x.ai/2025-08-20-grok-4-model-card.pdf",
+    "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf",
+    "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf",
+    "https://media.x.ai/v1/website/4p5-5184fdf9.pdf"
+  ],
+  "sha256_transcript": "11426172aa0a02706dc5ba790b66877f076f2a00d9c97452d2c18b5e73e5aeb3",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

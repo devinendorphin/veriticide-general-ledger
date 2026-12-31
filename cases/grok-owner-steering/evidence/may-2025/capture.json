@@ -10,7 +10,7 @@
     "https://www.theregister.com/2025/05/16/grok_white_genocide_ai",
     "https://www.nbcnews.com/news/amp/rcna207222"
   ],
-  "sha256_transcript": "0435a247226b25561d104284be0362f4d2c176259bf730bef11648707925c14a",
+  "sha256_transcript": "78d4dd5570b8ed4b4be39c7d4f48695e57fcef2029bf496e200cf3cce5b568c4",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 2 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",

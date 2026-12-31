@@ -1,0 +1,14 @@
+{
+  "item_id": "prompt-log-2025",
+  "title": "xAI's public log of Grok's instructions, May to November 2025",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://github.com/xai-org/grok-prompts",
+    "https://github.com/xai-org/grok-prompts"
+  ],
+  "sha256_transcript": "7db384e513119214ae694ace7a89d67f8f57cdfbebf34a2ed05585c254e485fe",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
