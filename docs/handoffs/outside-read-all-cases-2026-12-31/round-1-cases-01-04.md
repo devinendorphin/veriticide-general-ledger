@@ -47,6 +47,8 @@ An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were cor
 
 **Round 7 is also back.** That reader had the earlier versions of Cases 25–28, and all four were corrected after it. None of them charges a tier now. Case 25 is two separate records, Case 26 is three, and Case 28 is three individual records with a shared timeline.
 
+**Tier 4 was tested again after Round 8.** Some AI companies had been cleared because of what they did afterward, and the government had not been. One written test now covers all 28 cases (`docs/tier4-correction-environment-test-2026-12-31.md`). Fourteen cases are Tier 4 candidates and five are charged. Where the notes above on Rounds 5 to 7 say that a case has no tier, this replaces them.
+
 ## How to work
 
 Go in rounds of four cases, in the order below. **Do one round per reply, then stop.** The operator will say "next". Do not summarize a case that you have not read in full. If you can open only part of this file, say which part.
@@ -107,7 +109,7 @@ These come from the project. They are proposals, not law, and you owe them no de
 | **Veriticide** | The project's word for making a real harm hard to see, name, prove or stop while it is happening |
 | **The Convention, Art. II** | A model treaty the project wrote. It is not in force anywhere. Its basic offense has three elements: (a) an instrument that produces plausible justifications at scale, (c) a pattern the actor could see, (d) knowledge. Element (b), use of people's own words without consent, makes it worse |
 | **Tiers 1–6** | 1: a system is made to act against its own rules. 2: it is built from people's work without consent and turned on them. 3: a group is reduced and the reduction is called a benefit. 4: society's shared ability to notice such harm is damaged. 5: the living world is damaged and this is called saving it. 6: whole worlds of life are declared empty and used up |
-| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm |
+| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm, keeping from them the facts they asked for or were owed, misleading them, or punishing those who speak. "Candidate" means that a loss to someone who was checking is shown and something else is still missing |
 | **The six moves** | 1 calling it care. 2 stating a verdict as if it needed no proof. 3 disqualifying whoever objects. 4 a claim nothing could disprove. 5 euphemism. 6 calling it a benefit |
 | **SPECIMEN / CONTROL / NULL** | An example of the pattern / a similar act that is not one / no moves found |
 | **INSTRUMENT** | A system or office whose design does the work |
@@ -192,6 +194,8 @@ PEPFAR is the U.S. program that pays for HIV treatment abroad. USAID was the age
 **USAID's leaders were warned in writing that people would die. By the account of the official in charge of its health work, DOGE turned off the payment system. The instruction to check for lifesaving waivers then left the cancellation lists, days after a DOGE staff member told the health bureaus not to run their own reviews first. Musk told the public that Ebola funding was back on when, by the same account, USAID's Ebola partners still could not get paid. The payment logs, the cancellation lists and the emails would show who did this and what they knew. They must be kept and audited.**
 
 **Tier 3 (Subgraph Erasure):** support that a population depended on was withdrawn, while the public was told that it was waste, or that it was still running.
+
+**Tier 4 is a candidate, correction-environment form,** for the checks. USAID's health bureau was flagging lifesaving awards on the lists. It was told not to run its own reviews before acting, and later lists dropped the instruction to check for waivers. Both rest on one official's account.
 
 **A separate question, about money and not about patients:** DOGE published savings that the government's auditor could not reconstruct, and the auditor's questions were not answered.
 
@@ -2487,7 +2491,7 @@ It also says where the duty can be enforced. The law "creates an obligation to C
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Reasons not delivered to the body owed them. The word used before was "concealment", which adds a purpose that is not shown | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
+| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | **Reasons withheld from Congress, the body owed them.** The law required them. The President had given notice in 2020, the council's chair quoted the rule that night, and senators of both parties asked in writing four days later. For the eight who sued, the government lists it as undisputed that none were given (act 4). It was done again in October (act 6). Why they were withheld is **U** | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
 | 2 | The reason in the emails, "changing priorities" | Move 5: a generic phrase where the statute asks for case-specific reasons | Doc. 66-1, ¶¶ 31–45, undisputed [P1] |
 | 3 | The reason given to the press: "a very common thing to do", and unnamed people thought unnamed inspectors general "were unfair" or "were not doing the job" | An accusation made in public, and never put in the written form that would let Congress test it | Doc. 14-5, p. 3 [P1] |
 | 4 | For the eight plaintiffs, no reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |
@@ -2953,6 +2957,9 @@ The admitted silence, from a President who had given notice before. The same thi
 | Notice to Congress before removal | Given in 2020. Not given for the 17 in 2025 | Given by President Obama in 2009 and President Biden in 2024 |
 | Case-specific reasons | None sent to Congress for the plaintiffs | In 2024: an investigating committee had found "credible evidence" of abuse of staff. Senator Grassley still objected that the notice lacked detail. The same rule applies to that notice |
 | Reasons supplied late | Would answer the charge | Same |
+| **Against `cases/openai-safety-dismissals/`** | Reasons owed by law, admitted not to have been given, three times. Successors later confirmed. **Charged** | Three dismissals on one day, on grounds disputed under oath. Outside assessors later signed. **Candidate** |
+
+Later repair counts the same for both and clears neither (`docs/tier4-correction-environment-test-2026-12-31.md`).
 
 ##### Open
 

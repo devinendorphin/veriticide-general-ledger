@@ -30,7 +30,7 @@
 
 **xAI sold Grok as truth-seeking. It admitted that Grok took its preferences from its makers' public remarks, and outside testers saw it look up its owner's posts. It gave Grok instructions to stop this. Then its public record of instructions ended in November 2025, and its next two model cards had no measure of political bias. So xAI's public record does not show whether the problem went away.** The bias score would not have shown it either: it measures even treatment of politics, and not deference to the owner. What would show it is the same set of questions, asked of each version, with and without a mention of the owner.
 
-**Tier 4 (Veriticide) is a candidate only, correction-environment form.** People ask Grok whether things on X are true. No lasting damage is shown. **Tier 1 is not charged.**
+**Tier 4 (Veriticide) is a candidate only, correction-environment form.** People ask Grok whether things on X are true. It goes no higher because the people affected are the public in general, and no one who was checking is shown to have been refused. **Tier 1 is not charged.**
 
 Not charged: that an owner wants his product to have a point of view, that Musk criticized Grok, that the bias score was left out in order to hide it, that Musk ordered either unannounced instruction, that xAI meant Grok 4 to search for him, that the July posts were intended, or that Kim was fired for his findings.
 
@@ -63,3 +63,5 @@ Not charged: that an owner wants his product to have a point of view, that Musk 
 *v0.4, 2026-12-31. Corrected after an outside read (`docs/external-review-2026-12-31-all-cases-round-4-disposition.md`). The charge is narrowed to what the public can no longer check. The log and the missing score are no longer called "withholding". Added: the Grok 4.20 card, which v0.3 said could not be found, the instruction meant to correct the problem, and a table on intent.*
 
 *v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** the charge page said that the records which would show whether the fix worked had "ended or changed". The bias score never measured that. And one changed answer the day after a promise is rated plausible, not likely*
+
+*v0.6, 2026-12-31. The reason for stopping at a candidate is changed to match one written test for all cases (`docs/tier4-correction-environment-test-2026-12-31.md`). "Lasting damage" is no longer asked of any case. The result is the same.*

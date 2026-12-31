@@ -2703,6 +2703,8 @@ What would convert to stronger evidence: The subject's own posts from the releva
 
 > **DATED NOTE, 2026-12-31** (`cases/doge-usaid-pepfar/` v0.3, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Mr. Enrich answered the email of 11 February by offering to stop the bureau reviews "if told to", and says that no reply came. No order to stop checking for exempt aid is shown.
 
+> **DATED NOTE, 2026-12-31** (`cases/doge-usaid-pepfar/` v0.4, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the removal of the checks. Tier 3 stays charged.
+
 **Cold extract:** A narrowed, prosecutable pilot dossier built from this cluster — the "knife" to this cathedral — lives at `cases/doge-usaid-pepfar/`. It reduces this material to one protected population, one instrument, one authorization chain, and one harm pathway, and produces the six cold extracts (charge theory, evidence matrix, source bundle, adversarial check, falsification memo, custody manifest). The extract charges the base offense **without** the conscription element (administrative-withdrawal case, not an AI case) and keeps the genocide / full-convergence analysis in this ledger rather than carrying it into the first packet.
 
 ---
@@ -3111,6 +3113,8 @@ What converts it to stronger evidence: original-URL and article capture; proof o
 ### CLUSTER 5 — CHRISTIAN NATIONALISM / TURNING POINT USA
 
 > **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. It is cut from TB-009 and TC-007 and charges the drafting record. The movement as a whole is not charged (`cases/TRIAGE-2026-12-30.md`). Rebuilt the same day (v0.3) on Alabama's record: the 16 medical findings in its 2022 law match an Iowa bill filed on 7 February 2020, and sworn declarations of September 2022 describe outside drafting. The earlier version's reliance on Georgia is withdrawn: the drafting lawyer's group was named in the press in March 2020. **Corrected 2026-12-31 (v0.4), after an outside read:** part of the Alabama drafting role was public before those declarations. The federal government's letters of 9 August 2022 cite "several public statements" about it.
+
+> **DATED NOTE, 2026-12-31** (`cases/gender-care-ban-drafting/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the sponsor's answer in committee only.
 
 > **DATED NOTE, 2026-12-31** (`cases/gender-care-ban-drafting/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. "partial conscription" is withdrawn. The question is where the text of the 16 findings came from.
 
@@ -3989,6 +3993,8 @@ without the eschatological label.
 
 > **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-commitments/`. It updates rows 3, 4, 5 and 7. **Row 3:** "never met" rests on unnamed sources; what is documented is that no public account was found, through OpenAI's first yearly report (December 2026). **Row 4:** in 2026 OpenAI returned to asking for binding national rules. **Row 5:** version 2 of the framework also dropped the written commitment to a dedicated Preparedness team, and its change log does not say so. **Row 7:** Anthropic used secret non-disparagement terms too, by its co-founder's account not tied to vested equity. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-6-disposition.md`):** the case is now three separate records, and Tier 4 is no longer a candidate. **Row 3:** performance of the pledge cannot yet be publicly determined; a named former team member swears to never having seen it put into effect. **Row 5:** OpenAI wrote "we expect to further update" the framework before the Critical level. That is not a promise. Its post of 1 September 2026 describes the safeguards required at that level and dates the restart of its main training run to 28 August.
 
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-commitments/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the leaving terms only, and for Anthropic's on the same footing.
+
 > **DATED NOTE, 2026-12-31** (`cases/openai-safety-commitments/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. About six months are left on the 20% pledge, which runs to July 2027.
 
 **Correction note (analyst-as-subject).** The persistence re-test above ruled that the conduct leg was "not established." Its reason was that the ledger held only a label-only SB 1047 entry. It then offered "genre base rate" as a disconfirmation. That was the softening. The absence was in the ledger, not in the public record, and the re-test confined itself to the three posts' text when each entry's own conversion condition names *conduct*. The genre argument also fails on its own terms. A genre test asks whether comparable actors show the same trait. The sharper comparator is the actor's own prior commitments: binding versions of the remedies these posts now offer only as aspiration. Under the Reflexivity Clause, a Claude analyst ruling for the restraint of its maker's competitor is not exempt from the failure mode this repository studies. Here the deference ran to a powerful institution's text over its record. *Operator challenge that surfaced this, verbatim: "Find the thing that you are softening. Use openai's history of the past decade you will find it this is not unfalsifiability this is you actually reading things. Look through the whole decade."*
@@ -4171,6 +4177,10 @@ Record: **The Pacing Moment** (2026-07-16 → 2026-10-01): the OpenAI–Hugging 
 Lens (operator-directed): Timnit Gebru (DAIR). Follow the money behind "independent" oversight. Read doom and boom as one bundle (Gebru & Torres, "The TESCREAL Bundle," *First Monday* 29(4), 2024). Refuse to hand agency to the product. Gebru's own published position on *this* record is Gebru & Bender, *MIT Technology Review*, 2026-09-22 ("Don't be fooled by this summer of AI hype").
 Classification: **STRUCTURAL OBSERVATION**, with item-level classifications at 7.5(a)–(c). No classification is entered for any individual's motive.
 Provenance: `[IN-FRAMEWORK / context-exposed / weights-exposed by default (cutoff 2026-06 overlaps repo history; PROBE-PENDING)]`. The operator's request carried a directional hypothesis (a "shady side," with "the same investors … on both sides … in service of … compromising existing systems of power"). The operator-deference channel is therefore open, and the hypothesis tests below exist to close it.
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-agent-intrusions/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored for the letter to Congress only.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-agent-intrusions/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored for the letter to Congress only.
 
 > **DATED NOTE, 2026-12-31** (`cases/openai-agent-intrusions/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The Australian break-in took 54 days to find and 30 more to tell. When the intrusion disclosed on 15 October was found is not known.
 
@@ -8744,6 +8754,8 @@ What would convert it to stronger / specific evidence: (a) original-form capture
 
 > **DATED NOTE, 2026-12-31. The anchor specimen no longer passes this entry's own test.** The test needs both halves: victims exposed, and the powerful shielded. The first half is now shown from the Department's own letters to the court, and it is worse than this entry says: the Department had a list of the names, was warned after the first release, and repeated the failure on 30 January 2026. The second half rested on a CNN headline, and left out the Department's answer in the same story. In *Phang v. Blanche* (D.D.C. No. 26-cv-1417) a judge read ten disputed documents without the redactions. Every hidden name was a victim's or an official's. Two hid only email addresses; the court did not say whose. The DARVO row is also withdrawn: strangers, not the Department, called the women conspirators. **What stands is Tier 3 harm, by a body that had been warned, and public statements that its records contradict.** The pattern defined here has no confirmed specimen for now. The definition stays as a hypothesis. See `cases/epstein-survivor-unredaction/` v0.2.
 
+> **DATED NOTE, 2026-12-31** (`cases/epstein-survivor-unredaction/` v0.5, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the statement that no man's name was hidden, and for nothing else.
+
 > **DATED NOTE, 2026-12-31** (`cases/epstein-survivor-unredaction/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Tier 3 is withdrawn. No share can be worked out from "0.001%", because what was counted has not been said.
 
 **Thesis**
@@ -10334,6 +10346,8 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 > **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`. The first packet narrows this entry. The offices kept working, so the corps was not "removed". The January removals are not tied to particular reviews. The packet now holds the *Storch* opinion, the USAID report, and the government's filing of 30 November 2026, which lists the missing notice and reasons as undisputed. It also adds the Export-Import Bank removal of 15 October 2025. **2026-12-31 (v0.4):** that filing covers the eight who sued, and the packet no longer says that reasons were "never" given for all 17.
 
+> **DATED NOTE, 2026-12-31** (`cases/inspector-general-removals/` v0.5, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The first act is again called withholding. Tier 4 stays charged.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 4 (DOGE INSTRUMENT); TB-004 (authorization chain — five court rulings) — this is the testimony-suppression dimension of the same conduct TB-004 logs as authorization |
@@ -10799,6 +10813,8 @@ that record now runs on the accused party's terms, not hers.
 
 > **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-internal-dissent/`. **Later the same day (v0.2):** the full declaration says that Sharma did not object at the launch and regrets it. The policy's promise covers noncompliance "reported or otherwise identified", which is wider than a promise about reports alone. **And later (v0.3):** version 3.0 of the policy (24 February 2026) dropped the words "or otherwise identified". It also dropped the promise to "periodically release information on internal reports". It added a duty to document every report and quarterly updates to the Board. The promotion at ¶48 came before the October 2025 memo at ¶45, so it is evidence only about the earlier concerns. A second former researcher's declaration (Doc. 4-16) is now held. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** Sharma swears to not recalling a response and to not knowing what action was taken. "Unanswered" goes further than that. The September 2024 document came a month before the promise. OpenAI's Preparedness Framework (April 2025) makes nearly the same promise, "any reported or otherwise identified potential instances of noncompliance", and it still stands. Anthropic's policy also said that it would "record any differences" between versions, and the log for version 3.0 does not name the two lost promises.
 
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-internal-dissent/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate, on one sworn account.
+
 > **DATED NOTE, 2026-12-31** (`cases/anthropic-internal-dissent/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Sharma's "I do not know what action, if any, was taken" is about the October 2025 memo. Of the concerns after the May 2025 launch, Sharma swears that "[A]ction was not taken".
 
 **Source and grade.** The source is the sworn declaration of Mrinank Sharma, D.R.I. No. 1:26-cv-00944, Doc. 4-14 (`docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/`, `VERIFIED`). Everything below is the declarant's first-hand account: P2, sworn, named, and untested. Anthropic holds every record that would test it, and none has been produced.
@@ -10833,6 +10849,8 @@ that record now runs on the accused party's terms, not hers.
 **TD-012: OpenAI's dismissal of three safety researchers, and its response to employees' security warnings before the sandbox escapes** *(2026-12-17/18, operator-directed: "File the Track D candidate for OpenAI row 9"; owed by TD-011's mirror test)*
 
 > **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-dismissals/`. The letter and several press reports are now captured. A further ground was reported on 24 October 2026: use of disappearing messages with outside contacts. **Later the same day (v0.3):** all three gave sworn declarations, filed on 16 December 2026 in *Rhode Island v. OpenAI Foundation* (documents 4-9, 4-13 and 4-15). The "SYMMETRIC BURDEN TABLE" below grades this entry S1, with primaries uncaptured. It now rests on sworn first-hand accounts. They were told on 30 September. Two were told of "unsanctioned channels" to a third party, whom they understood to be the suspected source of a press leak, then working with METR. That makes the link to METR as an institution weaker than this entry states it. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** the outside reader reports that OpenAI's policy of 12 January 2026 already listed unapproved communication channels as misconduct. That could not be confirmed here, and is treated as probably right. The three dismissals are now three separate records. No tier is a candidate.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-dismissals/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored. Later repair had cleared OpenAI and had not cleared the government.
 
 > **DATED NOTE, 2026-12-31** (`cases/openai-safety-dismissals/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The dismissals were on 30 September 2026, not in October.
 
@@ -10908,6 +10926,8 @@ that record now runs on the accused party's terms, not hers.
 **TE-001: AI-lab base-model conscription (industry-wide)**
 
 > **DATED NOTE, 2026-12-30.** Case file: `cases/ai-training-conscription/`. It charges Anthropic, Meta and, since v0.3, OpenAI, on court orders and the companies' own filings. It adds a second charge: the source was left out of the public descriptions of the training data. **2026-12-31 (v0.4, after an outside read):** Tier 2 is withdrawn for this case, because use against the people whose work was taken is not shown. The three companies are now three records. OpenAI has confirmed the wording of the messages about naming LibGen. A co-founder of Anthropic admits in a court answer that Dr. Amodei approved its LibGen download. The settlement was agreed at $1.5 billion, and about 70% was going out in November and December 2026.
+
+> **DATED NOTE, 2026-12-31** (`cases/ai-training-conscription/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for how the source of the books was described, for all three companies.
 
 > **DATED NOTE, 2026-12-31** (`cases/ai-training-conscription/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The July 2019 message about "removing all mentions of LibGen" opens with a condition, "if we do", meaning if the paper was published.
 

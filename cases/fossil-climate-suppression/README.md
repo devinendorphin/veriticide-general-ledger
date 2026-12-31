@@ -31,7 +31,7 @@
 
 The coalition removed a scientific rebuttal from its draft. A later industry team, with one documented shared member, proposed making public recognition of uncertainty the measure of success, after a survey in which 58% of those told of that doubt "said they were more likely to oppose" a treaty. The plan is a proposal. Whether it was carried out is a separate question. Separate studies found a gap between what Exxon, Mobil and their successor wrote in scientific papers and what Mobil and the successor paid to print. The records warrant examination of who approved each act, and of what was carried out.
 
-**No tier is charged. Tier 4 is a candidate for one respondent, ExxonMobil Corp, from 1999 to 2004.** There the speaker, the period and the subject are the same on both sides. Two things are missing: who approved the columns and speeches knowing what the papers said, and what effect they had on the public.
+**No tier is charged. Tier 4 is a candidate for one respondent, ExxonMobil Corp, from 1999 to 2004.** There the speaker, the period and the subject are the same on both sides. What is missing is who approved the columns and speeches knowing what the papers said. They were addressed to the public in general, and under the test used for all cases that goes no higher than a candidate. What effect they had is not known either.
 
 Not charged: that Exxon hid its science (it published much of it, and allowed the 1982 primer to be discussed), that the coalition hid a finding that humans had already changed the climate (its scientists said that was not shown), that every coalition member saw the 1995 primer, that the 1998 plan was funded or carried out, that the three records were one enterprise, or that any of this caused a stated number of deaths or degrees.
 
@@ -60,3 +60,5 @@ Not charged: that Exxon hid its science (it published much of it, and allowed th
 *v0.3, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"; "Start with the fossil fuel case"; "Did you check out transcripts from the frontline three part series about this?"). It added FRONTLINE's* The Power of Big Oil *(2022), which the repo had held since 18 November 2026 and v0.1 and v0.2 had missed. v0.2 added the one shared person, the removal of the rebuttal, and a passage that helps the industry.*
 
 *v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** the packet said that a tested message "moved people" against a treaty. The plan reports what people in a survey said. The three things a paid column could be doubting are now named apart*
+
+*v0.6, 2026-12-31. The reason for stopping at a candidate is changed to match one written test for all cases (`docs/tier4-correction-environment-test-2026-12-31.md`). Proof of effect is no longer asked of any case. The result is the same.*

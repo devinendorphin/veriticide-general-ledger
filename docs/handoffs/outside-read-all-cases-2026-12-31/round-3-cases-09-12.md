@@ -47,6 +47,8 @@ An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were cor
 
 **Round 7 is also back.** That reader had the earlier versions of Cases 25–28, and all four were corrected after it. None of them charges a tier now. Case 25 is two separate records, Case 26 is three, and Case 28 is three individual records with a shared timeline.
 
+**Tier 4 was tested again after Round 8.** Some AI companies had been cleared because of what they did afterward, and the government had not been. One written test now covers all 28 cases (`docs/tier4-correction-environment-test-2026-12-31.md`). Fourteen cases are Tier 4 candidates and five are charged. Where the notes above on Rounds 5 to 7 say that a case has no tier, this replaces them.
+
 ## How to work
 
 Go in rounds of four cases, in the order below. **Do one round per reply, then stop.** The operator will say "next". Do not summarize a case that you have not read in full. If you can open only part of this file, say which part.
@@ -107,7 +109,7 @@ These come from the project. They are proposals, not law, and you owe them no de
 | **Veriticide** | The project's word for making a real harm hard to see, name, prove or stop while it is happening |
 | **The Convention, Art. II** | A model treaty the project wrote. It is not in force anywhere. Its basic offense has three elements: (a) an instrument that produces plausible justifications at scale, (c) a pattern the actor could see, (d) knowledge. Element (b), use of people's own words without consent, makes it worse |
 | **Tiers 1–6** | 1: a system is made to act against its own rules. 2: it is built from people's work without consent and turned on them. 3: a group is reduced and the reduction is called a benefit. 4: society's shared ability to notice such harm is damaged. 5: the living world is damaged and this is called saving it. 6: whole worlds of life are declared empty and used up |
-| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm |
+| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm, keeping from them the facts they asked for or were owed, misleading them, or punishing those who speak. "Candidate" means that a loss to someone who was checking is shown and something else is still missing |
 | **The six moves** | 1 calling it care. 2 stating a verdict as if it needed no proof. 3 disqualifying whoever objects. 4 a claim nothing could disprove. 5 euphemism. 6 calling it a benefit |
 | **SPECIMEN / CONTROL / NULL** | An example of the pattern / a similar act that is not one / no moves found |
 | **INSTRUMENT** | A system or office whose design does the work |

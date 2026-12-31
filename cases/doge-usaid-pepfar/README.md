@@ -21,6 +21,8 @@ PEPFAR is the U.S. program that pays for HIV treatment abroad. USAID was the age
 
 **Tier 3 (Subgraph Erasure):** support that a population depended on was withdrawn, while the public was told that it was waste, or that it was still running.
 
+**Tier 4 is a candidate, correction-environment form,** for the checks. USAID's health bureau was flagging lifesaving awards on the lists. It was told not to run its own reviews before acting, and later lists dropped the instruction to check for waivers. Both rest on one official's account.
+
 **A separate question, about money and not about patients:** DOGE published savings that the government's auditor could not reconstruct, and the auditor's questions were not answered.
 
 Payment logs cannot by themselves show what happened to any patient. That would take clinic records.
@@ -53,3 +55,5 @@ Related: `cases/rubio-usaid-denial/` (what Congress was told) and `cases/doge-un
 *v0.2, 2026-12-31. The charge moved to the payments, the reviews and the public assurances. Added: Enrich's account to the Senate and the 2026 federal audit. Corrected: DOGE does state a method; a modeling study was a preprint of 3 March, not peer-reviewed work of 27 February; the 4.2 million figure is UNAIDS's; 40% is a share of entries, not of savings; 54 children are a hospital count and are not named. Removed: a sentence calling the ledger's genocide reading "the historical truth", and the takeovers of other agencies as proof. An outside reader found these (`docs/external-review-2026-12-31-all-cases-round-1.md`).*
 
 *v0.3, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **An omission that favored the charge:** the packet quoted the email of 11 February and left out Enrich's answer, which offered to stop if told to and got no reply. That page was in our own file. No order to stop looking is shown, and the charge no longer says so. **Also corrected, all favoring the charge:** staff cuts began before the February warnings; Enrich's rebuttal of Musk is about Ebola only; the savings audit is separate from the payments question*
+
+*v0.4, 2026-12-31. Added: a Tier 4 candidacy for the removal of the checks, under one written test applied to all cases (`docs/tier4-correction-environment-test-2026-12-31.md`). Tier 3 is unchanged. The facts have not changed.*

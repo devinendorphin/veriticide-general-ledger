@@ -31,6 +31,7 @@ So the clearest question is about the third row. Either there is a record that t
 | "The policy was rewritten because of these concerns" | **NOT CHARGED** | Fifteen days apart is a date, and not a cause |
 | "The rewrite weakened the protection of staff" | **REMOVED as stated** | Several duties are stronger now. Two promises are gone |
 | "The chief executive's document shows the standard was bent" (an act in v0.3) | **HELD OUT** | It is quoted by one witness, undated, and not held. It cannot be tied to a decision until its date is known |
+| Tier 4, correction-environment form | **CANDIDATE (v0.6)** | Same test as `cases/openai-safety-dismissals/`: `docs/tier4-correction-environment-test-2026-12-31.md` |
 | "A withheld decision record" (an act in v0.3) | **NARROWED** | Sharma wanted one and never saw one. It may not exist |
 
 ## The acts

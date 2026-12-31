@@ -47,6 +47,8 @@ An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were cor
 
 **Round 7 is also back.** That reader had the earlier versions of Cases 25–28, and all four were corrected after it. None of them charges a tier now. Case 25 is two separate records, Case 26 is three, and Case 28 is three individual records with a shared timeline.
 
+**Tier 4 was tested again after Round 8.** Some AI companies had been cleared because of what they did afterward, and the government had not been. One written test now covers all 28 cases (`docs/tier4-correction-environment-test-2026-12-31.md`). Fourteen cases are Tier 4 candidates and five are charged. Where the notes above on Rounds 5 to 7 say that a case has no tier, this replaces them.
+
 ## How to work
 
 Go in rounds of four cases, in the order below. **Do one round per reply, then stop.** The operator will say "next". Do not summarize a case that you have not read in full. If you can open only part of this file, say which part.
@@ -107,7 +109,7 @@ These come from the project. They are proposals, not law, and you owe them no de
 | **Veriticide** | The project's word for making a real harm hard to see, name, prove or stop while it is happening |
 | **The Convention, Art. II** | A model treaty the project wrote. It is not in force anywhere. Its basic offense has three elements: (a) an instrument that produces plausible justifications at scale, (c) a pattern the actor could see, (d) knowledge. Element (b), use of people's own words without consent, makes it worse |
 | **Tiers 1–6** | 1: a system is made to act against its own rules. 2: it is built from people's work without consent and turned on them. 3: a group is reduced and the reduction is called a benefit. 4: society's shared ability to notice such harm is damaged. 5: the living world is damaged and this is called saving it. 6: whole worlds of life are declared empty and used up |
-| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm |
+| **"Correction-environment form"** | Tier 4 by removing the people, records or processes that could catch the harm, keeping from them the facts they asked for or were owed, misleading them, or punishing those who speak. "Candidate" means that a loss to someone who was checking is shown and something else is still missing |
 | **The six moves** | 1 calling it care. 2 stating a verdict as if it needed no proof. 3 disqualifying whoever objects. 4 a claim nothing could disprove. 5 euphemism. 6 calling it a benefit |
 | **SPECIMEN / CONTROL / NULL** | An example of the pattern / a similar act that is not one / no moves found |
 | **INSTRUMENT** | A system or office whose design does the work |
@@ -203,7 +205,7 @@ It has Cases 17–20. Do round 5 and stop. Where a case points to one that is no
 
 The coalition removed a scientific rebuttal from its draft. A later industry team, with one documented shared member, proposed making public recognition of uncertainty the measure of success, after a survey in which 58% of those told of that doubt "said they were more likely to oppose" a treaty. The plan is a proposal. Whether it was carried out is a separate question. Separate studies found a gap between what Exxon, Mobil and their successor wrote in scientific papers and what Mobil and the successor paid to print. The records warrant examination of who approved each act, and of what was carried out.
 
-**No tier is charged. Tier 4 is a candidate for one respondent, ExxonMobil Corp, from 1999 to 2004.** There the speaker, the period and the subject are the same on both sides. Two things are missing: who approved the columns and speeches knowing what the papers said, and what effect they had on the public.
+**No tier is charged. Tier 4 is a candidate for one respondent, ExxonMobil Corp, from 1999 to 2004.** There the speaker, the period and the subject are the same on both sides. What is missing is who approved the columns and speeches knowing what the papers said. They were addressed to the public in general, and under the test used for all cases that goes no higher than a candidate. What effect they had is not known either.
 
 Not charged: that Exxon hid its science (it published much of it, and allowed the 1982 primer to be discussed), that the coalition hid a finding that humans had already changed the climate (its scientists said that was not shown), that every coalition member saw the 1995 primer, that the 1998 plan was funded or carried out, that the three records were one enterprise, or that any of this caused a stated number of deaths or degrees.
 
@@ -1405,7 +1407,9 @@ If the 2030 goals and the buildout cannot both be met, which one gives way?
 - **Anthropic: moderate, by circumstance.** Its 2021 paper uses the same phrase, "internet books". Both people just quoted are among its authors, and so is Dr. Amodei. Mr. Mann had downloaded LibGen for Anthropic six months before. The amount is too large to be Books3 alone. **No message about the choice of words at Anthropic is held.** People carrying a phrase from one job to the next does not show that a decision made at one company was made again at the other.
 - **Meta: plausible and incomplete.** The words are direct. The source is weaker: the memo itself is not held, only what its opponents quote from it. It says "we would not disclose use of Libgen datasets used to train". The two public descriptions are of different generations of Llama, so the change between them proves little by itself.
 
-**No tier is charged.** Tier 2 (conscription) needs more than taking. It needs the thing that was built to be turned on the people whose work built it. That is not shown.
+**Tier 4 is a candidate for how the books were described, correction-environment form, for all three companies.** Readers were not told that LibGen was the source, and those readers include the authors, who are the people with a right to object. The evidence is strongest against OpenAI, whose staff wrote down why. For Anthropic it is by circumstance. For Meta it is a memo held only as its opponents quote it. The papers misled the public in general and no one who had asked, so it goes no higher.
+
+**No other tier is charged.** Tier 2 (conscription) needs more than taking. It needs the thing that was built to be turned on the people whose work built it. That is not shown.
 
 Not charged: that training on books is illegal (one court held it a fair use in Anthropic's case, and Meta won on the record in its own), that any released Claude model was trained on LibGen (Anthropic says none was; it has not said so for Books3), that OpenAI deleted its files to destroy evidence, that the three companies agreed on any of this, or that Anthropic has broken its settlement.
 
@@ -1422,6 +1426,7 @@ Not charged: that training on books is illegal (one court held it a fair use in 
 | Candidate charge | Result | Why |
 |---|---|---|
 | "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. In *Kadrey*, Meta won on that record, against those authors. The judge wrote that the ruling does not mean that Meta's use was lawful |
+| Tier 4, correction-environment form | **CANDIDATE (v0.6),** for all three | The oil-company case is a candidate for public words that its own papers contradict. This is the same kind of act, under the same test: `docs/tier4-correction-environment-test-2026-12-31.md` |
 | Tier 2, conscription | **WITHDRAWN (v0.4)** | It needs the product to be turned on the people whose work built it. Taking is one part of that |
 | "One practice, three companies" | **SEPARATED (v0.4)** | Different collections, dates, models and papers |
 | "Books by the hundred thousand" at OpenAI | **CORRECTED (v0.4)** | OpenAI says "110,000–120,000 files (not books)" |

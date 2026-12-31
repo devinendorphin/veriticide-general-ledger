@@ -29,6 +29,9 @@ The admitted silence, from a President who had given notice before. The same thi
 | Notice to Congress before removal | Given in 2020. Not given for the 17 in 2025 | Given by President Obama in 2009 and President Biden in 2024 |
 | Case-specific reasons | None sent to Congress for the plaintiffs | In 2024: an investigating committee had found "credible evidence" of abuse of staff. Senator Grassley still objected that the notice lacked detail. The same rule applies to that notice |
 | Reasons supplied late | Would answer the charge | Same |
+| **Against `cases/openai-safety-dismissals/`** | Reasons owed by law, admitted not to have been given, three times. Successors later confirmed. **Charged** | Three dismissals on one day, on grounds disputed under oath. Outside assessors later signed. **Candidate** |
+
+Later repair counts the same for both and clears neither (`docs/tier4-correction-environment-test-2026-12-31.md`).
 
 ## Open
 

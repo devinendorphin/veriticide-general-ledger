@@ -30,7 +30,7 @@
 
 Telling the public that a product contains a mechanism is one thing. Telling a person that the mechanism has just acted on their request is another. **Anthropic did the first and chose not to do the second.**
 
-**No tier is charged.** Tier 1 is withdrawn: it needs a system made to break its own governing rule, and no such rule is shown here. **Tier 4 is declined:** Anthropic disclosed the practice itself on release day, reversed it within days, and has since described it plainly.
+**No tier is charged.** Tier 1 is withdrawn: it needs a system made to break its own governing rule, and no such rule is shown here. **Tier 4 is declined:** the system card said so in public on the first day, so the fact was open to anyone checking. The reversal within days stands in Anthropic's favor. It is not the reason.
 
 **Not charged:** that Anthropic contradicted itself; that it hid the practice completely; that any named customer paid for a weakened answer; that the design could only work in secret; that its real purpose was to hold back competitors; that it rewrote the record to deceive; that the restriction itself is wrong; or that the December limits are secret.
 
@@ -65,3 +65,5 @@ Telling the public that a product contains a mechanism is one thing. Telling a p
 *v0.4, 2026-12-31. Corrected after an outside read (`docs/external-review-2026-12-31-all-cases-round-6.md`), with each point checked against its source. **Withdrawn:** "The mechanism only worked if the user did not know", since a visible version followed; that users "relied on, and paid for" weakened answers; and Tier 1. **Corrected:** the packet had quoted the change log and the revised welfare section in part, and left out what they went on to say. **Corrected, and missed by the review too:** Anthropic had said in public in June that the safeguard was invisible and that this was wrong. Version 0.3 dated the plain admission to December. **All of these errors favored the charge.***
 
 *v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored Anthropic:** "It is why this is a small case", which put a size on something whose reach is not known. The December limits are now set apart from the June reversal*
+
+*v0.6, 2026-12-31. **Corrected, having favored Anthropic:** later repair was given as a reason for declining Tier 4. It does not count that way for any case now (`docs/tier4-correction-environment-test-2026-12-31.md`). Tier 4 is still declined, because the practice was published on the first day.*

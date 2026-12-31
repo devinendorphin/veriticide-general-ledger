@@ -23,7 +23,7 @@
 
 How many of the exposed names were on the list is not confirmed. A lawsuit says 180 of 350. Some of the files taken down were taken down as a precaution.
 
-**No tier is claimed.** Tier 3 is about support being taken from a group while the loss is described as a good. That is not what happened here, and "harm that happened" is not a definition of it. The label is withdrawn.
+**Tier 4 is a candidate for one thing only: what the Department said about its redactions** (correction-environment form). An official said that no man's name had been hidden. The Department's own instructions, a month older, said that the list of names to hide included men. Whether the speaker knew is not shown. **The exposure of the women's names carries no tier.** Tier 3 is about support being taken from a group while the loss is described as a good. That is not what happened here, and "harm that happened" is not a definition of it. The label is withdrawn.
 
 **The harm.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
 
@@ -76,3 +76,5 @@ How many of the exposed names were on the list is not confirmed. A lawsuit says 
 - *It named Pamela Bondi as Attorney General. She was dismissed in April 2026. Todd Blanche, who ran the release as her deputy, now holds the office.*
 
 *v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). Removed: the sum that turned "0.001%" into 60 pages, because nobody has said whether pages, documents or names were counted; the same shortcut in the Department's favor; and Tier 3. Added: not every reported failure is a confirmed match to the list, and one of the ten documents was read in a similar copy. **The strongest question is now stated:** the written instructions relied on people reading each document where the software failed. Whether that was done is not known*
+
+*v0.5, 2026-12-31. Added: a Tier 4 candidacy for the statement that no man's name was hidden, under one written test applied to all cases (`docs/tier4-correction-environment-test-2026-12-31.md`). It does not bring back the withdrawn claim that powerful men were shielded. The facts have not changed.*

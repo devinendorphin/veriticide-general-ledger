@@ -9,6 +9,7 @@
 | Candidate charge | Result | Why |
 |---|---|---|
 | "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. In *Kadrey*, Meta won on that record, against those authors. The judge wrote that the ruling does not mean that Meta's use was lawful |
+| Tier 4, correction-environment form | **CANDIDATE (v0.6),** for all three | The oil-company case is a candidate for public words that its own papers contradict. This is the same kind of act, under the same test: `docs/tier4-correction-environment-test-2026-12-31.md` |
 | Tier 2, conscription | **WITHDRAWN (v0.4)** | It needs the product to be turned on the people whose work built it. Taking is one part of that |
 | "One practice, three companies" | **SEPARATED (v0.4)** | Different collections, dates, models and papers |
 | "Books by the hundred thousand" at OpenAI | **CORRECTED (v0.4)** | OpenAI says "110,000–120,000 files (not books)" |

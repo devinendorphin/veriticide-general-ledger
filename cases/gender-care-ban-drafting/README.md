@@ -28,6 +28,8 @@ Alabama's law says that "The Legislature finds and declares" 16 medical findings
 
 Two news reports quote leaked papers from national groups. They say that Alliance Defending Freedom (ADF), Liberty Counsel and the American College of Pediatricians (ACPeds) drafted these bills together, recruited witnesses in Georgia, Alabama, Kentucky and Ohio, and asked in South Dakota that the draft be kept from the press. The original papers are not held here. They explain why Alabama matters. The charge does not depend on them.
 
+**Tier 4 is a candidate for the sponsor's answer in committee only, correction-environment form.** A member who was about to vote asked who wrote the findings. The answer did not mention the outside help, and it is a reasonable inference that the sponsor knew of it. It was one exchange.
+
 **Tier 3 (Subgraph Erasure) is a candidate and not found.** The bans remove a definable group's access to care. That they were meant to reduce the group, or that they have, is not shown here.
 
 Not charged: that drafting help is wrong, that the sponsor or the State's lawyer lied, that the bans are unconstitutional (the Supreme Court has upheld one like it), that any named death was caused by one, or that anyone here is insincere.
@@ -67,3 +69,5 @@ Not charged: that drafting help is wrong, that the sponsor or the State's lawyer
 *v0.3, 2026-12-30. Rebuilt on Alabama records that v0.2 did not have: the committee recording, the matching bills from other states, the judge's question, three sworn answers, and the orders on the papers. The national groups move from the charge to the background. The Georgia concealment claim is withdrawn, because the drafting lawyer had described her group's role to the press in March 2020.*
 
 *v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, all having favored the charge:** "partial conscription" is withdrawn, because preparing witnesses is not using them without consent. An unidentified voice saying "I did" is no longer held against the sponsor as a wrong answer. The two rulings on papers now stand beside their reasons. The question is now where the text came from*
+
+*v0.6, 2026-12-31. Added: a Tier 4 candidacy for the sponsor's answer in committee, under one written test applied to all cases (`docs/tier4-correction-environment-test-2026-12-31.md`). That the sponsor lied is still not charged. The facts have not changed.*

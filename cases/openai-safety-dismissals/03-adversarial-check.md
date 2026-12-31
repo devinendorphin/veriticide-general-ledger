@@ -42,12 +42,16 @@
 | Sworn evidence | Three declarations | Two. One is about safety standards and how concerns were met. The second is mostly opinion, and also swears to events at OpenAI in 2024 |
 | Staff who talk to outside evaluators | OpenAI "will authorize" which staff may speak. Talks are off the record | Staff are "encouraged to share information", outside listed categories, with one embedded METR team |
 | Later improvement | Direct route to a board committee. Four outside assessors signed | Every filed report is investigated and logged. Internal criticism published with answers |
-| Is real obstruction of outside or independent correction shown? | No | No |
+| Is damage to outside or independent correction shown? | No | No |
+| Is a loss shown to someone who was checking? | Yes: three posts, on grounds disputed under oath | Yes, on one sworn account: concerns that its policy said it would investigate |
+| Tier 4 | Candidate | Candidate |
 | Outcome on the merits | Undetermined | Undetermined |
 
 On the record held, the OpenAI act is the more serious. The Anthropic leak firing is not charged: it is one unnamed account, and no safety concern is reported in it.
 
 **A third company.** A former engineer at the maker of Grok says in a lawsuit that he warned about safety and was fired in September 2025, shortly before he was to give a talk on it to company leaders. The Senate letter of 23 December cites it. It has not been tested here.
+
+**Against the government.** `cases/inspector-general-removals/` is charged and this is a candidate. The differences are a law that says Congress must be told why, an admission that it was not, and three rounds of removals. Later repair is not one of the differences.
 
 ## Countermeasures to expect
 

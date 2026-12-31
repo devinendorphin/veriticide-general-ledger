@@ -25,7 +25,7 @@ It also says where the duty can be enforced. The law "creates an obligation to C
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Reasons not delivered to the body owed them. The word used before was "concealment", which adds a purpose that is not shown | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
+| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | **Reasons withheld from Congress, the body owed them.** The law required them. The President had given notice in 2020, the council's chair quoted the rule that night, and senators of both parties asked in writing four days later. For the eight who sued, the government lists it as undisputed that none were given (act 4). It was done again in October (act 6). Why they were withheld is **U** | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
 | 2 | The reason in the emails, "changing priorities" | Move 5: a generic phrase where the statute asks for case-specific reasons | Doc. 66-1, ¶¶ 31–45, undisputed [P1] |
 | 3 | The reason given to the press: "a very common thing to do", and unnamed people thought unnamed inspectors general "were unfair" or "were not doing the job" | An accusation made in public, and never put in the written form that would let Congress test it | Doc. 14-5, p. 3 [P1] |
 | 4 | For the eight plaintiffs, no reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |

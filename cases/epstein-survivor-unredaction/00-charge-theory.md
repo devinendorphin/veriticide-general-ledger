@@ -54,7 +54,7 @@ On act 5, a judge has left open whether that notice says enough. It is a reprint
 | (c) Legibility | Yes | The court orders, the list, and the December warning all came before 30 January |
 | (d) Mental element | See the table above | As cited |
 
-The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims no tier, and does not claim that the Convention's offence is made out.**
+The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims no tier for it. Tier 4 is a candidate for act 3 alone (`docs/tier4-correction-environment-test-2026-12-31.md`). The packet does not claim that the Convention's offence is made out.**
 
 ## Forum now
 
