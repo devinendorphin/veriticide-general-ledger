@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the outside-read handoff for every case packet (2026-12-31).
 
-Writes one file holding the prompt and all 28 cases, and seven smaller files (the prompt and four
-cases each). Removes the drafter's notes on its own errors, version history and earlier outside
+Writes one file holding the prompt and all 28 cases, seven smaller files (the prompt and four
+cases each), and a shorter file of all 28 for round 8. Removes the drafter's notes on its own errors, version history and earlier outside
 reviews, so that they do not steer the reader. Public-repo material only.
 """
 import gzip, json, pathlib, re
@@ -20,7 +20,7 @@ assert sorted(ORDER) == sorted(p.name for p in (R / "cases").iterdir() if p.is_d
 # Exact drafter self-assessment passages; each must be found once, so a changed packet fails loudly.
 CUT = {
  "ai-training-conscription/03-adversarial-check.md": ["\n\n**On the reader's stake and this one.** The outside reader was made by OpenAI, and wrote that OpenAI's case on naming is the strongest. This packet was drafted by a model that Anthropic made. Its last version had two errors in Anthropic's favor. The finding about Anthropic's own paper was in neither the packet nor the review."],
- "anthropic-agent-intrusions/README.md": [" **The first case list and both earlier versions of this packet contained errors in Anthropic's favor** (`04`)."],
+ "anthropic-agent-intrusions/README.md": [" **Every earlier version of this packet contained errors in Anthropic's favor** (`04`). The last one also contained errors against it."],
  "anthropic-rsp-pause-removal/README.md": [" The last version did both (see the footer)."],
  "anthropic-silent-safeguards/README.md": [" Earlier versions erred in both directions (see the footer)."],
  "anthropic-asl3-narrowing/03-adversarial-check.md": [
@@ -124,4 +124,18 @@ for r in range(7):
     note = (f"\n\n## This file holds round {r+1} only\n\nIt has Cases {a+1}–{a+4}. Do round {r+1} and stop. "
             "Where a case points to one that is not here, say so instead of guessing.")
     (O / f"round-{r+1}-cases-{a+1:02d}-{a+4:02d}.md").write_text(prompt + note + listing + "".join(cs[a:a+4]) + "\n")
+# Round 8 compares the whole set. Every case's summary, charge and answer to the defense, with
+# Cases 5-7 in full because no outside reader has seen their rewritten versions.
+def short(n, slug):
+    d = R / "cases" / slug
+    if slug in PAGE_ONLY or n in (5, 6, 7): return cs[n - 1]
+    f = lambda p: f"\n\n#### [{p.relative_to(d)}]\n\n" + demote(clean(f"{slug}/{p.relative_to(d)}", p.read_text()))
+    s = f"\n\n---\n\n# CASE {n}: {slug} (shorter copy)"
+    for p in [d / "README.md"] + sorted(d.glob("00-*.md")) + sorted(d.glob("03-*.md")): s += f(p)
+    return s + f"\n\n**END OF CASE {n}**"
+note8 = ("\n\n## This file is for round 8 only\n\nIt has all 28 cases. Do round 8 and stop. Cases 5, 6, 7 and 13 are complete. "
+         "Every other case has its summary, its charge and its answer to the defense. Their evidence tables, source passages, timelines and "
+         "demands are left out to keep the file readable. They are in the earlier round files, some of which have changed since. "
+         "Do not mark something as missing evidence only because it is not in this file.")
+(O / "round-8-all-cases.md").write_text(prompt + note8 + listing + "".join(short(i + 1, s) for i, s in enumerate(ORDER)) + "\n")
 for p in sorted(O.glob("*.md")): print(p.name, p.stat().st_size, len(p.read_text().split()))
