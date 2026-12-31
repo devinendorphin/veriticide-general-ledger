@@ -1,0 +1,13 @@
+{
+  "item_id": "senators-letter-2024",
+  "title": "Letter from twelve U.S. senators to the ICC Prosecutor, April 2024",
+  "grade": "P1 text as reprinted by the Council on Foreign Relations (S1 for the reprint); date S1",
+  "track": "B",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.cfr.org/articles/international-criminal-court-prosecutor-threatens-united-states-senators"
+  ],
+  "sha256_transcript": "07fdfde147367170bf6f00aaab189a7f8fc57460c6766467a2066addb8a7cbab",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -34,8 +34,6 @@ RX = {
  "anthropic-asl3-narrowing/README.md": [r" GPT-6\.3 Astra, an OpenAI model.*?docs/external-review-2026-12-30-asl3-case-file\.md`\."],
  "anthropic-asl3-narrowing/03-adversarial-check.md": [r"\| 6 \| Outside review \|.*?\n", r"[^\n]*In earlier drafts of the ledger entry, seven errors favored Anthropic\.[^\n]*\n"],
 }
-RX["rubio-icc-dismantlement/00-charge-theory.md"] = [r"\*Disposition 2026-10-10:\*.*?not yet established\.\n"]
-RX["rubio-icc-dismantlement/03-adversarial-check.md"] = [r"5\. Independent review \(countermeasure 6\):.*?review is owed\.\n", r"\| 6 \| External review, both directions \|[^\n]*\n?"]
 # The operator's own account handles appear in one packet. The disclosure stays; the handles do not.
 HANDLE = re.compile(r"`?@(glubose|devinendorphin)`?(\s*/\s*`?@devinendorphin`?)?")
 SELF = re.compile(r"^\*\*(Reflexive check|Second reflexive check|What this pass got wrong)")

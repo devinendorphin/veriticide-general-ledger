@@ -1,0 +1,13 @@
+{
+  "item_id": "microsoft-correction-2026",
+  "title": "Microsoft corrects its account of the Prosecutor's email",
+  "grade": "S1 (The Register), quoting Microsoft on the record",
+  "track": "A / C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.theregister.com/2026/02/18/microsoft_asks_uk_parliament_to_correct_record/"
+  ],
+  "sha256_transcript": "4423b4e5dd57902af5ab272c8566068692ee3ce7b498ac0f86ef50260bb84903",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

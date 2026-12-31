@@ -1,0 +1,14 @@
+{
+  "item_id": "icc-israel-jurisdiction-2025",
+  "title": "The Court on Israel's challenge to its jurisdiction, 2025",
+  "grade": "P1 (court records); interested",
+  "track": "counter / C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180b5913d.pdf",
+    "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180c1587a.pdf"
+  ],
+  "sha256_transcript": "6c87930fc838f433133a3eee07a260045da21c15fb978914f6207a328b2dcfdc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

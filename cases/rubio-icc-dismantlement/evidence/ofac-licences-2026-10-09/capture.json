@@ -1,0 +1,17 @@
+{
+  "item_id": "ofac-licences-2026-10-09",
+  "title": "The Treasury notice and the four general licences, 9 October 2026",
+  "grade": "P1 (U.S. Treasury)",
+  "track": "A / counter",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://ofac.treasury.gov/recent-actions/20261009",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl13.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl14.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl15.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl16.pdf"
+  ],
+  "sha256_transcript": "528be580271990f761202259eb33097c825f78bf9f87d194863134ebfb300224",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

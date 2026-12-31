@@ -1,0 +1,21 @@
+{
+  "item": "ngo-icc-submissions",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "al-haq-2023-11-09.html": {
+      "source_url": "https://www.alhaq.org/advocacy/22138.html",
+      "description": "Al-Haq, 9 Nov 2023",
+      "http_status": 200,
+      "sha256": "93ed9868968008ea2f3f38636414593a2f744ce65e51d4b5b2dc1af53e81663b",
+      "bytes": 58605
+    },
+    "amicus-2024-08-06.html": {
+      "source_url": "https://reliefweb.int/report/occupied-palestinian-territory/palestinian-human-rights-organisations-submit-amicus-curiae-observations-international-criminal-court-oslo-accords-enar",
+      "description": "ReliefWeb copy of the joint release on the 6 Aug 2024 amicus brief",
+      "http_status": 200,
+      "sha256": "b8dcfe1ae7e47b1c2083fe1bb03d9d717bc64d76f58603140c37d47c99ce9f44",
+      "bytes": 133285
+    }
+  }
+}

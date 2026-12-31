@@ -1,0 +1,14 @@
+{
+  "item_id": "ngo-icc-submissions",
+  "title": "What the three Palestinian organisations sent to the Court",
+  "grade": "P1 (the organisations' own releases); interested",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.alhaq.org/advocacy/22138.html",
+    "https://reliefweb.int/report/occupied-palestinian-territory/palestinian-human-rights-organisations-submit-amicus-curiae-observations-international-criminal-court-oslo-accords-enar"
+  ],
+  "sha256_transcript": "1be493b2245c7850e61f374a89ec5237643d1938ace2442c93ee57222d5628fa",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

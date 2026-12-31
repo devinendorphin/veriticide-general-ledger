@@ -11,10 +11,11 @@
   "grade": "P1 (ICC press release; decisions not captured)",
   "track": "C",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "7df85db8631241743dfd654391652bcfe6835ead3843f84c58af8e289ee9fe88",
+  "sha256_transcript": "7408d390fff2ee037bf29d3b730a54d4bba9aeacd126adba3002a449b53ae079",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). Content checked against extracted text 2026-10-10 (not interstitials). VERIFIED requires a 2nd custodian + off-platform backup.",
-  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only."
+  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 7df85db8631241743dfd654391652bcfe6835ead3843f84c58af8e289ee9fe88"
 }

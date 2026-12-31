@@ -73,7 +73,7 @@ pending appeal) and is recorded as U.*
 
 ## Why this item matters (A1)
 
-These are the only findings in the packet made by a **neutral adjudicator** about the character of
+At capture, these were the only findings in the packet made by a **neutral adjudicator** about the character of
 the conduct. Three federal judges, in three districts, have each found the order likely or actually
 unconstitutional **as applied to speech**: communications, evidence-sharing, advice, and
 recommendations to the Court. That is an independent, non-proposer basis for reading part of the
@@ -91,3 +91,5 @@ of a motion to dismiss with a finding of likely First Amendment violation.
 about the 9 Oct 2026 institutional designation, which post-dates all three rulings and was not
 before any of these courts. Sources 1 and 2 are interested parties. The opinions must be captured
 before these findings are relied on at P1.
+
+**Dated note, 2026-12-31.** Later rulings changed this picture in both directions, and the opinions themselves are now held as `us-court-opinions`. The Albanese injunction in section 3 was stayed on 15 June 2026. Three judges' own suit was mostly dismissed on 23 November 2026. The ban on speech-based services was struck down for everyone on 23 November and 22 December 2026. Use `us-court-opinions` wherever this item differs.

@@ -1,0 +1,70 @@
+{
+  "item": "us-court-opinions",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "rona-opinion.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640571/gov.uscourts.nysd.640571.70.0.pdf",
+      "description": "Rona v. Trump, S.D.N.Y., 30 Jul 2025",
+      "http_status": 200,
+      "sha256": "0f87cf7b5828dc2af88231338d11038cef0a8c75ed8a7306b604b119e8c727a9",
+      "bytes": 334334
+    },
+    "smith-order-2026-09-28.pdf": {
+      "source_url": "https://www.courthousenews.com/wp-content/uploads/2026/09/latest-icc-sanctions-order.pdf",
+      "description": "Smith v. Trump, D. Me., 28 Sep 2026",
+      "http_status": 200,
+      "sha256": "32cfa06e4389eed37444ad4946609d97f0ccb13c04ab597739c14a0f8e740330",
+      "bytes": 234736
+    },
+    "albanese-family-opinion.pdf": {
+      "source_url": "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0688-48",
+      "description": "L.C. by and through Cali v. Trump, D.D.C., 13 May 2026",
+      "http_status": 200,
+      "sha256": "32e10671060e4be0282c598f457b8c8abe3b630acf58c62ac41c3542d57c71db",
+      "bytes": 10824998
+    },
+    "dc-circuit-stay.pdf": {
+      "source_url": "https://storage.courtlistener.com/pdf/2026/06/15/massimiliano_cali_v._donald_trump.pdf",
+      "description": "D.C. Circuit, No. 26-5172, 15 Jun 2026",
+      "http_status": 200,
+      "sha256": "236fa3f42e1d43d11cf6eafcdf9c9f2d452a153e408858c7cf244be3014b3895",
+      "bytes": 194298
+    },
+    "dawn-opinion-2026-10-13.pdf": {
+      "source_url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177699.pdf",
+      "description": "DAWN v. Trump, S.D.N.Y., 13 Oct 2026",
+      "http_status": 200,
+      "sha256": "b6a9e1e8e14571e3cafbb43a0ad3d3eadb3d72401890dde4e4c81348b5e34bed",
+      "bytes": 273926
+    },
+    "dawn-opinion-2026-11-23.pdf": {
+      "source_url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177700.pdf",
+      "description": "DAWN v. Trump, S.D.N.Y., 23 Nov 2026",
+      "http_status": 200,
+      "sha256": "9d3ada52881476f49ebb7da10849221841596d2650c643472ebb907c571c02fc",
+      "bytes": 247154
+    },
+    "dawn-judgment-2026-12-22.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.668333/gov.uscourts.nysd.668333.59.0.pdf",
+      "description": "DAWN v. Trump, judgment and permanent injunction, 22 Dec 2026",
+      "http_status": 200,
+      "sha256": "fbf06f384788ca848f76e8008bcc69572826ab057175aba7d08e8b47c4f82e4b",
+      "bytes": 1535584
+    },
+    "prost-opinion-2026-11-23.pdf": {
+      "source_url": "https://www.justiceinitiative.org/uploads/dd9dcd20-b90f-43a8-8c22-cb612850f919/osji-prost-et-al-v-trump-opinion-and-order-20261123.pdf",
+      "description": "Prost v. Trump, S.D.N.Y., 23 Nov 2026",
+      "http_status": 200,
+      "sha256": "e7cba45e4ccaf9383c9ac6215eabb72ece2699e3552637d0a7788419bfc56439",
+      "bytes": 337864
+    },
+    "prost-complaint-2026-06-24.pdf": {
+      "source_url": "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf",
+      "description": "Prost v. Trump, complaint, 24 Jun 2026",
+      "http_status": 200,
+      "sha256": "ad755942c3a3c75c941761e11e6baef0ff61dda005ca9618df1edd6c4ce9386a",
+      "bytes": 292697
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "item": "microsoft-correction-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "register-2026-02-18.html": {
+      "source_url": "https://www.theregister.com/2026/02/18/microsoft_asks_uk_parliament_to_correct_record/",
+      "description": "The Register, 18 Feb 2026",
+      "http_status": 200,
+      "sha256": "2855f6ef7a380d9b08ac60311345e6b4d0f9c0db0f083e4b48c876c680fed333",
+      "bytes": 195308
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "item": "state-june-2025-fact-sheet",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "new-europe-reprint.html": {
+      "source_url": "https://www.neglobal.eu/washington-orders-sanctions-responding-to-icc-actions-targeting-the-united-states-and-israel/",
+      "description": "New Europe, reprint of the fact sheet",
+      "http_status": 200,
+      "sha256": "0318f8c49a48f0240a1c22604e5ff5b1553428d669ce0a1e1539576521d79c07",
+      "bytes": 730896
+    },
+    "willkie-summary.html": {
+      "source_url": "https://complianceconcourse.willkie.com/?p=16555",
+      "description": "Willkie Farr & Gallagher, sanctions summary, 6 Jun 2025",
+      "http_status": 200,
+      "sha256": "69e7e8b7ac9101aefed7bf48a26cc03247a2873ce26b79d5deddd322e9468e70",
+      "bytes": 38768
+    },
+    "prost-complaint-2026-06-24.pdf": {
+      "source_url": "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf",
+      "description": "Prost v. Trump, complaint, which quotes the fact sheet",
+      "http_status": 200,
+      "sha256": "ad755942c3a3c75c941761e11e6baef0ff61dda005ca9618df1edd6c4ce9386a",
+      "bytes": 292697
+    }
+  }
+}

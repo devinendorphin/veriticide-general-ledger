@@ -11,10 +11,11 @@
   "grade": "P1 (State Dept)",
   "track": "D",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "a67076facef1c33a4693ad5586db0146c2aaef30741a077a2831ce0552096f94",
+  "sha256_transcript": "d68b3688916487b46cb10b97fa4092ad2a56420181a2439890f699b01256b110",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). Content checked against extracted text 2026-10-10 (not interstitials). VERIFIED requires a 2nd custodian + off-platform backup.",
-  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only."
+  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: a67076facef1c33a4693ad5586db0146c2aaef30741a077a2831ce0552096f94"
 }

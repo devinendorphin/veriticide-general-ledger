@@ -53,8 +53,8 @@ release and is not relied on.*
 ## Analyst note (A1)
 
 - Both proceedings are **live**: Duterte awaits trial, and Abd-Al-Rahman's appeals and reparations
-  are pending. Neither involves a U.S. or Israeli national, and neither man is a "protected person"
-  under E.O. 14203 §8(d).
+  are pending. Neither involves a U.S. or Israeli national, and Abd-Al-Rahman is not a "protected
+  person" under E.O. 14203 §8(d). Duterte may be: the Philippines is a major non-NATO ally and not a member of the Court.
 - Both men are **ICC detainees**. The 9 Oct 2026 fact sheet issues a general licence "authorizing
   certain activity related to the ICC detainees." That suggests the designation's drafters modeled
   its effect on ongoing custody. This is an inference from the licence structure; the licence
@@ -71,3 +71,5 @@ pending, that concern neither the U.S. nor Israel and fall outside the E.O.'s pr
 **Does not establish alone:** that the 9 Oct 2026 designation has impaired any of these
 proceedings. The general licences defer most effects for 180 days, and the detainee licence
 expressly carves out custody activity.
+
+**Dated note, 2026-12-31.** The analyst note first said that neither man was a "protected person". That was wrong as to Duterte, and is corrected above. The Boundary line that puts both cases outside the order's protected class holds only for the Darfur case.

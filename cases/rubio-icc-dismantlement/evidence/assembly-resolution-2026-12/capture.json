@@ -1,0 +1,13 @@
+{
+  "item_id": "assembly-resolution-2026-12",
+  "title": "The member states' resolution, 7 December 2026",
+  "grade": "S1 (Reuters, carried by SRN News)",
+  "track": "C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://srnnews.com/icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-us-sanctions/"
+  ],
+  "sha256_transcript": "2bb2b30bd334cc0480e917184b8d3d81719cc9ee06e99c5f8fec4cf0c555b1f1",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

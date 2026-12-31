@@ -6689,6 +6689,15 @@ Pattern Registry Entry 13 (Eschatological Capture): Palantir is the security-rat
 
 ### CLUSTER 11 — THE ICC DISMANTLEMENT CAMPAIGN (STATE DEPARTMENT, 2025–2026)
 
+> **DATED NOTE, 2026-12-31.** The case file was rechecked against the original records and rewritten (`cases/rubio-icc-dismantlement/`, v0.2). The text below is kept as entered. Corrections:
+> - **The Albanese injunction is stayed.** The D.C. Circuit let the sanctions stand on 15 June 2026, two judges writing that the First Amendment does not cover foreigners speaking abroad. The "independent check" by Judge Leon in Entry 11.2 and TD-010 is no longer a standing finding. The government did tell those courts that Albanese was sanctioned for "expression".
+> - **Three sanctioned judges lost most of their own suit** (*Prost v. Trump*, 23 November 2026). The court held the sanctions program lawful and left one claim open: whether these designations were arbitrary or an abuse of discretion.
+> - **The ban on speech-based services is struck down for everyone** (*DAWN v. Trump*, 23 November and 22 December 2026).
+> - **Eight of the nine judges** were sanctioned with a named ruling or vote as the ground. The June 2025 fact sheet names one for each of the first four.
+> - **The three groups' filings are now held:** a request for warrants (November 2023) and a legal brief (August 2024).
+> - **Rubio signed the April 2024 letter** to the Prosecutor: "Target Israel and we will target you." It was entered as owed and is now held.
+> - The "candidate recurrence" with the USAID packet is withdrawn.
+
 **Cluster note:** U.S. State Department designations under E.O. 14203 ("Imposing Sanctions on the International Criminal Court," 6 Feb 2025), culminating in the designation of the Court as an institution on 9 Oct 2026. Named respondent: **Marco Rubio**, Secretary of State, who signed or announced every designation entered here. Primary sources: State Department press statements, fact sheets, and a Media Note; the White House E.O. text; ICC press releases and case pages; the Rome Statute. Fifteen evidence items, all captured in original form (WARC + body) on 2026-10-10, all `HASHED-PENDING-BACKUP`. Cold extract: `cases/rubio-icc-dismantlement/`. Entry date: 2026-10-10. Selection: operator-directed ("Marco Rubio again … dismantling the ICC … let's build a case"). The cluster is a **targeted** sample of one respondent's statements in one campaign, not a corpus sweep. Method applied per the Reflexivity Clause; the developer-symmetry check is in the case file's `03-adversarial-check.md`.
 
 **Disconfirming test, run before classification.** The primed claim was "Rubio dismantling the ICC is a veriticide case." Tested first against the innocent reading: a non-party state opposing a court's jurisdiction. **For the jurisdictional position, the innocent reading prevails.** The non-party, non-consent argument (Rome Statute Art. 12(2)(a); ASPA 2002; a record across administrations) is the protected path. It is not classified as laundering in any entry below. Also removed: a denial-of-predicate charge (the Gaza predicate stands only at the warrant standard and is denied); a core Move-6 inversion (the protection claimed runs to a different population); concealment (the conduct is avowed). What survives is penalties on **adjudication** (judges designated "for ruling"), on **testimony** (a UN rapporteur; three Palestinian human-rights NGOs), and on **the forum** (the institutional designation).
@@ -10660,6 +10669,8 @@ that record now runs on the accused party's terms, not hers.
 ---
 
 **TD-010: State Department designations of ICC judges, a UN rapporteur, and Palestinian human-rights NGOs, then the Court itself** *(2026-10-10, operator-directed)*
+
+> **DATED NOTE, 2026-12-31.** Gaps 1 to 3 are closed, and the court rulings have moved in both directions. See the dated note at the head of Cluster 11.
 
 | Field | Content |
 |---|---|

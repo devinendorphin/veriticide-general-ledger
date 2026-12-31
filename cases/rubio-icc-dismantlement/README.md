@@ -1,106 +1,61 @@
-# CASE FILE — RUBIO / ICC DISMANTLEMENT
+# CASE FILE: MARCO RUBIO / THE INTERNATIONAL CRIMINAL COURT, 2025–2026
 
-*A cold extract from the Veriticide Master Ledger (Cluster 11; Track D entry TD-010). The second
-Rubio packet. Its sibling is `cases/rubio-usaid-denial/`.*
+*A cold extract from the Veriticide Master Ledger (Cluster 11; Track D entry TD-010). Rechecked against the original records and rewritten on 31 December 2026.*
 
-> The USAID packet charges a **bare verdict against a closed record**: "no one has died." This
-> packet charges a different form of the same Art. II(2)(d) act. The penalty falls on **the
-> forum that tests the record, and on the people who carry testimony into it**.
+## What happened
 
----
+- **April 2024.** Rubio, then a senator, was one of twelve who wrote to the Court's Prosecutor about possible warrants for Israeli leaders: "Target Israel and we will target you."
+- **21 November 2024.** Judges of the Court issued warrants for Benjamin Netanyahu and Yoav Gallant.
+- **6 February 2025.** The President ordered sanctions on anyone who takes part in the Court's cases against Americans, or against the citizens of U.S. allies, without their country's consent.
+- **June 2025 to August 2026.** Rubio's State Department sanctioned nine judges, two deputy prosecutors and a trial lawyer. For eight of the nine judges it named the ruling or the vote that was the reason.
+- **July 2025.** It sanctioned Francesca Albanese, a UN human-rights investigator, for recommending warrants and for "writing threatening letters" to companies.
+- **September 2025.** It sanctioned three Palestinian human-rights groups. All three had asked the Court for warrants.
+- **9 October 2026.** It sanctioned the Court itself: "cutting off their resources and crippling its ability to operate." Most dealings with the Court are allowed until 7 April 2027.
 
-## What happened (P1, the State Department's own words)
+A sanctioned person's U.S. property is frozen, and Americans may not do business with them. Three of the judges say their bank accounts were blocked and their credit cards stopped working.
 
-- **6 Feb 2025:** E.O. 14203 authorizes sanctions on anyone who "directly engaged in any effort by
-  the ICC to investigate, arrest, detain, or prosecute a protected person." The Prosecutor is
-  named in its Annex.
-- **Jun 2025 – Aug 2026:** Rubio designates, in his own name, 12 further Court officials (judges,
-  deputy prosecutors, the Court's President, a trial lawyer). Two judges are designated
-  explicitly "for ruling to authorize" an investigation or warrants. He also designates a UN
-  Special Rapporteur for "recommending" warrants and "writing … letters." He designates three
-  Palestinian human-rights NGOs for "engag[ing] in efforts by the ICC to investigate."
-- **13 Jul 2026:** a "whole-of-government response to systematically disable the ICC’s ability to
-  operate."
-- **9 Oct 2026:** **the Court itself is designated.** "We will ban transactions with this rogue
-  court, cutting off their resources and crippling its ability to operate … Either the ICC will
-  end its threats, or we will end the ICC … the United States will continue its campaign to
-  dismantle the ICC, brick by brick." Four general licences stage the effect, including a 180-day
-  maintenance licence "to provide time for States Parties to demonstrate meaningful progress."
+## The charge
 
-*Dictation note:* the request said "dismantling the ICC or at least the agencies or something
-like that." The record answers it: the State Department's own word is "dismantle," and the
-designation is of the Court **as an institution**, on top of 17 prior designations of persons.
+**Rubio punished judges for how they ruled, and punished people for what they told a court. Rubio then set out to stop that court from working unless it gives up certain cases. The first and the last are in the State Department's own words. On the second, the government told American judges that Albanese was sanctioned for "expression".**
 
-## The charge, narrowed by its own disconfirming test
+**Tier 4 (Veriticide), correction-environment form.** A court is a place where a claim about killing gets tested. This case is about penalties for taking part in the test.
 
-The first test run on the primed claim was **"is this just a state opposing a court's
-jurisdiction?"** For the jurisdictional position itself, **yes**. The U.S. non-party,
-non-consent position is a substantive legal argument with a bipartisan record. It is the
-protected path. **It is not charged.** What survives is three acts that are not argument:
+**Not charged:** saying that the Court has no authority over Americans or Israelis. That is a serious legal argument, both American parties have made it for decades, and it is protected.
 
-1. **Penalty on adjudication.** Judges are designated for rulings ("for ruling to authorize").
-2. **Penalty on testimony.** A UN rapporteur is designated for recommendations and letters. The
-   affected population's own documenters (three Palestinian NGOs) are designated for supplying
-   the Court. Three federal judges have found the order likely or actually unconstitutional as
-   applied to speech. One wrote: "Albanese has done nothing more than speak."
-3. **Institution-wide disabling,** with an avowed aim ("crippling its ability to operate"). Its
-   reach exceeds the order's own protected class. It also reaches Darfur (a conviction beyond
-   reasonable doubt with reparations pending) and every other situation outside the protected
-  class. *(Disposition 2026-10-10: the Philippines was first listed here. It is withdrawn: it is a
-  major non-NATO ally and a non-party.)*
+## What the American courts have said
 
-The disconfirming test **also removed** several things. There is no denial-of-predicate charge
-(the Gaza record is at the warrant standard and is denied). There is no Move-4 inversion (the
-benefit claimed runs to a different population). There is no concealment (the conduct is
-avowed). See `00-charge-theory.md`.
+Both directions, as of 31 December 2026:
 
-## The seven cold extracts
+- **For the government.** An appeals court let the Albanese sanctions stand while the case goes on: the First Amendment, two of its judges wrote, does not protect foreigners speaking abroad. A trial court dismissed most of a suit by three of the sanctioned judges, and held the sanctions program lawful under the emergency-powers statute.
+- **Against it.** The same trial court barred the government from punishing anyone for speech-based services to sanctioned people. Two American rulings before it had protected individual plaintiffs.
+- **Still open.** Whether sanctioning those three judges was arbitrary or an abuse of discretion.
+
+## The cold extracts
 
 | # | Extract | File |
 |---|---|---|
-| 00 | One-page charge theory + Forum-Now | `00-charge-theory.md` |
+| 00 | Charge theory + Forum-Now | `00-charge-theory.md` |
 | 01 | Evidence matrix | `01-evidence-matrix.md` |
 | 02 | Graded source bundle | `02-source-bundle.md` |
-| 03 | Adversarial check (+ developer-symmetry, countermeasures) | `03-adversarial-check.md` |
+| 03 | Adversarial check | `03-adversarial-check.md` |
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
-| — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
+| — | Evidence and canonical index | `evidence/` · `evidence/custody-index.md` |
 
-## Custody
+## What this packet is
 
-15 items, all **HASHED-PENDING-BACKUP**: original-form WARC + body, captured 2026-10-10 with open
-egress, and checked against extracted text. **None is VERIFIED.** There is no second custodian or
-off-platform backup yet. Seven P1 captures are owed (court opinions, OFAC licence texts, and
-others); see `evidence/README.md`.
-
-## Relation to the sibling packet and to the ledger
-
-- **Same respondent, same tier (4), different act form.** USAID is the denial form, and this is
-  the forum-and-witness-penalty form. Two instances by one actor are a **candidate recurrence**.
-  They are **not** an established account-level tendency under the ledger's own standard; Cluster
-  7 used ten dated rows.
-- **Structural sibling, not coordination:** TD-007 (DOGE removal and bypass of IGs and courts) is
-  the domestic form of removing the mechanism that would test the conduct. Structural identity is
-  a shared move-set. It is not evidence that anyone coordinated anything.
-
-## What this packet is, and is not
-
-**Step one:** a basis to demand preservation, disclosure (FOIA), congressional questions, OIG
-review, and reporting with custody attached. **Not step two:** no finding of guilt, no finding on
-any crime before the Court, and no finding on the Court's jurisdiction. The Court's targeted
-officials and the U.S. government both have the protected path open. This packet records who took
-it and who did not.
+**Step one:** a basis to demand preservation, disclosure and audit. No finding of guilt, no finding on any crime before the Court, and no finding on the Court's jurisdiction.
 
 ---
 
-*v0.1, 2026-10-10. Written IN-FRAMEWORK, operator-directed (U-DIRECTED for the request, IN-FRAMEWORK
-for the analysis). The analyst's developer has conflicts in both directions (see
-`03-adversarial-check.md` §Developer-symmetry check).*
+*v0.1, 2026-10-10. Reviewed the same day by one AI reader who was not blind to its author (`docs/external-review-2026-10-10-gpt6-codex-rubio-icc.md`), and narrowed.*
 
-*Review status, 2026-10-10: one **non-blind** external AI review received (GPT-6 / Codex,
-`docs/external-review-2026-10-10-gpt6-codex-rubio-icc.md`). Its step-one verdict is **YES WITH
-CHANGES**. Narrowing corrections were applied to this packet and to ledger Cluster 11. Four
-classification and filing questions wait on the operator. See
-`docs/external-review-2026-10-10-rubio-icc-disposition.md`. A **blind human review is still
-owed**. Do not cite this packet as independently confirmed.*
+*v0.2, 2026-12-31. Rechecked by the same analyst; this is not an independent review. Corrected:*
+
+- *It quoted the ground against Albanese as "writing … letters". The word it cut was "threatening".*
+- *It treated the Albanese injunction as a neutral finding whose status was unclear. The injunction had been stayed on 15 June 2026.*
+- *It said three federal judges had ruled against the order and named no ruling for it. There are now two.*
+- *It said rulings were the stated ground for two judges, with a vote for two more. The number is eight of nine.*
+- *It did not know what the three groups had sent to the Court. Two filings are now held.*
+- *It called this and the USAID packet a candidate recurrence. That is withdrawn.*
