@@ -9,7 +9,7 @@
 - **29 December 2025.** A federal judge in California limited what ICE could get from Medicaid, the public health program. Basic addresses of people here unlawfully were allowed. Records of citizens and green-card holders were not.
 - **7 January 2026.** ICE got a Medicaid file with millions of records. The government later said that the file "likely exceeded" what the order allowed. ICE passed it to its ELITE team and to Palantir by chat.
 - **28 January 2026.** The Department of Homeland Security (DHS) posted its public list of AI tools. It said that ELITE's outputs "are limited to normalized address data", so the extra safeguards for high-impact AI did not apply.
-- **24 February 2026.** ICE staff told Palantir staff to delete the Medicaid data, and let one person keep a copy.
+- **24 February 2026.** ICE staff told Palantir staff to delete the Medicaid data. One message let one person at Palantir keep a copy. Ten minutes later another said that the one copy should be on ICE's side. The government later told the states that the person was on the contractor's team.
 - **27 February 2026.** The Oregon judge wrote that ELITE's leads are, "generally speaking", "not accurate".
 - **6 March 2026.** Palantir wrote, for publication, that ELITE finds "specific individuals" and is not for ranking areas. It described shared data as covered by agreements. It did not mention the February deletion.
 - **9 April 2026.** ICE swore to the California judge that the file was deleted and that no other copies were kept. It did not mention Palantir. More copies turned up in May and June.

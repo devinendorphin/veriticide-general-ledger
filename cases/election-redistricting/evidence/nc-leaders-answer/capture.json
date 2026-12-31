@@ -3,12 +3,14 @@
   "title": "The legislative leaders' answer, 17 June 2019",
   "grade": "P1 (a party's own filing)",
   "track": "the defense",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-17-Response%20to%20Motion%20for%20Direction.pdf",
     "https://www.wral.com/gop-lawmakers-we-didn-t-lie-about-election-maps/18457541/"
   ],
   "sha256_transcript": "c2d4f367224dcddd6435e47cf6d401ea4daa559fab39297b5499ec0a4f0c6731",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 8 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

@@ -3,15 +3,15 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 22,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 18,
-    "VERIFIED": 3,
+    "VERIFIED": 15,
+    "HASHED-PENDING-BACKUP": 6,
     "LOCATOR-VERIFIED": 1
   },
   "items": [
     {
       "item_id": "citizen-count",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "correction",
       "source_url": [
         "https://tracreports.org/tracatwork/detail/A2831.html",
@@ -22,7 +22,7 @@
     {
       "item_id": "congress-letter",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "whether anyone can check",
       "source_url": [
         "https://goldman.house.gov/sites/evo-subsites/goldman.house.gov/files/evo-media-document/final-april-2026-letter-to-dhs-ice-re-oversight-of-palantir-data-surveillance-contracts.pdf"
@@ -40,7 +40,7 @@
     {
       "item_id": "contract-record",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the instrument",
       "source_url": [
         "https://iptp-production.s3.amazonaws.com/media/documents/2025.04.17_ICE_Limited_Sources_Justification_for_70CTD022FR0000170.pdf",
@@ -67,7 +67,7 @@
     {
       "item_id": "dhs-ai-list",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the public was told: DHS",
       "source_url": [
         "https://www.dhs.gov/ai/use-case-inventory/ice",
@@ -79,7 +79,7 @@
     {
       "item_id": "elite-guide",
       "grade": "S1 + embedded P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the instrument",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.156.5.pdf"
@@ -89,7 +89,7 @@
     {
       "item_id": "gao-taxpayer",
       "grade": "S1 (report of a P1)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "a second set of records",
       "source_url": [
         "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/"
@@ -115,7 +115,7 @@
     {
       "item_id": "ice-declarations",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the court was told",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.155.4.pdf",
@@ -148,7 +148,7 @@
     {
       "item_id": "medicaid-orders",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the rule",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.148.0.pdf",
@@ -160,7 +160,7 @@
     {
       "item_id": "oregon-ruling",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "use in the field",
       "source_url": [
         "https://innovationlawlab.org/sites/default/files/2026-02/MJMA%20Dkt%2088%20Opinion%20on%20PI.pdf",
@@ -187,7 +187,7 @@
     {
       "item_id": "palantir-chat",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what was left out",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.1.pdf",
@@ -197,7 +197,7 @@
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.206.0.pdf",
         "https://www.kuow.org/npr-news/2026-07-17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir"
       ],
-      "sha256_transcript": "66dda2118abeb64b0dd89df13ca3d4b1e073e966511c42eac1f15313a2bdf893"
+      "sha256_transcript": "ec39ebbfa0fa7fca2133f667b98340472d749293a145c3d77a846cb1d18dcc51"
     },
     {
       "item_id": "palantir-defense",
@@ -210,7 +210,7 @@
     {
       "item_id": "palantir-letter",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the public was told: Palantir",
       "source_url": [
         "https://www.eff.org/files/2026/04/20/response_letter_from_palantir_technologies_inc_6_march_2026_0.pdf",
@@ -221,7 +221,7 @@
     {
       "item_id": "records-suit",
       "grade": "P1 for the filing",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "whether anyone can check",
       "source_url": [
         "https://www.justfutureslaw.org/s/jfl-complaint-ice-1.pdf"

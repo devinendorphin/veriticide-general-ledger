@@ -3,12 +3,14 @@
   "title": "Abbott v. League of United Latin American Citizens: stay of 4 December 2025 and reversal of 27 April 2026",
   "grade": "P1",
   "track": "a claim that failed in court",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.supremecourt.gov/opinions/25pdf/25a608_7khn.pdf",
     "https://redistricting.lls.edu/wp-content/uploads/TX-lulac-20260427-reverse.pdf"
   ],
   "sha256_transcript": "d945e237476a7f70b75a616512d7beca57e47b78db4a62977fde37a6a00bc104",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 10 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

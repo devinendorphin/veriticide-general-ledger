@@ -42,6 +42,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Now make a prompt for an outside reader to look at all the cases and to give feedback."
 - Pasted the outside reader's Round 1 answer, with their own two messages to it: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence. If the court evidentiary standard" and "Well I have it govern the previous reading too"
 - "Go check the older cases the same way"
+- "Mark the new evidence sets as verified" (the 66 sets added in the recheck of the eight older cases)
 
 ## What did not work
 
@@ -82,6 +83,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
   - *Ordinary speech treated as harm.* Six posts by a private person were charged. A report of death threats was called an "alibi" (13).
   - *The best evidence was public and missing.* The North Carolina findings of 2019 (7), the European decision (12), the county's letters to EPA (16), the Department's own list of names (6).
 - **An outside note had already flagged the Southaven mix-up on 17 November 2026,** and the check was marked as owed. It was not done until 31 December.
+- **The new sets had an error of the same kind.** Before promoting them, Claude read the scanned pages again. In the ICE chat, three dots in the transcript had replaced a sentence saying that the one copy should stay on ICE's side. The cut favored the charge. It is restored, and the packet now gives both messages. Claude then checked the other cuts in the new sets; they removed only page headers, page numbers and a footnote mark. Also fixed: the last notice on EPA's draft was 7 March 2025, not 3 March.
 - **`VERIFIED` did not catch any of this.** Several items with that mark were misread. It covers the copy, not the reading.
 
 ## Next

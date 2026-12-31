@@ -3,12 +3,14 @@
   "title": "M-J-M-A- v. Wamsley, 6:25-cv-02011 (D. Or.), rulings of 27 February and 2 November 2026",
   "grade": "P1",
   "track": "use in the field",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://innovationlawlab.org/sites/default/files/2026-02/MJMA%20Dkt%2088%20Opinion%20on%20PI.pdf",
     "https://www.courthousenews.com/wp-content/uploads/2026/11/mjma-wamsley-order-nov-2.pdf"
   ],
   "sha256_transcript": "3778b1c639cac37c177f4dde7437968cc5cb1513c9a8d2b229ede498210e9b4f",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 12 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

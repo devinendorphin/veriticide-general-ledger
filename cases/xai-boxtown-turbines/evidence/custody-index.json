@@ -3,14 +3,14 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 19,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 10,
-    "VERIFIED": 9
+    "VERIFIED": 17,
+    "HASHED-PENDING-BACKUP": 2
   },
   "items": [
     {
       "item_id": "air-studies-both-ways",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "harm not shown",
       "source_url": [
         "https://memphistn.gov/wp-content/uploads/2026/09/PZ-xAI-impacts-on-air-quality-in-Southwest-Memphis_Memphis-City-Council.pdf",
@@ -33,7 +33,7 @@
     {
       "item_id": "board-hearing-december-2025",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "no ruling on the law",
       "source_url": [
         "https://tri-statedefender.com/xai-permit-upheld-after-intense-shelby-county-air-pollution-control-board-hearing/12/19/",
@@ -61,18 +61,18 @@
     {
       "item_id": "county-answers-2025-06",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the officials said",
       "source_url": [
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-response-to-selc-comments-2025-06-02.pdf",
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-nonroad-2025-06-09.pdf"
       ],
-      "sha256_transcript": "e44f7a62000d86a9770886e352fe41a2a77dd3216ef35077bdf67cf852b0a118"
+      "sha256_transcript": "a95516ab185ab74ae1185d5de338027e7f68d9bb769ccecd9ec17e25b7ce5f9e"
     },
     {
       "item_id": "county-epa-letters-2024",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the officials knew",
       "source_url": [
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-16.pdf",
@@ -81,7 +81,7 @@
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-and-shelby-county-emails-generator-list-2024-11.pdf",
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-draft-response-comment-notifications-2025-01-to-03.pdf"
       ],
-      "sha256_transcript": "c6038f9e9dff6957647803a5545e19fd79d0b08d551bccd240de8905bbfb523f"
+      "sha256_transcript": "d513032c8a4cd76bd961659de8d37cafe149fa88ca7602ab0daa41d4ab7a33cb"
     },
     {
       "item_id": "ej-harm",
@@ -102,7 +102,7 @@
     {
       "item_id": "epa-rule-january-2026",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the rule was",
       "source_url": [
         "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
@@ -113,7 +113,7 @@
     {
       "item_id": "permit-01156-01pc",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the permit",
       "source_url": [
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-air-permit-01156-01pc-2025-07-02.pdf",
@@ -157,7 +157,7 @@
     {
       "item_id": "southaven-separate-site",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "kept apart from this case",
       "source_url": [
         "https://naacp.org/sites/default/files/documents/1%20-%20Complaint.pdf",
@@ -170,7 +170,7 @@
     {
       "item_id": "turbine-counts-and-claims",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "public statements",
       "source_url": [
         "https://www.eenews.net/articles/elon-musks-xai-in-memphis-35-gas-turbines-no-air-pollution-permits/",

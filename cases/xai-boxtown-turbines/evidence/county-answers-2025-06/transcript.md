@@ -20,6 +20,8 @@ The Southern Environmental Law Center (SELC) says that it received this letter o
 
 - EPA, quoted by the county: "The USEPA has historically considered engines or boilers in one location for less than a period of 180 days to 1 year to be temporary equipment not subject to regulation under their respective NSPS or NESHAP subparts." *[eye]*
 
+It also reported the company's computer modeling of the 15 permanent turbines. That put their effect on the air below the levels that EPA treats as meaningful. The modeling did not cover the 35 temporary ones.
+
 **It did mention the federal standards elsewhere.** On the next page it wrote that their requirements are "not appropriate or suitable for temporary combustion turbines". *[eye]* So the subject was not hidden. The rule that decides the question was.
 
 **An error the county admitted.** Its review of the application had said that 15 turbines with full controls were already built. The letter said that this was wrong. Only 8 of the 35 were of that model.

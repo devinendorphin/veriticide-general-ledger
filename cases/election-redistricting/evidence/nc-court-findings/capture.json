@@ -3,12 +3,14 @@
   "title": "Common Cause v. Lewis, 18 CVS 014001 (N.C. Super. Ct., Wake County, 3 September 2019)",
   "grade": "P1",
   "track": "the finding",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.brennancenter.org/sites/default/files/legal-work/2019-09-03-Judgment.pdf",
     "https://www.wral.com/judges-order-another-nc-redraw-say-districts-too-partisan/18609222/"
   ],
   "sha256_transcript": "4d77bbab49ccab4c1c6819b92817b7e350ae8a4f4fb4bd9734d0ee82aec7d0f4",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 19 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

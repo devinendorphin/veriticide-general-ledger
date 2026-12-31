@@ -150,7 +150,7 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 
 # CASE 5: rubio-icc-dismantlement
 
-**Custody states:** HASHED-PENDING-BACKUP 24
+**Custody states:** HASHED-PENDING-BACKUP 15, VERIFIED 9
 
 ## Case 5, Part 1: the case
 
@@ -2014,7 +2014,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 # CASE 6: epstein-survivor-unredaction
 
-**Custody states:** HASHED-PENDING-BACKUP 14
+**Custody states:** HASHED-PENDING-BACKUP 4, VERIFIED 10
 
 ## Case 6, Part 1: the case
 
@@ -2728,7 +2728,7 @@ It carries no charge against Thiel. Not assessed: whether other Thiel-related le
 
 # CASE 7: election-redistricting
 
-**Custody states:** HASHED-PENDING-BACKUP 18
+**Custody states:** HASHED-PENDING-BACKUP 9, VERIFIED 9
 
 ## Case 7, Part 1: the case
 

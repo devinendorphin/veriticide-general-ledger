@@ -3,7 +3,7 @@
   "title": "X's lawsuit against the Center for Countering Digital Hate",
   "grade": "P1 (court) + S1",
   "track": "pressure on researchers",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://storage.courtlistener.com/recap/gov.uscourts.cand.416212/gov.uscourts.cand.416212.75.0.pdf",
@@ -11,5 +11,7 @@
     "https://news.bloomberglaw.com/litigation/xs-lawsuit-against-watchdog-meets-dubious-ninth-circuit-panel"
   ],
   "sha256_transcript": "6e92f60c95140eeed182694c123deeebe6a246d066440b09ad9dabb58c3c374c",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

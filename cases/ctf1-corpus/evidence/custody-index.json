@@ -5,7 +5,7 @@
   "account_level_verdict": "DECLINED (high-variance account)",
   "custody_states": {
     "SCREENSHOT-HELD": 6,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 1
   },
   "items": [
     {
@@ -40,7 +40,7 @@
       "classification": null,
       "register": null,
       "reach": null,
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "screenshot": null,
       "sha256_transcript": "27c88aaf48dcef50809e86258e956c5a0181aef65561b9515b7922fe0c247218"
     },

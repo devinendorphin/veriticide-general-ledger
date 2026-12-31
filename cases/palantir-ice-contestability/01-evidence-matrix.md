@@ -15,7 +15,7 @@
 | 9 | A court allowed ICE only basic Medicaid data on people here unlawfully, from 22 states | `medicaid-orders` | P1 |
 | 10 | ICE got a file on 7 January 2026 that went beyond that. The judge's order speaks of "the violations of the preliminary injunction" | `medicaid-orders`; `palantir-chat` | P1 |
 | 11 | ICE passed that file to its ELITE team and Palantir by chat | `palantir-chat` | P1, the government's own written answer |
-| 12 | On 24 February ICE told Palantir staff to delete it, and let one person keep a copy | `palantir-chat` | P1 |
+| 12 | On 24 February ICE told Palantir staff to delete it. The government says that one person on the contractor's team was allowed to keep a copy. The chat itself is mixed: one message says "on Palantir", a later one says "on the (ERO) side" | `palantir-chat` | P1 |
 | 13 | ICE's sworn statement of 9 April says no other copies were kept, and does not mention Palantir. The brief says that it removes the need for fact-finding | `ice-declarations` | P1 |
 | 14 | More copies were found on 29 May and on 17 June, the last with six users | `ice-declarations` | P1 |
 | 15 | On 9 June the health department sent ICE the same file again, by mistake | `ice-declarations` | P1 |

@@ -7,27 +7,27 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 18 · **States:** HASHED-PENDING-BACKUP 18
+**Generated:** 2026-12-31 · **Items:** 18 · **States:** HASHED-PENDING-BACKUP 9, VERIFIED 9
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `after-callais` | S1 | HASHED-PENDING-BACKUP | background | `aedc2b30b6ee…` |
+| `after-callais` | S1 | VERIFIED | background | `aedc2b30b6ee…` |
 | `alexander` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — good-faith presumption + disentanglement burden [charge withdrawn 2026-12-31; background only] | `cbdd6ac03033…` |
 | `callais` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — §2 racial-vote-dilution enforcement narrowed/eviscerated [charge withdrawn 2026-12-31; background only] | `0ee4c757784a…` |
-| `census-question-ruling` | P1; S1 for the sanctions ruling | HASHED-PENDING-BACKUP | the parallel case | `462fcac2896a…` |
-| `covington-2018` | P1 | HASHED-PENDING-BACKUP | what followed | `e8e6872e7a0b…` |
-| `covington-orders` | P1 | HASHED-PENDING-BACKUP | what the court did | `b736a6161d39…` |
+| `census-question-ruling` | P1; S1 for the sanctions ruling | VERIFIED | the parallel case | `462fcac2896a…` |
+| `covington-2018` | P1 | VERIFIED | what followed | `e8e6872e7a0b…` |
+| `covington-orders` | P1 | VERIFIED | what the court did | `b736a6161d39…` |
 | `hofeller-files` | S1 on P1 (the files) | HASHED-PENDING-BACKUP | II(3)(d) — effect computed in private / disavowed (operator intent) [charge withdrawn 2026-12-31; background only] | `50bf77b95386…` |
 | `mapmaking-instrument` | S1 + P1 (Hofeller files exemplify the method) | HASHED-PENDING-BACKUP | II(3)(a) — the instrument that computes the effect at scale [charge withdrawn 2026-12-31; background only] | `499c1b3c6022…` |
 | `milligan-control` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | CONTROL — dilution recognized and remedied (direction opposite) | `fc73d37800f7…` |
-| `nc-court-findings` | P1 | HASHED-PENDING-BACKUP | the finding | `4d77bbab49cc…` |
-| `nc-leaders-answer` | P1 (a party's own filing) | HASHED-PENDING-BACKUP | the defense | `c2d4f367224d…` |
-| `nc-statements-2017` | P1 | HASHED-PENDING-BACKUP | the statements | `89aae5af3ae6…` |
-| `nc-supreme-court-2023` | P1 | HASHED-PENDING-BACKUP | the law now | `4e7baf8fad1f…` |
+| `nc-court-findings` | P1 | VERIFIED | the finding | `4d77bbab49cc…` |
+| `nc-leaders-answer` | P1 (a party's own filing) | VERIFIED | the defense | `c2d4f367224d…` |
+| `nc-statements-2017` | P1 | VERIFIED | the statements | `89aae5af3ae6…` |
+| `nc-supreme-court-2023` | P1 | VERIFIED | the law now | `4e7baf8fad1f…` |
 | `rucho-record` | P2 (named on-record statement) in P1 (legislative record) | HASHED-PENDING-BACKUP | II(3)(d) — admitted precise intended effect (operator) [charge withdrawn 2026-12-31; background only] | `bd8acb925de2…` |
 | `rucho` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — partisan effect rendered non-justiciable [charge withdrawn 2026-12-31; background only] | `5cc297f32fd3…` |
 | `shelby` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — measurement apparatus (preclearance) dismantled [charge withdrawn 2026-12-31; background only] | `260b9ccbabe2…` |
-| `texas-rulings` | P1 | HASHED-PENDING-BACKUP | a claim that failed in court | `d945e237476a…` |
+| `texas-rulings` | P1 | VERIFIED | a claim that failed in court | `d945e237476a…` |
 | `tx-ca-2025` | S1 on P1 (rulings / ballot measure) | HASHED-PENDING-BACKUP | Tier 3 realized harm + the race/party discriminator [charge withdrawn 2026-12-31; background only] | `0028e5d36f10…` |
 
 ## Custody states

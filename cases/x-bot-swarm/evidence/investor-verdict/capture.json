@@ -3,7 +3,7 @@
   "title": "The jury verdict on Musk's 2022 bot statements",
   "grade": "S1",
   "track": "the 2022 dispute",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/",
@@ -11,5 +11,7 @@
     "https://topdisputes.com/disputes/pampena-v-musk"
   ],
   "sha256_transcript": "897a677a83759abbcf248109e0ae2132b4f22ac67f037404101d618670f6b869",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

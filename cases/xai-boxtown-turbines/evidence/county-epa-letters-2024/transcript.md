@@ -23,6 +23,7 @@ The same letter asked EPA to study the health effects.
 - EPA: "Per SCHD staff's request, the EPA staff provided informal feedback during this brief consultation." *[eye]*
 - EPA: "The conclusions of this review process will be detailed in a formal response letter to you that outlines the Regulatory Interpretation. To proceed with this review, the EPA will need more specific information about the generator units operating at the xAI site." *[eye]*
 - EPA: "at present, the Agency does not have enough information to make any assessment of potential local health impacts of emissions" *[eye]*
+- EPA also said that its 2020 review of 253 turbine sites, some of them far larger, had found the risks from toxic air pollutants "acceptable". It called that "illustrative" and said that only information from this site could confirm it. *[eye]*
 - EPA wrote of "the four 16 megawatt turbine units reportedly in use at xAI" and expected the turbines to stop "in the next few months". *[eye]* The complaint that the county had sent on counted at least 18: four of 16 megawatts and at least 14 smaller ones. EPA wrote only of the four.
 
 ## November 2024: EPA asks for a list
@@ -31,7 +32,7 @@ On 6 November an EPA engineer asked for the type, fuel, maker and size of every 
 
 ## January to March 2025: a draft
 
-EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. The last notice held is dated 3 March 2025. The draft itself is not held.
+EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. By 5 March those words were gone from the name. The last notice held is dated 7 March 2025. The draft itself is not held.
 
 ## BOUNDARY
 

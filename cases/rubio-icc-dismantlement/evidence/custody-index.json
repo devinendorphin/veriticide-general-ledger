@@ -3,7 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 24,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 24
+    "HASHED-PENDING-BACKUP": 15,
+    "VERIFIED": 9
   },
   "items": [
     {
@@ -17,7 +18,7 @@
     {
       "item_id": "assembly-resolution-2026-12",
       "grade": "S1 (Reuters, carried by SRN News)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "C",
       "source_url": [
         "https://srnnews.com/icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-us-sanctions/"
@@ -51,7 +52,7 @@
     {
       "item_id": "icc-israel-jurisdiction-2025",
       "grade": "P1 (court records); interested",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "counter / C",
       "source_url": [
         "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180b5913d.pdf",
@@ -86,7 +87,7 @@
     {
       "item_id": "microsoft-correction-2026",
       "grade": "S1 (The Register), quoting Microsoft on the record",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A / C",
       "source_url": [
         "https://www.theregister.com/2026/02/18/microsoft_asks_uk_parliament_to_correct_record/"
@@ -96,7 +97,7 @@
     {
       "item_id": "ngo-icc-submissions",
       "grade": "P1 (the organisations' own releases); interested",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "D",
       "source_url": [
         "https://www.alhaq.org/advocacy/22138.html",
@@ -107,7 +108,7 @@
     {
       "item_id": "ofac-licences-2026-10-09",
       "grade": "P1 (U.S. Treasury)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A / counter",
       "source_url": [
         "https://ofac.treasury.gov/recent-actions/20261009",
@@ -129,7 +130,7 @@
     {
       "item_id": "s-res-546",
       "grade": "P1 (U.S. Senate)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B",
       "source_url": [
         "https://www.congress.gov/117/bills/sres546/BILLS-117sres546ats.htm"
@@ -139,7 +140,7 @@
     {
       "item_id": "senators-letter-2024",
       "grade": "P1 text as reprinted by the Council on Foreign Relations (S1 for the reprint); date S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B",
       "source_url": [
         "https://www.cfr.org/articles/international-criminal-court-prosecutor-threatens-united-states-senators"
@@ -181,7 +182,7 @@
     {
       "item_id": "state-june-2025-fact-sheet",
       "grade": "P1 text as reprinted (S1 for the reprints)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A / D",
       "source_url": [
         "https://www.neglobal.eu/washington-orders-sanctions-responding-to-icc-actions-targeting-the-united-states-and-israel/",
@@ -209,7 +210,7 @@
     {
       "item_id": "us-court-opinions",
       "grade": "P1 (court records) + P1-pleaded for the judges' complaint",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "D / F / counter",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640571/gov.uscourts.nysd.640571.70.0.pdf",

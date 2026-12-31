@@ -2968,7 +2968,7 @@ What were the reasons?
 
 # CASE 5: rubio-icc-dismantlement
 
-**Custody states:** HASHED-PENDING-BACKUP 24
+**Custody states:** HASHED-PENDING-BACKUP 15, VERIFIED 9
 
 ## Case 5, Part 1: the case
 
@@ -4832,7 +4832,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 # CASE 6: epstein-survivor-unredaction
 
-**Custody states:** HASHED-PENDING-BACKUP 14
+**Custody states:** HASHED-PENDING-BACKUP 4, VERIFIED 10
 
 ## Case 6, Part 1: the case
 
@@ -5546,7 +5546,7 @@ It carries no charge against Thiel. Not assessed: whether other Thiel-related le
 
 # CASE 7: election-redistricting
 
-**Custody states:** HASHED-PENDING-BACKUP 18
+**Custody states:** HASHED-PENDING-BACKUP 9, VERIFIED 9
 
 ## Case 7, Part 1: the case
 
@@ -6984,7 +6984,7 @@ Who first wrote the findings? Did anyone tell an Alabama committee where they ca
 
 # CASE 9: palantir-ice-contestability
 
-**Custody states:** HASHED-PENDING-BACKUP 18, LOCATOR-VERIFIED 1, VERIFIED 3
+**Custody states:** HASHED-PENDING-BACKUP 6, LOCATOR-VERIFIED 1, VERIFIED 15
 
 ## Case 9, Part 1: the case
 
@@ -7001,7 +7001,7 @@ Who first wrote the findings? Did anyone tell an Alabama committee where they ca
 - **29 December 2025.** A federal judge in California limited what ICE could get from Medicaid, the public health program. Basic addresses of people here unlawfully were allowed. Records of citizens and green-card holders were not.
 - **7 January 2026.** ICE got a Medicaid file with millions of records. The government later said that the file "likely exceeded" what the order allowed. ICE passed it to its ELITE team and to Palantir by chat.
 - **28 January 2026.** The Department of Homeland Security (DHS) posted its public list of AI tools. It said that ELITE's outputs "are limited to normalized address data", so the extra safeguards for high-impact AI did not apply.
-- **24 February 2026.** ICE staff told Palantir staff to delete the Medicaid data, and let one person keep a copy.
+- **24 February 2026.** ICE staff told Palantir staff to delete the Medicaid data. One message let one person at Palantir keep a copy. Ten minutes later another said that the one copy should be on ICE's side. The government later told the states that the person was on the contractor's team.
 - **27 February 2026.** The Oregon judge wrote that ELITE's leads are, "generally speaking", "not accurate".
 - **6 March 2026.** Palantir wrote, for publication, that ELITE finds "specific individuals" and is not for ranking areas. It described shared data as covered by agreements. It did not mention the February deletion.
 - **9 April 2026.** ICE swore to the California judge that the file was deleted and that no other copies were kept. It did not mention Palantir. More copies turned up in May and June.
@@ -7045,7 +7045,7 @@ DHS, ICE and Palantir each gave an official account of ELITE that left out somet
 | 1 | **DHS, January 2026, still posted in December:** ELITE's "outputs are limited to normalized address data". It is not a "principal basis" for decisions that affect people, so it needs no extra safeguards | ICE officers had testified the month before that ELITE is a map of people and likelihoods that they use to choose where to go. ICE's own contract calls it a "targeting" tool. The entry does not mention the map or the score | `dhs-ai-list`; `oregon-ruling`; `elite-guide` |
 | 2 | **Palantir, 6 March 2026:** ELITE is for "specific individuals" and "not for mass prioritization" of locations | An officer had sworn that they pick denser areas. The user guide lets an officer draw a shape and see everyone in it. The letter Palantir was answering had told it about the testimony | `palantir-letter`; `elite-guide` |
 | 3 | **Palantir, the same letter:** other departments' data is "limited" and shared under agreements that permit it | Ten days earlier ICE had told Palantir staff to delete a Medicaid file. The letter does not say so | `palantir-letter`; `palantir-chat` |
-| 4 | **ICE, sworn, 9 April 2026:** the file went into one data platform, was deleted, and no other copies "were retained within ICE holdings" | The file had also gone to the ELITE team and Palantir by chat. One contractor had been allowed to keep a copy. More copies were found on 29 May and 17 June | `ice-declarations`; `palantir-chat` |
+| 4 | **ICE, sworn, 9 April 2026:** the file went into one data platform, was deleted, and no other copies "were retained within ICE holdings" | The file had also gone to the ELITE team and Palantir by chat. By the government's later answer, one contractor had been allowed to keep a copy. More copies were found on 29 May and 17 June | `ice-declarations`; `palantir-chat` |
 | 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
 
 **Why act 1 matters.** Under the White House rules, AI marked high-impact must give people "a timely human review and a chance to appeal", when appropriate. Marking ELITE as low-impact removes that duty. The rules also say that a tool can be high-impact "whether there is or is not human oversight". Human review is one of the two reasons DHS gives.
@@ -7112,7 +7112,7 @@ DHS, ICE and Palantir each gave an official account of ELITE that left out somet
 | 9 | A court allowed ICE only basic Medicaid data on people here unlawfully, from 22 states | `medicaid-orders` | P1 |
 | 10 | ICE got a file on 7 January 2026 that went beyond that. The judge's order speaks of "the violations of the preliminary injunction" | `medicaid-orders`; `palantir-chat` | P1 |
 | 11 | ICE passed that file to its ELITE team and Palantir by chat | `palantir-chat` | P1, the government's own written answer |
-| 12 | On 24 February ICE told Palantir staff to delete it, and let one person keep a copy | `palantir-chat` | P1 |
+| 12 | On 24 February ICE told Palantir staff to delete it. The government says that one person on the contractor's team was allowed to keep a copy. The chat itself is mixed: one message says "on Palantir", a later one says "on the (ERO) side" | `palantir-chat` | P1 |
 | 13 | ICE's sworn statement of 9 April says no other copies were kept, and does not mention Palantir. The brief says that it removes the need for fact-finding | `ice-declarations` | P1 |
 | 14 | More copies were found on 29 May and on 17 June, the last with six users | `ice-declarations` | P1 |
 | 15 | On 9 June the health department sent ICE the same file again, by mistake | `ice-declarations` | P1 |
@@ -7553,7 +7553,11 @@ record (Track B authorization + the Tier-4 falsifier: oversight functioned).
 
 > "For reference, HSI is holding a copy, but it has not been loaded into any systems."
 
-> "Meaning, if there is a chat we (the I-lab) sent to ERO or Palantir, it should already be deleted. [...] No HHS data should be saved on ERO or Palantir computers."
+> "Meaning, if there is a chat we (the I-lab) sent to ERO or Palantir, it should already be deleted. Any HHS data (regardless of if it's plaintiff state or not), that data should be deleted, except one copy with one person on the (ERO) side. No HHS data should be saved on ERO or Palantir computers."
+
+**The two messages differ.** At 10:13 a message said that one person "on Palantir" could keep a copy. At 10:23 a message said that the one copy should be "on the (ERO) side". ERO is ICE's own enforcement office. The government's written answer in October, below, says that the person was on the contractor's team.
+
+*Corrected 2026-12-31, on a second reading. The first version cut the sentence about the ERO side and marked the cut with three dots. The cut favored the charge.*
 
 **When the states learned of it.** The chat was handed over on 5 June 2026, after the court ordered it.
 
@@ -8028,7 +8032,7 @@ Did Flock read the affidavit, and what did it do next? Will the logs of this sea
 
 # CASE 11: prediction-markets
 
-**Custody states:** HASHED-PENDING-BACKUP 7, LOCATOR-VERIFIED 8
+**Custody states:** LOCATOR-VERIFIED 8, VERIFIED 7
 
 ## Case 11, Part 1: the case
 
@@ -8828,7 +8832,7 @@ If the CFTC approved a contract on war or assassination despite the new law, or 
 
 # CASE 12: x-bot-swarm
 
-**Custody states:** HASHED-PENDING-BACKUP 11, VERIFIED 7
+**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 17
 
 ## Case 12, Part 1: the case
 
@@ -9720,7 +9724,7 @@ The analyst is an AI made by Anthropic, a direct competitor of Musk's AI company
 
 # CASE 13: ctf1-corpus
 
-**Custody states:** SCREENSHOT-HELD 6, HASHED-PENDING-BACKUP 1
+**Custody states:** SCREENSHOT-HELD 6, VERIFIED 1
 
 ## Case 13, Part 1: the case
 
@@ -11112,7 +11116,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 # CASE 16: xai-boxtown-turbines
 
-**Custody states:** HASHED-PENDING-BACKUP 10, VERIFIED 9
+**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 17
 
 ## Case 16, Part 1: the case
 
@@ -11487,6 +11491,8 @@ The Southern Environmental Law Center (SELC) says that it received this letter o
 
 - EPA, quoted by the county: "The USEPA has historically considered engines or boilers in one location for less than a period of 180 days to 1 year to be temporary equipment not subject to regulation under their respective NSPS or NESHAP subparts." *[eye]*
 
+It also reported the company's computer modeling of the 15 permanent turbines. That put their effect on the air below the levels that EPA treats as meaningful. The modeling did not cover the 35 temporary ones.
+
 **It did mention the federal standards elsewhere.** On the next page it wrote that their requirements are "not appropriate or suitable for temporary combustion turbines". *[eye]* So the subject was not hidden. The rule that decides the question was.
 
 **An error the county admitted.** Its review of the application had said that 15 turbines with full controls were already built. The letter said that this was wrong. Only 8 of the 35 were of that model.
@@ -11527,6 +11533,7 @@ The same letter asked EPA to study the health effects.
 - EPA: "Per SCHD staff's request, the EPA staff provided informal feedback during this brief consultation." *[eye]*
 - EPA: "The conclusions of this review process will be detailed in a formal response letter to you that outlines the Regulatory Interpretation. To proceed with this review, the EPA will need more specific information about the generator units operating at the xAI site." *[eye]*
 - EPA: "at present, the Agency does not have enough information to make any assessment of potential local health impacts of emissions" *[eye]*
+- EPA also said that its 2020 review of 253 turbine sites, some of them far larger, had found the risks from toxic air pollutants "acceptable". It called that "illustrative" and said that only information from this site could confirm it. *[eye]*
 - EPA wrote of "the four 16 megawatt turbine units reportedly in use at xAI" and expected the turbines to stop "in the next few months". *[eye]* The complaint that the county had sent on counted at least 18: four of 16 megawatts and at least 14 smaller ones. EPA wrote only of the four.
 
 ##### November 2024: EPA asks for a list
@@ -11535,7 +11542,7 @@ On 6 November an EPA engineer asked for the type, fuel, maker and size of every 
 
 ##### January to March 2025: a draft
 
-EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. The last notice held is dated 3 March 2025. The draft itself is not held.
+EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. By 5 March those words were gone from the name. The last notice held is dated 7 March 2025. The draft itself is not held.
 
 ##### BOUNDARY
 

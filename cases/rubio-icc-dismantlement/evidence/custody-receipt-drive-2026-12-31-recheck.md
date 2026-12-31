@@ -13,8 +13,15 @@ This covers the originals added when this case was rechecked on 31 December 2026
 
 Inside each archive, files sit in a folder named for their evidence item. Match them by hash to `original/sha256sums.txt`.
 
-**Not backed up, because they are over the size limit for one upload:**
+## The large files
 
-- `us-court-opinions/albanese-family-opinion.pdf`, 10,824,998 bytes, SHA-256 `32e10671060e4be0282c598f457b8c8abe3b630acf58c62ac41c3542d57c71db`. It is a public court file; the address is in the item's manifest.
+- **Archive:** `rubio-icc-dismantlement-large-files-2026-12-31.zip`, 9,830,489 bytes, SHA-256 `f53e5e2c5c3e3b0bacc319a045e167d7465cf983e2e47e80bc36ea63e932a8dd`. To rebuild it: `cat rubio-icc-dismantlement-large-files-2026-12-31.zip.part* > rubio-icc-dismantlement-large-files-2026-12-31.zip`.
+- **Holds:** `us-court-opinions/albanese-family-opinion.pdf` (SHA-256 `32e10671060e4be0282c598f457b8c8abe3b630acf58c62ac41c3542d57c71db`).
+- **Read back:** yes, every part. The rebuilt archive and each file inside matched their hashes.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+| Part | Bytes | SHA-256 | File id |
+|---|---|---|---|
+| `part00` | 6,000,000 | `4f27fb0a9632ceed200a604a8802afa6686e2121316e1b746e6a10ae81189656` | `1YAyXOHFrH96ctXHcJF0OlPs4BZPBWXZl` |
+| `part01` | 3,830,489 | `5270b16e7a9b03b3893b75a4679819abcf7fa8b93ed470162ca4167d6ffee3f7` | `1b1x3uorknzSsbq2ZlJ_Q6ikL2Lf_alSi` |
+
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Mark the new evidence sets as verified"): 9 items. The mark covers the saved copy. It does not say that the content is true.

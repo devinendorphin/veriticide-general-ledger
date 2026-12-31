@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` is the authority. It is built from each item's `capture.json`. If this page differs from it, the index is right.
 
-**18 items, all `HASHED-PENDING-BACKUP`. None is `VERIFIED`.** Only Endorphin can promote an item.
+**18 items: 9 `VERIFIED`, 9 `HASHED-PENDING-BACKUP`.** Only Endorphin can promote an item. The items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
 
 | Set | Captured | Where the original bytes are |
 |---|---|---|

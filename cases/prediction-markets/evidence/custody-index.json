@@ -3,14 +3,14 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 15,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 7,
+    "VERIFIED": 7,
     "LOCATOR-VERIFIED": 8
   },
   "items": [
     {
       "item_id": "cftc-rules",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the central claim, tested",
       "source_url": [
         "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf",
@@ -31,7 +31,7 @@
     {
       "item_id": "death-bets-act",
       "grade": "P1 (sponsor) + S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the packet's own test",
       "source_url": [
         "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
@@ -42,7 +42,7 @@
     {
       "item_id": "family-stakes",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "correction",
       "source_url": [
         "https://www.bookmakersreview.com/industry/donald-trump-jr-exits-kalshi-amid-polymarket-investment/",
@@ -54,7 +54,7 @@
     {
       "item_id": "fed-paper",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the good-faith case",
       "source_url": [
         "https://www.federalreserve.gov/econres/feds/files/2026010pap.pdf"
@@ -80,7 +80,7 @@
     {
       "item_id": "offshore-market",
       "grade": "S1 + P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "correction",
       "source_url": [
         "https://www.cnn.com/2026/05/15/politics/prediction-markets-kalshi-polymarket-gambling-explained",
@@ -100,7 +100,7 @@
     {
       "item_id": "regulator-staff",
       "grade": "S1 (one newspaper's investigation, as reported by others) + P1 letter",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the open question",
       "source_url": [
         "https://www.banking.senate.gov/imo/media/doc/2026.06.05%20Letter%20to%20CFTC%20re%20Prediction%20Markets%20Crypto%20Industry%20Influence.pdf",
@@ -146,7 +146,7 @@
     {
       "item_id": "vandyke-verdict",
       "grade": "S1 + P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "correction",
       "source_url": [
         "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",

@@ -12,7 +12,11 @@
 
 > "For reference, HSI is holding a copy, but it has not been loaded into any systems."
 
-> "Meaning, if there is a chat we (the I-lab) sent to ERO or Palantir, it should already be deleted. [...] No HHS data should be saved on ERO or Palantir computers."
+> "Meaning, if there is a chat we (the I-lab) sent to ERO or Palantir, it should already be deleted. Any HHS data (regardless of if it's plaintiff state or not), that data should be deleted, except one copy with one person on the (ERO) side. No HHS data should be saved on ERO or Palantir computers."
+
+**The two messages differ.** At 10:13 a message said that one person "on Palantir" could keep a copy. At 10:23 a message said that the one copy should be "on the (ERO) side". ERO is ICE's own enforcement office. The government's written answer in October, below, says that the person was on the contractor's team.
+
+*Corrected 2026-12-31, on a second reading. The first version cut the sentence about the ERO side and marked the cut with three dots. The cut favored the charge.*
 
 **When the states learned of it.** The chat was handed over on 5 June 2026, after the court ordered it.
 

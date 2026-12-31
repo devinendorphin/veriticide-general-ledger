@@ -19,7 +19,7 @@ files it points to. It adds no new claim.*
   `docs/custody-status-2026-07-02.md`; per-case counts are in the README's case tables.
 - **Bands and custody are separate axes.** A case's band grades what it rests on (mortality modeling
   and statute; documented structure; interpretation), not its custody. Two of the three Band-1 cases
-  (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds five.
+  (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds five and redistricting nine.
   **A `VERIFIED` item can still have been misread.** The mark covers the saved copy only.
 
 **Rechecked on 2026-12-31:** ten of the eleven older packets were corrected or rebuilt against their sources. CTF-1 now makes no charge, and the prediction-markets charge is withdrawn. Read each case's README for what changed.
@@ -29,7 +29,7 @@ files it points to. It adds no new claim.*
 ## If you are a journalist
 
 1. Start with a **Band-1** case: `cases/doge-usaid-pepfar/`, `cases/election-redistricting/`, or
-   `cases/xai-boxtown-turbines/`. DOGE and Boxtown hold some `VERIFIED` items and redistricting holds none; check the
+   `cases/xai-boxtown-turbines/`. All three hold some `VERIFIED` items and some that are not; check the
    custody state of anything you intend to cite (step 3).
 2. Read its `00-charge-theory.md` (one page), then `01-evidence-matrix.md` and `02-source-bundle.md`.
 3. **Verify before you cite:** `evidence/custody-index.md` + `evidence/custody-receipt.md` give the

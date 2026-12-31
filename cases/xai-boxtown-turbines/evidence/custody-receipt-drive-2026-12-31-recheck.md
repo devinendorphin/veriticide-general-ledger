@@ -15,4 +15,4 @@ This covers the originals added when this case was rechecked on 31 December 2026
 
 Inside each archive, files sit in a folder named for their evidence item. Match them by hash to `original/sha256sums.txt`.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Mark the new evidence sets as verified"): 8 items. The mark covers the saved copy. It does not say that the content is true.

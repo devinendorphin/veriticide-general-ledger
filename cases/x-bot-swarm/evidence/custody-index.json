@@ -3,8 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 18,
   "custody_states": {
-    "VERIFIED": 7,
-    "HASHED-PENDING-BACKUP": 11
+    "VERIFIED": 17,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -26,7 +26,7 @@
     {
       "item_id": "cyabra-midterms",
       "grade": "S2 (a company's own study)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "whether it goes on",
       "source_url": [
         "https://cyabra.com/blog/inauthentic-accounts-crowd-midterm-candidates-replies/"
@@ -36,7 +36,7 @@
     {
       "item_id": "earlier-sources",
       "grade": "S1 + P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "original copies",
       "source_url": [
         "https://www.gzeromedia.com/news/analysis/musk-promised-to-rid-x-of-bots-but-they-love-his-tweets",
@@ -50,7 +50,7 @@
     {
       "item_id": "eu-action-plan",
       "grade": "P1 + S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the case's own test",
       "source_url": [
         "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act",
@@ -63,7 +63,7 @@
     {
       "item_id": "eu-decision",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the charge",
       "source_url": [
         "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/2026-01/ACT_part1.pdf",
@@ -75,7 +75,7 @@
     {
       "item_id": "inauthentic-study",
       "grade": "S2 (peer-reviewed study)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "whether the bots went away",
       "source_url": [
         "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313293"
@@ -93,7 +93,7 @@
     {
       "item_id": "investor-verdict",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the 2022 dispute",
       "source_url": [
         "https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/",
@@ -121,7 +121,7 @@
     {
       "item_id": "musk-own-words",
       "grade": "S1, quoting his posts",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the \"victory\" claim, tested",
       "source_url": [
         "https://techcrunch.com/2024/04/15/elon-musk-plans-to-charge-new-x-users-to-enable-posting/",
@@ -156,7 +156,7 @@
     {
       "item_id": "researcher-suit",
       "grade": "P1 (court) + S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "pressure on researchers",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.416212/gov.uscourts.cand.416212.75.0.pdf",
@@ -168,7 +168,7 @@
     {
       "item_id": "verification-survey",
       "grade": "S2 (peer-reviewed study)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "whether people were misled",
       "source_url": [
         "https://arxiv.org/pdf/2304.14939"
@@ -178,7 +178,7 @@
     {
       "item_id": "x-countermeasures",
       "grade": "P1 (company) + S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the respondent's record",
       "source_url": [
         "https://transparency.x.com/content/dam/transparency-twitter/2024/x-global-transparency-report-h1.pdf",

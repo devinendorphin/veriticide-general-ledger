@@ -3,7 +3,7 @@
   "title": "State Department fact sheet on the first four judges, 5 June 2025",
   "grade": "P1 text as reprinted (S1 for the reprints)",
   "track": "A / D",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.neglobal.eu/washington-orders-sanctions-responding-to-icc-actions-targeting-the-united-states-and-israel/",
@@ -11,5 +11,7 @@
     "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf"
   ],
   "sha256_transcript": "4e0fc49e1715998c380c04adbf9ca469b55a328f49af0cc1c7c35d8a547af5d0",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 4 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

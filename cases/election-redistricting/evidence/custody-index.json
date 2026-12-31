@@ -3,13 +3,14 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 18,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 18
+    "VERIFIED": 9,
+    "HASHED-PENDING-BACKUP": 9
   },
   "items": [
     {
       "item_id": "after-callais",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "background",
       "source_url": [
         "https://redistricting.lls.edu/state/louisiana/",
@@ -37,7 +38,7 @@
     {
       "item_id": "census-question-ruling",
       "grade": "P1; S1 for the sanctions ruling",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the parallel case",
       "source_url": [
         "https://www.supremecourt.gov/opinions/18pdf/18-966_bq7c.pdf",
@@ -48,7 +49,7 @@
     {
       "item_id": "covington-2018",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what followed",
       "source_url": [
         "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Memorandum-Opinion-and-Order_Amended_1.21.18.pdf"
@@ -58,7 +59,7 @@
     {
       "item_id": "covington-orders",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "what the court did",
       "source_url": [
         "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Order_07.31.17.pdf",
@@ -93,7 +94,7 @@
     {
       "item_id": "nc-court-findings",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the finding",
       "source_url": [
         "https://www.brennancenter.org/sites/default/files/legal-work/2019-09-03-Judgment.pdf",
@@ -104,7 +105,7 @@
     {
       "item_id": "nc-leaders-answer",
       "grade": "P1 (a party's own filing)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the defense",
       "source_url": [
         "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-17-Response%20to%20Motion%20for%20Direction.pdf",
@@ -115,7 +116,7 @@
     {
       "item_id": "nc-statements-2017",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the statements",
       "source_url": [
         "https://www.brennancenter.org/sites/default/files/legal-work/Covington_LegislativeDefendantsPositionStatement.pdf",
@@ -127,7 +128,7 @@
     {
       "item_id": "nc-supreme-court-2023",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the law now",
       "source_url": [
         "https://www.lwv.org/sites/default/files/2023-05/413PA21-2.pdf"
@@ -161,7 +162,7 @@
     {
       "item_id": "texas-rulings",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "a claim that failed in court",
       "source_url": [
         "https://www.supremecourt.gov/opinions/25pdf/25a608_7khn.pdf",

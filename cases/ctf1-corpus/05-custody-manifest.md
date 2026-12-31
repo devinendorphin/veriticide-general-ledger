@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` is the authority. If this page differs from it, the index is right.
 
-**7 items: 6 `SCREENSHOT-HELD`, 1 `HASHED-PENDING-BACKUP`. None is `VERIFIED`.**
+**7 items: 1 `VERIFIED`, 6 `SCREENSHOT-HELD`.** Only Endorphin can promote an item. The item added on 31 December 2026 was promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
 
 | Set | How it is held |
 |---|---|

@@ -3,12 +3,14 @@
   "title": "Department of Commerce v. New York, 588 U.S. 752 (27 June 2019), and the later sanctions ruling",
   "grade": "P1; S1 for the sanctions ruling",
   "track": "the parallel case",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.supremecourt.gov/opinions/18pdf/18-966_bq7c.pdf",
     "https://talkingpointsmemo.com/?p=1310237"
   ],
   "sha256_transcript": "462fcac2896a9b1d84b40619d357c96a3ff0d4ff369a5dc39308f35baf20e1d4",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 5 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

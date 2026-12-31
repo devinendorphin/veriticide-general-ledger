@@ -3,13 +3,14 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 14,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 14
+    "VERIFIED": 10,
+    "HASHED-PENDING-BACKUP": 4
   },
   "items": [
     {
       "item_id": "doj-court-letters",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A / C",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.848.0.pdf",
@@ -20,7 +21,7 @@
     {
       "item_id": "doj-public-statements",
       "grade": "P1 / P2",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B / C",
       "source_url": [
         "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files",
@@ -33,7 +34,7 @@
     {
       "item_id": "mens-names-restored",
       "grade": "S1 on P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B",
       "source_url": [
         "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/",
@@ -44,7 +45,7 @@
     {
       "item_id": "phang-v-blanche",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B",
       "source_url": [
         "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2026cv01417/291779/16/0.pdf",
@@ -60,7 +61,7 @@
     {
       "item_id": "privacy-act-ruling",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A / D",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.466558/gov.uscourts.cand.466558.81.0.pdf"
@@ -78,7 +79,7 @@
     {
       "item_id": "reuters-harassment",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "D",
       "source_url": [
         "https://kuwaittimes.com/article/44648/world/america/epstein-victims-say-public-exposure-renewed-trauma/"
@@ -88,7 +89,7 @@
     {
       "item_id": "sdny-class-action",
       "grade": "S1 on P1 (complaint not held)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A",
       "source_url": [
         "https://gsmglobalnews.com/article/d20261217-epsteinclass1.html",
@@ -117,7 +118,7 @@
     {
       "item_id": "transparency-act",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "the rule",
       "source_url": [
         "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm",
@@ -136,7 +137,7 @@
     {
       "item_id": "victims-counsel-letter",
       "grade": "P1 (court filing); counsel's account",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A",
       "source_url": [
         "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.849.0.pdf"
@@ -146,7 +147,7 @@
     {
       "item_id": "watchdog-reviews",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "C",
       "source_url": [
         "https://oig.justice.gov/sites/default/files/2026-04/4-23-2026.pdf",

@@ -150,7 +150,7 @@ It has Cases 13–16. Do round 4 and stop. Where a case points to one that is no
 
 # CASE 13: ctf1-corpus
 
-**Custody states:** SCREENSHOT-HELD 6, HASHED-PENDING-BACKUP 1
+**Custody states:** SCREENSHOT-HELD 6, VERIFIED 1
 
 ## Case 13, Part 1: the case
 
@@ -1542,7 +1542,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 # CASE 16: xai-boxtown-turbines
 
-**Custody states:** HASHED-PENDING-BACKUP 10, VERIFIED 9
+**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 17
 
 ## Case 16, Part 1: the case
 
@@ -1917,6 +1917,8 @@ The Southern Environmental Law Center (SELC) says that it received this letter o
 
 - EPA, quoted by the county: "The USEPA has historically considered engines or boilers in one location for less than a period of 180 days to 1 year to be temporary equipment not subject to regulation under their respective NSPS or NESHAP subparts." *[eye]*
 
+It also reported the company's computer modeling of the 15 permanent turbines. That put their effect on the air below the levels that EPA treats as meaningful. The modeling did not cover the 35 temporary ones.
+
 **It did mention the federal standards elsewhere.** On the next page it wrote that their requirements are "not appropriate or suitable for temporary combustion turbines". *[eye]* So the subject was not hidden. The rule that decides the question was.
 
 **An error the county admitted.** Its review of the application had said that 15 turbines with full controls were already built. The letter said that this was wrong. Only 8 of the 35 were of that model.
@@ -1957,6 +1959,7 @@ The same letter asked EPA to study the health effects.
 - EPA: "Per SCHD staff's request, the EPA staff provided informal feedback during this brief consultation." *[eye]*
 - EPA: "The conclusions of this review process will be detailed in a formal response letter to you that outlines the Regulatory Interpretation. To proceed with this review, the EPA will need more specific information about the generator units operating at the xAI site." *[eye]*
 - EPA: "at present, the Agency does not have enough information to make any assessment of potential local health impacts of emissions" *[eye]*
+- EPA also said that its 2020 review of 253 turbine sites, some of them far larger, had found the risks from toxic air pollutants "acceptable". It called that "illustrative" and said that only information from this site could confirm it. *[eye]*
 - EPA wrote of "the four 16 megawatt turbine units reportedly in use at xAI" and expected the turbines to stop "in the next few months". *[eye]* The complaint that the county had sent on counted at least 18: four of 16 megawatts and at least 14 smaller ones. EPA wrote only of the four.
 
 ##### November 2024: EPA asks for a list
@@ -1965,7 +1968,7 @@ On 6 November an EPA engineer asked for the type, fuel, maker and size of every 
 
 ##### January to March 2025: a draft
 
-EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. The last notice held is dated 3 March 2025. The draft itself is not held.
+EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. By 5 March those words were gone from the name. The last notice held is dated 7 March 2025. The draft itself is not held.
 
 ##### BOUNDARY
 

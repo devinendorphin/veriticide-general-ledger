@@ -14,8 +14,14 @@ This covers the originals added when this case was rechecked on 31 December 2026
 
 Inside each archive, files sit in a folder named for their evidence item. Match them by hash to `original/sha256sums.txt`.
 
-**Not backed up, because they are over the size limit for one upload:**
+## The large files
 
-- `elite-guide/california-v-hhs-ecf-156-5.pdf`, 9,111,012 bytes, SHA-256 `05a2b763c456d51f1246930920177717924c0f936d19cf261b7c1894b6bba436`. It is a public court file; the address is in the item's manifest.
+- **Archive:** `palantir-ice-contestability-large-files-2026-12-31.zip`, 5,820,062 bytes, SHA-256 `199352207f7b26f6a48e7799b4eccd162a12b079ec7eb720d65cddab7285fbb1`. To rebuild it: `cat palantir-ice-contestability-large-files-2026-12-31.zip.part* > palantir-ice-contestability-large-files-2026-12-31.zip`.
+- **Holds:** `elite-guide/california-v-hhs-ecf-156-5.pdf` (SHA-256 `05a2b763c456d51f1246930920177717924c0f936d19cf261b7c1894b6bba436`).
+- **Read back:** yes, every part. The rebuilt archive and each file inside matched their hashes.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+| Part | Bytes | SHA-256 | File id |
+|---|---|---|---|
+| `part00` | 5,820,062 | `199352207f7b26f6a48e7799b4eccd162a12b079ec7eb720d65cddab7285fbb1` | `148_LjR4uQYPVAmqb9HHhRWFb6eW0GZgp` |
+
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Mark the new evidence sets as verified"): 12 items. The mark covers the saved copy. It does not say that the content is true.
