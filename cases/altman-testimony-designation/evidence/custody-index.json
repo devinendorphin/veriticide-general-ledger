@@ -1,10 +1,25 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 3,
+  "generated": "2026-12-31",
+  "item_count": 6,
   "custody_states": {
+    "HASHED-PENDING-BACKUP": 3,
     "VERIFIED": 3
   },
   "items": [
+    {
+      "item_id": "appeal-and-counsel",
+      "path": "appeal-and-counsel",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "cited-cases",
+      "path": "cited-cases",
+      "held": "this packet",
+      "grade": "P1 (court opinions)",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
     {
       "item_id": "court-orders",
       "path": "court-orders",
@@ -18,6 +33,13 @@
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "her-briefs",
+      "path": "her-briefs",
+      "held": "this packet",
+      "grade": "P1 (her filings)",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "her-motion",

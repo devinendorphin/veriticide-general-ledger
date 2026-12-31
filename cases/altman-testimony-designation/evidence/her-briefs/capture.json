@@ -1,0 +1,13 @@
+{
+  "item_id": "her-briefs",
+  "title": "Docs. 166 and 167, her brief for release and her response to the defense",
+  "grade": "P1 (her filings)",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.166.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.167.0.pdf"
+  ],
+  "sha256_transcript": "a91a21cfe166904776f916b285bf3762e3d08479eb8c300947aa50a80e4458d7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

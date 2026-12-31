@@ -9,9 +9,9 @@
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.155.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.170.0.pdf"
   ],
-  "sha256_transcript": "a8f64e44a57a661154d16c0efd183560b2fd6c78b76d1a5dd59fe53b52c8d0a2",
+  "sha256_transcript": "74585936e043a9c7a3b8429f37ca11b5741c97f1090ddd7951b5e69fccd0e28f",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-31: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

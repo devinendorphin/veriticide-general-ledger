@@ -11,9 +11,9 @@
     "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.161.0.pdf",
     "https://www.courtlistener.com/docket/69520118/altman-v-altman/?order_by=desc"
   ],
-  "sha256_transcript": "f61f400780f5889841a4512aec8f39c6b4e7697455be101e25301d9797e33de5",
+  "sha256_transcript": "c7840a7235d1b820f08273cebf5070acb0c72474d27f9ec1350b2c4f538a1c55",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. Doc. 179 is held as docket text on a public mirror, not as the order itself. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-31: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
 }

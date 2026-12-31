@@ -75,7 +75,7 @@ material before meeting the widest framing.
 | xAI / Grok owner steering | `cases/grok-owner-steering/` | Entries 2.5, 2.5a — Tier 4 candidate; two unannounced instructions, then a habit of looking up its owner's views. Its public log of instructions stopped in November 2025, and the next model card left out the bias score. An order for any one answer is not shown | 7 VERIFIED |
 | Objection.ai, now The Primary | `cases/objection-ai/` | Cluster 1, TD-003 — INSTRUMENT, Tier 1 attempted; public cases against reporters who had not agreed, then from July 2026 a public score for journalists who never signed up. No verdict against a named reporter was found, and no victim is shown | 4 VERIFIED · 1 HASHED-PENDING-BACKUP |
 | Google and Microsoft / 2030 pledges | `cases/hyperscaler-emissions/` | Cluster 9B, TB-011 — accountability case, Tier 4 declined; pledges to cut emissions by about half by 2030, rises of about 58% and 81%, and no statement found of whether the pledges will be met. Microsoft said in 2024 that it was off track, and its 2026 report does not | 9 VERIFIED |
-| Altman v. Altman / her testimony | `cases/altman-testimony-designation/` | TD-009 — no tier charged and **no position on the allegations**; who may release an accuser's own sworn account | 3 VERIFIED |
+| Altman v. Altman / her testimony | `cases/altman-testimony-designation/` | TD-009 — no tier charged and **no position on the allegations**; who may release an accuser's own sworn account | 3 VERIFIED · 3 HASHED-PENDING-BACKUP |
 
 *Custody counts read from each `evidence/custody-index.json` as of 2026-10-05 (Anthropic / ASL-3 and the 17 packets cut on 2026-12-30: 2026-12-30). Only `VERIFIED`
 (hashed original + off-platform second custodian + confirmed real content) is tribunal-grade;

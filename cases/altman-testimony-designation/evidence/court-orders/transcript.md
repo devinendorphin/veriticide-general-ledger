@@ -29,3 +29,6 @@ Docket, with the text of Doc. 179. <https://www.courtlistener.com/docket/6952011
 - Doc. 179, what was granted: "the Court GRANTS IN PART Sam's 155 motion and ADOPTS the language, "The obligations imposed by this Order shall survive the termination of this action.""
 - Doc. 179, on what footing: "Without opposition and for good cause shown"
 - the entry for her response to that motion: "in opposition filed by Plaintiff Ann Altman"
+- 2 December, the appeals court: "Ann Altman will proceed on appeal pro se. Appellant's brief is due January 5, 2027."
+- the hearing transcript: "Release of Transcript Restriction set for 1/5/2027."
+- 29 December, her lawyer in the trial court: "GRANTS Plaintiff Ann Altman's 177 Motion for Substitution of Counsel"

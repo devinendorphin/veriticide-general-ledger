@@ -1,0 +1,65 @@
+[
+  {
+    "file": "misc-docket-1999.json",
+    "source_url": "https://static.case.law/f3d/197/cases/0922-01.json",
+    "sha256": "4a0aca9709aa9e6d6778464b18b170f3ebf6c76f06a8eeda8ced76592efde4ee",
+    "bytes": 27572,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "mcdougal-1996.json",
+    "source_url": "https://static.case.law/f3d/103/cases/0651-01.json",
+    "sha256": "693f86f7aaea14fe2be802ea960a9bf76772cbcbd67ca6d44df9edf43faed9ad",
+    "bytes": 46576,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "stern-v-cosby-2007.json",
+    "source_url": "https://static.case.law/f-supp-2d/529/cases/0417-01.json",
+    "sha256": "5081691a6f389829ed5d0b763d0e567e63ef7c4469679d023bc9f6487b68f696",
+    "bytes": 30850,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "caine-2012.pdf",
+    "source_url": "https://cases.justia.com/federal/district-courts/illinois/ilndce/1:2011cv08996/263549/60/0.pdf",
+    "sha256": "120b365c4c099f2403b524b15e02e8cc00f59f21b5637ab170cd6e546460aaef",
+    "bytes": 118214,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "elswick-2022.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.wvsd.232542/gov.uscourts.wvsd.232542.75.0.pdf",
+    "sha256": "d93e7ea6a7f45f0aa91782609afa8c9147cea386e33319c2d45a95cfb0609974",
+    "bytes": 141053,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "poliquin-1993.json",
+    "source_url": "https://static.case.law/f2d/989/cases/0527-01.json",
+    "sha256": "ff1c7e8809562a9b6bd8763f50e775137d607ebe34a529160db81188d6ed6a44",
+    "bytes": 66018,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "rounds-2021.pdf",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-sdd-4_20-cv-04010/pdf/USCOURTS-sdd-4_20-cv-04010-1.pdf",
+    "sha256": "0e54fe9026332a0ba5ba6cc372a13181fdd85380ef520fe2c14e2ad79ed308d1",
+    "bytes": 299435,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "condit-v-dunne-2004.json",
+    "source_url": "https://static.case.law/frd/225/cases/0113-01.json",
+    "sha256": "0e1b2ef49473c4c198d7d69273406a149fb4c2051122d0ef16c47924295ab01c",
+    "bytes": 45539,
+    "captured_at": "2026-12-31"
+  },
+  {
+    "file": "mirlis-2020.pdf",
+    "source_url": "https://cases.justia.com/federal/appellate-courts/ca2/17-4023/17-4023-2020-03-03.pdf",
+    "sha256": "d7e1001f7b55070c3fb47376b4a63c88f135f82d6ab916463997dabf40efd3f3",
+    "bytes": 239739,
+    "captured_at": "2026-12-31"
+  }
+]
