@@ -2,7 +2,7 @@
   "item_id": "cited-cases",
   "title": "Court rulings on who may publish a deposition",
   "grade": "P1 (court opinions)",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://static.case.law/f3d/197/cases/0922-01.json",
@@ -16,5 +16,7 @@
     "https://cases.justia.com/federal/appellate-courts/ca2/17-4023/17-4023-2020-03-03.pdf"
   ],
   "sha256_transcript": "0bc1a2dcfa61345578434f2bbbd4bbcb5b34f8d209f31d02f50d18adc9f34c7f",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 3 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 18 quoted passages matched in the named files. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
