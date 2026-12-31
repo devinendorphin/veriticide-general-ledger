@@ -5,6 +5,7 @@
 | Item | What it is | Grade |
 |---|---|---|
 | `transparency-act` | Public Law 119-38; Federal Register notice of 27 August 2026 | P1 |
+| `doj-letter-and-protocol-2026-01` | The Department's instructions to reviewers, 4 January 2026; its letter to Congress, 30 January 2026 | P1 |
 | `doj-court-letters` | Letters to Judges Berman and Engelmayer, 2 and 5 February 2026 | P1 |
 | `victims-counsel-letter` | Letter of 1 February 2026, docketed by the court on 3 February | P1 (counsel's account) |
 | `privacy-act-ruling` | *Jane Doe 1 v. United States*, N.D. Cal., 24 November 2026 | P1 |
@@ -28,5 +29,5 @@
 ## Not held
 
 - The complaints in the California and New York suits, or the list of names. The list should not be held by anyone but the lawyers.
-- The Department's review protocol of 4 January 2026. It is known from the *Phang* rulings.
-- The Department's letters to Congress of 19 December 2025 and 30 January 2026. They are quoted in *Phang*.
+- The Department's letter to Congress of 19 December 2025. It is quoted in *Phang*.
+- The list attached to the instructions. The published copy leaves it out, as it should.

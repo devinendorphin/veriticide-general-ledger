@@ -1,0 +1,16 @@
+{
+  "item_id": "subpoena-letters-2022",
+  "title": "August to October 2022: what the government and the press already said about who drafted Alabama's bill",
+  "grade": "P1; S1; S2",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.152.1.pdf",
+    "https://1819news.com/news/item/amicus-brief-filed-in-support-of-eagle-forums-rights-after-federal-government-subpoenas-group-for-vulnerable-child-compassion-and-protection-act-docs",
+    "https://www.thegatewaypundit.com/2022/10/breaking-judge-quashes-doj-merrick-garlands-subpoena-harassing-alabama-eagle-forum-trans-legislation/"
+  ],
+  "sha256_transcript": "4b8f667ce2ce6769b9dc503672b1ebedd6393181815eaa800d02355e9a6ad118",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

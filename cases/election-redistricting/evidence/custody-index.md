@@ -13,13 +13,13 @@
 |---|---|---|---|---|
 | `after-callais` | S1 | VERIFIED | background | `aedc2b30b6ee…` |
 | `alexander` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — good-faith presumption + disentanglement burden [charge withdrawn 2026-12-31; background only] | `cbdd6ac03033…` |
-| `callais` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — §2 racial-vote-dilution enforcement narrowed/eviscerated [charge withdrawn 2026-12-31; background only] | `0ee4c757784a…` |
+| `callais` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | II(2)(d) — §2 racial-vote-dilution enforcement narrowed/eviscerated [charge withdrawn 2026-12-31; background only] | `7b3e0ee71712…` |
 | `census-question-ruling` | P1; S1 for the sanctions ruling | VERIFIED | the parallel case | `462fcac2896a…` |
 | `covington-2018` | P1 | VERIFIED | what followed | `e8e6872e7a0b…` |
 | `covington-orders` | P1 | VERIFIED | what the court did | `b736a6161d39…` |
 | `hofeller-files` | S1 on P1 (the files) | HASHED-PENDING-BACKUP | II(3)(d) — effect computed in private / disavowed (operator intent) [charge withdrawn 2026-12-31; background only] | `50bf77b95386…` |
 | `mapmaking-instrument` | S1 + P1 (Hofeller files exemplify the method) | HASHED-PENDING-BACKUP | II(3)(a) — the instrument that computes the effect at scale [charge withdrawn 2026-12-31; background only] | `499c1b3c6022…` |
-| `milligan-control` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | CONTROL — dilution recognized and remedied (direction opposite) | `fc73d37800f7…` |
+| `milligan-control` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | CONTROL — dilution recognized and remedied (direction opposite) | `261080dd165d…` |
 | `nc-court-findings` | P1 | VERIFIED | the finding | `4d77bbab49cc…` |
 | `nc-leaders-answer` | P1 (a party's own filing) | VERIFIED | the defense | `c2d4f367224d…` |
 | `nc-statements-2017` | P1 | VERIFIED | the statements | `89aae5af3ae6…` |

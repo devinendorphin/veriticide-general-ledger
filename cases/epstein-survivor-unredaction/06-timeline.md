@@ -8,6 +8,8 @@
 | 8 Dec 2025 | The Department tells the court it will protect victims "to the maximum extent practicable" | `doj-court-letters` |
 | 19 Dec 2025 | Deadline. First release, incomplete | `phang-v-blanche` |
 | 20 Dec 2025 | Counsel reports hundreds of failed redactions | `victims-counsel-letter` |
+| 4 Jan 2026 | Instructions to reviewers, with the list attached and two gaps in the highlighting named | `doj-letter-and-protocol-2026-01` |
+| 30 Jan 2026 | Letter to Congress: "inconsistencies will likely exist" | `doj-letter-and-protocol-2026-01` |
 | 30 Jan 2026 | More than three million pages released. "Notable individuals and politicians were not redacted" | `doj-public-statements` |
 | 1 Feb 2026 | Counsel reports thousands of failures for nearly 100 women | `victims-counsel-letter` |
 | 2 Feb 2026 | The Department reports taking down "several thousands" of items: "technical or human error" | `doj-court-letters` |

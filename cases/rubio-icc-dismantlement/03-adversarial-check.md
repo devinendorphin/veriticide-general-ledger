@@ -4,7 +4,7 @@
 
 **Yes, and that is not charged.** The United States never joined. Congress wrote its objection into law in 2002. Refusing to cooperate, arguing against jurisdiction and urging allies to leave are all protected.
 
-**What remains** is the penalty on individuals. There was a working way to contest the rulings: Israel used it, and won a partial victory in April 2025 when the Court's appeals judges sent its objection back to be decided properly. Freezing a judge's bank account does not contest a ruling. It makes the next ruling costly.
+**What remains** is the penalty on individuals. There was a working way to contest the rulings: Israel used it, and won a partial victory in April 2025 when the Court's appeals judges sent its objection back to be decided properly. Freezing a judge's bank account does not contest a ruling. It makes the next ruling costly. The same department had held the same objection in 2021 and decided against sanctions.
 
 ## Defense 2: "An American court has held the sanctions lawful."
 

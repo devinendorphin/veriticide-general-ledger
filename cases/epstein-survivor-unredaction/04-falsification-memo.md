@@ -5,6 +5,7 @@
 | Claim | Defeated by |
 |---|---|
 | Listed names were published | The audit or a court finding that the names exposed were not on the list |
+| It knew that its highlighting had gaps | Records showing that the gaps named on 4 January were closed before 30 January |
 | The Department was warned in December | Records showing no notice before 30 January, or that every failure reported was fixed and its cause corrected |
 | It said no man's name was hidden, and that was wrong | A showing that the CNN quotation was inaccurate, or that Wexner's name had not been redacted |
 | 0.001% does not fit the record | The Department showing what it counted |
@@ -18,7 +19,7 @@ The first version of this memo said that the "asymmetry" claim would fail if the
 
 ## What a good release would look like
 
-The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps, and took them after the names were out.
+The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps. It searched part of the files for known names before the release, and took down pages after the names were out.
 
 ## The no-reproduction condition
 

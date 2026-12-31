@@ -22,6 +22,8 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | 16 | Microsoft speaks of "the disconnection of its sanctioned official", and withdrew its claim that the Court alone did it | `microsoft-correction-2026` | S1, quoting Microsoft |
 | 17 | The Court has other work: a Darfur commander convicted in October 2025, with appeals and reparations pending | `icc-non-ally-docket` | P1, interested |
 
+| 18 | In April 2021 the State Department ended the first sanctions on the Court's officials as "inappropriate and ineffective", and kept its "longstanding objection" to jurisdiction | `state-ending-sanctions-2021` | P1 |
+
 ## Counter-evidence, kept in view
 
 | # | Proposition | Source | Grade |
@@ -29,7 +31,7 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | C1 | The D.C. Circuit let the Albanese sanctions stand while the appeal runs. Two judges wrote that the First Amendment "does not extend to the speech of aliens abroad" | `us-court-opinions` | P1 |
 | C2 | A federal court held that the sanctions program is a lawful use of the President's emergency powers, dismissed most of the three judges' suit, and denied an injunction | same (*Prost*, pp. 3, 35) | P1 |
 | C3 | The Court's appeals judges reversed the ruling on Israel's objection to jurisdiction and sent it back. It is still undecided | `icc-israel-jurisdiction-2025`; *Prost*, p. 6 | P1 |
-| C4 | The non-consent position is long-standing and has been held by both parties | `state-icc-institution-designation`; `state-icc-campaign-launch` | P1; S1 |
+| C4 | The non-consent position is long-standing and has been held by both parties. The 2021 statement that lifted the sanctions repeats it, for Americans and Israelis | `state-icc-institution-designation`; `state-ending-sanctions-2021` | P1 |
 | C5 | The Court's member states removed the Prosecutor in July 2026 for "serious misconduct". An earlier panel of judges reportedly found none; the Prosecutor denies it | `khan-removal-2026` | S1 |
 | C6 | "We hold out hope for a diplomatic solution." The member states agreed in December to talks | `state-icc-institution-designation`; `assembly-resolution-2026-12` | P1; S1 |
 | C7 | The State Department accuses Albanese of antisemitism and support for terrorism | `state-albanese-designation` | P1 for the statement. Not tested here |
@@ -58,5 +60,6 @@ This is a fair question for Rubio, and it is not proof of bad faith. The resolut
 
 - The administrative record behind any designation.
 - Which act by the three groups the State Department meant.
+- Whether officials were warned that other cases would be hit, and went ahead.
 - What Albanese's letters to companies said, and what was threatening in them.
 - Whether any proceeding has been delayed because of the October designation.

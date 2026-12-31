@@ -44,6 +44,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Go check the older cases the same way"
 - "Mark the new evidence sets as verified" (the 66 sets added in the recheck of the eight older cases)
 - "Yes, upload the hearings and mark them verified" (the three House hearings, then the four Round 1 sets in Cases 1–3)
+- Pasted Round 2 of the outside read (Cases 5–8)
 
 ## What did not work
 
@@ -86,6 +87,9 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **An outside note had already flagged the Southaven mix-up on 17 November 2026,** and the check was marked as owed. It was not done until 31 December.
 - **The new sets had an error of the same kind.** Before promoting them, Claude read the scanned pages again. In the ICE chat, three dots in the transcript had replaced a sentence saying that the one copy should stay on ICE's side. The cut favored the charge. It is restored, and the packet now gives both messages. Claude then checked the other cuts in the new sets; they removed only page headers, page numbers and a footnote mark. Also fixed: the last notice on EPA's draft was 7 March 2025, not 3 March.
 - **`VERIFIED` did not catch any of this.** Several items with that mark were misread. It covers the copy, not the reading.
+
+- **Round 2 of the outside read found that Case 8 left out letters Claude had already downloaded.** The case said that the federal government had no earlier sign of who drafted Alabama's bill. Its own letters of 9 August 2022 cite "several public statements". The error favored the charge. In Case 6, Claude had said that the listed names were not searched for before the release. The Department's letter says that part of the files were searched.
+- **The reader was working from the first packet.** Cases 5, 6 and 7 had been rewritten since. The disposition says which findings were already fixed.
 
 ## Next
 

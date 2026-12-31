@@ -1,0 +1,14 @@
+{
+  "item": "state-ending-sanctions-2021",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "state-2021-04-02.html": {
+      "source_url": "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/",
+      "description": "Press statement of Antony Blinken, Secretary of State, 2 April 2021",
+      "http_status": 200,
+      "sha256": "3fe739252571bfc04609bd79343475ddd63a81ee0913d3c23f686666de5b2f28",
+      "bytes": 139551
+    }
+  }
+}

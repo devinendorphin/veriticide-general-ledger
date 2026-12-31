@@ -27,11 +27,13 @@ The operator gave this standard on 31 December 2026, while Round 1 was being rea
 
 It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
 
-## Twelve cases have changed
+## Thirteen cases have changed
 
 An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
-**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 8, 10, 14, 15 and 17–28 have not changed.
+**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 10, 14, 15 and 17–28 have not changed.
+
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
 
 ## How to work
 

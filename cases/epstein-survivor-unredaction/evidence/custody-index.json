@@ -1,10 +1,10 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 14,
+  "item_count": 15,
   "custody_states": {
     "VERIFIED": 10,
-    "HASHED-PENDING-BACKUP": 4
+    "HASHED-PENDING-BACKUP": 5
   },
   "items": [
     {
@@ -17,6 +17,17 @@
         "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.851.0.pdf"
       ],
       "sha256_transcript": "5e85009a432cedb631783e4b0c02e6a22aa167ab646680c71ca3f1ab3ee01f24"
+    },
+    {
+      "item_id": "doj-letter-and-protocol-2026-01",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.justice.gov/media/1426281/dl",
+        "https://www.justice.gov/letter-to-congress.pdf"
+      ],
+      "sha256_transcript": "054759c1d2751cb7681cb5b1ef7adac19aa75c0a81a48471d60a74aa198c2dc3"
     },
     {
       "item_id": "doj-public-statements",

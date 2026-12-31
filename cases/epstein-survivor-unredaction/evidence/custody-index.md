@@ -7,11 +7,12 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 14 · **States:** HASHED-PENDING-BACKUP 4, VERIFIED 10
+**Generated:** 2026-12-31 · **Items:** 15 · **States:** HASHED-PENDING-BACKUP 5, VERIFIED 10
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
 | `doj-court-letters` | P1 | VERIFIED | A / C | `5e85009a432c…` |
+| `doj-letter-and-protocol-2026-01` | P1 | HASHED-PENDING-BACKUP | F | `054759c1d275…` |
 | `doj-public-statements` | P1 / P2 | VERIFIED | B / C | `3486d2600dfb…` |
 | `mens-names-restored` | S1 on P1 | VERIFIED | B | `2306b4663a73…` |
 | `phang-v-blanche` | P1 | VERIFIED | B | `50141c6c56e8…` |

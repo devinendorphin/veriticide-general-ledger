@@ -27,11 +27,13 @@ The operator gave this standard on 31 December 2026, while Round 1 was being rea
 
 It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
 
-## Twelve cases have changed
+## Thirteen cases have changed
 
 An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
-**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 8, 10, 14, 15 and 17–28 have not changed.
+**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 10, 14, 15 and 17–28 have not changed.
+
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
 
 ## How to work
 
@@ -150,7 +152,7 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 
 # CASE 5: rubio-icc-dismantlement
 
-**Custody states:** HASHED-PENDING-BACKUP 15, VERIFIED 9
+**Custody states:** HASHED-PENDING-BACKUP 16, VERIFIED 9
 
 ## Case 5, Part 1: the case
 
@@ -162,19 +164,20 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 
 ##### What happened
 
+- **April 2021.** The previous administration ended an earlier round of sanctions on the Court's officials. It called them "inappropriate and ineffective", and kept the American objection to the Court's jurisdiction.
 - **April 2024.** Rubio, then a senator, was one of twelve who wrote to the Court's Prosecutor about possible warrants for Israeli leaders: "Target Israel and we will target you."
 - **21 November 2024.** Judges of the Court issued warrants for Benjamin Netanyahu and Yoav Gallant.
-- **6 February 2025.** The President ordered sanctions on anyone who takes part in the Court's cases against Americans, or against the citizens of U.S. allies, without their country's consent.
+- **6 February 2025.** The President ordered sanctions on anyone who takes part in the Court's cases against Americans, or against citizens and lawful residents of allied countries, without their country's consent.
 - **June 2025 to August 2026.** Rubio's State Department sanctioned nine judges, two deputy prosecutors and a trial lawyer. For eight of the nine judges it named the ruling or the vote that was the reason.
 - **July 2025.** It sanctioned Francesca Albanese, a UN human-rights investigator, for recommending warrants and for "writing threatening letters" to companies.
-- **September 2025.** It sanctioned three Palestinian human-rights groups. All three had asked the Court for warrants.
+- **September 2025.** It sanctioned three Palestinian human-rights groups. All three had asked the Court for warrants. The Department has not said which of their acts it was punishing.
 - **9 October 2026.** It sanctioned the Court itself: "cutting off their resources and crippling its ability to operate." Most dealings with the Court are allowed until 7 April 2027.
 
 A sanctioned person's U.S. property is frozen, and Americans may not do business with them. Three of the judges say their bank accounts were blocked and their credit cards stopped working.
 
 ##### The charge
 
-**Rubio punished judges for how they ruled, and punished people for what they told a court. Rubio then set out to stop that court from working unless it gives up certain cases. The first and the last are in the State Department's own words. On the second, the government told American judges that Albanese was sanctioned for "expression".**
+**Rubio punished judges for how they ruled, and punished people for what they told a court. Rubio then set out to stop that court from working unless it gives up certain cases. The first and the last are in the State Department's own words. On the second, the government told American judges that Albanese was sanctioned for "expression". For the three groups the reason is inferred: they are known to have supplied information to the Court, and the Department has not named another act.**
 
 **Tier 4 (Veriticide), correction-environment form.** A court is a place where a claim about killing gets tested. This case is about penalties for taking part in the test.
 
@@ -201,7 +204,7 @@ Both directions, as of 31 December 2026:
 | # | Act | In the government's own words |
 |---|---|---|
 | 1 | **Penalty for ruling.** Eight of nine judges were sanctioned with a named ruling or vote as the ground | "Prost is being designated **for ruling** to authorize the ICC’s investigation"; two others "including **voting with the majority**" |
-| 2 | **Penalty for speaking to the Court.** Albanese, and three Palestinian human-rights groups | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit" |
+| 2 | **Penalty for speaking to the Court.** Albanese, and three Palestinian human-rights groups | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit". **The groups' ground is an inference.** The Department did not name the act |
 | 3 | **Disabling the Court** | "cutting off their resources and **crippling its ability to operate**"; "Either the ICC will end its threats, or we will **end the ICC**" |
 
 The first act is the strongest. The ground is stated, it is a judicial act, and the statements name no other act by those eight judges.
@@ -215,10 +218,12 @@ Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's 
 | mean to stop the Court from working as it does now? | **Stated.** "crippling its ability to operate"; "dismantle the ICC, brick by brick" |
 | mean the judges to pay a price for their rulings? | **Stated, for eight of them.** The 2024 letter promised it before there was a ruling: sanctions on "you and your institution" if warrants came |
 | mean to deter the next ruling? | **Very strong.** An appeals judge who sided with the government described the purpose that way: the sanctions "seek to deter the criminal prosecution" of the two Israeli leaders. "You have been warned" says the same |
-| mean to punish people for giving the Court information and argument? | **Strong.** Albanese: the recommendations are the ground, and the government has called it expression. The groups: "punish", with no act named, and two written filings on record |
+| mean to punish people for giving the Court information and argument? | **Strong for Albanese:** the recommendations are the ground, and the government has called it expression. **Reasonable inference for the groups:** "punish", with no act named, and two written filings on record. The designation records would settle it |
 | know that other victims' cases would be caught? | **Substantial.** The Court's docket is public. The Associated Press had reported effects on the Sudan work in May 2025. The government wrote a licence for the Court's detainees |
 | intend harm to those victims? | **Not shown, and not charged** |
 | act to protect Americans, as the October 2026 statement says? | **In part.** Three judges were sanctioned over an investigation of U.S. personnel. Five judges and both deputy prosecutors were sanctioned over Israel, and so were the three groups. The October statement does not mention Israel. The President's order does, openly |
+
+**There was another way, and it had been used.** In April 2021 the State Department lifted the first sanctions on the Court's officials, called them "inappropriate and ineffective", and kept the same objection to jurisdiction. So the objection does not explain the penalty by itself. Rubio could answer that engagement was tried and the warrants came anyway.
 
 **The strongest innocent reading.** Rubio sincerely believes the Court is reaching for power it does not have. On that view a ruling that asserts jurisdiction is itself the harm, sanctions are a peaceful way to resist it, and a judge who rules for jurisdiction has taken part. The 2024 letter argues exactly this, and the Court's own appeals judges found that Israel's objection had not been properly answered. The packet accepts that the belief may be sincere. **Sincerity about jurisdiction explains why Rubio opposed the rulings. It does not change what the penalty was for.**
 
@@ -237,7 +242,7 @@ Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's 
 
 | Element | Shown? | Basis |
 |---|---|---|
-| (a) Instrument | **Contested** | A sanctions listing is carried out by every bank and company that must obey it. Whether that is an "instrument" in the Convention's sense is open |
+| (a) Instrument | **Contested** | A sanctions listing is carried out by the banks and companies that must obey it. They are told to check matches and exemptions, so it does not run by itself. Whether that is an "instrument" in the Convention's sense is open |
 | (b) Conscription | No | — |
 | (c) Legibility | Yes | The AP report of May 2025 came before every designation by Rubio |
 | (d) Mental element | See the table above | As cited |
@@ -248,7 +253,7 @@ Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's 
 
 - **ACTIVE:** the administrative records behind each designation. A federal court said on 23 November 2026 that it needs them to decide the judges' remaining claim.
 - **ACTIVE:** congressional oversight, before the main licence ends on 7 April 2027. One question for Rubio: why was this Court right to investigate a country that had not joined it in 2022?
-- **ACTIVE:** the State Department's inspector general, on how each target was chosen.
+- **ACTIVE:** the State Department's inspector general, on how each target was chosen, and on whether officials were warned about the Court's other cases before they acted.
 - **NOT ASSERTED:** any criminal charge, including the Court's own offence of retaliating against its officials (Rome Statute Art. 70). Whether that could reach an American official acting in the United States is doubtful.
 
 #### [01-evidence-matrix.md]
@@ -277,6 +282,8 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | 16 | Microsoft speaks of "the disconnection of its sanctioned official", and withdrew its claim that the Court alone did it | `microsoft-correction-2026` | S1, quoting Microsoft |
 | 17 | The Court has other work: a Darfur commander convicted in October 2025, with appeals and reparations pending | `icc-non-ally-docket` | P1, interested |
 
+| 18 | In April 2021 the State Department ended the first sanctions on the Court's officials as "inappropriate and ineffective", and kept its "longstanding objection" to jurisdiction | `state-ending-sanctions-2021` | P1 |
+
 ##### Counter-evidence, kept in view
 
 | # | Proposition | Source | Grade |
@@ -284,7 +291,7 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | C1 | The D.C. Circuit let the Albanese sanctions stand while the appeal runs. Two judges wrote that the First Amendment "does not extend to the speech of aliens abroad" | `us-court-opinions` | P1 |
 | C2 | A federal court held that the sanctions program is a lawful use of the President's emergency powers, dismissed most of the three judges' suit, and denied an injunction | same (*Prost*, pp. 3, 35) | P1 |
 | C3 | The Court's appeals judges reversed the ruling on Israel's objection to jurisdiction and sent it back. It is still undecided | `icc-israel-jurisdiction-2025`; *Prost*, p. 6 | P1 |
-| C4 | The non-consent position is long-standing and has been held by both parties | `state-icc-institution-designation`; `state-icc-campaign-launch` | P1; S1 |
+| C4 | The non-consent position is long-standing and has been held by both parties. The 2021 statement that lifted the sanctions repeats it, for Americans and Israelis | `state-icc-institution-designation`; `state-ending-sanctions-2021` | P1 |
 | C5 | The Court's member states removed the Prosecutor in July 2026 for "serious misconduct". An earlier panel of judges reportedly found none; the Prosecutor denies it | `khan-removal-2026` | S1 |
 | C6 | "We hold out hope for a diplomatic solution." The member states agreed in December to talks | `state-icc-institution-designation`; `assembly-resolution-2026-12` | P1; S1 |
 | C7 | The State Department accuses Albanese of antisemitism and support for terrorism | `state-albanese-designation` | P1 for the statement. Not tested here |
@@ -313,6 +320,7 @@ This is a fair question for Rubio, and it is not proof of bad faith. The resolut
 
 - The administrative record behind any designation.
 - Which act by the three groups the State Department meant.
+- Whether officials were warned that other cases would be hit, and went ahead.
 - What Albanese's letters to companies said, and what was threatening in them.
 - Whether any proceeding has been delayed because of the October designation.
 
@@ -329,6 +337,7 @@ This is a fair question for Rubio, and it is not proof of bad faith. The resolut
 | [`senators-letter-2024`](evidence/senators-letter-2024/) | Letter of April 2024 with Rubio's name | P1 text, reprinted |
 | [`s-res-546`](evidence/s-res-546/) | Senate resolution on Russia and the Court, 2022 | P1 |
 | [`eo-14203`](evidence/eo-14203/) | The President's order | P1 |
+| [`state-ending-sanctions-2021`](evidence/state-ending-sanctions-2021/) | The previous administration's statement of 2 April 2021 | P1 |
 | [`state-june-2025-fact-sheet`](evidence/state-june-2025-fact-sheet/) | Grounds for the first four judges | P1 text, reprinted |
 | [`state-icc-designation-chain`](evidence/state-icc-designation-chain/) | Statements of June, August and December 2025 and August 2026 | P1 |
 | [`state-albanese-designation`](evidence/state-albanese-designation/) | Statement of 9 July 2025 | P1 |
@@ -383,6 +392,7 @@ This is a fair question for Rubio, and it is not proof of bad faith. The resolut
 | Date | Event | Item |
 |---|---|---|
 | 5 Mar 2020 | The Court's appeals judges allow an investigation in Afghanistan that includes U.S. personnel | us-court-opinions (*Prost*, p. 6) |
+| 2 Apr 2021 | The State Department ends the first sanctions on the Court's officials and keeps its objection to jurisdiction | state-ending-sanctions-2021 |
 | 15 Mar 2022 | The Senate agrees to a resolution urging member states to take Russia to the Court. Rubio is among those who submitted it | s-res-546 |
 | 8–9 Nov 2023 | Three Palestinian groups ask the Court for warrants | ngo-icc-submissions |
 | 24 Apr 2024 | Rubio and eleven other senators write to the Prosecutor: "Target Israel and we will target you" | senators-letter-2024 |
@@ -704,6 +714,8 @@ and IT vendors.
 an assertion; the order cites no review that supports it. It does not establish how the order
 was applied (see the designation items), or its legality (see `us-court-rulings-eo14203`, where
 courts have enjoined it as applied to specific U.S. plaintiffs, not on its face).
+
+**Dated note, 2026-12-31, after an outside read.** The boundary above says "nationals of U.S. allies". Section 8(d), quoted above, covers any "citizen or lawful resident" of an ally.
 
 #### [evidence/icc-institution-response/transcript.md]
 
@@ -1239,6 +1251,22 @@ after the 13 May 2026 injunction and then reinstated pending appeal. That is U, 
 capture.
 
 **Dated note, 2026-12-31.** This note first quoted the ground as "writing … letters". The word cut out was "threatening". The cut favored the case, and it is restored. "Expressed support for terrorism" is likewise a stated reason and is quoted in full above. What the letters said is not held here. On status: the injunction of 13 May 2026 was stayed in part by the D.C. Circuit on 15 June 2026, so the designation is in force while the appeal runs. The government told those courts that the designation rested on expression ("the expression for which [Albanese] was sanctioned occurred abroad"). See `us-court-opinions`.
+
+#### [evidence/state-ending-sanctions-2021/transcript.md]
+
+#### State Department, 2 April 2021: sanctions on the Court ended, objection to its jurisdiction kept
+
+The first sanctions on the Court's officials were imposed in 2020 and lifted by the next administration. This is the closest comparison available: the same country, the same objection, a different tool.
+
+- What it did: "ending the threat and imposition of economic sanctions and visa restrictions in connection with the Court."
+- Why: "These decisions reflect our assessment that the measures adopted were inappropriate and ineffective."
+- The objection kept: "We maintain our longstanding objection to the Court’s efforts to assert jurisdiction over personnel of non-States Parties such as the United States and Israel."
+- The cases: "We continue to disagree strongly with the ICC’s actions relating to the Afghanistan and Palestinian situations."
+- What it chose: "would be better addressed through engagement with all stakeholders in the ICC process rather than through the imposition of sanctions."
+
+##### BOUNDARY
+
+It shows that the objection does not require the penalty. It does not show that engagement worked. The Court issued the warrants for the two Israeli leaders three and a half years later.
 
 #### [evidence/state-icc-campaign-launch/transcript.md]
 
@@ -1909,7 +1937,7 @@ before these findings are relied on at P1.
 
 **Yes, and that is not charged.** The United States never joined. Congress wrote its objection into law in 2002. Refusing to cooperate, arguing against jurisdiction and urging allies to leave are all protected.
 
-**What remains** is the penalty on individuals. There was a working way to contest the rulings: Israel used it, and won a partial victory in April 2025 when the Court's appeals judges sent its objection back to be decided properly. Freezing a judge's bank account does not contest a ruling. It makes the next ruling costly.
+**What remains** is the penalty on individuals. There was a working way to contest the rulings: Israel used it, and won a partial victory in April 2025 when the Court's appeals judges sent its objection back to be decided properly. Freezing a judge's bank account does not contest a ruling. It makes the next ruling costly. The same department had held the same objection in 2021 and decided against sanctions.
 
 ##### Defense 2: "An American court has held the sanctions lawful."
 
@@ -2014,7 +2042,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 # CASE 6: epstein-survivor-unredaction
 
-**Custody states:** HASHED-PENDING-BACKUP 4, VERIFIED 10
+**Custody states:** HASHED-PENDING-BACKUP 5, VERIFIED 10
 
 ## Case 6, Part 1: the case
 
@@ -2031,7 +2059,8 @@ It charges a government with answering speakers by describing them. Every descri
 - **19 November 2025.** A new law gave the Justice Department 30 days to publish its Epstein files. It let the Department black out victims' details.
 - **4 December 2025.** Victims' lawyers say the Department had their list of names by this date. A later lawsuit says the list had 350.
 - **19 December 2025.** The first release. The next day a victims' lawyer reported hundreds of failed redactions.
-- **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible.
+- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files".
+- **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible. On the day of the release the Department had told Congress that "inconsistencies will likely exist" in the redactions.
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
 - **March to August 2026.** Some women's names appeared again in later releases, according to Reuters and to a lawsuit.
@@ -2042,7 +2071,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 **The Justice Department published the names of victims it had promised to protect, when it already had a list of those names. It was warned after the first release, and did it again on a far larger scale. Then it told the public things about its redactions that its own records contradict.**
 
-**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some were then threatened.
+**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
 
 **Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
 
@@ -2070,8 +2099,8 @@ The Justice Department published victims' names it had promised to protect and a
 | # | Act | Evidence |
 |---|---|---|
 | 1 | **It published the names.** It took down "several thousands of documents and media" that may have identified victims. It accepts "human errors, technical errors", and quality checks that did not work | `doj-court-letters`; `victim-info-exposed` |
-| 2 | **It had the names, and had been warned.** Lawyers gave it a list by 4 December 2025. They reported hundreds of failures on 20 December. The larger failure came on 30 January | `victims-counsel-letter`; `sdny-class-action`; `doj-court-letters` |
-| 3 | **It said no man's name was hidden.** On 5 February an official told CNN: "We did not redact any names of men, only female victims." On 9 February the Department restored several men's names, among them Leslie Wexner's | `doj-public-statements`; `mens-names-restored` |
+| 2 | **It had the names, and had been warned.** Lawyers say they gave it a list by 4 December 2025. Its own instructions of 4 January attach a "list of victim names that must be redacted", and say that the highlighting can miss names and does not work on images or Excel files. They reported hundreds of failures on 20 December. The larger failure came on 30 January | `doj-letter-and-protocol-2026-01`; `victims-counsel-letter`; `sdny-class-action`; `doj-court-letters` |
+| 3 | **It said no man's name was hidden.** On 5 February an official told CNN: "We did not redact any names of men, only female victims." On 9 February the Department restored several men's names, among them Leslie Wexner's. Its instructions of 4 January had told reviewers that the list of names to hide included men, as relatives and partners of victims | `doj-letter-and-protocol-2026-01`; `doj-public-statements`; `mens-names-restored` |
 | 4 | **It gave the Senate a figure it has not explained.** Blanche said mistakes were "0.001%". Of six million pages that is 60. Counsel says a single email exposed 31 children, and the Department itself took down thousands of documents | `doj-public-statements`; `doj-court-letters`; `victims-counsel-letter` |
 | 5 | **It did not publish its reasons when the law said to.** The Act says redactions "must be accompanied by a written justification" in the Federal Register. The only notice found is dated 27 August 2026, seven months after the main release | `transparency-act`; `phang-v-blanche` |
 
@@ -2085,13 +2114,13 @@ On act 5, a judge has left open whether that notice says enough. It is a reprint
 
 | Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| **To release the files fast, knowing names would probably get through** | The list; the December warning; the choice to publish three million pages at once; Blanche on the day: "mistakes are inevitable" (as the complaint quotes him) | The law's deadline had already passed; more than 500 reviewers worked on it | **Strong as knowledge of the risk.** A federal court finds it plausible that this was a "deliberate policy choice" |
+| **To release the files fast, knowing names would probably get through** | The list; the December warning; the instructions of 4 January, which name two gaps in the highlighting; the letter of 30 January: "inconsistencies will likely exist"; the choice to publish three million pages at once; Blanche on the day: "mistakes are inevitable" (as the complaint quotes him) | The law's deadline had already passed; more than 500 reviewers worked on it | **Strong as knowledge of the risk.** A federal court finds it plausible that this was a "deliberate policy choice" |
 | **To expose the women** | A lawyer's view that error cannot explain it | Pages with every name removed but one; same-day takedowns; the Department's request for lists | **Not shown** |
 | **To punish women who spoke out** | It is alleged in the California suit | Nothing is held that supports it | **Not shown** |
 | **To shield powerful men** | Wexner's name was hidden in an FBI page that called him a co-conspirator | It was restored the same day; his name is elsewhere in the files about 200 times; no name hidden in the ten documents a judge tested was a powerful man's | **Not shown, and the best test so far went against it** |
-| **To mislead about whose names were hidden** | The statement was absolute, and wrong | FBI pages arrived already redacted, so the official may not have known | **Open.** The statement was false. Whether it was a lie is not shown |
+| **To mislead about whose names were hidden** | The statement was absolute, and wrong. The Department's own instructions, a month earlier, said that men were on the list | The official is not named, and may not have known the instructions. Some FBI pages arrived already redacted | **Open.** The statement was false. Whether it was a lie is not shown |
 
-**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. **It does not explain why names on a list were not searched for before publication, or why the same thing happened again after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
+**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. The letter to Congress adds that files under a New York court order were searched for known victims' names, that Florida's files were searched for "sensitive victim information", and that nearly all the reviewers' time went to protecting victims. **That reading leaves this open: the Department knew on 4 January that its highlighting missed names and could not read images. It does not say what was done about the files the searches did not cover, or why the failure was larger in January, after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
 
 ##### What the tests removed
 
@@ -2116,11 +2145,11 @@ The Convention's offence is about damage to people's shared ability to tell what
 ##### Forum now
 
 - **ACTIVE:** *Jane Doe 1 v. United States* (N.D. Cal.) and the New York class action. Both belong to the women who brought them.
-- **ACTIVE:** the Inspector General's audit. The question for it: was the list of names run against the files before 30 January, and what did the search return?
+- **ACTIVE:** the Inspector General's audit. The questions for it: which files were searched for the listed names before 30 January, and which were not? What did the searches return? When did officials learn of each failure, and who approved going on? How many different women were exposed, once duplicate pages are taken out? This can be answered without publishing a name.
 - **ACTIVE:** congressional oversight. One question for Blanche: what was counted to reach 0.001%?
 - **NOT ASSERTED:** any crime, or any claim against a named official.
 
-Only the women and their lawyers can act on the women's behalf.
+The rights in the federal victims' rights law belong to the women. They, their lawful representatives and [the government's own lawyer](https://www.law.cornell.edu/uscode/text/18/3771) may assert them in court (18 U.S.C. § 3771(d)(1)). So the Department has a duty here as well as the power to act.
 
 #### [01-evidence-matrix.md]
 
@@ -2134,14 +2163,16 @@ Only the women and their lawyers can act on the women's behalf.
 |---|---|---|---|
 | 1 | The law allowed victims' details to be blacked out, and required published reasons for every redaction | `transparency-act` | P1 |
 | 2 | Before the releases, lawyers from six firms had identified "hundreds of individuals" at the Department's request | `doj-court-letters` | P1 |
-| 3 | A victims' lawyer dates the full list to 4 December 2025 | `victims-counsel-letter` | P1 filing, counsel's account |
+| 3 | A victims' lawyer dates the full list to 4 December 2025. The Department's instructions of 4 January 2026 attach a list | `victims-counsel-letter`; `doj-letter-and-protocol-2026-01` | P1 filing, counsel's account; P1 |
+| 3a | The same instructions say that the highlighting can miss a misspelled name and does not work on images or Excel files | `doj-letter-and-protocol-2026-01` | P1 |
+| 3b | On 30 January the Department told Congress that "inconsistencies will likely exist in how reviewers applied redactions" | same | P1 |
 | 4 | A lawsuit puts the list at 350 names, 180 of them exposed at least once | `sdny-class-action` | S1 on an unproved complaint |
 | 5 | The lawyer reported hundreds of failures on 20 December 2025, and thousands within two days of 30 January 2026 | `victims-counsel-letter` | P1 filing, counsel's account |
 | 6 | The Department took down "several thousands of documents and media" | `doj-court-letters` | P1 |
 | 7 | It admitted human errors, technical errors, and quality checks that were "hampered" | `doj-court-letters` | P1 |
 | 8 | Names, contact details and images were published, some of women never before linked to the case | `victim-info-exposed` | S1 |
 | 9 | Some women were named again in March 2026 and later | `reuters-harassment`; `sdny-class-action` | S1 |
-| 10 | "We did not redact any names of men" (5 February); men's names restored (9 February) | `doj-public-statements`; `mens-names-restored` | P2 via CNN; S1 |
+| 10 | "We did not redact any names of men" (5 February); men's names restored (9 February). The instructions of 4 January had said that men were on the list of names to hide | `doj-public-statements`; `mens-names-restored`; `doj-letter-and-protocol-2026-01` | P2 via CNN; S1; P1 |
 | 11 | "0.001%", to the Senate, 19 May 2026 | `doj-public-statements` | P2, minority-staff transcript |
 | 12 | The Federal Register notice came on 27 August 2026 | `transparency-act`; `phang-v-blanche` | P1 |
 | 13 | A court finds a willful Privacy Act violation plausibly pleaded | `privacy-act-ruling` | P1 |
@@ -2159,11 +2190,13 @@ Only the women and their lawyers can act on the women's behalf.
 | C6 | Men's names were restored within hours, and Wexner and bin Sulayem appear many times elsewhere in the files | `mens-names-restored` | S1 |
 | C7 | Four of the six men named in Congress were from a photo lineup and had nothing to do with Epstein, the Department says. Unmasking can hurt innocent people | `mens-names-restored` | P2 via CBS |
 | C8 | Some threats began before the files came out | `reuters-harassment` | S1 |
-| C9 | A powerful associate's letters were released | annex 07 | S1 |
+| C9 | Before the release, files under a New York court order were searched for known victims' names, and Florida's files for "sensitive victim information" | `doj-letter-and-protocol-2026-01` | P1, the Department's account |
+| C10 | "Virtually all" of the reviewers' time went to protecting victims' information | same | P1, the Department's account |
 
 ##### Unknown
 
-- Whether the list was run against the files before 30 January 2026.
+- Which files were not searched for the listed names before 30 January 2026, and what the searches returned.
+- When officials learned of each failure, and who approved going on.
 - How many victims were exposed. The figures in circulation are nearly 100 (counsel, February), and 180 (complaint, December).
 - What Blanche counted.
 - Whose the two email addresses are.
@@ -2178,6 +2211,7 @@ Only the women and their lawyers can act on the women's behalf.
 | Item | What it is | Grade |
 |---|---|---|
 | `transparency-act` | Public Law 119-38; Federal Register notice of 27 August 2026 | P1 |
+| `doj-letter-and-protocol-2026-01` | The Department's instructions to reviewers, 4 January 2026; its letter to Congress, 30 January 2026 | P1 |
 | `doj-court-letters` | Letters to Judges Berman and Engelmayer, 2 and 5 February 2026 | P1 |
 | `victims-counsel-letter` | Letter of 1 February 2026, docketed by the court on 3 February | P1 (counsel's account) |
 | `privacy-act-ruling` | *Jane Doe 1 v. United States*, N.D. Cal., 24 November 2026 | P1 |
@@ -2201,8 +2235,8 @@ Only the women and their lawyers can act on the women's behalf.
 ##### Not held
 
 - The complaints in the California and New York suits, or the list of names. The list should not be held by anyone but the lawyers.
-- The Department's review protocol of 4 January 2026. It is known from the *Phang* rulings.
-- The Department's letters to Congress of 19 December 2025 and 30 January 2026. They are quoted in *Phang*.
+- The Department's letter to Congress of 19 December 2025. It is quoted in *Phang*.
+- The list attached to the instructions. The published copy leaves it out, as it should.
 
 #### [06-timeline.md]
 
@@ -2216,6 +2250,8 @@ Only the women and their lawyers can act on the women's behalf.
 | 8 Dec 2025 | The Department tells the court it will protect victims "to the maximum extent practicable" | `doj-court-letters` |
 | 19 Dec 2025 | Deadline. First release, incomplete | `phang-v-blanche` |
 | 20 Dec 2025 | Counsel reports hundreds of failed redactions | `victims-counsel-letter` |
+| 4 Jan 2026 | Instructions to reviewers, with the list attached and two gaps in the highlighting named | `doj-letter-and-protocol-2026-01` |
+| 30 Jan 2026 | Letter to Congress: "inconsistencies will likely exist" | `doj-letter-and-protocol-2026-01` |
 | 30 Jan 2026 | More than three million pages released. "Notable individuals and politicians were not redacted" | `doj-public-statements` |
 | 1 Feb 2026 | Counsel reports thousands of failures for nearly 100 women | `victims-counsel-letter` |
 | 2 Feb 2026 | The Department reports taking down "several thousands" of items: "technical or human error" | `doj-court-letters` |
@@ -2261,6 +2297,57 @@ Only the women and their lawyers can act on the women's behalf.
 ##### BOUNDARY
 
 These are the Department's own words in its own defense. The full account of the 9,500 belongs beside the number: about 7,000 of them were flagged on identifiers the Department says it had not been given, or on partial names.
+
+#### [evidence/doj-letter-and-protocol-2026-01/transcript.md]
+
+#### The Department's instructions to its reviewers (4 January 2026) and its letter to Congress (30 January 2026)
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+##### `doj-review-protocol-2026-01-04.pdf`
+
+**The list, and what the software could not do** (page 6)
+
+- The list: "Attached is a highly confidential list of victim names that must be redacted." *[eye]*
+- A known limit: "The highlighting may be both underinclusive (for example, not highlighting a misspelling of a name)" *[eye]*
+- A second one: "the highlighting function does NOT work for Excel files, and image files." *[eye]*
+- What reviewers were to do instead: "for any images or Excel files, please review carefully for any potential victim PII." *[eye]*
+
+**Men were on the list** (page 6)
+
+- "you should check the names of both male and female third parties, as the victim list also includes some family members and significant others of victims whose names must be redacted to protect the privacy of victims." *[eye]*
+
+**Other names to be hidden** (page 8)
+
+- Government staff, with exceptions for senior officials: "Names of Government employees (AUSAs and DOJ, law enforcement, BOP"
+- Informants: "Names of confidential sources or cooperating witnesses"
+
+**The aim, as stated** (page 1)
+
+- "It is of paramount importance to the Department that this review is thorough and that victim information is properly protected."
+
+##### `doj-letter-congress-2026-01-30.pdf`
+
+**Written on the day of the large release**
+
+- Page 4: "inconsistencies will likely exist in how reviewers applied redactions."
+- Pages 4 and 5: "variations are inevitable given the volume of materials reviewed"
+- Page 5, on names that came in during the review: "This engagement led to additional victim names being added to the review guidance."
+- Page 5, on people no longer treated as victims: "those names were not redacted on a go­forward basis."
+
+**What was searched for before the release** (page 3)
+
+- For files under a New York court order, the prosecutors there reviewed: "any document identified through search terms as containing a known victim name"
+- For the southern Florida files: "a third-level review based on searches for sensitive victim information."
+- For everything else, the second check: "These attorneys conducted a sample-based review of the files reviewed by the first-level reviewers"
+
+**Where the effort went** (page 4)
+
+- "virtually all of the time and attention of Department personnel who participated in the manual review and redaction efforts was devoted to maximizing the protection of victim-identifying information."
+
+##### BOUNDARY
+
+These are the Department's own account of its own work. "Inconsistencies" there covers redactions of every kind, including names that should have come back into view. The letter does not say that victims' names had been left exposed, and it does not say that every file was searched for the names on the list.
 
 #### [evidence/doj-public-statements/transcript.md]
 
@@ -2644,10 +2731,13 @@ No report from either office was found as of 31 December 2026.
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
-**5. "A judge looked, and the hidden names were victims."**
+**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order.
+*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
+
+**6. "A judge looked, and the hidden names were victims."**
 *Answer:* conceded. The packet's claim to the contrary is withdrawn.
 
-**6. "Some women had already gone public."**
+**7. "Some women had already gone public."**
 *Answer:* true of some. Others had never been named. Going public with a name does not make a home address public.
 
 ##### Symmetry
@@ -2662,7 +2752,7 @@ The same standard applies to any body that publishes victims' details after bein
 
 ##### The weakest points
 
-1. Whether listed names were searched for before publication is inferred from the results.
+1. How listed names got through is not known. Part of the files were searched for them.
 2. The 350 and 180 figures come from one side of a new lawsuit, through news reports.
 3. The December warning rests on the letter of one lawyer. The Department disputed parts of that letter without saying which.
 
@@ -2675,6 +2765,7 @@ The same standard applies to any body that publishes victims' details after bein
 | Claim | Defeated by |
 |---|---|
 | Listed names were published | The audit or a court finding that the names exposed were not on the list |
+| It knew that its highlighting had gaps | Records showing that the gaps named on 4 January were closed before 30 January |
 | The Department was warned in December | Records showing no notice before 30 January, or that every failure reported was fixed and its cause corrected |
 | It said no man's name was hidden, and that was wrong | A showing that the CNN quotation was inaccurate, or that Wexner's name had not been redacted |
 | 0.001% does not fit the record | The Department showing what it counted |
@@ -2688,39 +2779,11 @@ The first version of this memo said that the "asymmetry" claim would fail if the
 
 ##### What a good release would look like
 
-The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps, and took them after the names were out.
+The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps. It searched part of the files for known names before the release, and took down pages after the names were out.
 
 ##### The no-reproduction condition
 
 If this packet ever names a victim who was exposed, links to a file that did it, or stores such a file, it has done what it charges. The content must be removed. This covers women who have since spoken publicly: the packet says "three women", not who.
-
-#### [07-powerful-associates-annex.md]
-
-#### 07 — ANNEX: POWERFUL-ASSOCIATE RECORDS IN THE RELEASES (Thiel / Valar)
-
-*Added 2026-10-03 at the operator's direction. Source map: `docs/thiel-map-2026-10-03.md` §3.
-This annex records named, powerful associates who appear in the DOJ releases. **No survivor
-information appears here** (the no-reproduction rule, README).*
-
-##### What the releases show (Thiel / Valar Ventures)
-
-| Proposition | Grade |
-|---|---|
-| **Thiel personally emailed Epstein on 15 Nov 2014, soliciting $10–20M for Valar Ventures**, a fund he co-founded. Thiel's principals (Andrew McCormack, James Fitzgerald) met Epstein at his Manhattan townhouse in Dec 2014. Further meetings were planned, including in the Caribbean | S1 (Byline Times, 2026-02-04) relaying P1 (DOJ Epstein Files archive) |
-| **Epstein invested $40M in two Valar funds in 2015–16**, after his 2008 conviction. The stake is now worth about $170M to the estate | S1 (NYT, reviewing a confidential estate analysis; Valar statement) |
-| Status: **limited partner.** Thiel's spokesman confirmed LP status and denied co-ownership. The "owners" characterization is attributed to Ehud Barak. **This packet does not adopt "co-owned."** | S1 |
-| **No source alleges Thiel's involvement in Epstein's abuse.** He is recorded as a *powerful financial associate*, not as an enabler of trafficking | — |
-
-##### Bearing on the charge
-
-**Dated note, 2026-12-31.** This annex was filed as evidence against one part of the charge: that the Department hid possible enablers while exposing victims. That part has since been **withdrawn**, for a stronger reason. A federal judge read ten disputed documents without the redactions, and none hid a powerful associate's name (`evidence/phang-v-blanche/`). The annex stays as one more instance of a powerful associate's letters being released.
-
-It carries no charge against Thiel. Not assessed: whether other Thiel-related letters were redacted.
-
-##### Cross-references
-`docs/thiel-map-2026-10-03.md` (§1, §3, H11); `docs/household-sexual-power-public-tier-2026-10-03.md`
-(P-9); TB-008 (Palantir; the Byline piece ties the Valar period to Palantir's UK contracts,
-**not examined here**).
 
 **END OF CASE 6**
 
@@ -3033,6 +3096,8 @@ promotion; this transcript records the reported holding and effect, graded accor
 
 **Dated note, 2026-12-31.** Read in full. The holding is now quoted from the opinion's syllabus: section 2 "imposes liability only when the evidence supports a strong inference that the State intentionally drew its districts to afford minority voters less opportunity because of their race." Challengers must now separate race from party in their proof. The word "eviscerated" is an advocate's and is not the Court's. The Court says it did not overrule *Allen v. Milligan*; the dissent sees the effect as far larger. **Withdrawn:** calling the new maps in Louisiana, Tennessee and Florida "realized subgraph erasure" done by people who denied a measured effect. Nothing held shows such a denial (`after-callais`).
 
+**Second dated note, 2026-12-31, after an outside read.** Corrected: Florida's map did not start with the ruling. The governor sent it to the legislature on 27 April 2026, two days before *Callais* was decided. It passed on the day of the ruling and was signed on 4 May. The governor's letter is attached to a complaint of 18 May 2026: <https://redistricting.lls.edu/wp-content/uploads/FL-cubanos-20260518-plts.pdf>.
+
 #### [evidence/census-question-ruling/transcript.md]
 
 #### Department of Commerce v. New York, 588 U.S. 752 (27 June 2019), and the later sanctions ruling
@@ -3174,6 +3239,8 @@ measure and act, it does. *Callais* (2026) then narrows this path, which is why 
 safe harbor's last clear opening rather than refuting the charged arc.
 
 **Dated note, 2026-12-31.** Still a useful comparison: the effect was measured, argued over in the open, and remedied. The remedy did not last. After *Callais* the Supreme Court let Alabama use its 2023 map for the 2026 elections, and in December 2026 it threw out the ruling that the map was discriminatory (`after-callais`).
+
+**Second dated note, 2026-12-31, after an outside read.** Corrected: the remedy was not a "second majority-Black district". It was a second district where Black voters had a fair chance to elect their choice. The court that picked the final map on 5 October 2023 said that the new District 2 "is not majority-Black; the Black voting-age population is 48.7%". (Order, *Caster v. Allen*, N.D. Ala., <https://redistricting.lls.edu/wp-content/uploads/AL-caster-20231005-order.pdf>.)
 
 #### [evidence/nc-court-findings/transcript.md]
 
@@ -3526,7 +3593,7 @@ The same list would fit any legislature, of either party, that told a court or i
 
 # CASE 8: gender-care-ban-drafting
 
-**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 12
+**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 12
 
 ## Case 8, Part 1: the case
 
@@ -3540,21 +3607,22 @@ The same list would fit any legislature, of either party, that told a court or i
 
 ##### What happened
 
-- **2 March 2022.** Alabama's House Judiciary Committee took up a bill with four pages of medical findings. Representative Chris England asked: "Who came up with these legislative findings?" A voice on the recording says "I did." It is not settled whose voice that is. The sponsor, Representative Wes Allen, then said: "My name's on the legislation." England asked again: "did you write these and say, put this in the bill?" Allen said: "my legislation, my name's on the bill". He opposed taking the findings out.
-- **The findings were not new.** All 16 are in a bill filed in Iowa on 7 February 2020, in the same order and mostly in the same words. A 2021 North Carolina bill matches 99% of their wording. Alabama's own 2020 bill, and its 2021 bills as filed, had none of them.
+- **2 March 2022.** Alabama's House Judiciary Committee took up a bill with four pages of medical findings. Representative Chris England asked: "Who came up with these legislative findings?" A voice on the recording says "I did." It is not settled whose voice that is. The sponsor, Representative Wes Allen, then said: "My name's on the legislation." England asked again: "did you write these and say, put this in the bill?" Allen said: "my legislation, my name's on the bill". England then asked when the Legislature had "found" these things. The answer was that it would find them "when it receives final passage". Allen opposed taking the findings out.
+- **The findings were not new.** All 16 are in a bill filed in Iowa on 7 February 2020, in the same order and in about 91% of the same words. A 2021 North Carolina bill matches nearly all of their wording. Alabama's own 2020 bill, and its 2021 bills as filed, had none of them.
 - **8 April 2022.** Alabama's governor signed the Vulnerable Child Compassion and Protection Act. It makes it a felony to give puberty blockers or cross-sex hormones to a minor for gender transition. Families sued.
-- **6 May 2022.** In open court, federal judge Liles Burke asked: "I certainly know who sponsored this bill. Where did this bill come from? Who wrote this bill?" The State's lawyer answered that "this is the work product of the Legislature". The judge left the door open. The lawyer said: "That's what we have to say, Your Honor." The federal government's lawyer said that he did not know.
+- **6 May 2022.** In open court, federal judge Liles Burke asked: "I certainly know who sponsored this bill. Where did this bill come from? Who wrote this bill?" The State's lawyer answered that "this is the work product of the Legislature". The judge left the door open. The lawyer said: "That's what we have to say, Your Honor." The federal government's lawyer said that it did not know.
+- **9 August 2022.** Three months later the federal lawyer sent subpoenas to two groups. "Several public statements", the letters said, suggested that their staff "may have had some involvement in drafting the legislation". The letters do not say which statements.
 - **September 2022.** Under penalty of perjury, three people answered the question.
   - The director of Eagle Forum of Alabama: "we developed proposed legislation". "We arranged for witnesses who could testify at legislative committee hearings."
   - Its general counsel: she proposed drafts and amendments, sent legal memos to legislators, and "interviewed and helped prepare numerous expert and fact witnesses".
   - The president of the Southeast Law Institute: Eagle Forum "and the Senate and House legislative sponsors contacted me to assist in the legal research and drafting of a bill".
-- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoena as too broad and of little relevance. In 2024 the families' lawyers withdrew narrower ones and agreed to pay the two groups that received them $30,000 in legal fees.
-- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. It produced over 100,000 pages.
+- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoenas as too broad and of little relevance, and left room for a much narrower one. In 2024 the families' lawyers withdrew theirs and agreed to pay the two groups that received them $30,000 in legal fees. The court ordered it paid.
+- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. The families' lawyers put the total at 101,726 pages.
 - **May 2025.** The families dropped the case and the law stands. The ban's House sponsor, Wes Allen, by then Secretary of State, attacked the medical guideline: it "was drafted with input from liberal activists. That's not science".
 
 ##### The charge
 
-Alabama's law says that "The Legislature finds and declares" 16 medical findings. Nearly all of that text had already been filed in another state. An advocacy group and a volunteer lawyer helped to draft the bill, and the group prepared witnesses for it. Two people asked on the record who wrote it: a legislator, before the vote, and a federal judge, after it. Neither answer, in the records held here, named the outside drafters or the earlier text. The sponsor later faulted the other side's guideline for being "drafted with input from liberal activists".
+Alabama's law says that "The Legislature finds and declares" 16 medical findings. Nearly all of that text had already been filed in another state. An advocacy group and a volunteer lawyer helped to draft the bill, and the group prepared witnesses for it. Two people asked on the record who wrote it: a legislator, before the vote, and a federal judge, after it. Neither answer, in the records held here, named the outside drafters or the earlier text. The drafting lawyer has sworn that the bill's sponsors were among those who asked for help. **So it is reasonable to infer that the sponsor knew outsiders had helped.** Whether the sponsor knew who wrote the findings is not known. The sponsor later faulted the other side's guideline for being "drafted with input from liberal activists".
 **The question is who wrote Alabama's medical findings, and why the answers did not say.**
 
 ##### The wider pattern
@@ -3582,6 +3650,7 @@ Not charged: that drafting help is wrong, that the sponsor or the State's lawyer
 | "The sponsor lied to the committee" | **NOT CHARGED** | He said that his name was on the bill, which was true. A voice on the recording says "I did", and whose it is has not been settled |
 | "Eagle Forum wrote the findings" | **NOT CHARGED; U** | It swore that it proposed drafts. No record held links it to the findings |
 | "The State's lawyer misled the court" | **NOT CHARGED** | His answer is correct as a matter of law, and nothing shows that he knew of the drafters. He offered to answer more detailed questions |
+| "Nobody outside knew who drafted it" | **REMOVED** | In August 2022 the federal government cited "several public statements". 1819 News wrote in September 2022 that Eagle Forum "wrote the first draft" |
 | "The judge applied a double standard" | **NOT CHARGED** | The medical guideline was the families' own proposed standard, so its making was relevant. He gave that reason in writing |
 | "The bans caused a rise in suicide attempts" (TC-007) | **REMOVED** | Contested evidence cannot carry a charge |
 | "ADF was counsel of record in *L.W. v. Skrmetti*" (TB-009) | **REMOVED** | Tennessee's Attorney General defended the statute |
@@ -3593,14 +3662,28 @@ Not charged: that drafting help is wrong, that the sponsor or the State's lawyer
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 0 | The Act presents 16 findings as the Legislature's own. They match an Iowa bill of 7 February 2020 in order and in 90% of their words | Move 5: a borrowed text under an official name | Bills of both states [P1] |
+| 0 | The Act presents 16 findings as the Legislature's own. They match an Iowa bill of 7 February 2020 in order and in about 91% of their words | Move 5: a borrowed text under an official name | Bills of both states [P1] |
 | 0a | Asked in committee who wrote them, the sponsor said that his name was on the bill, and opposed removing them | Move 2: authority asserted in place of a source | Recording [P1]; AL.com [S1] |
 | 1 | Eagle Forum of Alabama "developed proposed legislation". The Southeast Law Institute's president helped to draft it, at the request of the group and both sponsors | — | Three sworn declarations [P1] |
 | 2 | The same group arranged witnesses, and its general counsel prepared them | Move 2, if the committee was not told: support that looks self-evident because it looks independent | Same [P1]. What the committees were told is **U** |
 | 3 | Asked in court who wrote the bill, the State named only the Legislature | Move 5: an institution named in place of the people | Hearing transcript [P1] |
-| 4 | The drafting papers were never produced. The State said it did not control the Legislature's records, the federal subpoena was quashed, and a later one was withdrawn with $30,000 paid | — (each step was lawful) | Court orders [P1]; plaintiffs' brief |
+| 4 | The drafting papers were never produced. The State said it did not control the Legislature's records, the federal subpoena was quashed, and later ones were withdrawn, with $30,000 ordered paid to the groups that had received them | — (each step was lawful) | Court orders [P1]; plaintiffs' brief |
 | 5 | In 2025 the House sponsor and the Attorney General faulted the opposing guideline because activists and lawyers had helped to write it | Asymmetry, set out in `03`. None of the six moves is claimed | Two official news releases [P1] |
 | 6 | National background: joint drafting by ADF, Liberty Counsel and ACPeds; recruited witnesses; "fly under the radar" | — | SPLC and Mother Jones, quoting papers not held [S1] |
+
+##### How intent is read here
+
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
+
+| Known or intended? | What points to it | What points away | Reading |
+|---|---|---|---|
+| **The sponsor knew that outsiders had helped** | The drafting lawyer swore that "the Senate and House legislative sponsors contacted me". Wes Allen carried the House bill from 2020 to 2022, and stood with Eagle Forum at its press conference | The declaration does not name the sponsors or give the date | **Reasonable inference** |
+| **The sponsor knew who wrote the 16 findings** | The findings came in with the 2022 bill as filed | Nothing held says how they reached the bill | **Not known** |
+| **The sponsor avoided the question** | Asked twice who wrote the findings, Allen answered with whose name was on the bill. Allen named no outside help | A voice says "I did" just before, and England's next words treat it as Allen's answer. If it was, Allen did answer, and claimed text that was two years old | **Reasonable inference of avoidance, or a wrong answer.** The recording does not settle which |
+| **The State's lawyer knew and kept it back** | The sponsors had asked for the help, and the lawyer defended their law | Nothing shows that anyone told the lawyer, who offered to answer more detailed questions | **Not shown** |
+| **The drafters meant to look like independent support** | They prepared "numerous expert and fact witnesses" for a bill they had helped to draft | They backed the bill in public. What the witnesses or committees were told is unknown | **Not shown** |
+
+**The strongest innocent reading.** Everyone in that room knew that Eagle Forum backed the bill. Legislators often use model text, and they answer for it by voting for it. Allen was saying that the responsibility was his. The State's lawyer gave the correct legal answer. On this reading nobody hid anything, because nobody thought that the origin of the words mattered. **It leaves one thing unexplained:** a member said directly that it did matter, and asked who wrote the findings, and the outside help was not mentioned.
 
 ##### Authorization chain
 
@@ -3613,7 +3696,7 @@ Eagle Forum of Alabama and the Southeast Law Institute → the Senate and House 
 | (a) Instrument | Yes | The Act, and the drafts that preceded it |
 | (b) Conscription | Partly | Witnesses were arranged and prepared by the drafter. Whether they or the committees knew how the roles fitted together is **U** |
 | (c) Legibility | Yes | The drafters appear nowhere in the State's answer to the judge. Their lawyer swore that legislators "must believe they can receive this legal assistance without fear of their consultations being open to public comment" |
-| (d) Mental element | Intent to keep the consultations confidential is sworn. Intent toward the affected group is **U** | Johnston ¶ 3 |
+| (d) Mental element | The wish to keep consultations confidential is sworn. For the rest, see the table above. Intent toward the affected group is **U** | Johnston ¶¶ 3–4 |
 
 **Protected interest:** a legislature's, and an affected minority's, ability to know who is speaking.
 **Respondents:** the bill's sponsors; the State of Alabama, through its Attorney General's office; Eagle Forum of Alabama; the Southeast Law Institute. ADF, Liberty Counsel and ACPeds are asked for records only.
@@ -3632,17 +3715,17 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 
 | # | Proposition | Source | Grade |
 |---|---|---|---|
-| 0 | In committee, asked twice who wrote the findings, the sponsor said that his name was on the bill. Before that a voice, not identified, says "I did" | Recording, 2 Mar 2022, about 11:30; AL.com the same day | P1; S1 |
-| 0a | All 16 findings are in Iowa H.F. 2272, in the same order. 90% of their words match | Word comparison, `findings-word-match` | P1 (the count is ours) |
+| 0 | In committee, asked twice who wrote the findings, the sponsor said that his name was on the bill. Before that a voice, not identified, says "I did". England's reply, and a later remark, "if I told you I wrote these", treat it as the sponsor's | Recording, 2 Mar 2022, about 11:30; AL.com the same day | P1; S1 |
+| 0a | All 16 findings are in Iowa H.F. 2272, in the same order. About 91% of their words match | Word comparison, `findings-word-match` | P1 (the count is ours) |
 | 0b | Alabama's 2020 bill, and its 2021 bills as filed, do not contain them | Same | P1 |
 | 1 | The judge asked who wrote the bill. The State's lawyer answered "the work product of the Legislature", and then "That's what we have to say" | Transcript, 6 May 2022, pp. 251–252 | P1 |
 | 2 | Eagle Forum of Alabama "developed proposed legislation" and "arranged for witnesses" | Gerritson declaration ¶ 6 | P1 |
 | 3 | Its general counsel proposed drafts and "helped prepare numerous expert and fact witnesses" for seven hearings | Clarke declaration ¶ 6 | P1 |
-| 4 | The Senate and House sponsors contacted the lawyer who helped to draft the bill | Johnston declaration ¶ 4 | P1 |
-| 5 | The federal government did not know "for certain" who wrote the bill until those declarations | Hearing, 14 Oct 2022, p. 10 | P1 |
+| 4 | The Senate and House sponsors, with Eagle Forum, contacted the lawyer who helped to draft the bill. The lawyer does not name them or give a date | Johnston declaration ¶ 4 | P1 |
+| 5 | The federal government had "some suspicions or some information about who wrote the statutes", and did not know "for certain" until those declarations | Hearing, 14 Oct 2022, p. 10 | P1 |
 | 6 | The Legislature makes "no recordings of proceedings" | Johnston declaration ¶ 7 | P2 (see C7) |
 | 7 | The State produced no document answering the families' requests about the Legislature | Plaintiffs' brief, 2024, p. 5 | S1 (a party's account) |
-| 8 | The families' lawyers withdrew their subpoenas and paid $25,000 and $5,000 | Order, 15 Apr 2024 | P1 |
+| 8 | The families' lawyers withdrew their subpoenas, agreed to fees of $25,000 and $5,000, and were ordered to pay "if they have not done so already" | Order, 15 Apr 2024 | P1 |
 | 9 | WPATH was made to produce its papers: 101,726 pages | Order, 27 Mar 2023; plaintiffs' brief, p. 5 | P1; S1 for the count |
 | 10 | The House sponsor: the guideline "was drafted with input from liberal activists. That's not science" | Allen release, May 2025 | P1 |
 | 11 | The Attorney General: the standards "were crafted with input from lawyers and activists" | Attorney General release, 1 May 2025 | P1 |
@@ -3666,6 +3749,9 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | # | Proposition | Source | Grade |
 |---|---|---|---|
 | C1 | Eagle Forum backed the bill openly from 2020, and called its involvement "no secret" in September 2022 | Alabama Political Reporter | S1 |
+| C1a | On 9 August 2022 the federal government wrote that "several public statements" suggested that the two groups had helped to draft the bill. Which statements, and when, is not known | `subpoena-letters-2022` | P1 |
+| C1b | "The Eagle Forum’s draft of the bill was made public and was publicly available on their website." No date or source is given | Same (The Gateway Pundit, 25 Oct 2022) | S2 |
+| C1c | Asked when the Legislature had found these things, the sponsor's side answered that it would find them "when it receives final passage" | Recording, about 13:40 | P1; the voice is taken to be Allen's |
 | C2 | Each side had an equal number of witnesses at every one of seven hearings, and the bill was amended | Clarke declaration ¶ 5 | P2 |
 | C3 | The court held the drafting papers "unlikely to reveal or lead to any information that would help resolve the fundamental issue" | Order, 24 Oct 2022 | P1 |
 | C4 | The court had a stated reason for opening WPATH's papers: its guidelines were "part and parcel" of the families' case | Order, 27 Mar 2023 | P1 |
@@ -3691,6 +3777,7 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | [`alabama-papers-withheld`](evidence/alabama-papers-withheld/) | The subpoena hearing, the orders for both sides, and the 2024 payment | P1 |
 | [`alabama-officials-2025`](evidence/alabama-officials-2025/) | The sponsor and the Attorney General on who wrote the opposing guideline | P1 |
 | [`drafting-said-openly`](evidence/drafting-said-openly/) | Public statements about the drafting role, kept for the defense | S1 |
+| [`subpoena-letters-2022`](evidence/subpoena-letters-2022/) | The federal government's letters of 9 August 2022, and two press reports, on what was already public. Kept for the defense | P1; S1; S2 |
 | [`acpeds-minutes-report`](evidence/acpeds-minutes-report/) | SPLC Hatewatch report quoting ACPeds board minutes of 21 January 2020 | S1 |
 | [`drafting-emails-report`](evidence/drafting-emails-report/) | Mother Jones report quoting emails among the bills' drafters | S1 |
 | [`idaho-hb71`](evidence/idaho-hb71/) | Idaho House Bill 71 (2023) and the Supreme Court's stay order, No. 23A763 | P1 |
@@ -3701,7 +3788,7 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 
 **Not relied on.** TC-007's suicide figures. The ledger's ADF and Heritage personnel list, which has errors. Entry 5.1's debate transcript, which concerns a speaker and not these bills.
 
-**Owed.** Who first wrote the 16 findings, and how they reached Alabama. The amended Alabama bills of 2021. Records of the public hearing a week before the recorded meeting, and of the other hearings. The drafts themselves. The South Dakota minutes and audio. The ACPeds minutes and the emails, which contain private messages, so any capture needs a privacy decision first. Committee records in Georgia and Kentucky. Any answer from Liberty Counsel or ACPeds.
+**Owed.** Who first wrote the 16 findings, and how they reached Alabama. The "public statements" that the federal government meant. The draft said to have been on Eagle Forum's website, and its date. The amended Alabama bills of 2021. Records of the public hearing a week before the recorded meeting, and of the other hearings. The drafts themselves. The South Dakota minutes and audio. The ACPeds minutes and the emails, which contain private messages, so any capture needs a privacy decision first. Committee records in Georgia and Kentucky. Any answer from Liberty Counsel or ACPeds.
 
 **Kept in part.** The May 2022 hearing transcript contains families' testimony about their children. Only the cover and the two pages with the judge's question are held. The committee recording is kept only for the exchange about the findings.
 
@@ -3722,6 +3809,7 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | 2 Mar 2022 | A legislator asks the sponsor who wrote the findings | committee-asks-sponsor |
 | 8 Apr 2022 | Alabama's ban is signed | alabama-papers-withheld |
 | 6 May 2022 | The judge asks who wrote it | alabama-who-wrote-it |
+| 9 Aug 2022 | The federal government's letters cite "several public statements" about the drafting | subpoena-letters-2022 |
 | 7 Sep 2022 | Three sworn declarations describe the drafting and the witnesses | alabama-who-wrote-it |
 | 24 Oct 2022 | Federal subpoenas to the drafters quashed | alabama-papers-withheld |
 | Feb 2023 | South Dakota enacts an updated version | drafting-emails-report |
@@ -3882,6 +3970,20 @@ Transcription. <https://vimeo.com/683940881/4edaeefda2>
 - Allen: "Well, I mean, my legislation, my name's on the bill, Representative England."
 - England, on taking the findings out: "would you be opposed to an amendment to take these legislative findings out of this bill?"
 - Allen: "Yes, I would be opposed."
+
+**More of the same recording,** added 31 December 2026. The held audio covers it. The words are from the two machine transcriptions, which agree on them except for small slips.
+
+- England, right after "I did", about 11:36: "Okay. So you came up with the" (then, as one model hears it) "Seriously?"
+- England, about 13:08: "When did we find and declare this?"
+- the reply, about 13:40, taken to be Allen's: "we'll find it and declare when it receives final passage"
+- England, about 13:47: "there won't be any scientific debate, study, talk, discussion, or anything amongst me or anybody else"
+- England, about 14:02: "it's the same thing I said last week about another set of legislative findings. We didn't find this. We didn't create this."
+- England, about 14:12: "And no offense to you, okay, but I would be very hesitant, and as you should be for me, if I told you I wrote these, and it's going to become law"
+
+**How this bears on "I did".** England speaks as if Allen had claimed to have written the findings. That supports the reading that the voice is Allen's. It does not prove it.
+
+**"We didn't find this"** follows a mention of findings in another bill, discussed the week before. It may be about those, about these, or about both.
+
 ##### `alcom-march-2022.html`
 
 AL.com, 2 March 2022, an independent report of the same meeting. [S1] <https://www.al.com/news/2022/03/alabama-ban-on-puberty-blockers-hormones-for-minors-with-gender-dysphoria-could-advance.html>
@@ -3964,18 +4066,20 @@ Women's Liberation Front, January 2020, with its witnesses' testimony. <https://
 
 #### The medical findings in Alabama's law, and the earlier bills that contain them
 
-Method: each of the 16 findings in Section 2 of the Alabama Act was compared with the other texts, counting words that fall inside a matching run of five or more words. The Act's 16 findings total 799 words.
+Method, redone on 31 December 2026 so that anyone can repeat it (`wordmatch.py` in this folder). Text is taken from each PDF. Page headers, margin line numbers and the numbers in front of each finding are dropped. Capitals and punctuation are ignored, and a hyphenated word counts as two. A word of an Alabama finding counts as matched if it falls inside a run of five or more words that also appears, in the same order, in the other text. The Act's 16 findings total 785 words by this rule.
+
+The first count, on 30 December, gave 799 words and 90%, with looser cleaning. An outside reader got about 91.7% with a separate count. All three agree on the substance.
 
 | Text | Date | Words of Alabama's findings that match |
 |---|---|---|
-| Iowa H.F. 2272 | introduced 7 Feb 2020 | 90% |
-| Iowa H.F. 193 | 2021 | 90% |
-| North Carolina S. 514 | filed 5 Apr 2021 | 99% |
-| Alabama S.B. 219, introduced and engrossed | 2020 | 2% |
-| Alabama H.B. 1 and S.B. 10, introduced | 2021 | 2%, 1% |
-| Alabama H.B. 266, introduced | 2022 | 99% |
+| Iowa H.F. 2272 | introduced 7 Feb 2020 | 91.2% (716 words) |
+| Iowa H.F. 193 | 2021 | 91.2% |
+| North Carolina S. 514 | filed 5 Apr 2021 | 99.9% |
+| Alabama S.B. 219, introduced and engrossed | 2020 | 3.3% |
+| Alabama H.B. 1 and S.B. 10, introduced | 2021 | 3.3%, 1.5% |
+| Alabama H.B. 266, introduced | 2022 | 100% |
 
-Iowa's bill has the same 16 findings in the same order. This shows shared text. It does not show who wrote it first, or how it reached Alabama. The amended Alabama bills of 2021 were not found.
+Iowa's bill has the same 16 findings in the same order. The lowest match for any one finding is 70% (the first), and the highest is 100%. This shows shared text. It does not show who wrote it first, or how it reached Alabama. The amended Alabama bills of 2021 were not found.
 
 ##### `alabama-act-2022.pdf`
 
@@ -4073,6 +4177,36 @@ Slip opinion. <https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf>
 
 - majority: "The voices in these debates raise sincere concerns; the implications for all are profound."
 
+#### [evidence/subpoena-letters-2022/transcript.md]
+
+#### August to October 2022: what the government and the press already said about who drafted Alabama's bill
+
+These records help the defense. An outside reader pointed to the first two on 31 December 2026. Both court files had been downloaded on 30 December and left out of the packet.
+
+##### `doj-letter-eagle-forum-2022-08-09.pdf`
+
+- the federal government's lawyer, a month before the sworn declarations: "Several public statements suggest that Eagle Forum of Alabama staff may have had some involvement in drafting the legislation or its predecessor bills." *[eye]*
+
+##### `doj-letter-southeast-law-2022-08-09.pdf`
+
+- the same lawyer, same day: "Several public statements suggest that Southeast Law Institute staff may have had some involvement in drafting the legislation or its predecessor bills." *[eye]*
+
+##### `1819news-2022-09-21.html`
+
+[S1]
+
+- after the declarations: "Eagle Forum wrote the first draft of the bill. However, it was amended by lawmakers before it was passed."
+
+##### `gateway-pundit-2022-10-25.html`
+
+[S2] The article gives no link, date or source for this.
+
+- "The Eagle Forum’s draft of the bill was made public and was publicly available on their website."
+
+##### BOUNDARY
+
+The letters do not say which public statements they mean, or when they were made. None has been found. The claim about the website has not been confirmed, and it does not say when the draft was posted.
+
 ## Case 8, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
@@ -4083,7 +4217,7 @@ Slip opinion. <https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf>
 
 **"The Legislature wrote it. That is the legal answer."** Conceded. A statute belongs to the body that passes it, and Eagle Forum's lawyer told the judge the same. The judge had already said that he knew the sponsor. He asked where the bill came from.
 
-**"It was no secret."** This is the best defense. Eagle Forum backed the bill openly from 2020, held a press conference with both sponsors, and told a reporter in 2022 that its involvement was "no secret". Backing a bill is public knowledge here. Drafting it, and preparing its witnesses, is documented only from September 2022, after a subpoena. No earlier public statement of the drafting role has been found. The federal government's lawyers did not have one either.
+**"It was no secret."** This is the best defense. Eagle Forum backed the bill openly from 2020, held a press conference with both sponsors, and told a reporter in 2022 that its involvement was "no secret". Backing a bill is public knowledge here. The drafting role was partly public too. By 9 August 2022 the federal government had seen "several public statements" that suggested it. One website says that Eagle Forum had posted its draft. What the records here first show in September 2022 is the detail: who asked the lawyer, who proposed the drafts, and who prepared the witnesses. **If one of those public statements came before 2 March 2022, much of the charge about the committee falls.** None has been found.
 
 **"This is how laws are made."** Conceded. Drafting help is ordinary and lawful, and the lawyer swore that he had given it to Alabama legislators for over thirty years.
 
@@ -4095,23 +4229,26 @@ Slip opinion. <https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf>
 
 **"The medical evidence supports caution."** That is a live scientific dispute. This packet takes no position on it.
 
-**"Legislators copy good text from other states all the time."** Conceded, and it is lawful. A finding is different from a rule. The law says that this Legislature "finds and declares" medical facts, and a member said in the room: "We didn't find this. We didn't create this."
+**"Legislators copy good text from other states all the time."** Conceded, and it is lawful. A finding is different from a rule. The law says that this Legislature "finds and declares" medical facts, and a member asked in the room: "When did we find and declare this?"
 
-**"He told them it was his bill."** True. He was asked whether he wrote the findings, and that question went unanswered on the clear part of the recording.
+**"The Legislature finds them by passing the bill."** That was the answer given in the room, and as law it is right. It says how a finding becomes official. It does not say who wrote it. England answered that there would be no "scientific debate, study, talk, discussion" of it first.
+
+**"He told them it was his bill."** True. He may have told them more: England spoke as if Allen had claimed to have written the findings. The recording does not settle it.
 
 ##### What survives
 
 The matching text, the sponsor's answer to the committee, the sworn drafting and witness preparation, the State's answer to the judge, the papers never produced, and the 2025 statements.
 
-**Weakest joint:** what was said at the public hearing a week earlier, which is not on the recording. If the drafters or the earlier text were named there, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point: if it is the sponsor's voice, he claimed the text as his own.
+**Weakest joint:** what was already public. The federal government's "several public statements" have not been found, and neither has the public hearing a week before the recorded meeting. If the drafters or the earlier text were named there, or in print before then, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point: if it is the sponsor's voice, he claimed the text as his own.
 
 ##### Symmetry
 
 | Test | Applied to the ban's drafters | Applied to supporters of the care |
 |---|---|---|
-| Who wrote the bill or guideline? | Asked by a judge; answered only after a subpoena | Asked by Alabama; 101,726 pages produced |
+| Who wrote the bill or guideline? | Asked by a judge; answered only after a subpoena | Asked by Alabama; 101,726 pages produced, by the families' lawyers' count |
 | Were lawyers and activists involved in the writing? | Yes, sworn | Alleged by Alabama and the HHS review from WPATH's own papers |
 | Was support shown as independent when it was not? | **U** in Alabama | Alleged with documents: a review published as having "had no role" from WPATH, while its own checklist recorded one. A packet on it would be the fair twin of this one |
+| Would the same question be put to a law that protects this care? | Yes: who drafted its findings, and who prepared its witnesses? | The same. None is held here |
 | Does contested evidence carry weight? | Their medical claims are not adopted | The suicide study is not relied on |
 | Are motives assumed? | No | No |
 
@@ -4133,7 +4270,8 @@ Who first wrote the findings? Did anyone tell an Alabama committee where they ca
 | Alabama's amended bills of 2021 | The findings were already debated there and their source was named | Act 0a falls |
 | The committee audio, heard by a person | The sponsor clearly says "I did" | Act 0a changes: he claimed to have written text that was two years old |
 | Alabama committee video, sign-in sheets and handouts, 2020–2022 | The drafters named themselves, or a sponsor named them | Acts 2 and 3 fall. Only act 5 is left |
-| Press coverage in Alabama before May 2022 | The drafting role was reported at the time | Act 3 narrows: the answer was public, and the State's lawyer did not give it |
+| The "public statements" cited on 9 August 2022, or Eagle Forum's posted draft | The drafting role was public before 2 March 2022 | Act 0a narrows: the committee could have known. Before 6 May 2022, act 3 narrows the same way |
+| The declaration's "legislative sponsors" | They did not include Allen, or were contacted only after March 2022 | The inference about what the sponsor knew falls |
 | The drafts and the bills as filed | The Legislature rewrote the text and its findings | Act 1 narrows to a first draft |
 | The State's full files | The State's lawyer told the court about the drafters later | Act 3 falls |
 | A statement by the sponsor faulting outside drafting on his own side | He applied the same test to both | Act 5 falls |
@@ -4151,12 +4289,14 @@ Who first wrote the findings? Did anyone tell an Alabama committee where they ca
 **Preserve** drafts, legal memos, witness lists and email about the Vulnerable Child Compassion and Protection Act and its earlier versions, 2019–2022. One drafter swore that he might "limit the number of documents I create and preserve" in future.
 
 **Disclose**
-1. Each draft given to a legislator, with its date and author.
-2. Who wrote the Act's 16 medical findings, how they came to match Iowa's 2020 bill, and the studies they rest on.
+1. Each draft given to a legislator, with its date and author. This asks for the drafts themselves. It does not ask for confidential legal advice.
+2. The document that first brought the 16 medical findings into Alabama's drafting, with the message it came with. Who wrote them, how they came to match Iowa's 2020 bill, and the studies they rest on.
 3. Each witness that Eagle Forum arranged or prepared, and whether the committee was told.
 4. What the Attorney General's office knew about the drafters on 6 May 2022.
 
-**To:** Alliance Defending Freedom, Liberty Counsel and the American College of Pediatricians: the drafts and witnesses supplied to any state, by date.
+5. Any public statement of the drafting role made before 6 May 2022.
+
+**To:** Alliance Defending Freedom, Liberty Counsel and the American College of Pediatricians: any draft or witness supplied for the Alabama Act or its earlier versions, by date. Other states are left out until a drafting link to them is shown.
 
 **What would satisfy this demand:** a list of drafts, authors and witnesses for the Alabama Act. No membership list, donor name or private family record is sought.
 

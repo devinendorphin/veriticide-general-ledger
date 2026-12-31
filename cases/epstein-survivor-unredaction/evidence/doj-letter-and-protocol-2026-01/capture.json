@@ -1,0 +1,14 @@
+{
+  "item_id": "doj-letter-and-protocol-2026-01",
+  "title": "The Department's instructions to its reviewers (4 January 2026) and its letter to Congress (30 January 2026)",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.justice.gov/media/1426281/dl",
+    "https://www.justice.gov/letter-to-congress.pdf"
+  ],
+  "sha256_transcript": "054759c1d2751cb7681cb5b1ef7adac19aa75c0a81a48471d60a74aa198c2dc3",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -9,7 +9,8 @@
 - **19 November 2025.** A new law gave the Justice Department 30 days to publish its Epstein files. It let the Department black out victims' details.
 - **4 December 2025.** Victims' lawyers say the Department had their list of names by this date. A later lawsuit says the list had 350.
 - **19 December 2025.** The first release. The next day a victims' lawyer reported hundreds of failed redactions.
-- **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible.
+- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files".
+- **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible. On the day of the release the Department had told Congress that "inconsistencies will likely exist" in the redactions.
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
 - **March to August 2026.** Some women's names appeared again in later releases, according to Reuters and to a lawsuit.
@@ -20,7 +21,7 @@
 
 **The Justice Department published the names of victims it had promised to protect, when it already had a list of those names. It was warned after the first release, and did it again on a far larger scale. Then it told the public things about its redactions that its own records contradict.**
 
-**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some were then threatened.
+**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
 
 **Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
 
@@ -44,7 +45,6 @@
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
-| 07 | Annex: Thiel and Valar in the releases | `07-powerful-associates-annex.md` |
 | — | Evidence and canonical index | `evidence/` · `evidence/custody-index.md` |
 
 ## What this packet is
@@ -54,6 +54,13 @@
 ---
 
 *v0.1, 2026-06-29. Annex 07 added 2026-10-03.*
+
+*v0.3, 2026-12-31. Changed after an outside read of the first version (`docs/external-review-2026-12-31-all-cases-round-2.md`):*
+
+- *Added: the Department's instructions of 4 January and its letter to Congress of 30 January. They show that it knew before the release that the highlighting had gaps.*
+- *Corrected: the packet asked why listed names "were not searched for". The letter says that known names were searched for in part of the files.*
+- *Corrected: it said that only the women and their lawyers can act for them. The law also lets the government's own lawyer assert victims' rights.*
+- *Removed: the annex on Peter Thiel. It carried no charge, and the claim it was filed under had been withdrawn. It is now `docs/thiel-valar-releases-2026-10-03.md`.*
 
 *v0.2, 2026-12-31. Rechecked by the same analyst; this is not an independent review. Corrected:*
 

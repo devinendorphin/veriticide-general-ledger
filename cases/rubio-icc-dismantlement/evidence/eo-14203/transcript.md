@@ -87,3 +87,5 @@ and IT vendors.
 an assertion; the order cites no review that supports it. It does not establish how the order
 was applied (see the designation items), or its legality (see `us-court-rulings-eo14203`, where
 courts have enjoined it as applied to specific U.S. plaintiffs, not on its face).
+
+**Dated note, 2026-12-31, after an outside read.** The boundary above says "nationals of U.S. allies". Section 8(d), quoted above, covers any "citizen or lawful resident" of an ally.

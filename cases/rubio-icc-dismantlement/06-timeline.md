@@ -5,6 +5,7 @@
 | Date | Event | Item |
 |---|---|---|
 | 5 Mar 2020 | The Court's appeals judges allow an investigation in Afghanistan that includes U.S. personnel | us-court-opinions (*Prost*, p. 6) |
+| 2 Apr 2021 | The State Department ends the first sanctions on the Court's officials and keeps its objection to jurisdiction | state-ending-sanctions-2021 |
 | 15 Mar 2022 | The Senate agrees to a resolution urging member states to take Russia to the Court. Rubio is among those who submitted it | s-res-546 |
 | 8–9 Nov 2023 | Three Palestinian groups ask the Court for warrants | ngo-icc-submissions |
 | 24 Apr 2024 | Rubio and eleven other senators write to the Prosecutor: "Target Israel and we will target you" | senators-letter-2024 |

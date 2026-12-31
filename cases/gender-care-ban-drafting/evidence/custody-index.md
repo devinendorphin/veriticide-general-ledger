@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 13 · **States:** HASHED-PENDING-BACKUP 1, VERIFIED 12
+**Generated:** 2026-12-31 · **Items:** 14 · **States:** HASHED-PENDING-BACKUP 2, VERIFIED 12
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
@@ -20,5 +20,6 @@
 | [`idaho-hb71`](idaho-hb71/) | this packet | P1 | VERIFIED |
 | [`lee-2024`](lee-2024/) | this packet | S1 | VERIFIED |
 | [`skrmetti-opinion`](skrmetti-opinion/) | this packet | P1 | VERIFIED |
+| [`subpoena-letters-2022`](subpoena-letters-2022/) | this packet | P1; S1; S2 | HASHED-PENDING-BACKUP |
 
 `VERIFIED` is a custody state. It says the bytes are preserved, hashed and held by a second custodian. It does not say the content is true.

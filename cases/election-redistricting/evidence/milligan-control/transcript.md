@@ -20,3 +20,5 @@ measure and act, it does. *Callais* (2026) then narrows this path, which is why 
 safe harbor's last clear opening rather than refuting the charged arc.
 
 **Dated note, 2026-12-31.** Still a useful comparison: the effect was measured, argued over in the open, and remedied. The remedy did not last. After *Callais* the Supreme Court let Alabama use its 2023 map for the 2026 elections, and in December 2026 it threw out the ruling that the map was discriminatory (`after-callais`).
+
+**Second dated note, 2026-12-31, after an outside read.** Corrected: the remedy was not a "second majority-Black district". It was a second district where Black voters had a fair chance to elect their choice. The court that picked the final map on 5 October 2023 said that the new District 2 "is not majority-Black; the Black voting-age population is 48.7%". (Order, *Caster v. Allen*, N.D. Ala., <https://redistricting.lls.edu/wp-content/uploads/AL-caster-20231005-order.pdf>.)

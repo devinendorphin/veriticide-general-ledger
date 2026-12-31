@@ -1,0 +1,13 @@
+{
+  "item_id": "state-ending-sanctions-2021",
+  "title": "State Department, 2 April 2021: sanctions on the Court ended, objection to its jurisdiction kept",
+  "grade": "P1",
+  "track": "B",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/"
+  ],
+  "sha256_transcript": "b7fce38eff11d381f7fd896558058c7cf9aac8eb5043f8fc2213ba5228efc720",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

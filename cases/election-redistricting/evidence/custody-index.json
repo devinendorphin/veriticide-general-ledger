@@ -33,7 +33,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "II(2)(d) \u2014 \u00a72 racial-vote-dilution enforcement narrowed/eviscerated [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf",
-      "sha256_transcript": "0ee4c757784a529d0663c9cba8955516f87c38457318c0bbd31a7015ee4aef7e"
+      "sha256_transcript": "7b3e0ee71712b95f675004b82682ffb9abceb16c5a47ab78fd6a02d6f9ddf6fc"
     },
     {
       "item_id": "census-question-ruling",
@@ -89,7 +89,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "CONTROL \u2014 dilution recognized and remedied (direction opposite)",
       "source_url": "https://supreme.justia.com/cases/federal/us/599/",
-      "sha256_transcript": "fc73d37800f7c1d2547ebb022943d723d4228bb9c0acf2f12d0555f53fa98b3d"
+      "sha256_transcript": "261080dd165d0bd0b64217b5c54ca55714eefeeb7752512511d93c8688f7f57a"
     },
     {
       "item_id": "nc-court-findings",

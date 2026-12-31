@@ -1,8 +1,10 @@
-# 07 — ANNEX: POWERFUL-ASSOCIATE RECORDS IN THE RELEASES (Thiel / Valar)
+# Thiel and Valar in the Epstein releases
+
+*Moved here on 31 December 2026 from `cases/epstein-survivor-unredaction/`, where it was annex 07. An outside reader said that it did not belong in that case, and that is right: it carried no charge, and the claim it was filed under had been withdrawn.*
 
 *Added 2026-10-03 at the operator's direction. Source map: `docs/thiel-map-2026-10-03.md` §3.
 This annex records named, powerful associates who appear in the DOJ releases. **No survivor
-information appears here** (the no-reproduction rule, README).*
+information appears here** (the no-reproduction rule of that case).*
 
 ## What the releases show (Thiel / Valar Ventures)
 
@@ -13,9 +15,9 @@ information appears here** (the no-reproduction rule, README).*
 | Status: **limited partner.** Thiel's spokesman confirmed LP status and denied co-ownership. The "owners" characterization is attributed to Ehud Barak. **This packet does not adopt "co-owned."** | S1 |
 | **No source alleges Thiel's involvement in Epstein's abuse.** He is recorded as a *powerful financial associate*, not as an enabler of trafficking | — |
 
-## Bearing on the charge
+## Bearing on the case it came from
 
-**Dated note, 2026-12-31.** This annex was filed as evidence against one part of the charge: that the Department hid possible enablers while exposing victims. That part has since been **withdrawn**, for a stronger reason. A federal judge read ten disputed documents without the redactions, and none hid a powerful associate's name (`evidence/phang-v-blanche/`). The annex stays as one more instance of a powerful associate's letters being released.
+**Dated note, 2026-12-31.** This annex was filed as evidence against one part of the charge: that the Department hid possible enablers while exposing victims. That part has since been **withdrawn**, for a stronger reason. A federal judge read ten disputed documents without the redactions, and none hid a powerful associate's name (`evidence/phang-v-blanche/`). It records one more instance of a powerful associate's letters being released.
 
 It carries no charge against Thiel. Not assessed: whether other Thiel-related letters were redacted.
 

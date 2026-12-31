@@ -22,6 +22,20 @@ Transcription. <https://vimeo.com/683940881/4edaeefda2>
 - Allen: "Well, I mean, my legislation, my name's on the bill, Representative England."
 - England, on taking the findings out: "would you be opposed to an amendment to take these legislative findings out of this bill?"
 - Allen: "Yes, I would be opposed."
+
+**More of the same recording,** added 31 December 2026. The held audio covers it. The words are from the two machine transcriptions, which agree on them except for small slips.
+
+- England, right after "I did", about 11:36: "Okay. So you came up with the" (then, as one model hears it) "Seriously?"
+- England, about 13:08: "When did we find and declare this?"
+- the reply, about 13:40, taken to be Allen's: "we'll find it and declare when it receives final passage"
+- England, about 13:47: "there won't be any scientific debate, study, talk, discussion, or anything amongst me or anybody else"
+- England, about 14:02: "it's the same thing I said last week about another set of legislative findings. We didn't find this. We didn't create this."
+- England, about 14:12: "And no offense to you, okay, but I would be very hesitant, and as you should be for me, if I told you I wrote these, and it's going to become law"
+
+**How this bears on "I did".** England speaks as if Allen had claimed to have written the findings. That supports the reading that the voice is Allen's. It does not prove it.
+
+**"We didn't find this"** follows a mention of findings in another bill, discussed the week before. It may be about those, about these, or about both.
+
 ## `alcom-march-2022.html`
 
 AL.com, 2 March 2022, an independent report of the same meeting. [S1] <https://www.al.com/news/2022/03/alabama-ban-on-puberty-blockers-hormones-for-minors-with-gender-dysphoria-could-advance.html>

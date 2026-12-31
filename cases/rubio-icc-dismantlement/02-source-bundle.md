@@ -9,6 +9,7 @@
 | [`senators-letter-2024`](evidence/senators-letter-2024/) | Letter of April 2024 with Rubio's name | P1 text, reprinted |
 | [`s-res-546`](evidence/s-res-546/) | Senate resolution on Russia and the Court, 2022 | P1 |
 | [`eo-14203`](evidence/eo-14203/) | The President's order | P1 |
+| [`state-ending-sanctions-2021`](evidence/state-ending-sanctions-2021/) | The previous administration's statement of 2 April 2021 | P1 |
 | [`state-june-2025-fact-sheet`](evidence/state-june-2025-fact-sheet/) | Grounds for the first four judges | P1 text, reprinted |
 | [`state-icc-designation-chain`](evidence/state-icc-designation-chain/) | Statements of June, August and December 2025 and August 2026 | P1 |
 | [`state-albanese-designation`](evidence/state-albanese-designation/) | Statement of 9 July 2025 | P1 |

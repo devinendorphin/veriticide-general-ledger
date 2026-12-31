@@ -14,10 +14,13 @@
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
-**5. "A judge looked, and the hidden names were victims."**
+**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order.
+*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
+
+**6. "A judge looked, and the hidden names were victims."**
 *Answer:* conceded. The packet's claim to the contrary is withdrawn.
 
-**6. "Some women had already gone public."**
+**7. "Some women had already gone public."**
 *Answer:* true of some. Others had never been named. Going public with a name does not make a home address public.
 
 ## Symmetry
@@ -32,6 +35,6 @@ The same standard applies to any body that publishes victims' details after bein
 
 ## The weakest points
 
-1. Whether listed names were searched for before publication is inferred from the results.
+1. How listed names got through is not known. Part of the files were searched for them.
 2. The 350 and 180 figures come from one side of a new lawsuit, through news reports.
 3. The December warning rests on the letter of one lawyer. The Department disputed parts of that letter without saying which.

@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 24,
+  "item_count": 25,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 15,
+    "HASHED-PENDING-BACKUP": 16,
     "VERIFIED": 9
   },
   "items": [
@@ -39,7 +39,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "B",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2025/02/imposing-sanctions-on-the-international-criminal-court/",
-      "sha256_transcript": "ae695ad302703bd527e4663b2abef4de4f3284eb07c75db87372a2bfd9411021"
+      "sha256_transcript": "45f4de5648c8b8c37f94124d3b188aadaa7b9c044ad437cce0c5d18c3d5d7fb5"
     },
     {
       "item_id": "icc-institution-response",
@@ -154,6 +154,16 @@
       "track": "D",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/07/sanctioning-lawfare-that-targets-u-s-and-israeli-persons/",
       "sha256_transcript": "b5a42ecf631949bd018d159df22eac87a422726fb2143cc73557640e47e99dab"
+    },
+    {
+      "item_id": "state-ending-sanctions-2021",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "B",
+      "source_url": [
+        "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/"
+      ],
+      "sha256_transcript": "b7fce38eff11d381f7fd896558058c7cf9aac8eb5043f8fc2213ba5228efc720"
     },
     {
       "item_id": "state-icc-campaign-launch",

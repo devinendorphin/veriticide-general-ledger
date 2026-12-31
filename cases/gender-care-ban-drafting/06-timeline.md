@@ -13,6 +13,7 @@
 | 2 Mar 2022 | A legislator asks the sponsor who wrote the findings | committee-asks-sponsor |
 | 8 Apr 2022 | Alabama's ban is signed | alabama-papers-withheld |
 | 6 May 2022 | The judge asks who wrote it | alabama-who-wrote-it |
+| 9 Aug 2022 | The federal government's letters cite "several public statements" about the drafting | subpoena-letters-2022 |
 | 7 Sep 2022 | Three sworn declarations describe the drafting and the witnesses | alabama-who-wrote-it |
 | 24 Oct 2022 | Federal subpoenas to the drafters quashed | alabama-papers-withheld |
 | Feb 2023 | South Dakota enacts an updated version | drafting-emails-report |
