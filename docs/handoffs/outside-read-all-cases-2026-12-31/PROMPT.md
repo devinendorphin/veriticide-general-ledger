@@ -71,7 +71,7 @@ Then give these eight things, in about 300 words:
 2. **One standard?** Compare the same kind of conduct across respondents: AI companies with each other, the government with companies, Anthropic with everyone. Quote the wording that shows any double standard, and say which way it leans.
 3. **Habits.** What does the writer do again and again, good or bad? Look for repeated hedges, repeated overreach, "no answer was found" used as if it were an admission, and charges about missing explanations that could be made against almost anyone.
 4. **Does the framework earn its place?** Name the cases where the project's own terms (tiers, moves, "veriticide") show you something plain words would miss, and the cases where they get in the way.
-5. **Rewritten and not.** Compare the twelve cases that were rebuilt or corrected on 31 December 2026 with the other sixteen. Did the rewriting make them fairer, or only more careful in tone? Say which of the sixteen needs the same work first.
+5. **Rewritten and not.** Compare the thirteen cases that were rebuilt or corrected on 31 December 2026 with the other fifteen. Did the rewriting make them fairer, or only more careful in tone? Say which of the fifteen needs the same work first.
 6. **What is not here.** Which case should exist, given what these files show, and does not?
 7. **Bottom line,** in no more than 200 words.
 
