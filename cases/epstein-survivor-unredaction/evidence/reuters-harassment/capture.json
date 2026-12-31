@@ -1,0 +1,13 @@
+{
+  "item_id": "reuters-harassment",
+  "title": "Reuters on what happened to the women afterwards, 2026",
+  "grade": "S1",
+  "track": "D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://kuwaittimes.com/article/44648/world/america/epstein-victims-say-public-exposure-renewed-trauma/"
+  ],
+  "sha256_transcript": "9336bd6606a7f94cbe14de966662c49ffaaef77eb25f752c5dc00116965a5d1e",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

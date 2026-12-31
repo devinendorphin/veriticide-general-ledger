@@ -1,0 +1,13 @@
+{
+  "item_id": "privacy-act-ruling",
+  "title": "Jane Doe 1 v. United States, No. 26-cv-02624 (N.D. Cal.), order of 24 November 2026",
+  "grade": "P1",
+  "track": "A / D",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.466558/gov.uscourts.cand.466558.81.0.pdf"
+  ],
+  "sha256_transcript": "a94568f4ca080f7e6543e3209d6979dc14a27f98cba393c72d8254d108385563",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

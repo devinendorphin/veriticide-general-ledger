@@ -1,0 +1,14 @@
+{
+  "item": "privacy-act-ruling",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doe-ecf-81.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.466558/gov.uscourts.cand.466558.81.0.pdf",
+      "description": "Order denying the United States' motion to dismiss",
+      "http_status": 200,
+      "sha256": "3573dabbacdb87f265ea3338d536fe3bf316e6bc1c40fa003d3cd1d82a9f8e28",
+      "bytes": 217372
+    }
+  }
+}

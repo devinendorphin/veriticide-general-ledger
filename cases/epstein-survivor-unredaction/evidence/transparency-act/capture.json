@@ -1,0 +1,14 @@
+{
+  "item_id": "transparency-act",
+  "title": "Epstein Files Transparency Act, Public Law 119-38, and the Federal Register notice of 27 August 2026",
+  "grade": "P1",
+  "track": "the rule",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm",
+    "https://www.govinfo.gov/content/pkg/FR-2026-08-27/pdf/2026-17533.pdf"
+  ],
+  "sha256_transcript": "a5c5a55f8d149ca99d0f199085ba92b15162d4baddeec7c0a41ac3034480e63a",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

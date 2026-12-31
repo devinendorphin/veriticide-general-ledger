@@ -1,0 +1,16 @@
+{
+  "item_id": "doj-public-statements",
+  "title": "What DOJ said it redacted, and how often it failed",
+  "grade": "P1 / P2",
+  "track": "B / C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files",
+    "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf",
+    "https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files",
+    "https://www.appropriations.senate.gov/news/minority/at-hearing-with-acting-ag-blanche-senator-murray-blasts-outrageous-creation-of-1-8-billion-maga-slush-fund-presses-for-apology-to-epstein-victims/"
+  ],
+  "sha256_transcript": "3486d2600dfb32209efff415da5773a54d8d6910bb13b0ca979d6e736d1f7039",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

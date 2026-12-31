@@ -1,74 +1,25 @@
-# 04 — FALSIFICATION MEMO
+# FALSIFICATION MEMO: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*The conditions under which this case is wrong, stated in advance.*
+## What would defeat it
 
-> Re-run against every revision. The §Reproduction condition is as binding as the falsifiers.
+| Claim | Defeated by |
+|---|---|
+| Listed names were published | The audit or a court finding that the names exposed were not on the list |
+| The Department was warned in December | Records showing no notice before 30 January, or that every failure reported was fixed and its cause corrected |
+| It said no man's name was hidden, and that was wrong | A showing that the CNN quotation was inaccurate, or that Wexner's name had not been redacted |
+| 0.001% does not fit the record | The Department showing what it counted |
+| The reasons were published late | An earlier Federal Register notice |
 
----
+## What has already failed
 
-## A. What would falsify the **asymmetry** (the load-bearing claim)
+The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files was a victim's or an official's. The claim is withdrawn.
 
-1. **No asymmetry.** A showing that possible enablers' identifying information was disclosed on
-   comparable terms to victims' — i.e., the redaction failed symmetrically, not in a power-tracking
-   direction. If exposure hit the powerful and the vulnerable alike, the inversion charge collapses
-   to a generic (and likely protected) transparency-tradeoff complaint.
-2. **Misread direction.** The "concealing possible enablers" reporting is shown to refer to lawful,
-   narrow, time-limited investigative redactions unrelated to shielding the powerful.
+**What could bring it back:** a court or the Inspector General finding that names were hidden to spare powerful people embarrassment, which the law forbids.
 
-## B. What would falsify the **exposure / harm**
+## What a good release would look like
 
-1. **No exposure.** The "unredacted survivor info" reports are shown to be inaccurate — the material
-   did not in fact identify survivors. (Multiple outlets + the survivors' own suit weigh heavily
-   against this.)
-2. **No realized harm.** The pleaded harms (harassment, threats, conspiratorial recoding) are shown
-   to be unsubstantiated.
+The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps, and took them after the names were out.
 
-## C. What would falsify the **euphemism** charge (Move 5)
+## The no-reproduction condition
 
-1. **Genuine isolated accident.** Evidence that the exposure was a single, narrow, promptly-cured
-   slip — not thousands of documents across multiple releases after assurances — would make
-   "technical error" an accurate description rather than a laundering of a foreseeable process
-   failure.
-
-## D. The intent question (explicitly NOT a falsifier of the case)
-
-The case **does not assert intent.** Therefore "no proof of intent" does **not** falsify it — the
-charge is the structure (asymmetry + euphemism + inversion) and constructive foreseeability. What
-*would* matter: documentation that the redaction decisions were made with **due care** under a
-reasonable process (which would bear on negligence), or, conversely, internal records showing the
-asymmetry was directed (which would *escalate* beyond the current structural charge). The complaint
-and any DOJ IG / oversight findings are the P1 to pull.
-
-## E. The CONTROL condition
-
-What a CONTROL would look like: the DOJ promptly and symmetrically curing the exposure, disclosing
-enabler information on comparable terms, and correcting the record that the exposed individuals are
-**victims, not conspirators** — with resourced victim-notification and protection. The documented
-record (repeated exposure, asymmetry, "technical error," survivors left to sue) is the absence of
-that CONTROL.
-
-## F. The reproduction condition (the case turning into the harm) — binding
-
-This packet charges the **exposure of survivors**. If the packet itself — now or in any future
-revision — **reproduces, mirrors, links to, or reconstructs** any survivor's name, image, contact
-information, or other identifying detail, or captures the primary leaked files into its evidence
-store, it **commits the very act it charges** and the finding must be struck and the content purged.
-The evidentiary base is **reporting that does not name survivors**, by design. Custody discipline
-here is not neutral hygiene; it is the substance of the charge applied to ourselves.
-
-## G. The reflexivity condition
-
-The analyst is built by an AI lab; the survivors' suit names **Google** over the *proliferation* of
-the exposed information, and search/AI systems are a general proliferation vector for exactly this
-kind of exposed identity. Declared. The local discipline (no reproduction; capture reporting, not
-files) is the minimal answer; the broader point — that the analyst's own category participates in the
-proliferation harm pathway — is logged, not waved away.
-
----
-
-## Standing instruction
-
-Re-verify on every use: **asymmetry shown · intent not asserted · direction discriminator held
-(expose the powerful = protected) · no survivor identity reproduced.** If the asymmetry is absent, it
-is a transparency tradeoff, not this case. If a survivor is named, the packet has become the harm.
-Both lines are the legitimacy.
+If this packet ever names a victim who was exposed, links to a file that did it, or stores such a file, it has done what it charges. The content must be removed. This covers women who have since spoken publicly: the packet says "three women", not who.

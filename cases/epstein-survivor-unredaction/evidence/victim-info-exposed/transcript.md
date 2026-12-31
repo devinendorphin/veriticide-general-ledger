@@ -37,3 +37,5 @@ Sources:
 - ABC News, "Latest release of Epstein files includes some survivors' names, despite DOJ assurances, lawyers say" — https://abcnews.com/US/latest-release-epstein-files-includes-survivors-names-despite/story?id=129713987
 - NBC News, "Some Epstein survivors' identities appear unredacted in files released by DOJ" — https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057
 - KSAT/AP, "Epstein files rife with uncensored nudes and victims' names, despite redaction efforts" — https://www.ksat.com/news/politics/2026/02/04/epstein-files-rife-with-uncensored-nudes-and-victims-names-despite-redaction-efforts/
+
+**Dated note, 2026-12-31.** This item mixes the reporters' words with the analyst's. The Department's own admissions are now held as `doj-court-letters`, and counsel's account, with dates, as `victims-counsel-letter`.

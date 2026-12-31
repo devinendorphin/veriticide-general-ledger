@@ -25,8 +25,10 @@ see `victim-info-exposed`) as an **accident** — an isolated, blameless mishap.
 repetition are the tell that strains the framing: a one-off slip is an error; thousands of documents
 across releases, after assurances, is a **process failure** whose foreseeability the euphemism
 conceals. Paired with the asymmetry (`redaction-asymmetry`), the "error" account must explain why
-the error ran toward exposing victims and not toward exposing enablers.
+names already on a list were missed.
 
 Sources:
 - PBS News, "Government says it's fixing thousands of documents in Epstein-related files that may have had victim information" — https://www.pbs.org/newshour/politics/government-says-its-fixing-thousands-of-documents-in-epstein-related-files-that-may-have-had-victim-information
 - CBC News, "Thousands of Epstein files taken down after some survivors' names and nude photos found" — https://www.cbc.ca/news/investigates/epstein-files-redaction-mistakes-9.7073148
+
+**Dated note, 2026-12-31.** The words are now held at source: "various factors, including technical or human error" (`doj-court-letters`). In its letter of 5 February 2026 the Department went further than this item says. It admitted "human errors, technical errors, and instances in which the effectiveness of certain quality control measures appears to have been hampered". So it did describe a process failure to the court. The comparison with enablers in section B is withdrawn (see `redaction-asymmetry`).

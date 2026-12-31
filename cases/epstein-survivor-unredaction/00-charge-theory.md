@@ -1,121 +1,64 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*One page. The redaction-inversion case: the protective apparatus turned against the people it
-exists to protect.*
+## The charge
 
----
+The Justice Department published victims' names it had promised to protect and already had on a list. It was warned, and it happened again on a larger scale. Afterwards it made public statements about its redactions that its own records contradict.
 
-## The charge, in one sentence
+**Protected interest:** the safety and privacy of people who were trafficked, many of them as children. **Respondent:** the U.S. Department of Justice. Bondi testified that she had delegated the release to her deputy, Todd Blanche, who signed the letters to Congress. Neither is charged personally.
 
-**In its 2025–2026 "Epstein files" disclosures, the U.S. Department of Justice exposed trafficking
-survivors' identifying information — names, contact details, and images, including women never
-previously named — while concealing information about possible enablers, then characterized the
-exposure as "technical or human error," producing harassment and the recoding of survivors as
-"conspiring with Epstein"; this inverts the protective purpose of redaction (shield the vulnerable)
-into its opposite (expose the vulnerable, shield the powerful) and launders a foreseeable, repeated,
-at-scale harm as accident.**
+## The acts
 
-This is **Redaction Inversion**: the epistemic apparatus whose function is to protect the vulnerable
-from exposure is turned to expose them while shielding the powerful — and the inversion is laundered
-as error.
+| # | Act | Evidence |
+|---|---|---|
+| 1 | **It published the names.** It took down "several thousands of documents and media" that may have identified victims. It accepts "human errors, technical errors", and quality checks that did not work | `doj-court-letters`; `victim-info-exposed` |
+| 2 | **It had the names, and had been warned.** Lawyers gave it a list by 4 December 2025. They reported hundreds of failures on 20 December. The larger failure came on 30 January | `victims-counsel-letter`; `sdny-class-action`; `doj-court-letters` |
+| 3 | **It said no man's name was hidden.** On 5 February an official told CNN: "We did not redact any names of men, only female victims." On 9 February the Department restored several men's names, among them Leslie Wexner's | `doj-public-statements`; `mens-names-restored` |
+| 4 | **It gave the Senate a figure it has not explained.** Blanche said mistakes were "0.001%". Of six million pages that is 60. Counsel says a single email exposed 31 children, and the Department itself took down thousands of documents | `doj-public-statements`; `doj-court-letters`; `victims-counsel-letter` |
+| 5 | **It did not publish its reasons when the law said to.** The Act says redactions "must be accompanied by a written justification" in the Federal Register. The only notice found is dated 27 August 2026, seven months after the main release | `transparency-act`; `phang-v-blanche` |
 
-## The spine (order of proof)
+Acts 1 and 2 are the case. Acts 3 to 5 are about what the public was told.
 
-> Prove the exposure · prove the asymmetry (victims out, enablers in) · prove the euphemism · prove
-> the realized harm and the victim→conspirator inversion · mark intent open · preserve the chain —
-> without reproducing a single survivor's identity.
+On act 5, a judge has left open whether that notice says enough. It is a reprint of the February report to Congress.
 
-## The protected interest (Art. II(1))
+## How intent is read here
 
-Two limbs, both: (1) the survivors' **safety and privacy** (a paradigmatically vulnerable
-population — already victims of trafficking, now re-victimized by state disclosure); and (2) the
-**discernment commons** — the shared recognition that they are **victims, not conspirators**, which
-the exposure-plus-harassment attacked.
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
-## The act — three documented components
-
-| # | Component | Move | Item |
+| Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| 1 | **Exposure:** survivor names/contact/images unredacted across releases, despite assurances | predicate | `victim-info-exposed` |
-| 2 | **Asymmetry:** victim info revealed while possible enablers concealed — the inversion | II(2)(d) / structural | `redaction-asymmetry` |
-| 3 | **Euphemism:** "technical or human error"; thousands of docs "fixed"/taken down | Move 5 | `technical-error-framing` |
-| + | **Realized harm + inversion:** harassment, threats; survivors "accused of conspiring with Epstein when they are… Epstein's victims" | Tier 3 + Move 3 / DARVO | `survivors-lawsuit` |
+| **To release the files fast, knowing names would probably get through** | The list; the December warning; the choice to publish three million pages at once; Blanche on the day: "mistakes are inevitable" (as the complaint quotes him) | The law's deadline had already passed; more than 500 reviewers worked on it | **Strong as knowledge of the risk.** A federal court finds it plausible that this was a "deliberate policy choice" |
+| **To expose the women** | A lawyer's view that error cannot explain it | Pages with every name removed but one; same-day takedowns; the Department's request for lists | **Not shown** |
+| **To punish women who spoke out** | It is alleged in the California suit | Nothing is held that supports it | **Not shown** |
+| **To shield powerful men** | Wexner's name was hidden in an FBI page that called him a co-conspirator | It was restored the same day; his name is elsewhere in the files about 200 times; no name hidden in the ten documents a judge tested was a powerful man's | **Not shown, and the best test so far went against it** |
+| **To mislead about whose names were hidden** | The statement was absolute, and wrong | FBI pages arrived already redacted, so the official may not have known | **Open.** The statement was false. Whether it was a lie is not shown |
 
-Component 2 is the load-bearing one: exposure alone is consistent with negligence; an error whose
-**direction** exposes the powerless and shields the powerful is the chargeable structure.
+**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. **It does not explain why names on a list were not searched for before publication, or why the same thing happened again after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
 
-## The instrument (Art. II(3)(a)) — a genuine system at scale
+## What the tests removed
 
-The **DOJ disclosure/redaction apparatus**: the process, tooling, and authority by which the
-government released and (purportedly) redacted thousands of documents to the public. This is an
-instrument operating at a scale and reach beyond unaided agency — and, unlike the Rubio packet's
-contested "office as instrument," it is uncontestedly a system. The instrument's **purpose**
-(protect via redaction) is what makes its **inversion** chargeable.
+| Claim | Result | Why |
+|---|---|---|
+| The Department hid powerful men while exposing victims | **REMOVED** | The judge's reading of ten documents in *Phang v. Blanche* |
+| The Department turned victims into conspirators in the public mind | **REMOVED** | Strangers did that. The Department did tell CNN that some who "were originally victims became participants and co-conspirators", and said this was a reason to hide their names, not to expose them |
+| 9,500 documents exposed victims | **NOT USED** | The Department says about 7,000 of them were flagged for names it had not been given, or for first names and initials |
+| The Department "conceded" that it broke the disclosure law | **QUALIFIED** | It argued only that the court had no power to hear the case. The judge treated the rest as conceded. It denies any violation and has appealed |
 
-## The elements (Art. II(3), base offence)
+## Elements (Art. II(3))
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong)** — the DOJ release/redaction apparatus, at scale. |
-| (b) **Conscription** | **N/A.** |
-| (c) **Legibility** | **Met** — foreseeability is high: assurances were given and breached, the exposure recurred across releases, and it spanned thousands of documents. The risk to trafficking survivors of identity exposure is paradigmatically foreseeable. |
-| (d) **Mental element** | **Marked OPEN; charged at the structural level.** Intent (deliberate vs. negligent) is the case's hardest joint and is **not** asserted. The charge is the documented **structure and laundering** (asymmetry + euphemism + inversion); constructive knowledge follows from repetition-after-assurances and the power-tracking direction of the "error." |
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | **Contested** | A public, searchable database of millions of pages. Whether that is an "instrument" in the Convention's sense is open |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | The court orders, the list, and the December warning all came before 30 January |
+| (d) Mental element | See the table above | As cited |
 
-## Tier placement
+The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims Tier 3 harm and does not claim that the Convention's offence is made out.**
 
-- **Tier 3 — realized re-victimization:** exposure, harassment, safety threats (the lawsuit's
-  documented harms).
-- **Tier 4 — veriticide proper:** the recognition attack — survivors recoded as conspirators
-  (victim→perpetrator inversion) and the "technical error" laundering of a foreseeable harm.
+## Forum now
 
-## Named respondent
+- **ACTIVE:** *Jane Doe 1 v. United States* (N.D. Cal.) and the New York class action. Both belong to the women who brought them.
+- **ACTIVE:** the Inspector General's audit. The question for it: was the list of names run against the files before 30 January, and what did the search return?
+- **ACTIVE:** congressional oversight. One question for Blanche: what was counted to reach 0.001%?
+- **NOT ASSERTED:** any crime, or any claim against a named official.
 
-**U.S. Department of Justice** (the releasing authority; Attorney General Pamela Bondi). A state
-actor — clean single-institution attribution, like the DOGE/Rubio packets. (Specific intra-DOJ
-attribution of the redaction decisions is an open evidentiary item, not required for the structural
-charge.)
-
-## What this charge theory does NOT establish
-
-- That the exposure was **deliberate** (intent open; charged at the structural level).
-- The **specific officials** who made the redaction decisions (open).
-- Any survivor's identity — **deliberately not reproduced** anywhere in this packet (`05`).
-- That **legitimate** disclosure of Epstein's enablers is wrongful — it is **not**; that is exactly
-  the transparency the asymmetry **withheld**, and the protected-activity wall protects it
-  absolutely (`03-adversarial-check.md`, Defense 1).
-
-
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-*Survivor-protection and the packet's **no-reproduction rule** govern every vehicle below; the
-record-holder does **not** act on any survivor's behalf and reproduces no survivor identity.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Litigation-hold / preservation demand** to DOJ for the redaction-decision logs, the redacted-vs-
-  unredacted release records, and the "technical/human error" determination — before they are lost.
-- **Crime Victims' Rights Act channel (18 U.S.C. §3771)** — the survivor-centered vehicle: a basis to
-  demand DOJ account for the exposure and **remediate** (takedown, notification), invoking survivors'
-  right to dignity and privacy. Exercisable **only by survivors or their counsel**, never the record-holder.
-- **DOJ OIG complaint** into the exposure and its "error" characterization.
-- **FOIA** for the redaction *methodology* and the enabler-concealment decisions — **never** for survivor
-  identifying information (the asymmetry is charged without reproducing what it exposed).
-- **Congressional oversight** (Judiciary Committees) of the release; **journalism-with-custody** under the
-  packet's no-reproduction discipline.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **Survivor civil action** against DOJ (privacy tort / CVRA enforcement). *Preconditions to flip:* a
-  **survivor-plaintiff** — standing belongs to the survivors alone, expressly **not** the record-holder —
-  and unexpired limitations. *Register shift:* from "demand accounting and remediation" to "assert
-  unlawful exposure." *Not hypothetical:* the survivors' own suit (`survivors-lawsuit`) is this vehicle
-  already live in the proper hands; this packet supports it and does not assert it.
-- **Tier-4 / tribunal — OFF.** No such vehicle is asserted.
-
----
-
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 16 (Redaction Inversion — this packet is
-its anchor specimen); Track F entry TF-006 (custody). Analyst-reflexivity (search/AI as a
-proliferation vector; Google named in the survivors' suit) declared in `04-falsification-memo.md`
-§Reflexivity. This page is the cold extract; the ledger is the source of record.*
+Only the women and their lawyers can act on the women's behalf.

@@ -1,0 +1,35 @@
+{
+  "item": "sdny-class-action",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "gsm-2026-12-17.html": {
+      "source_url": "https://gsmglobalnews.com/article/d20261217-epsteinclass1.html",
+      "description": "GSM Global News, 17 Dec 2026",
+      "http_status": 200,
+      "sha256": "ad9cb3fdf36258d51d48958227bc661838a02d26ab7c4745764b3d185197a557",
+      "bytes": 67405
+    },
+    "abc-2026-12.html": {
+      "source_url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+      "description": "ABC News, Dec 2026",
+      "http_status": 200,
+      "sha256": "6b8cf7fa247c5fa6d9b0f38e9a952fdee7b104aba2c44fe4475b2f858176bad7",
+      "bytes": 244391
+    },
+    "newsweek-yahoo-2026-12.html": {
+      "source_url": "https://www.yahoo.com/news/politics/articles/every-epstein-files-lawsuit-against-143938057.html",
+      "description": "Newsweek via Yahoo, Dec 2026",
+      "http_status": 200,
+      "sha256": "49948b8b8588a363f3dab00964b92cdafc1b743a306f6b23d80c0cc124e8c68b",
+      "bytes": 560831
+    },
+    "npr-2026-12-17.html": {
+      "source_url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "description": "NPR, 17 Dec 2026",
+      "http_status": 200,
+      "sha256": "1490d1cd33f65361f9941578cd28a94256bdc6a5cbc56cf37adad4b42f184769",
+      "bytes": 183382
+    }
+  }
+}

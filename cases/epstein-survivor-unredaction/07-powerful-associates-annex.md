@@ -13,22 +13,11 @@ information appears here** (the no-reproduction rule, README).*
 | Status: **limited partner.** Thiel's spokesman confirmed LP status and denied co-ownership. The "owners" characterization is attributed to Ehud Barak. **This packet does not adopt "co-owned."** | S1 |
 | **No source alleges Thiel's involvement in Epstein's abuse.** He is recorded as a *powerful financial associate*, not as an enabler of trafficking | — |
 
-## Bearing on the charge: recorded in both directions (asymmetry-audit rule)
+## Bearing on the charge
 
-The charge's load-bearing leg B is "victim info revealed while **possible enablers concealed**."
-That is a **tendency claim** about the *direction* of redaction.
-- **This annex is a counter-instance to that leg.** A powerful associate's correspondence was
-  *released, not concealed.* One counter-instance **lowers** the leg's weight. It does not
-  defeat it: leg B rests on documented concealment of *other* possible enablers (CNN, P1).
-- **Upgrade condition for leg B:** documented redaction of powerful associates' names in the
-  same releases where survivors' names went unredacted, at a rate exceeding the redaction rate
-  of survivors' information.
-- **Downgrade condition for leg B:** powerful-associate records, Thiel's among them, turn out
-  to be released at least as fully as survivor information was exposed. In that case the
-  "inversion" reduces to a negligence failure, which is still Tier 3 harm but without the
-  power-tracking direction.
-- **Not assessed:** whether *other* parts of Thiel-related correspondence were redacted. The
-  annex records only what the reporting says was released.
+**Dated note, 2026-12-31.** This annex was filed as evidence against one part of the charge: that the Department hid possible enablers while exposing victims. That part has since been **withdrawn**, for a stronger reason. A federal judge read ten disputed documents without the redactions, and none hid a powerful associate's name (`evidence/phang-v-blanche/`). The annex stays as one more instance of a powerful associate's letters being released.
+
+It carries no charge against Thiel. Not assessed: whether other Thiel-related letters were redacted.
 
 ## Cross-references
 `docs/thiel-map-2026-10-03.md` (§1, §3, H11); `docs/household-sexual-power-public-tier-2026-10-03.md`

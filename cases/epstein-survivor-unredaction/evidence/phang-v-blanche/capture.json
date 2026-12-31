@@ -1,0 +1,19 @@
+{
+  "item_id": "phang-v-blanche",
+  "title": "Phang v. Blanche, No. 26-cv-1417 (D.D.C.): the court looks behind the redactions",
+  "grade": "P1",
+  "track": "B",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2026cv01417/291779/16/0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.43.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.57.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.64.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf",
+    "https://abcnews.com/Politics/doj-declines-turn-additional-epstein-files-redactions/story?id=134430675"
+  ],
+  "sha256_transcript": "50141c6c56e88e4fa94e57c1803177acece6b748ef9ff9b67b6dc2728b0d7257",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,46 +1,32 @@
-# 02 — SOURCE BUNDLE
+# SOURCE BUNDLE: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*Graded sources. All in `evidence/`. Grade legend: P1 primary artifact · P2 named on-record
-statement · S1 reputable secondary.*
+*Web addresses are in each item's `capture.json`. No source is a released file.*
 
-> ⚠️ Custody authoritative in `evidence/custody-index.md`. **No-reproduction discipline:** every
-> cited source is *reporting about* the exposure; none names survivors, and this packet adds no
-> survivor identifying detail.
+| Item | What it is | Grade |
+|---|---|---|
+| `transparency-act` | Public Law 119-38; Federal Register notice of 27 August 2026 | P1 |
+| `doj-court-letters` | Letters to Judges Berman and Engelmayer, 2 and 5 February 2026 | P1 |
+| `victims-counsel-letter` | Letter of 1 February 2026, docketed by the court on 3 February | P1 (counsel's account) |
+| `privacy-act-ruling` | *Jane Doe 1 v. United States*, N.D. Cal., 24 November 2026 | P1 |
+| `phang-v-blanche` | Five rulings, June to November 2026, and a status report of 10 December | P1 |
+| `watchdog-reviews` | Inspector General's notice; four senators' letter to GAO | P1 |
+| `doj-public-statements` | Press release; report to Congress; CNN; Senate transcript | P1 / P2 |
+| `mens-names-restored` | CBS and CNN, February 2026 | S1 on P1 |
+| `sdny-class-action` | Reports of the suit of 17 December 2026 | S1 on P1 |
+| `reuters-harassment` | Reuters interviews with 23 women | S1 |
+| `victim-info-exposed` | ABC, NBC and AP on the releases | S1 on P1 |
+| `technical-error-framing` | PBS and CBC on the takedowns | S1 on P2 |
+| `survivors-lawsuit` | Courthouse News and NBC on the California suit | S1 on P1 |
+| `redaction-asymmetry` | CNN and Al Jazeera. **The finding built on this item is withdrawn;** it is kept as a record | S1 |
 
----
+## Not relied on
 
-## Items (this packet's `evidence/`)
+- The figure of 0.0001% given by one news site. The transcript says 0.001%.
+- Claims that a "client list" is being withheld.
+- Anything the files say about any named person's conduct.
 
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `victim-info-exposed` | ABC News; NBC News; KSAT/AP | S1 on P1 | The exposure (predicate) |
-| `redaction-asymmetry` | CNN; Al Jazeera | S1 on P1 | Victims out / enablers in (load-bearing) |
-| `technical-error-framing` | PBS News; CBC News | S1 on P2 | The euphemism (Move 5) |
-| `survivors-lawsuit` | Courthouse News; NBC News | S1 on P1 (complaint) | Realized harm + inversion |
+## Not held
 
-Canonical URLs:
-- `https://abcnews.com/US/latest-release-epstein-files-includes-survivors-names-despite/story?id=129713987`
-- `https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057`
-- `https://www.ksat.com/news/politics/2026/02/04/epstein-files-rife-with-uncensored-nudes-and-victims-names-despite-redaction-efforts/`
-- `https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files`
-- `https://www.aljazeera.com/news/2026/2/11/six-men-named-in-us-congress-why-is-so-much-redacted-in-the-epstein-files`
-- `https://www.pbs.org/newshour/politics/government-says-its-fixing-thousands-of-documents-in-epstein-related-files-that-may-have-had-victim-information`
-- `https://www.cbc.ca/news/investigates/epstein-files-redaction-mistakes-9.7073148`
-- `https://www.courthousenews.com/epstein-sexual-assault-survivors-file-class-action-to-stop-spread-of-personal-information/`
-- `https://www.nbcnews.com/politics/justice-department/epstein-survivors-sue-trump-administration-google-release-private-info-rcna265408`
-
-## Priority capture
-
-1. **`redaction-asymmetry`** (CNN) — the inversion, load-bearing.
-2. **`technical-error-framing`** (PBS/CBC) — the euphemism + scale.
-3. **`survivors-lawsuit`** (Courthouse News/NBC) — realized harm + inversion.
-
-## Honesty notes
-
-- **The packet does not hold the primary leaked documents — by design.** Capturing the exposed
-  files would replicate the harm. The evidentiary base is reporting that does not name survivors.
-- **Intent is open.** No source establishes the exposure was deliberate; the case charges the
-  structure (asymmetry + euphemism + inversion), not intent.
-- **Legitimate disclosure of enablers is the *missing* good, not a target.** The asymmetry is that
-  the powerful were *under*-disclosed; this packet's critique runs toward more transparency for
-  enablers and less exposure of victims — never the reverse.
+- The complaints in the California and New York suits, or the list of names. The list should not be held by anyone but the lawyers.
+- The Department's review protocol of 4 January 2026. It is known from the *Phang* rulings.
+- The Department's letters to Congress of 19 December 2025 and 30 January 2026. They are quoted in *Phang*.

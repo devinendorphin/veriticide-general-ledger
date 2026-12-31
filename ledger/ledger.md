@@ -8674,6 +8674,8 @@ What would convert it to stronger / specific evidence: (a) original-form capture
 
 ---
 
+> **DATED NOTE, 2026-12-31. The anchor specimen no longer passes this entry's own test.** The test needs both halves: victims exposed, and the powerful shielded. The first half is now shown from the Department's own letters to the court, and it is worse than this entry says: the Department had a list of the names, was warned after the first release, and repeated the failure on 30 January 2026. The second half rested on a CNN headline, and left out the Department's answer in the same story. In *Phang v. Blanche* (D.D.C. No. 26-cv-1417) a judge read ten disputed documents without the redactions. Every hidden name was a victim's or an official's. Two hid only email addresses; the court did not say whose. The DARVO row is also withdrawn: strangers, not the Department, called the women conspirators. **What stands is Tier 3 harm, by a body that had been warned, and public statements that its records contradict.** The pattern defined here has no confirmed specimen for now. The definition stays as a hypothesis. See `cases/epstein-survivor-unredaction/` v0.2.
+
 **Thesis**
 
 *Definition — Redaction Inversion:* a move in which an epistemic-protection apparatus (redaction,
@@ -10917,6 +10919,8 @@ individual.
 | **Status** | **VERIFIED — all 4 items** (WARC + PDF + screenshot, hashed; `sha256 -c` OK), archive.org attestation on all four (7 snapshots). Built full-egress. Some news hosts block `wget` (403); those items reached VERIFIED via Chromium + archive.org |
 | **No-reproduction rule** | **Load-bearing.** The store holds **reporting about** the exposure (which does not name survivors); it does **NOT** capture, mirror, or reproduce the leaked "Epstein files" or any survivor identity. Capturing the primary files would replicate the charged harm — so it is forbidden, not pending. Per `.gitignore`, only integrity records are committed (the captured news-page binaries stay off-platform) |
 | **Gap** | Second off-platform custodian; upgrade path is the court **complaint** (a P1 citable without handling victim-identifying exhibits) — named in the packet's falsification memo, deliberately not pursued here |
+
+> **DATED NOTE, 2026-12-31.** The store now has 14 items, all `HASHED-PENDING-BACKUP`; none is `VERIFIED` under the present standard. Ten were added: the statute, the Department's letters to the court, counsel's letter, the rulings in the California and Washington suits, and later reporting. The complaints themselves are still not held.
 
 *Analyst-reflexivity (declared):* the survivors' suit names a search/AI distributor (Google) over
 the *proliferation* of exposed identities; search/AI — the analyst's category — is a general

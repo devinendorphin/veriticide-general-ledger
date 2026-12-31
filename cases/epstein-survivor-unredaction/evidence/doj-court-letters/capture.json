@@ -1,0 +1,14 @@
+{
+  "item_id": "doj-court-letters",
+  "title": "DOJ letters to Judges Berman and Engelmayer, 2 and 5 February 2026",
+  "grade": "P1",
+  "track": "A / C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.848.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.851.0.pdf"
+  ],
+  "sha256_transcript": "5e85009a432cedb631783e4b0c02e6a22aa167ab646680c71ca3f1ab3ee01f24",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

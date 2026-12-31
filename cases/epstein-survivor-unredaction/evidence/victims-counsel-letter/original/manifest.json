@@ -1,0 +1,14 @@
+{
+  "item": "victims-counsel-letter",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "maxwell-ecf-849.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.849.0.pdf",
+      "description": "Order of 3 Feb 2026 with the letter as Exhibit A, Dkt. 849",
+      "http_status": 200,
+      "sha256": "5a27b2ab760fd74febde3e33b54c818240662bdad7660a26ee7a37d1a95427d1",
+      "bytes": 478360
+    }
+  }
+}
