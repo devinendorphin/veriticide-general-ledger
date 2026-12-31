@@ -7946,7 +7946,7 @@ The first version was asked what it would take to be wrong. It listed error rate
 
 # CASE 10: flock-abortion-search
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 5
+**Custody states:** VERIFIED 7
 
 ## Case 10, Part 1: the case
 
@@ -8094,7 +8094,7 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | C2a | The sergeant who ran the search wrote of fears for her safety. The words "to check their welfare" are about looking up her address, just before the camera search. The report cites "a large amount of blood". The detective's affidavit does not mention any | EFF, on both reports | S1 for P1 records |
 | C2b | EFF did not ask Flock for comment on the October report. Flock had refused to answer it until it corrected its earlier one | EFF | S1 |
 | C3 | The system logged the reason, and that log is how this became known | EFF | S1 |
-| C3a | Virginia requires deletion after two years, except where a log is part of an investigation, a prosecution or a civil case. Utah requires police to keep certain records for five. Flock offers agencies an export tool | Virginia Code; Flock | P1 |
+| C3a | Virginia requires deletion after two years, except where a log is part of an investigation, a prosecution or a civil case. That exception ends when an investigation closes without charges. Utah requires police to keep certain records for five. Flock offers agencies an export tool | Virginia Code; Flock | P1 |
 | C3b | Flock also says that records should not be kept forever without a specific reason | Flock | P1 |
 | C4 | Flock says customers choose whom to share with | Flock | P1 |
 
@@ -8199,7 +8199,7 @@ EFF, 7 October 2025. <https://www.eff.org/deeplinks/2025/10/flock-safety-and-tex
 
 #### Flock's statement of 19 June 2025, still online on 31 December 2026
 
-- Still there: "she was never under criminal investigation by Johnson County. She was being searched for as a missing person, not as a suspect of a crime."
+- Still there: "No charges were ever filed against the woman and she was never under criminal investigation by Johnson County. She was being searched for as a missing person, not as a suspect of a crime."
 - The audit: "found not a single credible case of law enforcement using the system to locate vulnerable women seeking healthcare"
 
 ##### BOUNDARY
@@ -8251,12 +8251,12 @@ Fortune, 24 August 2026. <https://fortune.com/2026/08/24/flock-safety-has-been-a
 Flock gives this law as an example of why it will delete search logs after two years.
 
 - The duty: "Audit trail data shall be purged after two years of the date of its capture in such a manner that such data is destroyed and not recoverable by either the vendor or the law-enforcement agency."
-- **The exception:** "if the system data or the audit trail data is part of an ongoing investigation, prosecution, or civil action, such data shall be retained by the law-enforcement agency until"
-- What it covers: "collected or generated in the Commonwealth"
+- **The exception:** "if the system data or the audit trail data is part of an ongoing investigation, prosecution, or civil action, such data shall be retained by the law-enforcement agency until (i) the investigation concludes without any criminal charges or (ii) the final disposition of any criminal or civil matter related to the data"
+- On where the data comes from, in a sentence about system data: "collected or generated in the Commonwealth"
 
 ##### BOUNDARY
 
-This is one state's law, and it speaks of data collected in Virginia. Whether any Virginia log of the May 2025 search falls under the exception is not known.
+This is one state's law, and it speaks of data collected in Virginia. **The exception ends when an investigation closes without charges.** The death investigation was marked closed in mid-June 2025, and no charges were filed (`eff-reports`). So the exception would keep a log of the May 2025 search only if another investigation or a court case covers it. None is known.
 
 ## Case 10, Part 2: the writer's answer to the defense
 
@@ -8276,7 +8276,7 @@ This is one state's law, and it speaks of data collected in Virginia. Whether an
 
 **"The towns opted in."** Conceded, for those that knew what they were joining. One Illinois police department says it did not.
 
-**"State law makes us delete the logs."** In part. Virginia's law does require it after two years, but not for a log that is part of an open investigation or court case. Utah requires police to keep certain records for five years. Flock chose one rule for every state and left the exceptions to the agencies. That is a policy choice with stated reasons.
+**"State law makes us delete the logs."** In part. Virginia's law does require it after two years, but not for a log that is part of an open investigation or court case. **That exception probably does not cover the logs of this search.** The death investigation was closed in June 2025 with no charges. Utah requires police to keep certain records for five years. Flock chose one rule for every state and left the exceptions to the agencies. That is a policy choice with stated reasons.
 
 **"We answered a false story, and nobody has shown that we saw anything later."** Fair, on what is held. Whether Flock read the October records is the main thing this case asks to be told.
 
@@ -8340,7 +8340,7 @@ Did Flock read the affidavit, and what did it do next? Will the logs of this sea
 
 # CASE 11: prediction-markets
 
-**Custody states:** HASHED-PENDING-BACKUP 5, LOCATOR-VERIFIED 8, VERIFIED 7
+**Custody states:** LOCATOR-VERIFIED 8, VERIFIED 12
 
 ## Case 11, Part 1: the case
 
@@ -8367,7 +8367,7 @@ The regulator is the Commodity Futures Trading Commission (CFTC). The President'
 - **November 2025.** Two senior officials each voiced concerns about Polymarket's protections against fraud, The New York Times later reported.
 - **24 November 2025.** The CFTC removed the limit. Its order says that the exchange "has demonstrated its ability to comply". The order rests on what the exchange told it, and requires the exchange to keep to that. It mentions no objection.
 - **Afterwards,** by the same newspaper's account, one official was put on leave and investigated. The other's job was cut. "None were told what they had done wrong."
-- **16 April 2026.** A later chairman was asked in Congress about the family's advisory roles. "Congressman, I am aware of this." Asked about its financial stake, the chairman called the question "a political exercise". Asked whether the White House had ever suggested dropping an investigation of Polymarket, the chairman said that the agency treats everyone alike, and did not say yes or no.
+- **16 April 2026.** A later chairman was asked in Congress about the family's advisory roles. "Congressman, I am aware of this." Asked about its financial stake, the chairman called the question "a political exercise". Asked whether the White House had ever suggested dropping an investigation of Polymarket, the chairman said that the agency treats everyone alike and that the suggestion was "insulting", and did not say yes or no.
 - **June 2026.** Senator Warren asked for the reasons for the suspensions. No reply was found.
 - **October 2026.** Reuters reported that the CFTC is investigating Polymarket again, including how its American platform signs up and protects customers.
 
@@ -8608,7 +8608,7 @@ The law covers markets registered with the CFTC. It does not reach Polymarket's 
 
 ##### `s4035-enrolled.htm`
 
-- What a registered market may not list: a contract that "expressly references-- ``(A) terrorism; ``(B) assassination; ``(C) war; ``(D) United States Armed Forces military operations; or"
+- What a registered market may not list: a contract that "expressly references-- ``(A) terrorism; ``(B) assassination; ``(C) war; ``(D) United States Armed Forces military operations; or ``(E) any similar activity, as determined by the Commission pursuant to rule or regulation"
 - On death: a contract whose event "at the time of listing, is reasonably expected to resolve principally based on a death of an individual"
 
 **This is narrower than the sponsor's summary,** which says that it covers any contract that references "an individual's death" (`death-bets-act`).
@@ -8660,7 +8660,7 @@ Representative McGovern put three questions to the chairman, Michael Selig.
 - **2. The money:** "would you say that it is accurate then that the Trump family has a financial stake in how these prediction markets are regulated?"
 - The answer: "Congressman, I believe this hypothetical that you are trying to engage in is a political exercise."
 - **3. The White House:** "has anybody in the White House ever asked or insinuated that you should drop the CFTC’s probe into Polymarket?"
-- The answer: "Congressman, we treat all market participants alike. We do not pick winners and losers or engage in favoritism or bring politics into any of these matters."
+- The answer: "Congressman, we treat all market participants alike. We do not pick winners and losers or engage in favoritism or bring politics into any of these matters. We take them very seriously, and I think it is insulting that you are insinuating that we would play political games."
 
 ##### BOUNDARY
 
@@ -8699,9 +8699,11 @@ A futures commission merchant is a broker. The limit meant that customers had to
 
 - **The request:** "by submissions dated August 14, 2025 through November 24, 2025, the Exchange petitioned the Commission to amend the Order of Designation to remove the Subject Provision"
 - What the company said about watching for abuse: "the Exchange represents it has developed surveillance systems, policies, processes, and procedures to address the surveillance of trading on an intermediated trading platform"
+- On reporting, before trading starts: "will not commence trading of contracts on the intermediated trading platform until such time as its regulatory service provider has completed testing with the Commission’s Division of Data"
 - **What the regulator found:** "the Commission FINDS that the Exchange has demonstrated its ability to comply with the core principles and the Commission’s regulations applicable to DCMs."
 - A condition: "the Exchange shall comply with all representations and submissions made by the Exchange in support of the Petition" *[eye]*
 - What it rests on: "is based upon the representations made and supporting material provided to the Commission by the Exchange." *[eye]*
+- What the regulator can still do: "may condition, modify, suspend, terminate, or otherwise restrict the terms of this Amended Order of Designation" *[eye]*
 - Date: "this 24th day of November, 2025." *[eye]*
 
 ##### `cryptoslate-2025-08-26.html`
@@ -8773,7 +8775,7 @@ The packet described the bets as an insider winning on "the operation he helped 
 
 #### Why the soldier's jury acquitted on some counts
 
-- A law journal: "one of the jurors revealed that the jury focused on the lack of venue rather than the substance of the charge"
+- A law journal, on the commodities fraud count: "one of the jurors revealed that the jury focused on the lack of venue rather than the substance of the charge"
 - A second report: "jurors told the Associated Press and Reuters that doubts over venue drove at least some of the acquittals"
 - The limit: "The jury did not explain its verdict, and jurors are not required to."
 
@@ -9326,7 +9328,7 @@ If both halves close, the case should be closed. The test set in June for the fi
 - **Since 2011** registered markets have been barred from listing contracts on war, terrorism or assassination.
 - **February 2026.** The CFTC withdrew a 2024 proposal that had never taken effect. The 2011 bar stayed.
 - **June and December 2026.** It proposed and then adopted a new rule. The flat bar goes. In its place is a test, with a statement that contracts on war, assassination and terrorism are "highly likely" to fail it.
-- **30 December 2026.** The White House announced that the President had signed a law. Registered markets may not list a contract that expressly refers to terrorism, assassination, war or United States military operations. The same goes for one that is expected to turn mainly on a person's death.
+- **30 December 2026.** The White House announced that the President had signed a law. Registered markets may not list a contract that expressly refers to terrorism, assassination, war or United States military operations, and the CFTC can add similar activities by rule. The same goes for one that is expected to turn mainly on a person's death.
 - The law does not reach Polymarket's foreign platform, where the war bets were made. The final rule takes effect on 8 February 2027.
 
 ##### The soldier
@@ -9360,7 +9362,7 @@ The first version was attracted to a large idea, that a market could swallow the
 
 # CASE 12: x-bot-swarm
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 17
+**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 18
 
 ## Case 12, Part 1: the case
 
@@ -9581,10 +9583,10 @@ Seven June items were written to support the claim that Musk had declared the bo
 
 X Internet and X Holdings give six grounds. These bear on this case.
 
-- **The evidence:** "The Commission unlawfully prevented the applicants from having direct access to the case file, including to allegedly incriminatory evidence"
+- **The evidence:** "The Commission unlawfully prevented the applicants from having direct access to the case file, including to allegedly incriminatory evidence cited in the contested decision and to non-confidential exculpatory evidence."
 - On the file their advisers did see: "was curated, unreliable and incomplete, and makes it impossible to know what exculpatory evidence the Commission withheld."
 - **Who is responsible:** "errs in finding that the provider of X includes legal entities and individuals other than X Internet."
-- **The mark:** "The contested decision errs in finding that the design and operation of X’s blue checkmark deceive or manipulate users"
+- **The mark:** "The contested decision errs in finding that the design and operation of X’s blue checkmark deceive or manipulate users or otherwise materially impair their ability to make free and informed decisions."
 - **Researchers:** "fails to establish an infringement of Article 40(12) DSA throughout the alleged infringement period."
 - On whether it goes on: "The contested decision errs in finding that X’s alleged non-compliance with Article 40(12) DSA is ongoing."
 

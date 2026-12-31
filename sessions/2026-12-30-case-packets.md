@@ -48,6 +48,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (to marking the three new evidence sets from Round 2 as verified)
 - "Well write that in a prompt" (the Round 3 prompt for the outside reader)
 - Pasted Round 3 of the outside read (Cases 9–12)
+- "Yes please" (to marking the eight new evidence sets from Round 3 as verified)
 
 ## What did not work
 
@@ -94,6 +95,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **Round 2 of the outside read found that Case 8 left out letters Claude had already downloaded.** The case said that the federal government had no earlier sign of who drafted Alabama's bill. Its own letters of 9 August 2022 cite "several public statements". The error favored the charge. In Case 6, Claude had said that the listed names were not searched for before the release. The Department's letter says that part of the files were searched.
 - **The reader was working from the first packet.** Cases 5, 6 and 7 had been rewritten since. The disposition says which findings were already fixed.
 - **Round 3 found 29 errors in four cases that Claude had already rechecked or reread.** Fourteen favored the charge, and twelve favored the other side. A quotation had been attached to the wrong act (10). A law had been cut at its exceptions (10). Two survey answers had been run together (12). A report was called undated when a footnote dated it (12). In Case 9, a sentence in a source already held contradicted the charge. **Case 10 had been held to a looser standard than the others.**
+- **The Round 3 evidence sets had short quotations too.** Claude reread them before promoting them. The Virginia law's exception had been quoted without its end: it stops when an investigation closes without charges. That cut favored the charge. The CFTC chairman's answer had been cut before the word "insulting". Both are restored.
 
 ## Next
 

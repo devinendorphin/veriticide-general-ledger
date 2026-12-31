@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` is the authority. It is built from each item's `capture.json`. If this page differs from it, the index is right.
 
-**20 items: 7 `VERIFIED`, 5 `HASHED-PENDING-BACKUP`, 8 `LOCATOR-VERIFIED`.** Only Endorphin can promote an item. The first seven items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
+**20 items: 12 `VERIFIED`, 8 `LOCATOR-VERIFIED`.** Only Endorphin can promote an item. The items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md` and `-outside-read-3.md`).
 
 | Set | Captured | Where the original bytes are |
 |---|---|---|
@@ -13,7 +13,7 @@
 
 **Also corrected that day, after the outside read:** `regulator-staff`, `cftc-rules`, `death-bets-act` and `vandyke-verdict`. The June transcripts now carry their notes at the top.
 
-**Read by eye.** The last page of the order of 24 November 2025 is an image. Three quotes from it could not be matched by machine.
+**Read by eye.** The last page of the order of 24 November 2025 is an image. Four quotes from it could not be matched by machine.
 
 **Matching.** Quotes from the Federal Register were checked with line breaks and hyphens removed, because its pages are set in three columns.
 

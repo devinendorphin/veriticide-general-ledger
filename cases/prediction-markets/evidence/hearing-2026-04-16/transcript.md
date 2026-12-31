@@ -9,7 +9,7 @@ Representative McGovern put three questions to the chairman, Michael Selig.
 - **2. The money:** "would you say that it is accurate then that the Trump family has a financial stake in how these prediction markets are regulated?"
 - The answer: "Congressman, I believe this hypothetical that you are trying to engage in is a political exercise."
 - **3. The White House:** "has anybody in the White House ever asked or insinuated that you should drop the CFTC’s probe into Polymarket?"
-- The answer: "Congressman, we treat all market participants alike. We do not pick winners and losers or engage in favoritism or bring politics into any of these matters."
+- The answer: "Congressman, we treat all market participants alike. We do not pick winners and losers or engage in favoritism or bring politics into any of these matters. We take them very seriously, and I think it is insulting that you are insinuating that we would play political games."
 
 ## BOUNDARY
 

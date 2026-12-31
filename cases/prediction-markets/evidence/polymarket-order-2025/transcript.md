@@ -14,9 +14,11 @@ A futures commission merchant is a broker. The limit meant that customers had to
 
 - **The request:** "by submissions dated August 14, 2025 through November 24, 2025, the Exchange petitioned the Commission to amend the Order of Designation to remove the Subject Provision"
 - What the company said about watching for abuse: "the Exchange represents it has developed surveillance systems, policies, processes, and procedures to address the surveillance of trading on an intermediated trading platform"
+- On reporting, before trading starts: "will not commence trading of contracts on the intermediated trading platform until such time as its regulatory service provider has completed testing with the Commission’s Division of Data"
 - **What the regulator found:** "the Commission FINDS that the Exchange has demonstrated its ability to comply with the core principles and the Commission’s regulations applicable to DCMs."
 - A condition: "the Exchange shall comply with all representations and submissions made by the Exchange in support of the Petition" *[eye]*
 - What it rests on: "is based upon the representations made and supporting material provided to the Commission by the Exchange." *[eye]*
+- What the regulator can still do: "may condition, modify, suspend, terminate, or otherwise restrict the terms of this Amended Order of Designation" *[eye]*
 - Date: "this 24th day of November, 2025." *[eye]*
 
 ## `cryptoslate-2025-08-26.html`

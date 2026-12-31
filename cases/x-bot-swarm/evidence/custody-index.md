@@ -7,11 +7,11 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 19 · **States:** HASHED-PENDING-BACKUP 2, VERIFIED 17
+**Generated:** 2026-12-31 · **Items:** 19 · **States:** HASHED-PENDING-BACKUP 1, VERIFIED 18
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `appeal-notice` | P1 | HASHED-PENDING-BACKUP | F | `97334e6e680a…` |
+| `appeal-notice` | P1 | VERIFIED | F | `7b3a1065a2c3…` |
 | `bot-count-deal-leverage-2022` | S1 (reputable secondary) | VERIFIED | legibility / the concern-is-fungible tell | `bd19e9a89b52…` |
 | `cyabra-gzero-coordinated-clusters-2024` | S1 (reputable secondary) + embedded S2 (Cyabra analysis) | VERIFIED | II(2)(d) / legibility — the swarm-substitution instance | `8a5a474a5af2…` |
 | `cyabra-midterms` | S2 (a company's own study) | VERIFIED | whether it goes on | `cc0d2d1810e1…` |

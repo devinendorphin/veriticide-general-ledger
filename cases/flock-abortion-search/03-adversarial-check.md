@@ -12,7 +12,7 @@
 
 **"The towns opted in."** Conceded, for those that knew what they were joining. One Illinois police department says it did not.
 
-**"State law makes us delete the logs."** In part. Virginia's law does require it after two years, but not for a log that is part of an open investigation or court case. Utah requires police to keep certain records for five years. Flock chose one rule for every state and left the exceptions to the agencies. That is a policy choice with stated reasons.
+**"State law makes us delete the logs."** In part. Virginia's law does require it after two years, but not for a log that is part of an open investigation or court case. **That exception probably does not cover the logs of this search.** The death investigation was closed in June 2025 with no charges. Utah requires police to keep certain records for five years. Flock chose one rule for every state and left the exceptions to the agencies. That is a policy choice with stated reasons.
 
 **"We answered a false story, and nobody has shown that we saw anything later."** Fair, on what is held. Whether Flock read the October records is the main thing this case asks to be told.
 

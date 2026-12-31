@@ -68,6 +68,8 @@ The reader was asked this directly and said yes. That is right. Case 10 is rebui
 - **Case 11: the November order rests on what the company told the regulator,** and it does not mention any concern.
 - **Case 10: Flock's second reason for the deletion** is that records should not be kept without a specific need. The case had left it out. That favored the charge.
 
+- **Case 10: the Virginia exception would probably not save the logs of this search.** It ends when an investigation closes without charges. That one closed in June 2025. The review cites the exception and does not say this. It helps Flock.
+
 ## 6. Not settled
 
 - What Flock's staff read after 7 October 2025, and whether deputies were told of danger on the day. The affidavit is still known only through excerpts.

@@ -3,13 +3,16 @@
   "title": "The regulator's two orders on Polymarket's American exchange, July and November 2025",
   "grade": "P1; S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.cftc.gov/media/12806/download",
     "https://www.cftc.gov/filings/documents/2025/orgdcmqcexorderofd250709.pdf",
     "https://finance.yahoo.com/news/donald-trump-jr-joins-polymarket-175527312.html"
   ],
-  "sha256_transcript": "606ca43940597b35d1bce3f4da901bd69ed7157b5eee9e2229db72229fcaba7b",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "412ba5d8a3b8216ce777d15131dd384f8170a00f928511f5dfdcd37e0ac769c2",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: 606ca43940597b35d1bce3f4da901bd69ed7157b5eee9e2229db72229fcaba7b",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s); 4 read by eye from the page image. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

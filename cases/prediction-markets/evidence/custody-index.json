@@ -3,9 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 20,
   "custody_states": {
-    "VERIFIED": 7,
-    "LOCATOR-VERIFIED": 8,
-    "HASHED-PENDING-BACKUP": 5
+    "VERIFIED": 12,
+    "LOCATOR-VERIFIED": 8
   },
   "items": [
     {
@@ -43,13 +42,13 @@
     {
       "item_id": "death-bets-law-text",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/html/BILLS-119s4035enr.htm",
         "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
       ],
-      "sha256_transcript": "b13c5c0befdb7762722e230e72c336633a3b187da66311bc2b8a90997226bc2d"
+      "sha256_transcript": "f6e2d3c0f120faaf4ee8590ba7512d0890d080e832cc805f420810d643636e6f"
     },
     {
       "item_id": "family-stakes",
@@ -84,12 +83,12 @@
     {
       "item_id": "hearing-2026-04-16",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/pdf/CHRG-119hhrg64650.pdf"
       ],
-      "sha256_transcript": "32f25560ed63d42200ea726ccaba5f8cbd161b23ec293319acac64191d448f28"
+      "sha256_transcript": "f862d8b67d11bbace887e95a7cb5fdd84f12d9cd3b5cff8e3a13afa04c50e541"
     },
     {
       "item_id": "kalshi-candidate-enforcement-2026",
@@ -114,19 +113,19 @@
     {
       "item_id": "polymarket-order-2025",
       "grade": "P1; S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.cftc.gov/media/12806/download",
         "https://www.cftc.gov/filings/documents/2025/orgdcmqcexorderofd250709.pdf",
         "https://finance.yahoo.com/news/donald-trump-jr-joins-polymarket-175527312.html"
       ],
-      "sha256_transcript": "606ca43940597b35d1bce3f4da901bd69ed7157b5eee9e2229db72229fcaba7b"
+      "sha256_transcript": "412ba5d8a3b8216ce777d15131dd384f8170a00f928511f5dfdcd37e0ac769c2"
     },
     {
       "item_id": "polymarket-probe-2026",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://finance.yahoo.com/markets/crypto/articles/exclusive-us-agency-again-probing-172501676.html"
@@ -201,13 +200,13 @@
     {
       "item_id": "verdict-jurors",
       "grade": "S2; S1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.newsbreak.com/the-national-law-review-329296004/5090218490533-the-van-dyke-verdict-a-conviction-but-no-clarity-on-swaps",
         "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm"
       ],
-      "sha256_transcript": "fcb9223956b20c0a4fe2f1756b51af7d2be4c484a22b56df0ea88d11a496c53f"
+      "sha256_transcript": "26eaea664b974f50171b8e0a21762a20bd722b2a3670e480038fd2a6c84a0323"
     }
   ]
 }

@@ -29,6 +29,6 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | C2a | The sergeant who ran the search wrote of fears for her safety. The words "to check their welfare" are about looking up her address, just before the camera search. The report cites "a large amount of blood". The detective's affidavit does not mention any | EFF, on both reports | S1 for P1 records |
 | C2b | EFF did not ask Flock for comment on the October report. Flock had refused to answer it until it corrected its earlier one | EFF | S1 |
 | C3 | The system logged the reason, and that log is how this became known | EFF | S1 |
-| C3a | Virginia requires deletion after two years, except where a log is part of an investigation, a prosecution or a civil case. Utah requires police to keep certain records for five. Flock offers agencies an export tool | Virginia Code; Flock | P1 |
+| C3a | Virginia requires deletion after two years, except where a log is part of an investigation, a prosecution or a civil case. That exception ends when an investigation closes without charges. Utah requires police to keep certain records for five. Flock offers agencies an export tool | Virginia Code; Flock | P1 |
 | C3b | Flock also says that records should not be kept forever without a specific reason | Flock | P1 |
 | C4 | Flock says customers choose whom to share with | Flock | P1 |

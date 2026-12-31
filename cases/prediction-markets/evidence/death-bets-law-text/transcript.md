@@ -4,7 +4,7 @@
 
 ## `s4035-enrolled.htm`
 
-- What a registered market may not list: a contract that "expressly references-- ``(A) terrorism; ``(B) assassination; ``(C) war; ``(D) United States Armed Forces military operations; or"
+- What a registered market may not list: a contract that "expressly references-- ``(A) terrorism; ``(B) assassination; ``(C) war; ``(D) United States Armed Forces military operations; or ``(E) any similar activity, as determined by the Commission pursuant to rule or regulation"
 - On death: a contract whose event "at the time of listing, is reasonably expected to resolve principally based on a death of an individual"
 
 **This is narrower than the sponsor's summary,** which says that it covers any contract that references "an individual's death" (`death-bets-act`).

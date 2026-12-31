@@ -60,5 +60,5 @@
 - *The charge now rests on "never under criminal investigation". It no longer says that a safety search is ruled out.*
 - *Each purpose is weighed separately, with the strongest innocent reading.*
 - *Tier 1 and the "conscription" element are withdrawn. Failing to find a correction is recorded as a failed search, and no longer as an act of withholding.*
-- *Corrected in Flock's favor: the Virginia law's exceptions come from Flock's own notice, which the case had cut; so does its second reason for the deletion; and the sergeant's stated fear for her was missing.*
-- *Corrected against Flock: the words "to check their welfare" were about an address look-up that came before the camera search, and the Illinois check of 2024 was only a promise to tick.*
+- *Corrected in Flock's favor: its second reason for the deletion and the sergeant's stated fear for her were missing.*
+- *Corrected against Flock: the words "to check their welfare" were about an address look-up that came before the camera search, and the Illinois check of 2024 was only a promise to tick. The Virginia law that Flock cites has exceptions, and the case had cut them.*

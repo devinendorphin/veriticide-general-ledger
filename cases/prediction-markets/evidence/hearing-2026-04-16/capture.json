@@ -3,11 +3,14 @@
   "title": "House Agriculture Committee, 16 April 2026: the official record of the questions about the family",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/pdf/CHRG-119hhrg64650.pdf"
   ],
-  "sha256_transcript": "32f25560ed63d42200ea726ccaba5f8cbd161b23ec293319acac64191d448f28",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "f862d8b67d11bbace887e95a7cb5fdd84f12d9cd3b5cff8e3a13afa04c50e541",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: 32f25560ed63d42200ea726ccaba5f8cbd161b23ec293319acac64191d448f28",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

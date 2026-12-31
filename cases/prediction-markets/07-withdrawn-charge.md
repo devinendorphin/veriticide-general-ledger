@@ -20,7 +20,7 @@
 - **Since 2011** registered markets have been barred from listing contracts on war, terrorism or assassination.
 - **February 2026.** The CFTC withdrew a 2024 proposal that had never taken effect. The 2011 bar stayed.
 - **June and December 2026.** It proposed and then adopted a new rule. The flat bar goes. In its place is a test, with a statement that contracts on war, assassination and terrorism are "highly likely" to fail it.
-- **30 December 2026.** The White House announced that the President had signed a law. Registered markets may not list a contract that expressly refers to terrorism, assassination, war or United States military operations. The same goes for one that is expected to turn mainly on a person's death.
+- **30 December 2026.** The White House announced that the President had signed a law. Registered markets may not list a contract that expressly refers to terrorism, assassination, war or United States military operations, and the CFTC can add similar activities by rule. The same goes for one that is expected to turn mainly on a person's death.
 - The law does not reach Polymarket's foreign platform, where the war bets were made. The final rule takes effect on 8 February 2027.
 
 ## The soldier

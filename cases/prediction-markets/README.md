@@ -19,7 +19,7 @@ The regulator is the Commodity Futures Trading Commission (CFTC). The President'
 - **November 2025.** Two senior officials each voiced concerns about Polymarket's protections against fraud, The New York Times later reported.
 - **24 November 2025.** The CFTC removed the limit. Its order says that the exchange "has demonstrated its ability to comply". The order rests on what the exchange told it, and requires the exchange to keep to that. It mentions no objection.
 - **Afterwards,** by the same newspaper's account, one official was put on leave and investigated. The other's job was cut. "None were told what they had done wrong."
-- **16 April 2026.** A later chairman was asked in Congress about the family's advisory roles. "Congressman, I am aware of this." Asked about its financial stake, the chairman called the question "a political exercise". Asked whether the White House had ever suggested dropping an investigation of Polymarket, the chairman said that the agency treats everyone alike, and did not say yes or no.
+- **16 April 2026.** A later chairman was asked in Congress about the family's advisory roles. "Congressman, I am aware of this." Asked about its financial stake, the chairman called the question "a political exercise". Asked whether the White House had ever suggested dropping an investigation of Polymarket, the chairman said that the agency treats everyone alike and that the suggestion was "insulting", and did not say yes or no.
 - **June 2026.** Senator Warren asked for the reasons for the suspensions. No reply was found.
 - **October 2026.** Reuters reported that the CFTC is investigating Polymarket again, including how its American platform signs up and protects customers.
 

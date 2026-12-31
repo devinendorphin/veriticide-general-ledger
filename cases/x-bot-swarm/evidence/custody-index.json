@@ -3,19 +3,19 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 19,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 2,
-    "VERIFIED": 17
+    "VERIFIED": 18,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
       "item_id": "appeal-notice",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://media.reclaimthenet.org/documents/2026/09/sM5dEyjhCQU2.pdf"
       ],
-      "sha256_transcript": "97334e6e680aa1e73fdc67cfadb7730ba53b245b63d2892f7c2eb3de675ae96f"
+      "sha256_transcript": "7b3a1065a2c3e561bfec3ba88106f50d991ba40c27c2b6159bfcb6604e06ad7e"
     },
     {
       "item_id": "bot-count-deal-leverage-2022",

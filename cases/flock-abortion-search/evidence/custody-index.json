@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 7,
   "custody_states": {
-    "VERIFIED": 5,
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 7
   },
   "items": [
     {
@@ -32,7 +31,7 @@
       "path": "flock-statement-live-2026-12-31",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "flock-statements",
@@ -53,7 +52,7 @@
       "path": "virginia-retention-law",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }
