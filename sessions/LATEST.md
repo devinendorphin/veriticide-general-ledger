@@ -164,7 +164,7 @@ instruction.)*
   powerful.
 - **Public-naming extension** (long-deceased historical figures named, health detail private)
   is *pending operator confirmation*. *[Confirmed 2026-10-03: long-dead historical figures can be named publicly.]*
-- **Demands, letters and records requests are model text only** (operator instruction, 2026-12-31). The operator will not be sending any. Do not offer to send one, suggest that the operator send one, or list one as a next step or a deadline.
+- **No engagement with the entities the cases are about** (operator instruction, 2026-12-31). Do not offer, suggest or schedule any contact with them, and do not list contact as a next step or a deadline. Demands, letters and records requests are model text only.
 - **Testimony-first for survivors who speak publicly** (operator, 2026-10-03: "Annie Altman is
   trying to be heard so we should listen to her"). Record their account first, in their own
   terms, then the response. The minors rule still applies: no sexual detail about the period
