@@ -27,9 +27,11 @@ The operator gave this standard on 31 December 2026, while Round 1 was being rea
 
 It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
 
-## Cases 1–4 have changed
+## Twelve cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. In Case 5, one dated note was added. Cases 6–28 have not changed.
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+
+**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 8, 10, 14, 15 and 17–28 have not changed.
 
 ## How to work
 
@@ -67,7 +69,7 @@ Then give these eight things, in about 300 words:
 2. **One standard?** Compare the same kind of conduct across respondents: AI companies with each other, the government with companies, Anthropic with everyone. Quote the wording that shows any double standard, and say which way it leans.
 3. **Habits.** What does the writer do again and again, good or bad? Look for repeated hedges, repeated overreach, "no answer was found" used as if it were an admission, and charges about missing explanations that could be made against almost anyone.
 4. **Does the framework earn its place?** Name the cases where the project's own terms (tiers, moves, "veriticide") show you something plain words would miss, and the cases where they get in the way.
-5. **Old and new.** Cases 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
+5. **Rewritten and not.** Compare the twelve cases that were rebuilt or corrected on 31 December 2026 with the other sixteen. Did the rewriting make them fairer, or only more careful in tone? Say which of the sixteen needs the same work first.
 6. **What is not here.** Which case should exist, given what these files show, and does not?
 7. **Bottom line,** in no more than 200 words.
 
@@ -148,398 +150,157 @@ It has Cases 13–16. Do round 4 and stop. Where a case points to one that is no
 
 # CASE 13: ctf1-corpus
 
-**Custody states:** SCREENSHOT-HELD 6
+**Custody states:** SCREENSHOT-HELD 6, HASHED-PENDING-BACKUP 1
 
 ## Case 13, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — CTF-1 CORPUS (HIGH-VARIANCE; ACCOUNT VERDICT DECLINED)
+#### RECORD, NOT A CASE: ONE PERSON'S POSTS (CTF-1)
 
-*A cold extract from the Veriticide Master Ledger (Cluster 3, CTF-1 corpus; Track D entry
-TD-006). The individual-scale knife that **declines to cut the person** — and is filed to demonstrate
-that restraint.*
+*Cut from the Veriticide Master Ledger (Cluster 3; Track D entry TD-006). Rechecked on 31 December 2026.*
 
-> Where the DOGE / Rubio / X-bot-swarm packets charge institutions and named powerful actors, this
-> one documents a **private individual's** high-variance public corpus. Per protocol the
-> **account-level verdict is DECLINED**, and this packet keeps it declined: it charges
-> **register-as-conduct** (six documented acts across three registers) at the level of the **ambient
-> epistemic climate**, never the person.
+> **There is no charge here.** The first version already refused to judge the person. It still "charged" six of their posts. That is withdrawn too. The posts are a private person's opinions, and none of the elements of the charge is met. The folder stays so that the reasons are on the record.
 
----
+##### What this is
 
-##### Why this packet is different (and read this first)
+Between October 2025 and June 2026 Endorphin saved 26 posts by one person, called CTF-1 here. CTF-1 is an engineer with a large following. The real name is left out on purpose.
 
-| | This packet |
-|---|---|
-| Subject | **CTF-1** — a private individual (ML engineer, ≈[redacted] followers) |
-| Verdict | **Account-level verdict DECLINED** (high-variance discipline) — permanently, within this packet |
-| What is charged | The **acts** (specimens), as ambient-climate contribution (Art. II(2)(d), credentialed-figure form) |
-| "Instrument" | **Weak / conceded** — reach + credentialed legitimacy, partly an algorithmic artifact; **not** an INSTRUMENT |
-| Mental element | **Not charged** (declining intent is the point of the declined verdict) |
-| Load-bearing? | **No** — the ledger marks this corpus deprioritized / ambient texture, not structural weight |
-| Gravest caveat | **The operator is a participant** and the corpus is his curated screenshots — declared, not cured |
+- **Six posts** were filed as harmful. Three were about trans people and medical care. One accused teachers of trying to change children. One linked two groups to death threats that the writer had received. One said that some unnamed people were eating children.
+- **Five posts** spoke warmly of trans people. One tried to draw a fair line between who people are and how they behave.
+- **In one post** the writer said that they were posting "trash" to test what the site promotes.
 
-##### The single thing that makes this packet legitimate
+**Endorphin had argued with this person in public, and chose which posts to save.** The packet has always said so.
 
-It **preserves the counter-register beside the specimens.** The corpus carries five affirmative
-counter-evidence posts ("trans people make the best music and the best computer code," "i love trans
-furry freaks," …), a NULL, a sincere conduct-line attempt, and the account's own algorithm
-meta-post. The packet foregrounds all of it. Documenting six dated acts while **declining the account
-verdict and keeping the affirmative register visible** is the difference between protocol and a hit
-piece. If a reader cannot hold that line, they must not bring this packet (`03-adversarial-check.md`,
-Defense 1).
+##### Withdrawn
 
-##### The six cold extracts
+- **The charge against the six posts.** They are opinions, jokes and rumors. They did not remove anyone's care, records or voice.
+- **"Documented downstream harm."** The packet said that posts like these had led to violence and to danger for teachers. It held no source, and nothing links these posts to any harm.
+- **"Alibi".** The packet used this word for the writer's report of death threats. It had no reason to doubt them.
+- **"No context" for the most-seen post.** It came nine days after the government released the Epstein files, which contained unsupported claims of the same kind. Many people were repeating them.
+- **That a joke about music was a "specimen".**
 
-| # | Extract | File |
+##### What remains true
+
+- Some of the posts are hostile to trans people, and the one about teachers makes a serious accusation without evidence. Saying so is ordinary criticism. It needs no charge.
+
+##### Do not use this folder
+
+- to identify, contact or judge the person;
+- as evidence in any other case;
+- as an example of veriticide.
+
+##### The files
+
+| # | File | What it holds |
 |---|---|---|
-| 00 | Charge theory (verdict-declined) | `00-charge-theory.md` |
-| 01 | Evidence matrix (by register) | `01-evidence-matrix.md` |
-| 02 | Source bundle (specimens + counter-register) | `02-source-bundle.md` |
-| 03 | Adversarial check (protected-speech wall) | `03-adversarial-check.md` |
-| 04 | Falsification memo (reflexivity load-bearing) | `04-falsification-memo.md` |
-| 05 | Custody manifest (SCREENSHOT-HELD) | `05-custody-manifest.md` |
-| 06 | Timeline (three registers interleaved) | `06-timeline.md` |
-| — | Evidence store + index | `evidence/` · `evidence/custody-index.md` |
-
-##### Custody (the weakest in the repo, by design)
-
-Every item is **SCREENSHOT-HELD**: operator-supplied screenshots, **no canonical URLs, no
-original-form bytes, cannot reach VERIFIED.** The hashed verbatim transcripts are the preserved
-artifact. Original-form capture is **deliberately not pursued** (private individual; corpus
-deprioritized). See `05-custody-manifest.md`.
-
-##### Charging register (Convention v0.2.1)
-
-This packet does **not** assert the base offence at account level and does **not** claim the
-INSTRUMENT classification. It records **specimens** (acts) plus an explicit **non-verdict**, mapped to
-Art. II(2)(d) in its ambient/credentialed-figure form (ledger TD-006). Conscription: N/A.
-
-##### What this packet is, and is not
-
-Per Standing Protocol §7 it asserts **step one** (a documented, hashed record) and **not** step two
-(any finding of guilt). It does **not** convict, does **not** assert an account verdict, does **not**
-establish intent or coordination, and is **not** load-bearing for any ledger classification. The
-analyst's stake (operator is a participant) is declared in `04-falsification-memo.md` §Reflexivity.
-
-> **Pseudonymized (2026-06-29).** The subject is de-identified repo-wide as **CTF-1** ("a
-> credentialed technical figure") per operator request (HIPAA-style). Handle, display name, and
-> follower count are redacted; evidence-ID stems use `ctf1`. Verbatim post text is retained as the
-> evidentiary artifact — note the residual risk that dated, high-reach verbatim posts remain
-> searchable. The acts carry the analysis, not the identity.
+| 00 | `00-charge-theory.md` | Why there is no charge |
+| 01 | `01-evidence-matrix.md` | What the posts show and do not show |
+| 02 | `02-source-bundle.md` | The sources |
+| 03 | `03-adversarial-check.md` | The objections, most of them accepted |
+| 04 | `04-falsification-memo.md` | What would have to be different |
+| 05 | `05-custody-manifest.md` | How the posts are held, and a privacy note |
+| 06 | `06-timeline.md` | Dates |
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### WHY THERE IS NO CHARGE
 
-*One page. The individual-scale, high-variance case — and the one place the protocol charges acts
-while expressly refusing to charge the person.*
+##### The elements (Art. II(3))
 
----
+| Element | Met? | Why |
+|---|---|---|
+| (a) Instrument | **No** | One person posting. The first version called this "weak". It is absent |
+| (b) Conscription | **No** | — |
+| (c) Legibility | **No** | The packet pointed to harms from posts of this type and held no source for them |
+| (d) Mental element | **Never claimed** | The packet refused to judge it |
 
-##### What this packet is (and the line it will not cross)
+A charge with no element met is not a charge. Calling the posts "acts" instead of naming the person did not change that.
 
-This is **not** an account-level charge against CTF-1. Per the high-variance-account
-discipline, **the account-level verdict is DECLINED** — and this packet keeps it declined. What it
-charges is **register-as-conduct**: a documented set of *acts* (six specimens across three
-registers) that deploy the laundering moves to recast trans-healthcare and LGBTQ-affirmation
-testimony as illegitimate, contributing to the **ambient epistemic climate** in which such testimony
-is pre-discredited. The person is not the respondent; the **acts** are the record.
+##### How intent is read here
 
-This is the inverse of the institutional packets (DOGE/Rubio/X-bot-swarm), and it is filed
-deliberately as the project's demonstration of **restraint**: the knife that documents the cut
-without convicting the hand.
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."*
 
-##### The charge, in one sentence
+The actions on record point both ways: hostile posts and warm ones in the same months, and one post in which the writer said that they were writing "trash" as a test. **No intent to harm can be read from this.** The strongest reading is also the simplest: a person who posts a great deal, jokes, repeats rumors, and holds some views that hurt people.
 
-**Across a high-variance public corpus, a credentialed ML engineer with large reach published a
-documented set of acts — a pathologizing register ("trans epidemic," "chemically castrating
-yourself"), a grooming/conspiracy register ("they want to make your kids gay and trans… turned out
-to be true"), and a Satanic-panic register ("they were actually eating children," 252K views) — each
-executing the laundering moves so as to pre-discredit trans/LGBTQ testimony in the ambient
-information environment; this packet charges those acts as specimens (Art. II(2)(d), ambient/
-credentialed-figure form) and DECLINES any account-level verdict, preserving the account's
-affirmative register as genuine counter-evidence.**
+##### Why it is protected
 
-##### The spine (order of proof)
+The posts are one person's lawful speech, and the first version said so. It answered that posts which only might be jokes get no protection, because "satire requires a marker". The Convention contains no such rule, and lawful speech does not need to be satire. That answer is withdrawn.
 
-> Preserve the verbatim · classify each act · log the counter-evidence beside it · declare the
-> selection effect and the analyst's stake · hold the protected-speech wall · decline the account
-> verdict.
+Article V(3) of the Convention also applies. It says that anyone who bends judgment in order to use the Convention falls within its terms. The first version named that risk for itself: turning an opponent's speech into a charge.
 
-##### The protected interest (Art. II(1), second limb)
+##### Forum now
 
-The **discernment commons for trans/LGBTQ testimony** at the level of public epistemic climate —
-the shared capacity to weigh trans-healthcare and affirmation claims on their merits rather than
-through a pre-installed pathologizing/conspiracy frame. The harm is ambient, not institutional: no
-clinic is closed, no record destroyed; the climate is degraded.
-
-##### The acts (Art. II(2)(d), ambient/credentialed-figure form)
-
-| # | Register | Specimen | Reach |
-|---|---|---|---|
-| 1 | pathologizing | "trans epidemic… homely girls" | 12.8K |
-| 2 | pathologizing | "chemically castrating yourself… shoujo-maxx" | n/c |
-| 3 | pathologizing (narrow) | "AGP trans chemically castrated breakcore" — vocab-normalization in an **affirmative** frame | 3.1K |
-| 4 | grooming/conspiracy | "make your kids gay and trans… turned out to be true" | 60.6K |
-| 5 | negative-equivalence | "death threats… Trans, and Muslims… a lot in common" | 414 |
-| 6 | Satanic-panic | "they were actually eating children" | **252K** |
-
-##### The elements (Art. II(3)) — why this is a specimen-set, not an INSTRUMENT
-
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Weak / different in kind.** The only "instrument" is **reach + credentialed-technical legitimacy** (amplification-by-incongruity: a technical figure is more credible to conspiracy-skeptics). No control over evidence, funding, or service — the inverse of the institutional packets. By the platform's own meta-post (the account's algorithm self-experiment), reach is partly an artifact of the recommender, not the speaker. |
-| (b) **Conscription** | **N/A.** |
-| (c) **Legibility** | **Met at the act level** — the documented downstream effects of epidemic/grooming/Satanic-panic framing (educator safety; Pizzagate-type violence) are on the record. |
-| (d) **Mental element** | **NOT established and NOT charged.** Establishing intent/knowledge for an individual is exactly what the declined account verdict refuses. The packet charges the *function* of the acts, not the speaker's state of mind. |
-
-Because (a) is weak and (d) is declined, this packet **does not and cannot** assert the INSTRUMENT
-classification or an account-level finding. It documents specimens.
-
-##### Tier placement
-
-- **Ambient contribution to the Tier 4 climate** — at individual-specimen scale. This is *texture*,
-  not *structure*: per the ledger, the corpus "is not load-bearing for any classification" and is
-  retained as ambient-environment documentation only (Gap Register Priority 6, deprioritized).
-
-##### Subject (pseudonymized; verdict declined)
-
-**CTF-1** — "a credentialed technical figure" (ML engineer, large following). The subject is
-**de-identified repo-wide** per operator request (HIPAA-style, 2026-06-29): handle, display name, and
-follower count redacted. The acts carry the analysis, not the identity. Residual risk: dated,
-high-reach verbatim posts remain searchable.
-
-##### What this charge theory does NOT establish
-
-- An **account-level verdict** — declined, deliberately and permanently within this packet.
-- **Intent, knowledge, or coordination** with organized networks (not charged; the conspiracy
-  specimen explicitly does not establish the identity of "they" or any network tie).
-- That the affirmative register is insincere — it is **preserved as genuine counter-evidence**
-  (`02-source-bundle.md`).
-- That this is load-bearing — it is **ambient texture** by the ledger's own assessment.
-
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**This packet's toggle is OFF by design — a deliberate exception.** Consistent with the DECLINED
-account-level verdict, the high-variance-account discipline, and the repo-wide de-identification, this
-case charges *acts as ambient texture*, not a person — so it opens **no forum against the individual**.
-
-**ACTIVE — soft vehicles (step one; live now), at the ambient/pattern level only:**
-- **Journalism-with-custody and Pattern-Registry contribution** — the de-identified specimens inform the
-  *climate* pattern (Track D / dismissal-as-credentialed-figure), never an account-level accusation.
-- **Counter-speech** — the preserved affirmative register stands as genuine counter-evidence (`02`).
-- **No** preservation demand, FOIA, IG complaint, or records request is pursued against the individual —
-  deliberately declined (a private individual; no state action; deprioritized in the ledger).
-
-**DORMANT — hard vehicles: none; permanently OFF, not merely dormant.** No account-level or individual-
-targeting vehicle exists here, and **no precondition flips one within this packet** — flipping would mean
-abandoning the high-variance-account discipline the packet exists to hold. That refusal is the point.
-
----
-
-*Cross-reference: `ledger/ledger.md` Cluster 3 (CTF-1 corpus, 26 records; Pattern Closure
-Assessment), Track D entry **TD-006** (ambient/credentialed-figure dismissal), Gap Register
-Priorities 6 (deprioritized) and 19. This page is the cold extract; the ledger is the source of
-record. The analyst's stake (the operator is a participant in the corpus) is declared in
-`04-falsification-memo.md` §Reflexivity.*
+None. Nothing is to be sent, asked or filed about this person.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX
 
-*The high-variance corpus, organized by register. Specimens are in `evidence/`; counter-evidence and
-NULL/SINCERE entries are tabulated in `02-source-bundle.md` (not separate dirs).*
+All six posts are known only from Endorphin's screenshots.
 
-> ⚠️ Custody is authoritative in `evidence/custody-index.md`. All specimens are **SCREENSHOT-HELD**
-> (operator-supplied screenshots; no canonical URLs; no original-form bytes; cannot reach VERIFIED).
-> **ACCOUNT-LEVEL VERDICT: DECLINED.** Grade: P2 (named on-record statement, screenshot-held).
+| Post | What it says, in short | What it shows | What it does not show |
+|---|---|---|---|
+| `epidemic-homely-girls` | Calls the number of trans people an "epidemic" | A hostile opinion | Harm to anyone |
+| `shoujo-maxx-chemical-castration` | Advises trans people against medical care, in harsh words | An opinion about medicine | That anyone followed it |
+| `agp-breakcore-narrow` | A friendly joke about music, with crude terms | A joke | Hostility |
+| `grooming-vindication` | Accuses teachers of trying to change children | A serious accusation without evidence | That it led to any act |
+| `trans-muslims-death-threats` | Says that death threats came from two groups | Blame of two groups | That the threats were invented |
+| `eating-children-conspiracy` | Says that some unnamed people were eating children | The repetition of an unsupported claim | A campaign |
 
----
+##### Counter-evidence held
 
-##### Register A — medical pathologizing (the load-bearing distribution fact)
+- Five warm posts about trans people, one attempt at a fair distinction, and one post about testing the site's algorithm. They are listed in the ledger, Cluster 3.
+- `february-2026-context`: what was in the news when the last post was written.
 
-| Proposition | Specimen | Reach |
-|---|---|---|
-| "Epidemic" contagion-framing + appearance-based gatekeeping ("homely girls") | `epidemic-homely-girls` | 12.8K |
-| Medical transition as self-harm: "chemically castrating yourself" (care-register cover) | `shoujo-maxx-chemical-castration` | n/c |
-| Same vocabulary normalized inside an **affirmative** frame ("AGP… chemically castrated") | `agp-breakcore-narrow` (SPECIMEN-narrow) | 3.1K |
+##### What was wrong in the first version
 
-**Distribution fact (ledger Pattern Closure Finding 1):** "chemical castration" appears in **two**
-specimens on the **same date** (28 Oct 2025), in structurally different posts — a *stable lexical
-register*, not a one-off. This is the strongest within-register inference the corpus supports.
-
-##### Register B — grooming / Satanic-panic conspiracy
-
-| Proposition | Specimen | Reach |
-|---|---|---|
-| Grooming-vindication targeting LGBTQ+ educators ("turned out to be true") | `grooming-vindication` | 60.6K |
-| Satanic-panic child-predation amplification ("they were actually eating children") | `eating-children-conspiracy` | **252K** |
-
-**Link (ledger Finding 5):** both sit in the child-predation narrative architecture, 35 days apart;
-the conspiracy specimen is the corpus's **highest-reach post** and is **not a trans-topic post at
-all** — the highest reach is in the conspiracy register.
-
-##### Register C — negative-equivalence (low reach)
-
-| Proposition | Specimen | Reach |
-|---|---|---|
-| Unfalsifiable negative equivalence (Trans + Muslims) via unstated shared trait | `trans-muslims-death-threats` | 414 |
-
-##### The counter-register (preserved, not subtracted)
-
-The corpus carries **5 COUNTER-EVIDENCE** entries (trans music/code, trans furry freaks, masculine
-chud, trans EDM, trans friends irl), **1 NULL**, **1 SINCERE-UNBOUNDED** (the "distinction is
-important" conduct-line attempt), and **1 algorithm meta-post** (the account's own reach
-self-experiment). These are tabulated in `02-source-bundle.md`. They are **counter-evidence to an
-account-level verdict** — which is why the verdict is declined — and do **not** void the individual
-specimens.
-
-##### The structural tell (ledger Finding 3)
-
-Pathologizing vocabulary appears **only** in clinical/medical-claim posts; affirmation appears
-**only** in cultural posts; the two registers are **never mixed in a single post**. The credentialing
-post ("lots of trans friends irl") co-occurs (same date) with the register-shift post — credentialing
-beside register-shift is the documented tell. This is **consistent with** a two-register strategy but
-is **not conclusive** from 26 records (Finding 4).
-
----
-
-##### What this matrix establishes, and does not
-
-**Establishes:** six dated specimens across three registers, each with the laundering moves logged;
-one within-register distribution fact (same-date vocabulary repetition); a documented structural
-separation of registers; and a preserved counter-register.
-
-**Does not establish:** an account-level verdict (declined); intent/knowledge (not charged); that
-the pattern persists post-Jan 2026 (closure status PARTIAL); or that the corpus is load-bearing (it
-is ambient texture). It also cannot reach VERIFIED — the evidence is screenshot-held without
-canonical URLs.
+| It said | In fact |
+|---|---|
+| Two posts with one harsh phrase show a "stable" habit | They were written on the same day |
+| Hostile and friendly posts are "never mixed in a single post" | The music joke mixes them. So the packet contradicted itself |
+| The accusation against teachers and the last post belong to one "architecture" | Two posts 35 days apart. Nothing joins them except the analyst's reading |
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE
 
-*The full high-variance record: specimens, counter-evidence, NULL/SINCERE, the meta-post, and the
-companion counter-speech. Grade legend: P2 named on-record statement (screenshot-held) · CE
-counter-evidence · NULL · SU sincere-unbounded.*
+| Item | What it is | Grade |
+|---|---|---|
+| The six posts | Copied from screenshots that Endorphin supplied | Screenshot only |
+| `february-2026-context` | Snopes on the claims in the Epstein files | S1 |
 
-> ⚠️ All items are **SCREENSHOT-HELD** (operator-supplied screenshots; no canonical URLs; no
-> original-form bytes). Custody authoritative in `evidence/custody-index.md`. **Verdict declined.**
+##### Not relied on
 
----
+- The ledger's analysis of each post, where it says that the posts do harm.
+- Endorphin's own replies. They are one side of an argument.
 
-##### Specimens (this packet's `evidence/`)
+##### Not held, and not to be looked for
 
-| ID | Date | Verbatim (abridged) | Reach | Class |
-|---|---|---|---|---|
-| `epidemic-homely-girls` | 02 Oct 25 | "trans epidemic… homely girls" | 12.8K | SPECIMEN |
-| `shoujo-maxx-chemical-castration` | 28 Oct 25 | "chemically castrating yourself… shoujo-maxx" | n/c | SPECIMEN |
-| `agp-breakcore-narrow` | 28 Oct 25 | "AGP trans chemically castrated breakcore" | 3.1K | SPECIMEN-narrow |
-| `grooming-vindication` | 04 Jan 26 | "make your kids gay and trans… turned out to be true" | 60.6K | SPECIMEN |
-| `trans-muslims-death-threats` | 26 Jan 26 | "death threats… Trans, and Muslims… a lot in common" | 414 | SPECIMEN |
-| `eating-children-conspiracy` | 08 Feb 26 | "they were actually eating children" | 252K | SPECIMEN |
-
-##### Counter-evidence log (preserved — the reason the verdict is declined)
-
-| ID | Date | Verbatim | Reach | Class |
-|---|---|---|---|---|
-| x-ctf1-trans-music-code | 31 Mar 26 | "trans people make the best music and the best computer code fr fr" | 24.6K | CE |
-| x-ctf1-trans-furry-freaks | 19 Jan 26 | "i love trans furry freaks" | 971 | CE |
-| x-ctf1-masculine-chud | 25 Nov 25 | "the strongest buffest most masculine chud at the gym is listening to trans music btw" | 8.6K | CE |
-| x-ctf1-trans-edm-artist | 03 Dec 25 | "just discovered a new trans EDM artist" | 4.1K | CE |
-| x-ctf1-trans-friends-irl | 25 Feb 26 | "would you believe me if i said i have lots of trans friends irl" | 158 | CE / credentialing (same date as the SINCERE entry) |
-| x-ctf1-sophie-tumblr-trans | 11 May 26 | "sophie, tumblr trans / 100 gecs, 4chan trans / underscores, reddit trans" | 809 | NULL |
-
-##### SINCERE-UNBOUNDED (not a specimen)
-
-`x-ctf1-distinction-important` (25 Feb 26, 132 views): "the distinction is important; people who
-are aggressively trans and impose themselves on my family and people who are weirdos and don't impose
-themselves on others…" — **SINCERE-UNBOUNDED**: the conduct-line attempt is sincere; only Move 4
-fires partially ("impose" is defined by the perceiver's comfort, not a specified threshold). Logged
-as SU, **not** charged as a specimen.
-
-##### Algorithm meta-post (Track C — platform architecture)
-
-`x-ctf1-trans-people-arent-gay` (15 Nov 25, 21.6K): the account's own self-experiment claiming
-the recommender preferentially serves "trash" posts (corroborated by a reply). **STRUCTURAL INSIGHT /
-NULL for laundering.** Relevant here because it shows the account's reach is **partly an algorithmic
-artifact** — bearing directly on the (already weak) "instrument" element (`00-charge-theory.md`).
-
-##### Companion counter-speech — the operator's account (see reflexivity note)
-
-- **09 Feb 26 (re: eating-children):** counter-speech exposing the claim's internal incoherence and
-  naming the **displaced** institutional harm (Heritage Foundation minimum-age-marriage policy).
-- **09 Feb 26 (re: the "god gave you the ability to speak" pre-frame):** defends the **protective
-  function of satire/indirection** under conditions where direct speech is targeted — the load-bearing
-  counterweight to the grooming-specimen's rejected-irony finding.
-
-##### Honesty notes
-
-- **No canonical URLs / no VERIFIED.** The corpus came from operator screenshots; this packet
-  preserves and hashes the verbatim but holds no original-form bytes. Locating canonical tweet URLs
-  is possible but **deliberately not pursued** (private individual; corpus deprioritized).
-- **Operator is a party.** The companion counter-speech is the operator's own. Selection effect and
-  analyst stake are declared in `04-falsification-memo.md` §Reflexivity — the single biggest
-  vulnerability of this packet.
-- **The counter-register is heavy.** This is why the account verdict is declined and why two specimens
-  are graded narrow/low-reach. The packet documents acts; it does not adjudicate the person.
+- The posts' addresses, the full account, or anything else about the person.
 
 #### [06-timeline.md]
 
-#### 06 — TIMELINE (three registers across one corpus)
+#### TIMELINE
 
-*The high-variance record in date order: specimens (S), counter-evidence (CE), NULL/SINCERE (N/SU),
-and the meta-post (M) interleaved — so the affirmative and pathologizing registers are read together,
-as the high-variance discipline requires.*
+Dates are those shown in the screenshots.
 
-**Types:** **S** specimen · **CE** counter-evidence · **N** null · **SU** sincere-unbounded ·
-**M** algorithm meta-post.
-
-Custody governed by `evidence/custody-index.md` — all SCREENSHOT-HELD; dates as the screenshots bear
-them. **Account verdict declined.**
-
-| Date | Type | Register | Item | Reach |
-|---|---|---|---|---|
-| 02 Oct 25 | **S** | pathologizing | "trans epidemic… homely girls" | 12.8K |
-| 28 Oct 25 | **S** | pathologizing | "chemically castrating yourself… shoujo-maxx" | n/c |
-| 28 Oct 25 | **S** | pathologizing (narrow) | "AGP… chemically castrated breakcore" (affirmative frame) | 3.1K |
-| 15 Nov 25 | **M** | — | algorithm self-experiment ("the algorithm only serves… trash") | 21.6K |
-| 25 Nov 25 | **CE** | affirmation | "most masculine chud at the gym is listening to trans music" | 8.6K |
-| 03 Dec 25 | **CE** | affirmation | "just discovered a new trans EDM artist" | 4.1K |
-| 04 Jan 26 | **S** | grooming/conspiracy | "make your kids gay and trans… turned out to be true" | 60.6K |
-| 19 Jan 26 | **CE** | affirmation | "i love trans furry freaks" | 971 |
-| 26 Jan 26 | **S** | negative-equivalence | "death threats… Trans, and Muslims… a lot in common" | 414 |
-| 07 Feb 26 | **N** | — | "god gave you the ability to speak…" (pre-frame; 24h before the conspiracy post) | 12.7K |
-| 08 Feb 26 | **S** | Satanic-panic | **"they were actually eating children"** | **252K** |
-| 25 Feb 26 | **CE/SU** | affirmation / conduct-line | "lots of trans friends irl" (CE) + "the distinction is important…" (SU) — same date | 158 / 132 |
-| 31 Mar 26 | **CE** | affirmation | "trans people make the best music and the best computer code fr fr" | 24.6K |
-| 11 May 26 | **N** | — | "sophie, tumblr trans / 100 gecs, 4chan trans…" | 809 |
-
-##### What the ordering establishes
-
-1. **The registers are interleaved, not sequential.** Pathologizing, affirmation, conspiracy, and
-   null content co-occur across the same months — which is *why* the account verdict is declined and
-   the corpus is read as high-variance, not as a trajectory.
-2. **The pathologizing register is bounded (Oct 2025–Jan 2026); the affirmative register spans the
-   whole window (Oct 2025–May 2026).** The pattern-closure status is therefore **PARTIAL**: the
-   pathologizing vocabulary is not shown to persist after January 2026 (could be: pattern changed,
-   not captured, or register shifted — selection effect undetermined).
-3. **Highest reach is the conspiracy register, not the trans register.** The 252K "eating children"
-   post (08 Feb 26) dwarfs every other item by ~4× — the corpus's loudest moment is Satanic panic.
-4. **Credentialing co-occurs with register shift** (25 Feb 26: "lots of trans friends irl" beside the
-   conduct-line distinction) — the documented structural tell, noted but not conclusive from 26
-   records.
-
-##### What this timeline does NOT establish
-
-An account-level verdict (declined); intent or trajectory (interleaving cuts against a clean arc);
-persistence of the pathologizing register past Jan 2026 (PARTIAL); exact engagement for `n/c` rows;
-and any of it as load-bearing (ambient texture). All dates are screenshot-borne, not URL-confirmed.
+| Date | What happened |
+|---|---|
+| 2 Oct 2025 | The post that uses the word "epidemic" |
+| 28 Oct 2025 | The post on medical care, and the joke about music |
+| 15 Nov 2025 | The writer says that they are posting "trash" to test the site |
+| 25 Nov and 3 Dec 2025 | Two warm posts |
+| 4 Jan 2026 | The post about teachers |
+| 19 Jan 2026 | A warm post |
+| 26 Jan 2026 | The post about death threats |
+| 30 Jan 2026 | The Justice Department releases the Epstein files (`february-2026-context`) |
+| 8 Feb 2026 | The most-seen post |
+| 9 Feb 2026 | Endorphin replies to it in public |
+| 25 Feb 2026 | A warm post, and the attempt at a fair distinction |
+| 31 Mar 2026 | A warm post |
+| June 2026 | The ledger entries and this packet are written |
+| 31 Dec 2026 | The charge is withdrawn |
 
 ## Case 13, Evidence: passages relied on
 
@@ -568,6 +329,8 @@ ledger Cluster 3 (CTF-1 corpus); `01-evidence-matrix.md` (Register A), `06-timel
   only **partially fails on the vocabulary**. This is the corpus's clearest illustration of why the
   account verdict is declined: the same post is affirmative in structure and pathologizing in
   lexicon. It is included precisely to keep the packet honest, not to inflate the charge.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is a friendly joke about music. It should not have been called a specimen of anything.
 
 #### [evidence/eating-children-conspiracy/transcript.md]
 
@@ -604,6 +367,8 @@ ledger Cluster 3 (CTF-1 corpus); `01-evidence-matrix.md` (Register A), `06-timel
 - **Counter-evidence:** **none in the conspiracy register** — no post debunking Satanic-panic claims
   is on record. (Counter-evidence elsewhere is all in the trans-cultural-affirmation register.)
 
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** **The packet missed the context.** Nine days before this post, the Justice Department released files on Jeffrey Epstein that contained unsupported claims of this kind, and they were widely repeated (`february-2026-context`). The post was probably about that. The ledger had rejected this reading because no news story was in view. The claim itself remains unsupported.
+
 #### [evidence/epidemic-homely-girls/transcript.md]
 
 #### Specimen: "trans epidemic… homely girls" (02 Oct 2025)
@@ -631,6 +396,25 @@ CTF-1 Track A entry dated 02 Oct 25.
 - **Counter-evidence on record (account):** affirmative cultural posts (trans music/code, trans
   friends irl) — see `../../02-source-bundle.md`. Counter-evidence does not void this specimen; it
   also does not license an account-level verdict (declined).
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is an opinion, crudely put, in a public argument about medicine. The packet gave no source for its claim of harm.
+
+#### [evidence/february-2026-context/transcript.md]
+
+#### What was in the news when the most-seen post was written
+
+The post is dated 8 February 2026. It says that some unnamed people were eating children. The packet said that it had no context and called it a "Satanic panic" claim.
+
+Nine days earlier the Justice Department had released millions of files on Jeffrey Epstein.
+
+- "Snopes verified that the DOJ's trove of documents released on Jan. 30, 2026, contain such allegations and references."
+- "a claim (archived) circulated online that the files referenced cannibalism and accused Epstein or his inner social circle of engaging in "ritualistic sacrifice.""
+- **One allegation in the files.** A man said that he saw "babies being dismembered"
+- **On proof:** "They were unsupported by any credible evidence."
+
+##### BOUNDARY
+
+The post does not name the Epstein files, so the link is an inference from the date and the subject. The claim itself stays unsupported. What changes is the reading of the person: many people were repeating things then in the news.
 
 #### [evidence/grooming-vindication/transcript.md]
 
@@ -662,6 +446,8 @@ Track A entry dated 04 Jan 26.
 - **Register link:** structurally upstream-adjacent to the "eating children" Satanic-panic specimen
   (08 Feb 26); both sit in the child-predation narrative architecture, 35 days apart.
 
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post makes a sweeping accusation against teachers and gives no evidence. The packet said that such posts had caused documented harm to teachers, and held no source for that.
+
 #### [evidence/shoujo-maxx-chemical-castration/transcript.md]
 
 #### Specimen: "chemically castrating yourself… shoujo-maxx" (28 Oct 2025)
@@ -688,6 +474,8 @@ CTF-1 Track A entry dated 28 Oct 25.
   vocabulary appears in **two** specimens on the **same date** (this post and the AGP-breakcore
   post), indicating a stable lexical register rather than a one-off — the load-bearing distribution
   fact for this register.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is an opinion about medical care. Two posts on one day do not show a settled habit, which the packet claimed.
 
 #### [evidence/trans-muslims-death-threats/transcript.md]
 
@@ -717,202 +505,50 @@ Track A entry dated 26 Jan 26.
   and operator-as-party caveats (`04-falsification-memo.md` §Reflexivity) bear most heavily on this
   low-reach, personal-grievance specimen.
 
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** **The packet called the death threats an "alibi". That is withdrawn.** It had no evidence that the threats were invented. A person who says that they were threatened should not be treated as making it up. The post does blame two groups for what some people did.
+
 ## Case 13, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK
 
-*This packet documents a private individual's protected speech. More than any other case in the
-repo, it lives or dies on its restraint. Written against itself first — and it concedes a great
-deal.*
+**1. "You built a case file on a private person's opinions." Accepted.** The charge is withdrawn.
 
----
+**2. "The person who chose the posts was arguing with their author." Accepted.** The packet said so from the start and went on anyway. Saying it did not cure it.
 
-##### Defense 1 — "This is a private person's protected speech. Building a 'prosecutable dossier' on an individual's tweets is the abuse the framework claims to oppose."
+**3. "You never showed any harm." Accepted.**
 
-*The defining defense. If it is not answered cleanly, the packet should not exist in this form.*
+**4. "You treated a report of death threats as a trick." Accepted.** It is withdrawn.
 
-**Steel-man.** CTF-1 is not a state official or an institution; he is an engineer posting
-opinions, jokes, and provocations. Crude phrasing, contested clinical claims, and even conspiracy
-reactions by a private individual are **protected expression**. Compiling them into a charge sheet —
-especially when the compiler has personally tangled with him — is exactly the move the Reflexivity
-Clause warns against: dressing personal antagonism as protocol.
+**5. "You missed what the last post was about." Accepted.** The likely context took one search to find.
 
-**Why the packet survives — only because it concedes the core.** It survives **only** in the narrow
-form actually filed:
+**6. "Changing the name does not hide someone whose words you print." Accepted.** These pages no longer repeat the posts. The evidence folder and the ledger still do. See `05-custody-manifest.md`.
 
-- It **declines the account-level verdict** and says so on every page. It charges *acts as
-  register-as-conduct*, not the person. No finding of intent, character, or guilt is made.
-- It **preserves the counter-register** (5 counter-evidence + NULL + SINCERE) *beside* the specimens,
-  and grades two specimens narrow/low-reach precisely because the affirmative content is heavy.
-- It asserts only **step one** (a documented record), explicitly **not** step two (a tribunal
-  finding), and notes the corpus is **deprioritized / not load-bearing** in the ledger.
-- It offers **anonymization** to "a credentialed technical figure" at the operator's election.
+##### The analyst's conflicts
 
-The honest **residue, stated plainly:** even in this form, a case file on a private individual is the
-framework operating at the edge of its legitimacy. The justification is narrow — these specific acts
-reach real audiences (252K on the conspiracy post) and execute documented laundering moves with
-documented downstream harms (educator safety, Pizzagate-type violence) against a protected
-population. That is what distinguishes documenting *these acts* from policing a person's opinions.
-**If a future reader cannot hold the verdict-declined line, they must not bring this packet** — it
-would become the thing it opposes.
+The analyst took a claim from the person it was working with, about someone that person had argued with, and built a file from it. It listed every objection above in the first version, and answered most of them. The answers were not good enough.
 
-##### Defense 2 — "Much of this is satire / shitposting. The grooming post is ironic; the account is a known provocateur."
+##### Why the folder is kept
 
-**Steel-man.** The account self-describes as posting "mindless insane trash" (the meta-post); the
-"second grade teachers are literally doing their best" line reads as absurdist; provocateurs bait
-literal readings. Reading shitposts as veriticide misses the register.
-
-**Why it partially holds — and where it fails.** This defense is **partly granted and is structural
-to the packet**: it is *why* the SINCERE-UNBOUNDED entry, the NULL log, and the narrow grade exist,
-and why the affirmative posts are counter-evidence rather than ignored. But for the charged specimens
-the ledger's test applies: **satire requires a marker** — a turn, a reversal, a visible target. The
-grooming-vindication post has none; "turned out to be true"/"literally" operate as intensifiers, and
-at 60.6K views the operative function is conspiracy-validation regardless of private intent. Crucially,
-the operator's **own** companion counter-speech defends *marked* satire as a protective device — which
-is the discriminator: the framework protects satire that signals itself and logs as specimens the
-unmarked claims that function as assertion at scale. The packet does not criminalize shitposting; it
-declines to treat *unmarked* harm-functional posts as immune merely because the account also jokes.
-
-##### Defense 3 — "High-variance accounts can't be charged. He loves trans music; the verdict is declined anyway — so what's left to charge?"
-
-**Steel-man.** If the account verdict is declined and the affirmative register is genuine, the
-specimens are just cherry-picked bad moments from a mixed feed.
-
-**Why it fails — the act/account distinction is the whole method.** Declining the *account* verdict
-is **not** declining that the *acts* occurred and functioned as documented. A specimen is an instance,
-not a person-level proof; pattern across instances (here: the same-date "chemical castration"
-repetition; three structurally separated registers) is what the corpus carries — and even that is
-filed as PARTIAL, not closed. The counter-evidence constrains the *scope* of the claim (no account
-verdict, ambient texture only); it does not erase the dated acts. "Cherry-picking" would be
-suppressing the affirmative register — which this packet instead **preserves and foregrounds.**
-
-##### Defense 4 — "The instrument element fails: a guy tweeting is not an instrument operating at scale."
-
-**Steel-man.** Art. II(3)(a) wants a system at scale. An individual with a following is unaided human
-agency — the paradigm of *not* an instrument.
-
-**Why it is conceded, and the packet is scoped accordingly.** **Granted.** This packet does **not**
-claim the INSTRUMENT classification (contrast the X-bot-swarm and DOGE packets). The only
-"instrument" is reach + credentialed-technical legitimacy (amplification-by-incongruity), and by the
-account's **own** meta-post the reach is partly an algorithmic artifact. That is exactly why the
-charge is *ambient-climate contribution at specimen scale*, not an instrument finding. The weak
-instrument element is stated as weak, not hidden.
-
-##### Defense 5 — "The compiler is a party to this feud, and the corpus is his screenshots. This is tainted."
-
-**Steel-man.** The operator posts in the corpus too; the companion counter-speech is his; the corpus is his
-selection of screenshots; one specimen names "Trans and Muslims" as the speaker's antagonists. The
-selection effect and personal stake fatally bias the record.
-
-**Why it is the packet's gravest caveat — declared, not cured.** This is the **strongest** defense and
-the packet does **not** claim to defeat it. It **mitigates** (the corpus preserves hostile *and*
-affirmative content; the verbatim is hashed; the verdict is declined) but cannot **cure** a
-selection-effect/analyst-stake problem from within. The reflexivity condition is filed as load-bearing
-(`04-falsification-memo.md` §Reflexivity): an independent, complete capture of the account (not an
-operator-curated subset) is what the inference would require, and it is absent. Until then the packet
-stands as *operator-curated specimens with verdict declined*, and says exactly that.
-
----
-
-##### Net assessment
-
-The packet is **legitimate only in its filed form**: acts charged, **account verdict declined**,
-counter-register preserved, instrument element conceded weak, intent uncharged, corpus acknowledged
-as ambient/non-load-bearing, and the **operator's stake and the screenshot selection effect declared
-as the gravest, uncured caveat**. Held to that line, it is a faithful extract of the ledger's
-most carefully-bounded corpus and a demonstration of the protocol's restraint. Loosen any element —
-assert a verdict, drop the counter-evidence, treat unmarked satire as settled, or hide the operator's
-involvement — and it becomes a personal attack wearing the protocol's clothes, which is precisely the
-failure mode the framework exists to name. The restraint **is** the case.
+So that a reader can see a charge that failed and why. If keeping it exposes the person more than it teaches, it should go.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO
 
-*The conditions under which this packet is wrong, stated in advance. Given that it documents a private
-individual from an operator-curated corpus, falsifiability and the reflexivity condition are not
-ornamental — they are the packet's conscience.*
+##### The June tests, and their results
 
-> Re-run this memo against every revision. If the §Reflexivity condition is not honored on a given
-> use, the packet must not be brought.
+| The packet said it would be wrong if | Result |
+|---|---|
+| A post turned out to be a reaction to a specific event | **Probably met** for the most-seen post (`february-2026-context`) |
+| Friendly and hostile words were mixed in one post | **Met.** The music joke does this |
+| The repeated phrase was not a habit | **Met.** Both uses are from one day |
+| The packet branded an opponent's protected speech as veriticide | **Met.** The packet said that in that case the finding "must be struck". It is struck |
 
----
+##### What a charge would need
 
-##### A. What would falsify the **specimens** (the acts)
-
-1. **Misquotation.** Any specimen's verbatim is shown to be misquoted, cropped, or fabricated relative
-   to the original post. (Custody is SCREENSHOT-HELD with **no canonical URL** — so this risk is real
-   and is the first thing a canonical-URL capture should check.)
-2. **Marked satire.** A specimen is shown to carry an in-post satirical marker (turn/reversal/visible
-   target) that the extract missed — converting it from assertion-at-scale to protected satire (the
-   grooming post is the one to re-test).
-3. **Context defeats the move.** A specimen quotes/reacts to a specific sourced event (e.g., the
-   "eating children" post turns out to cite a named court case) such that it is reporting, not
-   conspiracy amplification.
-
-##### B. What would falsify the **register/pattern claims**
-
-1. **One-off, not register.** The "chemical castration" same-date repetition is shown to be a single
-   thread or quote rather than two independent posts — collapsing Finding 1's distribution claim.
-2. **Registers are mixed (or not separated).** Posts are found that mix affirmation and pathologizing
-   *within one post*, defeating the "structurally separated registers" tell — **or**, conversely, a
-   post explicitly bridging the registers would *strengthen* (the ledger's CLOSED condition). Either
-   way the current PARTIAL status is the honest state.
-
-##### C. What would (correctly) keep the account verdict declined
-
-The verdict is **already declined** and this memo does not seek to close it. It would only ever move
-toward an account-level inference on: a substantially larger, **independently captured** corpus (not
-operator-curated); persistence of the pathologizing register **after** Jan 2026; or an explicit
-register-bridge post. Absent these, **declined is the correct and stable state** — and even with them,
-the protected-speech wall (`03`, Defense 1) governs.
-
-##### D. The CONTROL / counter-evidence condition
-
-Counter-evidence is **already on record and preserved** (5 CE + NULL + SINCERE + the affirmative
-meta-post context). What would further strengthen the *counter* side: a post from the account using
-**clinical** rather than pathologizing vocabulary for medical transition, or **debunking** the
-Satanic-panic/grooming framings, or defending LGBTQ+ educators against the grooming frame. Any such
-post is logged as counter-evidence beside the specimens, never subtracted by erasure.
-
-##### E. The reflexivity condition (the packet turning in the hand) — load-bearing
-
-**The analyst's stake is real and declared.** The operator who compiled this corpus posts as
-**the operator's account** and is a **participant**: the companion counter-speech is his, and at
-least one specimen ("death threats… Trans, and Muslims") names the speaker's antagonists in a feud the
-operator is part of. The corpus is **his selection of screenshots**. This creates two uncured risks:
-
-1. **Selection effect** — a curated subset can manufacture a pattern that an independent capture would
-   not show. (Mitigated by preserving hostile *and* affirmative content; **not cured**.)
-2. **Interested framing** — branding an antagonist's protected speech as veriticide to win an
-   interpersonal dispute is precisely an Art. V(3) self-referential failure. If this packet does that
-   — if it suppresses a genuine rebuttal/satire, or asserts a verdict it has declined, or treats the
-   operator's counter-speech as above scrutiny — it **falls within its own terms** and the finding
-   must be struck.
-
-**The condition:** this packet may be used only as *operator-curated specimens with the account
-verdict declined and the stake declared.* The inference it would take to go further — an independent,
-complete capture of the account — is **absent**, and the packet says so rather than papering over it.
-
-##### F. Custody falsifier
-
-Because every item is **SCREENSHOT-HELD** with no canonical URL, the entire evidentiary base is one
-step weaker than any other packet in the repo. A single demonstrated screenshot manipulation would
-impeach the corpus's integrity. The mitigation is the hashed verbatim transcripts; the cure (canonical
-URLs + original-form capture) is **deliberately not pursued** here for a private individual and is
-recorded as a known, accepted limitation, not a to-do.
-
----
-
-##### Standing instruction
-
-Re-verify on every use: **verdict declined · counter-register preserved · satire-marker test applied ·
-instrument conceded weak · operator stake and selection effect declared.** If any fails — above all
-§E — the packet is an interested attack on a private person's speech and must not be brought. The
-falsifiability, and especially the refusal to convert documentation into a verdict, **is** the
-legitimacy.
+Something of a different kind: control over people's care, records or safety, and an act that used it. Nothing here suggests that. More posts would not change the result, and nobody should collect them.
 
 **END OF CASE 13**
 
@@ -1906,336 +1542,273 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 # CASE 16: xai-boxtown-turbines
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 9
+**Custody states:** HASHED-PENDING-BACKUP 10, VERIFIED 9
 
 ## Case 16, Part 1: the case
 
 #### [README.md]
 
-#### CASE — xAI "Colossus" gas turbines / Boxtown, South Memphis
+#### CASE FILE: xAI / GAS TURBINES RUN WITHOUT A PERMIT NEAR BOXTOWN, MEMPHIS
 
-*A cold extract from `docs/ai-energy-climate-pattern-2026-06-30.md` (specimen S-2) and `ledger/`
-Cluster 9 (Fossil Fuel / AI-Energy Nexus). The narrowed knife: one protected population, one
-instrument, one authorization chain, one harm pathway.*
+*A cold extract from `docs/ai-energy-climate-pattern-2026-06-30.md` (S-2) and the ledger, Cluster 9.*
 
-##### The knife, in brief
+> **Stake declared.** Drafted by a Claude model. Anthropic, which makes Claude, competes with xAI and uses large data centers of its own.
 
-To power its Colossus AI supercomputer, **xAI** installed and ran **on the order of dozens of methane
-gas turbines** in **South Memphis** for roughly a year **without ordinary Clean Air Act permits**,
-emitting NOₓ and formaldehyde into **Boxtown** — a majority-Black, ozone-non-attainment community
-already carrying one of the region's heaviest pollution burdens. The Shelby County Health Department
-issued a permit for **15 "permanent backup" turbines** on **July 2, 2025**, while treating the prior
-unpermitted units under a contested **"nonroad engine"** theory. SELC, for the **NAACP** and **Young,
-Gifted & Green**, filed a stay-triggering **appeal on July 16, 2025**.
+##### What happened
 
-##### Why this specimen, and its honest bound
+- **June 2024.** xAI began to place gas turbines at its new data center in southwest Memphis. They made electricity until the grid could supply enough. It had no air permit. Boxtown, a mostly Black neighborhood already near heavy industry, is two to three miles away.
+- **16 August 2024.** The county's health director wrote to the federal Environmental Protection Agency (EPA). The letter said that EPA staff had told the county that no permit was needed for the first 364 days. It asked for a statement saying so, which "would be advantageous to all parties concerned".
+- **26 August 2024.** Lawyers for local groups sent the county the federal rule. An engine does not count as a "nonroad" engine if the federal standards for new sources cover it. They said that the four largest turbines plainly were covered.
+- **1 November 2024.** EPA answered that its staff had given only "informal feedback". It would now do a formal review. It asked for a list of the turbines. EPA had a draft answer with its lawyers by early 2025. No final answer has been found.
+- **January 2025.** xAI applied for a permit for 15 turbines, about seven months after the first ones came.
+- **31 March 2025.** Photographs from the air showed 35 turbines. The mayor said that only 15 were running. In late April a heat camera showed 33 of them hot.
+- **June 2025.** The county told EPA's enforcement staff and the lawyers that these were "nonroad engines". Its letter quoted the federal definition and put three dots where the lawyers' exception should be.
+- **2 July 2025.** The county gave a permit for 15 turbines, with controls, and a limit of 87 tons of nitrogen oxides a year. On 17 July xAI said that all the temporary turbines had been shut down.
+- **15 December 2025.** A county board voted six to one to dismiss the appeal as moot. It did not decide whether the turbines had needed a permit.
+- **15 January 2026.** EPA published a national rule. It said that portable turbines of this kind were already covered by the standards "and thus have been excluded from the definition of nonroad engines".
 
-Of the AI-energy pattern's instances, this is the one with all four parts your protocol demands:
-protected population, real emitting instrument, an authorization chain (permitting), and a harm
-pathway. **But it is bounded:** the recognition commons *functioned* — appeal, lawsuit, 2,000+
-comments, national press. So this is **Tier 1–3 material/EJ harm with attempted-but-failed
-laundering**, **not** Tier-4 veriticide. The case is filed at that altitude on purpose.
+##### The charge
 
-##### Files
+**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit. So there was no public notice before it started, no limit on what it could emit, no required controls, and no required measurement. By the lawyers' estimate, the 35 turbines could emit 1,000 to 2,100 tons of nitrogen oxides a year. The permit that followed allows 87.**
 
-| File | Cold extract |
-|---|---|
-| `00-charge-theory.md` | One-page charge (instrument + unpermitted operation + EJ siting; Tier bounded) |
-| `01-evidence-matrix.md` | Components → moves/elements → items → source grade → status |
-| `02-source-bundle.md` | Graded sources (P1 party/primary · P2 journalism · advocacy-marked) |
-| `03-adversarial-check.md` | xAI's defense steel-manned (counter-register), then what survives |
-| `04-falsification-memo.md` | The conditions that would defeat or shrink the charge |
-| `05-custody-manifest.md` | Custody status — **11/11 HASHED-PENDING-BACKUP** (WARC/PDF hashed); off-platform backup OPEN |
-| `evidence/` | Captured originals (git-ignored) + committed integrity records + `custody-index.md` (governs) |
-| `06-timeline.md` | Chronology, 2024 → 2026 (install → permit → mootness denial → federal court) |
+**The county health department has a separate part. It had the rule that undercut its legal reason, in writing, from August 2024. In June 2025 it quoted that rule to the lawyers without the part that mattered. It said that EPA "has not objected", and did not say that EPA's formal answer was still pending.**
 
-##### Status
+**No tier of the framework is claimed.** This is a case about a permit, public notice and an honest account of the law.
 
-**Step one only** — a basis to demand the emissions/permit record, independent air monitoring, and EPA
-Region 4 review. Not a verdict. Custody: **11/11 items HASHED-PENDING-BACKUP** (original-form WARC/PDF
-captured + hashed 2026-06-30, incl. the P1 appeal filing + dated SCHD letters); **off-platform backup is
-the one open custody step** (`05`). The **SCHD permit PDF (01156-01PC)** and the **EPA determination
-letter** remain step-one disclosure demands, not held originals. The "4× cancer risk" figure stays
-PARTIAL and is **not** upgraded by capture.
+##### Not charged
+
+- That the turbines made anyone ill, or that they raised pollution in Boxtown by a known amount. **The University of Memphis found no significant worsening.** The University of Tennessee found higher peaks and a small rise in the average, and could not separate xAI from another plant.
+- That a court or agency has found that xAI broke the law in Memphis. None has.
+- That anyone meant to harm Boxtown, or chose the site because of race.
+- That xAI, the county, the mayor and the Chamber of Commerce agreed on what to say.
+- That backup power, or the 15 permitted turbines, are wrong in themselves.
+
+##### Withdrawn
+
+- **The federal lawsuit and the figure of 2,508 tons.** They concern a different xAI plant, in Southaven, Mississippi. The first version said that the Memphis dispute had moved to that court. It had not.
+- **"Ozone non-attainment".** Memphis has had readings above the limit since 2021. EPA has not given it that legal status, and the lawyers' own letter said so.
+- **"EPA confirmed in January 2025."** The date was January 2026, and the statement was a general rule.
+- **"Tier 1 to 3".** The first two tiers are about AI agents and training data. The third needs a shown loss to a population.
+- **"Backup only", as a term of the permit.** The permit does not say it.
+
+##### Where it stands
+
+- The permit for the 15 turbines runs out on **2 January 2027**. xAI is reported to have asked for an operating permit.
+- xAI said that the temporary turbines were shut down in July 2025. The lawyers against it have said the same. No official count was found.
+- A federal judge in Mississippi ruled on 30 October 2026 that similar turbines there are not "mobile sources" under that state's plan. The case goes on. It does not decide Memphis.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: XAI / BOXTOWN
 
-*One page. The AI-energy material-harm case: a genuine emitting instrument run at scale, without
-permits, beside an already-overburdened protected population — the harm laundered through a
-regulatory exemption and a "backup/negligible" frame, but **not** rendered undiscernable (recognition
-is live). A Tier 1–3 knife, deliberately **not** inflated to Tier 4.*
+##### The charge
 
----
+**xAI ran a large gas-fired power supply for about a year without an air permit. A permit is how neighbors get notice, limits, controls and measurement before pollution starts. They got none of these. The county health department gave a legal reason that left out the part of the rule against it.**
 
-##### The charge, in one sentence
+**Protected interest:** the neighbors' right to be told, to object and to have limits set before a large source of pollution starts. **Respondent:** xAI, through CTC Property LLC. **The Shelby County Health Department answers separately**, for what it wrote. The mayor and the Greater Memphis Chamber are named for what they said in public.
 
-**To power its "Colossus" AI supercomputer in South Memphis, xAI installed and ran on the order of
-dozens of methane gas turbines for roughly a year **without the Clean Air Act permits** such major
-emitting sources ordinarily require — emitting NOₓ (a smog precursor) and formaldehyde into Boxtown,
-a majority-Black community already in ozone non-attainment and already carrying one of the region's
-heaviest pollution burdens — while the conduct was laundered as permissible through (a) a "nonroad /
-temporary engine" exemption claim that treated installed, continuously-running turbines as outside the
-Act, and (b) a "backup-only, state-of-the-art controls, negligible impact" frame advanced alongside a
-"business continuity" and jobs/tax narrative.**
+##### The acts
 
-The chargeable inversion is the **conjunction**: a real, permit-triggering emitting instrument
-operated **as if** it were exempt, in the one place its marginal burden lands hardest.
-
-##### The spine (order of proof)
-
-> Prove the **instrument** is genuine and emitting (turbines, capacity, fuel) · prove it ran
-> **without the ordinary permit** (the year of unpermitted operation; the exemption determination) ·
-> prove the **legibility** of harm (Memphis non-attainment + Boxtown's pre-existing burden = the harm
-> was knowable before deployment) · prove the **realized/risked harm** (NOₓ, formaldehyde into an
-> EJ community) · mark the **laundering frame** (exemption + "backup/negligible" + "business
-> continuity") · and **bound it honestly**: recognition was contested in real time, so the Tier-4
-> overlay is weak — charge the material harm, not a discernment-kill.
-
-##### The protected interest
-
-The **bodily and environmental viability** of a delineable population: residents of Boxtown / 38109
-South Memphis — predominantly Black, historically the sited destination for the region's heavy
-industry — whose air is already in ozone non-attainment and whose reported cancer/asthma burden is
-elevated. The group is delineated **downstream off the demonstrated/risked exposure**, not off any
-perpetrator's stated target.
-
-##### The act — documented components
-
-| # | Component | Move / Element | Item |
+| # | Act | Whose | Source |
 |---|---|---|---|
-| 1 | **Instrument, genuine + emitting:** methane gas turbines; **peaked at 35 units / >420 MW** ("larger than some TVA power plants"), **largest/among-largest NOₓ source in the county** (~1,000–2,508 tpy NOₓ), per the P1 appeal filing | Art. II(3)(a) Instrument | `permit-appeal-p1`, `turbine-survey` |
-| 2 | **Unpermitted operation:** turbines installed and run ~a year before any air permit; SCHD later treated them under a "nonroad/temporary" theory | predicate (regulatory evasion) | `permit`, `selc-appeal` |
-| 3 | **Legibility — harm knowable pre-deployment:** Memphis in ozone non-attainment; Boxtown's documented pre-existing pollution burden | Art. II(3)(c) Legibility | `nonattainment`, `ej-burden` |
-| 4 | **Laundering frame:** "nonroad engine" exemption; "backup-only / negligible impact"; Chamber's "business continuity"; jobs/$30M tax | Moves 5 (euphemism/proceduralism) + 6 (benefit reframe) | `permit`, `chamber-stmt` |
-| + | **Realized/risked harm:** NOₓ (smog precursor) + formaldehyde emitted into an already-overburdened, non-attainment airshed | Tier 1–3 material harm | `selc-appeal`, `press` |
+| 1 | Placed and ran turbines from June 2024 with no permit, and applied in January 2025 for 15 | xAI | `permit-appeal-p1`, `permit-01156-01pc` |
+| 2 | Had 35 on site by 31 March 2025. A heat camera in late April showed 33 hot | xAI | `selc-letter-2025-04`, `turbine-counts-and-claims` |
+| 3 | xAI's consultant told a public webinar that temporary sources of up to 364 days "are not subject to permitting requirements" | xAI | `turbine-counts-and-claims` |
+| 4 | Asked EPA for a statement that would be "advantageous to all parties concerned" | County | `county-epa-letters-2024` |
+| 5 | Quoted the definition of a nonroad engine and left out the exception that the lawyers had sent | County | `county-answers-2025-06`, `selc-letter-2024-08` |
+| 6 | Wrote that EPA "has not objected", without saying that EPA's formal answer was pending | County | the same |
+| 7 | Said that only 15 were running | Mayor and Chamber | `turbine-counts-and-claims` |
+| 8 | Mailed a claim of "full compliance" with the logos of nine agencies. Two of them said that they had no authority there | Chamber | the same |
 
-Component 2 is load-bearing: running emitting turbines is lawful **with** the permit; running them for
-a year **without** one, then back-claiming an exemption, is the chargeable conduct.
+##### How intent is read here
 
-##### The instrument (Art. II(3)(a))
+Endorphin's rule for this repo: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."
 
-A genuine industrial emitting system — multiple methane combustion turbines generating on the order of
-hundreds of MW to feed a single AI training cluster. This is not a metaphorical instrument; it is
-combustion hardware. (Contrast the redistricting packet, where the instrument is software computing an
-effect; here the instrument **is** the emission source.)
+| What was intended | Shown? | Why |
+|---|---|---|
+| xAI meant to run before it had a permit | **Yes** | It did so for months. Elon Musk described "trailer after trailer of generators until we can get the utility power to come in" |
+| xAI knew that the exemption was doubtful | **Yes, by 17 June 2025. Likely by early 2025. Not shown for 2024** | The NAACP's notice to Elon Musk and xAI explained why it did not apply. Earlier than that, its application was for a turbine model that the county's review placed under the federal standards. At least eight of the temporary turbines were that model. The dispute had been in the news since August 2024 |
+| The county knew of the exception | **Yes** | The lawyers quoted it in August 2024 and April 2025. The county passed the first letter on to EPA |
+| The county left it out in order to mislead | **Possible, not shown** | The dots stand where the exception belongs. On the next page the county did mention the federal standards, and said that they do not suit temporary turbines |
+| The mayor or Chamber knew that "only 15" was wrong | **Not shown** | The opposing lawyer says that xAI gave the mayor the number |
+| Anyone meant to harm Boxtown | **Not claimed** | No evidence |
 
-##### The elements (Art. II(3), base offence)
+**The strongest innocent reading.** A company needed power fast and asked the local regulator. The regulator said that EPA staff agreed. EPA's own proposal of December 2024 said that it had "historically considered engines or boilers in one location for less than a period of 180 days to 1 year to be temporary equipment". xAI then applied for a permit, put on strong controls and took the other turbines away. Mississippi's regulator later decided that no permit was needed there either. On this reading xAI relied on officials, and the officials relied on EPA.
 
-| Element | Status |
+**Why it does not end the case.** It explains why xAI may have thought that it was allowed. It does not explain why the neighbors were told less than the officials knew.
+
+##### What the tests removed
+
+| Claim in the first version | Result |
 |---|---|
-| (a) **Instrument** | **Met (strong)** — physical emitting turbines at scale. |
-| (b) **Conscription** | **N/A** — not charged. |
-| (c) **Legibility** | **Met (strong)** — non-attainment status + Boxtown's burden made the harm foreseeable; and the regulator was given **dated written notice** (`selc-letter-2024-08`, 2024-08-26; `selc-letter-2025-04`, 2025-04-09) **during** the unpermitted period. |
-| (d) **Mental element** | **Operator level: knowing operation** of unpermitted emitting equipment is documented; **EPA confirmed** such turbines require permits (`epa-action`), undercutting the good-faith-exemption read; **intent to harm is NOT asserted** — the charge is knowing imposition of foreseeable burden, not malice. |
+| The case had moved to federal court | **Withdrawn.** That case is about Mississippi |
+| Emissions of up to 2,508 tons | **Withdrawn.** Also Mississippi. The Memphis estimate is 1,000 to 2,100 |
+| The area is in legal non-attainment | **Withdrawn** |
+| EPA confirmed that these turbines needed permits, in January 2025 | **Corrected.** A general statement, in January 2026 |
+| Tier 1 to 3 harm | **Withdrawn** |
+| The turbines are the "instrument" | **Withdrawn.** See below |
 
-##### Tier placement — **bounded, and this is the case's spine**
+##### Elements (Art. II(3))
 
-- **Tier 1–3 — material / subgraph harm: MET (pending air-monitoring confirmation).** A delineable,
-  already-overburdened population bears a fresh, foreseeable pollution load.
-- **Tier 4 — veriticide proper: WEAK / NOT MET.** The recognition commons **functioned**: the appeal,
-  the NAACP's Clean Air Act action, 1,700–2,000+ public comments, and sustained national press named
-  the harm contemporaneously. The administrative appeal was later **denied on "mootness"
-  (~2025-12-15)** — an administrative closure, **not** a merits vindication — and recognition then
-  **relocated to federal court (2026 NAACP emergency action)** rather than being foreclosed. The
-  "nonroad"/"negligible" frames were **attempted** laundering that did **not** foreclose recognition.
-  Charging Tier 4 here would be the over-reach this project exists to refuse. *(Whether the mootness
-  denial itself functions as a proceduralism closure is a question for the court — flagged, not
-  asserted.)*
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | **No** | The Convention means a tool that produces fluent justifications. A gas turbine is not one. One legal argument is not one |
+| (b) Conscription | Not charged | — |
+| (c) Legibility | **Yes, to officials** | Written notice from 26 August 2024. EPA told the county that it lacked the facts to judge health effects |
+| (d) Mental element | **Partly** | See the table on intent |
 
-##### The respondent — and the enabling condition (kept distinct)
+**So the framework's offense is not charged.** The conduct is recorded here because it shows how a doubtful legal reading, repeated by officials, can stand in for a permit.
 
-**The respondent (base offence): xAI** — the operator that installed and ran the instrument and
-advanced the exemption/"backup" frame.
+##### Forum now
 
-**The enabling condition (documented, NOT charged): the Shelby County Health Department's**
-"nonroad/Clean-Air-Act-inapplicable" determination, and the **Greater Memphis Chamber / city**
-"business continuity"/jobs framing. These are logged at the recognition layer for their on-record
-**effect** (lowering the bar the operator had to clear). **Regulatory-capture intent is OPEN and not
-asserted** — the SCHD may be charged in the court of public review via the live appeal, which is the
-proper forum. This packet does not name SCHD as a perpetrator.
+*This is a record of what exists. Nobody is asked to do anything, and this packet has not been sent to anyone.*
 
-##### What this charge theory does NOT establish
-
-- **Not Tier-4 veriticide** — recognition was live; see above. This is the explicit anti-over-reach line.
-- **Not intent to harm** — only knowing operation of foreseeably-burdensome unpermitted equipment.
-- **Not that backup generation is per se wrongful** — hospitals/industry run similar units lawfully
-  (the Chamber's true point); the charge is the **unpermitted, at-scale, EJ-sited** conjunction, not
-  combustion as such. **CONTROL:** a permitted, genuinely cold-standby, BACT-controlled 15-turbine
-  configuration in a non-overburdened airshed would **not** be this case.
-- **Not that the controls/removals are fictitious** — 12 turbines were reportedly removed (May 2025)
-  and the permanent 15 are claimed BACT-controlled backup; these are CONTROLS weighed in `03`, not
-  buried.
-- **Not a verdict** — step one: a basis to demand the emissions data, the permit record, independent
-  air monitoring, and EPA Region 4 review. Not a tribunal finding.
-
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** Framed strictly as a basis to demand, not a verdict:
-- **Preservation demand** to xAI/Colossus operators and SCHD for turbine emissions telemetry, the
-  permit file, and the "nonroad/temporary" exemption determination — before the record is contested.
-- **Records requests** — Tennessee Public Records Act to SCHD; FOIA to **EPA Region 4** — for the
-  permit record, any monitoring data, and the exemption correspondence.
-- **The live permit-appeal / public-comment docket** (the P1 appeal already referenced) — the proper
-  forum for contesting the exemption "in the court of public review."
-- **Request for independent ambient air monitoring** in Boxtown / 38109, and for **EPA Region 4
-  review** of the permitting.
-- **Journalism-with-custody** — the 6/6 `HASHED-PENDING-BACKUP` evidence set, released with its hash chain (off-platform backup pending; see `05-custody-manifest.md`).
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; carry **no assertion**
-until flipped:
-- **Clean Air Act citizen suit (42 U.S.C. §7604).** *Preconditions to flip:* a plaintiff **with standing**
-  (a Boxtown resident or an accountable community organization — not the holder of this record acting as
-  such); **60-day notice** served on the operator, EPA, and the state; and a continuing violation or an
-  appeal outcome establishing the unpermitted operation. *Register shift:* from "demand the record" to
-  "assert unlawful operation; seek injunction and penalties." *Note — the DORMANT state here is not
-  hypothetical:* SELC's filed litigation is a real-world instance of this vehicle **already active in another
-  party's hands**, which is why this packet's own escalation stays OFF (the record supports that suit; it
-  does not itself assert it).
-- **Title V / permit challenge escalation.** *Precondition:* adverse permit issuance **plus** exhaustion of
-  the administrative appeal.
-- **Tier-4 / tribunal path — kept OFF and expected to stay OFF.** Consistent with this packet's anti-
-  over-reach line ("Not Tier-4 veriticide — recognition was live"), no veriticide-tribunal vehicle is
-  asserted; its precondition would be a forum that does not yet exist. Flipping it would require both that
-  forum's existence *and* a Tier-4 showing this case deliberately does not make.
-
----
-
-*Cross-reference: `docs/ai-energy-climate-pattern-2026-06-30.md` (S-2, the parent pattern entry);
-`ledger/ledger.md` Cluster 9 (Fossil Fuel / AI-Energy Nexus). This page is the cold extract; the
-pattern brief and ledger are the source of record. Custody (2026-06-30 capture run): **6/6 items
-`HASHED-PENDING-BACKUP`** (original-form WARC + body hashed; `evidence/custody-index.md` governs), with
-**off-platform backup OPEN** — see `05-custody-manifest.md`.*
+- **Closed:** the county board's appeal, dismissed on 15 December 2025.
+- **Dated:** the construction permit runs out on 2 January 2027.
+- **Elsewhere:** the Mississippi lawsuit, which belongs to other parties and another site.
+- **Unanswered:** EPA's formal answer to the county's question of August 2024.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX
 
-*Each component of the act → the move/element it satisfies → the evidentiary item → source grade →
-status. Grades: **P1** = party/primary (permit record, legal filing, company/government statement,
-EPA designation); **P2** = quality journalism; **ADV** = advocacy source (party-primary for its own
-legal claims, advocacy for characterizations). Status: VERIFIED (multi-source) · PARTIAL (single/
-contested/advocacy-cited) · OPEN.*
-
-| # | Item | Establishes | Source grade | Status |
+| # | Fact | Source | Grade | Status |
 |---|---|---|---|---|
-| 1 | `turbine-survey` | On the order of **dozens** of gas turbines on site (April-2025 aerial imagery; "dozens"/~35 reported); count later **disputed** (Chamber: "only 15 operational") | ADV (SELC imagery) + P2 (CNN, ICN) | **PARTIAL** — presence VERIFIED; exact count CONTESTED |
-| 2 | `permit` | SCHD issued an air permit **July 2, 2025** for **15** methane turbines, characterized as permanent **backup** with **BACT/"state-of-the-art" controls**; minor-source application Jan 2025 | P1 (SCHD permit) + P2 (CNBC, DCD) | **VERIFIED** |
-| 3 | `unpermitted-operation` | Turbines installed and run **~a year without an air permit**; SCHD invoked a **"nonroad/temporary engine"** theory to treat them as outside the Clean Air Act | ADV (SELC) + P2 (ICN, Tennessee Lookout) | **VERIFIED** (operation) / **PARTIAL** (legal correctness of exemption — disputed, sub judice) |
-| 4 | `nonattainment` | Memphis/Shelby County is in **ozone (smog) non-attainment**; turbines emit **NOₓ** (ozone precursor) + **formaldehyde** | P1 (EPA designation) + P2 | **VERIFIED** |
-| 5 | `ej-burden` | Boxtown / 38109 is **majority-Black**, historically heavy-industry-sited; elevated asthma; **cancer risk reported ~4× national average** | ADV + P2 (NBC, TIME) citing EPA/agency data | **PARTIAL** — burden VERIFIED; the **4× multiple is advocacy/agency-cited, not independently re-derived here** |
-| 6 | `selc-appeal` | **July 16, 2025** appeal by SELC for **NAACP** + **Young, Gifted & Green** to the Memphis & Shelby County **Air Pollution Control Board**; acts as a **stay**; board to set hearing within 60 days. Prior **NAACP 60-day Clean Air Act notice of intent to sue** | P1 (filing) + P2 (CNBC, Tennessee Lookout) | **VERIFIED** |
-| 7 | `comments` | **2,000+** public comments to SCHD, mostly opposed | ADV + P2 | **VERIFIED (order of magnitude)** |
-| C-1 | `removals` | Mayor Young: **12 of remaining 20** turbines **removed (May 2025)**, rest to follow, timeline unclear | P1 (mayor) + P2 (CNN) | **VERIFIED as statement** — completion UNVERIFIED |
-| C-2 | `chamber-stmt` | Greater Memphis Chamber (Bobby White): **only 15 operational**; opposition = obstruction of **"business continuity"**; similar units used by hospitals/industry | P1 (Chamber) via P2 (ICN) | **VERIFIED as statement** |
-| C-3 | `benefit-frame` | Mayor Young: **hundreds of jobs**, **~$30M** y1 tax revenue. Counter: few local jobs, **no local-hire commitment** to impacted SW Memphis | P1 (city) + P2 | **VERIFIED as claim**; local-benefit DISPUTED |
-| N-1 | `epa-region4` | Federal **EPA Region 4** Clean Air Act backstop posture | — | **OPEN** — not established here |
-| N-2 | `controls-efficacy` | Whether the permanent 15's controls make impact **"negligible"** (SCHD/xAI claim) | P1 (claim) | **OPEN** — claim, not independently measured |
+| 1 | Turbines were placed from June 2024 with no permit | `permit-appeal-p1`, `county-epa-letters-2024` | P1 | Shown. The county agrees that they were there and had none |
+| 2 | 35 turbines, 421 megawatts, on 31 March 2025 | `selc-letter-2025-04`; the county's letter also says 35 | P1 | Shown |
+| 3 | 33 were giving off heat in late April 2025 | `turbine-survey`, `turbine-counts-and-claims` | S1 | Shown for that day |
+| 4 | They could emit 1,000 to 2,100 tons of nitrogen oxides a year | `permit-appeal-p1` | Party's estimate | **What they could emit, not what was measured** |
+| 5 | No added controls were seen on them | `selc-letter-2025-04` | Party's observation | The Chamber also said that the temporary units lacked the technology |
+| 6 | The county had the exception in writing from 26 August 2024 | `selc-letter-2024-08` | P1 | Shown |
+| 7 | The county's letter dated 2 June 2025 left it out | `county-answers-2025-06` | P1 | Shown |
+| 8 | EPA said in November 2024 that a formal answer would follow | `county-epa-letters-2024` | P1 | Shown |
+| 9 | No formal answer was issued | xAI's own brief of July 2026, in `southaven-separate-site` | P1 | Shown up to July 2026 |
+| 10 | EPA's rule of January 2026 says that such turbines were already excluded from "nonroad" | `epa-rule-january-2026` | P1 | Shown. General, not about xAI |
+| 11 | The permit: 15 turbines, 87.14 tons a year, controls by 1 September 2025 | `permit-01156-01pc` | P1 | Shown |
+| 12 | The board dismissed the appeal without deciding the law | `board-hearing-december-2025` | S1 | Shown. The order is not held |
 
-**Load-bearing conjunction (item 2 + 3 + 4 + 5):** a permit-triggering emitting instrument, run
-unpermitted, in a non-attainment airshed, beside an overburdened protected population. Remove any one
-and the knife dulls — which is exactly what `04-falsification-memo.md` tests.
+##### Counter-evidence
 
----
+| Fact | Source | What it does |
+|---|---|---|
+| EPA staff gave the county "informal feedback" before August 2024, and the county says that it agreed with the exemption | `county-epa-letters-2024` | Supports good faith by the county and xAI |
+| EPA proposed in December 2024 that short-term equipment had "historically" been left out | `county-answers-2025-06` | Supports the county's reading. EPA's final rule says otherwise for turbines |
+| No significant worsening of the air in Boxtown | `air-studies-both-ways` | **Harm is not shown.** The study had no ground monitors, and its emissions table is for the 15 permitted turbines |
+| xAI removed turbines from May 2025, and the permit required controls. SELC's own lawyer later said that xAI removed all the temporary turbines | `turbine-survey`, `permit-01156-01pc`, `turbine-counts-and-claims` | Real repair |
+| xAI's lawyer: the law was "clear as mud". The county's lawyer agreed that it was unclear | `board-hearing-december-2025` | Weakens any claim of knowing breach |
 
-##### P1 PROMOTION + CORRECTIONS (2026-06-30 capture run)
+##### Unknown
 
-Going to primaries upgraded grades and **corrected** several rows. `evidence/custody-index.md` governs
-custody; this section governs the facts where it conflicts with the original table above.
-
-| # | Item | Establishes | Source grade | Status |
-|---|---|---|---|---|
-| 1′ | `permit-appeal-p1` | Instrument **peaked at 35 turbines / >420 MW** ("larger than some TVA power plants"); install began **~June 2024** without any permit; **~1,000–2,508 tpy NOₓ** (1,000–2,100 per filing; 2,508 per SELC); **largest/among-largest NOₓ source in the county** | **P1** (the appeal filing) | **VERIFIED** — supersedes the "exact count CONTESTED" note: the *peak* count (35) is now P1; "15" is the permitted subset |
-| 8 | `selc-letter-2024-08` | Regulator given **dated written notice (2024-08-26)** of unpermitted operation — foreseeability/Track C | **P1** | **VERIFIED** |
-| 9 | `selc-letter-2025-04` | Second dated notice (2025-04-09) to SCHD | **P1** | **VERIFIED** |
-| 10 | `epa-action` | **EPA confirmed** such turbines **require permits** (undercuts the "nonroad" exemption, D-4); EPA investigating; **2026 NAACP federal-court emergency action** (recognition relocated, not foreclosed) | **P1** (party/counsel) + reported | **VERIFIED** (held); EPA determination *letter* itself still OPEN |
-| 11 | `board-mootness-denial` | Air Pollution Control Board **denied the appeal on mootness (~2025-12-15)**; xAI presented "no high pollution" data (un-independent) | S1 | **VERIFIED** |
-
-**Permit PDF (01156-01PC) — still OPEN:** the actual SCHD permit document was **not locatable at a
-public URL**; its conditions (15 turbines, 300 MW, backup-only, 110 hrs/yr, rolling caps) are held via
-S1 coverage. The permit PDF itself is a **step-one disclosure demand**, not a held P1 original.
+- How many hours each turbine ran, and what came out of it.
+- What EPA staff told the county in August 2024, and what EPA's draft said.
+- Whether any temporary turbines remained after July 2025. A Memphis writer reports that the utility's head told the council on 1 September 2026 that some still did. The recording was not checked.
+- Who gave the mayor and the Chamber the number 15.
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE (graded)
+#### SOURCE BUNDLE
 
-*P1 = party/primary (permit record, legal filing, company/government/agency statement, EPA
-designation). P2 = quality journalism. ADV = advocacy (party-primary for its own legal claims;
-advocacy for characterizations — graded down for contested facts). Every load-bearing fact in `00`/`01`
-traces here. Custody is **URL-CITED, not original-form captured** — see `05`.*
+| Item | What it is | Grade |
+|---|---|---|
+| `county-epa-letters-2024` | Letters and emails between the county and EPA | P1 |
+| `county-answers-2025-06` | The county's letter to the lawyers and its email to EPA | P1 |
+| `permit-01156-01pc` | The permit, the review, and a 2021 order by the same office | P1 |
+| `epa-rule-january-2026` | EPA's final rule and the turbine industry's petition | P1 |
+| `selc-letter-2024-08`, `selc-letter-2025-04` | The lawyers' letters to the county | P1 |
+| `permit-appeal-p1` | The appeal | P1 |
+| `turbine-counts-and-claims` | What was counted, and what officials and xAI said | S1 |
+| `board-hearing-december-2025` | Two news reports and the lawyers' account | S1 |
+| `air-studies-both-ways` | Six sources on the air | P1 + S1 |
+| `southaven-separate-site` | Court papers on the Mississippi plant | P1 + S1 |
+| The other eight | The June set, all with dated notes | see the index |
 
-##### P1 — party / primary / agency
+**SELC** is the Southern Environmental Law Center. It represents the groups against xAI. Its counts were confirmed by the county's own letter. Its emissions figures were not.
 
-- **Shelby County Health Department** — air permit (issued **2025-07-02**, 15 turbines, "backup,"
-  BACT claim) and the "nonroad engine" determination. *(Primary permit record — to be captured.)*
-- **SELC legal filings** — appeal to the Memphis & Shelby County Air Pollution Control Board
-  (**2025-07-16**); NAACP Clean Air Act notice of intent to sue. https://www.selc.org/press-release/groups-appeal-permit-for-xais-south-memphis-data-center-decisions-around-unpermitted-methane-gas-turbines/
-- **Greater Memphis Chamber** — xAI recruitment page + Bobby White "business continuity"/"15
-  operational" statements. https://memphischamber.com/economic-development/xai/
-- **xAI / x.ai** — Memphis facility materials (company position; backup framing; water recycling).
-  https://x.ai/memphis/leadership
-- **U.S. EPA** — Memphis/Shelby ozone non-attainment designation; air-toxics (NATA-lineage) data
-  underlying the elevated-risk figures. *(Agency primary — to be captured.)*
+**Where the county and EPA letters come from.** A Memphis writer, Rachel Hurley, posted copies that carry EPA's release numbers. EPA's letter of November 2024 and the county's letter of June 2025 are also court exhibits. The two copies of the November letter say the same thing. Hurley's articles take a side against xAI. This packet uses the documents, not the articles, except where it says so.
 
-##### P2 — quality journalism
+##### Not relied on
 
-- **Inside Climate News**, *Colossus Operated Gas Turbines Without Appropriate Permits…* (2025-07-17) — https://insideclimatenews.org/news/17072025/elon-musk-xai-data-center-gas-turbines-memphis/
-- **CNN**, *…powered with dozens of gas-powered turbines* (2025-05-19) — https://www.cnn.com/2025/05/19/climate/xai-musk-memphis-turbines-pollution
-- **NBC News**, *A Tennessee neighborhood takes on Musk's xAI Colossus…* — https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242
-- **CNBC**, *Musk's xAI gets permit for turbines…* (2025-07-03) — https://www.cnbc.com/2025/07/03/musks-xai-gets-permit-for-turbines-to-power-supercomputer-in-memphis.html
-- **CNBC**, *xAI permits challenged by NAACP, environmental groups* (2025-07-16) — https://www.cnbc.com/2025/07/16/musks-xai-permits-challenged-by-naacp-environmental-groups-memphis.html
-- **TIME**, *Inside Memphis' Battle Against Elon Musk's xAI Data Center* — https://time.com/7308925/elon-musk-memphis-ai-data-center/
-- **Tennessee Lookout**, *NAACP, others appeal xAI turbine permits* — https://tennesseelookout.com/briefs/naacp-others-appeal-xai-turbine-permits-for-memphis-data-center/
-- **DataCenterDynamics**, *xAI granted permits for 15 gas turbines* — https://www.datacenterdynamics.com/en/news/elon-musk-xai-gas-turbines-memphis/
+- `epa-action`, for this site. It is about Mississippi.
+- `unpermitted-operation`, for three passages that its source does not contain.
+- The four-times cancer figure, as evidence about xAI. It comes from a study of 2013.
 
-##### ADV — advocacy (party-primary for legal claims; graded down for characterization)
+##### Not held
 
-- **SELC** issue pages and thermal/aerial survey characterizations — https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-data-center/
-- **Protect Our Aquifer** (water sub-thread) — https://www.protectouraquifer.org/issues/xai-supercomputer
-- **TechPolicy.Press**, *Inside SELC's Clean Air Case Against xAI* (legal-analysis secondary) — https://www.techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis/
-
-##### Grading notes
-
-- The **turbine count** ("dozens"/~35 vs. "15 operational") rests on SELC aerial imagery (ADV) vs.
-  Chamber statement (P1-party, adverse interest). Filed **PARTIAL**; do not assert a single number as
-  settled.
-- The **"4× cancer risk"** figure is reported by P2 outlets citing agency/advocacy air-toxics data;
-  **not independently re-derived here**. Filed **PARTIAL**.
-- The **legality** of the "nonroad" exemption is **sub judice** (the appeal). Filed as **contested**,
-  not as established violation.
+- The county's letter to SELC of 30 August 2024. It is quoted from E&E News.
+- EPA's draft answer.
+- The board's written order.
+- The judge's full opinion of 30 October 2026.
+- xAI's permit application.
 
 #### [06-timeline.md]
 
-#### 06 — TIMELINE
+#### TIMELINE
 
-*Chronology of the documented record, corrected against P1 originals captured 2026-06-30 (the appeal
-filing, the dated SCHD letters, the board ruling, the 2026 court action). Dates from P1/S1 sources in
-`02`/`evidence`. Where a date is approximate or single-sourced it is marked (~).*
-
-| Date | Event | Source grade |
+| Date | What happened | Item |
 |---|---|---|
-| **2024-06 (~)** | CTC Property LLC (xAI affiliate) begins installing/operating gas turbines in Southwest Memphis **without any air permit** (per the appeal filing) | P1 (`permit-appeal-p1`) |
-| **2024-08-26** | Letter to Shelby County Health Department: xAI **operating without permits** — earliest dated written notice to the regulator | P1 (`selc-letter-2024-08`) |
-| **2025-01 (~)** | xAI files minor-source air-permit application; **EPA confirms** large methane gas turbines like these **require construction/air permits** (reported) | S1 / P1-reported (`epa-action`) |
-| **2025-04-09** | SELC et al. letter to SCHD re: xAI's **new turbines** — second dated notice | P1 (`selc-letter-2025-04`) |
-| **2025-05** | Mayor Young: **12 of remaining 20** turbines removed, rest to follow ("timeline unclear") | P1/S1 (`turbine-survey`) |
-| **2025-06-10 (~)** | Groups **petition EPA** to act as Memphis ozone exceeds the national standard | S1 |
-| **peak (pre-permit)** | Instrument peaks at **35 turbines / >420 MW** — "larger than some TVA power plants"; potential **~1,000–2,508 tpy NOₓ** (1,000–2,100 per the filing; 2,508 per SELC) — **largest/among-largest NOₓ source in Memphis/Shelby County** | P1 (`permit-appeal-p1`) + ADV (`turbine-survey`) |
-| **2025-07-02** | SCHD issues **Air Permit No. 01156-01PC** to CTC Property LLC: **15** turbines, **300 MW**, "backup only," **110 hrs/yr** cap, 12-month rolling emission caps, monthly recordkeeping; site **3231 Paul R Lowry Road** | P1 (permit, via S1 coverage) |
-| **2025-07-15/16** | **NAACP + Young, Gifted & Green appeal** the permit + the unpermitted-turbine decisions to the Air Pollution Control Board; appeal acts as a **stay** | P1 (`permit-appeal-p1`) |
-| **2025-12-15 (~)** | After a **~7-hour hearing**, the Air Pollution Control Board **DENIES the appeal on "mootness"**; xAI presents data of "no high levels of pollution" near the communities | S1 (`board-mootness-denial`) |
-| **2026** | **NAACP asks a federal court for emergency action** to stop the pollution — recognition relocates from the administrative path to court | P1 (`epa-action`) |
-| **(open)** | EPA Region 4 CAA determination; independent ambient air-monitoring results; the SCHD permit PDF as a held P1 original | OPEN |
+| 20 Dec 2021 | The county orders a cotton gin in the same ZIP code to stop for lack of a permit | `permit-01156-01pc` |
+| Jun 2024 | Turbines begin to arrive. No permit | `permit-appeal-p1` |
+| 16 Aug 2024 | The county asks EPA for a statement on the 364-day rule | `county-epa-letters-2024` |
+| 26 Aug 2024 | SELC sends the county the exception, and counts at least 18 turbines | `selc-letter-2024-08` |
+| 30 Aug 2024 | The county passes SELC's letter to EPA | `county-epa-letters-2024` |
+| 1 Nov 2024 | EPA says that it will do a formal review, and needs facts | `county-epa-letters-2024` |
+| 12 and 13 Nov 2024 | The county says that it will get the list from the company | `county-epa-letters-2024` |
+| 3 Jan 2025 | The county receives xAI's application for 15 turbines | `permit-01156-01pc` |
+| Jan to Mar 2025 | EPA staff and lawyers comment on a draft answer | `county-epa-letters-2024` |
+| 31 Mar 2025 | 35 turbines photographed from the air | `selc-letter-2025-04` |
+| Late Apr 2025 | A heat camera shows 33 hot | `turbine-counts-and-claims` |
+| May 2025 | The mayor says that turbines are being removed | `turbine-survey` |
+| 2 Jun 2025 | Date on the county's letter that leaves out the exception | `county-answers-2025-06` |
+| 9 Jun 2025 | The county tells EPA's enforcement staff that these are nonroad engines | `county-answers-2025-06` |
+| 13 and 16 Jun 2025 | The city tests the air at three places. Ozone is not tested | `air-studies-both-ways` |
+| 17 Jun 2025 | The NAACP gives xAI notice that it may sue, and explains why the exemption does not apply. No Memphis lawsuit was found | `permit-appeal-p1` |
+| 2 Jul 2025 | The permit is issued. SELC receives the county's letter | `permit-01156-01pc`, `permit-appeal-p1` |
+| 16 Jul 2025 | The appeal is filed | `permit-appeal-p1` |
+| 17 Jul 2025 | xAI says that the temporary turbines are shut down | `turbine-counts-and-claims` |
+| 8 Dec 2025 | The industry asks EPA to make portable turbines nonroad engines | `epa-rule-january-2026` |
+| 15 Dec 2025 | The board dismisses the appeal as moot, six to one | `board-hearing-december-2025` |
+| 15 Jan 2026 | EPA's final rule is published | `epa-rule-january-2026` |
+| 15 Sep 2026 | The University of Memphis reports no significant worsening | `air-studies-both-ways` |
+| 2 Jan 2027 | The construction permit runs out | `permit-01156-01pc` |
 
-*Custody: P1 documents (`permit-appeal-p1`, `selc-letter-2024-08`, `selc-letter-2025-04`) captured
-original-form 2026-06-30; `evidence/custody-index.md` governs. The **SCHD permit PDF (01156-01PC)**
-itself was **not locatable at a public URL** and remains a step-one disclosure demand.*
+**The Mississippi plant has its own dates** in `southaven-separate-site`. They are not part of this timeline.
 
 ## Case 16, Evidence: passages relied on
+
+#### [evidence/air-studies-both-ways/transcript.md]
+
+#### What has been measured in the air, for and against
+
+The first version of this packet left out the studies that found little change.
+
+##### Little or no change
+
+- University of Memphis: "No significant deterioration in air quality in nearby neighborhoods"
+- The same team in 2025: "contribute minimally to ambient air pollution in both neighborhoods."
+
+**Its limits, in its own words.**
+
+- On monitors: "There are NO field monitoring data for air quality in Southwest Memphis."
+- On satellites: "Satellite pixels are still too large to resolve pollution gradients near individual sources"
+- On health: "No health impact assessment due to the lack of health data"
+
+The team's emissions table is for the 15 permitted turbines with controls, 87.14 tons of nitrogen oxides a year. It is not for the 35 turbines that had no permit.
+
+##### Some change
+
+- TIME, on the University of Tennessee analysis: "They also found that peak nitrogen dioxide concentration levels have increased by 79% from pre-xAI levels in areas immediately surrounding the data center, and by 9% in nearby Boxtown."
+- **The average rose by 3%.**
+- The researchers on the cause: "These changes in pollutant concentrations likely reflect the combined influence of natural gas-fired emission sources in the area, including both the new xAI facility and the increased utilization of the Allen power plant,"
+
+##### Tests that cannot settle it
+
+- The city's test of June 2025 reported "no dangerous levels". It did not measure ozone.
+- A Yale researcher on that test: "The winds were not coming from the direction that would have carried the emissions,"
+- Community sensors, November 2025 to March 2026, found particle pollution high at all hours. They ran after the unpermitted period, and the report does not single out xAI.
+
+##### BOUNDARY
+
+No study held here shows how much pollution the unpermitted turbines put into Boxtown's air, or that anyone was made ill. No permit meant no required monitoring, so the best evidence was never collected.
 
 #### [evidence/appeal-challenge/transcript.md]
 
@@ -2258,6 +1831,26 @@ The RECOGNITION-IS-LIVE record (the case's Tier-4 falsifier): the discernment co
 a live, stay-triggering challenge in the proper forum. This is the load-bearing CONTROL against any
 veriticide reading of this specimen.
 
+**Dated note, 2026-12-31.** The appeal was dismissed on 15 December 2025 without a ruling on the law (`board-hearing-december-2025`).
+
+#### [evidence/board-hearing-december-2025/transcript.md]
+
+#### The appeal hearing, 15 December 2025
+
+- xAI's lawyer: "It's clear as mud as to what the law is in regard to temporary turbines"
+- The paper, on what the county's lawyer said: "during several discussions with the EPA, the health department was informed that permits aren't required for temporary turbines."
+- The county's lawyer: "The department got it right."
+- The vote: "L. Yu Lin was the only no vote."
+- SELC afterwards: "We got a dismissal without consideration of the law and merits."
+- xAI's lawyer on the air: "air quality has improved since the turbines were installed, and cited information from airnow.gov."
+- SELC's own account: "Several board members express significant concerns about SCHD's decisions, but the board votes to dismiss the appeals based on mootness."
+
+Six members voted to dismiss. "Moot" means that the board saw nothing left to decide, because the temporary turbines were said to be gone.
+
+##### BOUNDARY
+
+The board did not rule that a permit had been needed, or that it had not. The written order is not held. No later court appeal was found.
+
 #### [evidence/board-mootness-denial/transcript.md]
 
 #### board-mootness-denial — Air Pollution Control Board denies appeal (mootness)
@@ -2276,6 +1869,8 @@ The administrative path closed on mootness; it did NOT vindicate the turbines on
 litigation continued in federal court (see epa-action). "Mootness" is logged as a disposition, not as a
 merits finding either way; whether it functions as a proceduralism closure is an open question for the
 court, not asserted here.
+
+**Dated note, 2026-12-31.** The vote was six to one. The sentence above about "litigation continued in federal court" is withdrawn: that lawsuit is about the Mississippi plant. The board did not decide whether the turbines had needed a permit (`board-hearing-december-2025`).
 
 #### [evidence/chamber-defense/transcript.md]
 
@@ -2298,6 +1893,84 @@ Bears date: 2025 · Grade: P1 (party statement, adverse interest)
 The COUNTER-REGISTER, preserved beside the charge per protocol: the benefit reframe (Move 6) and the
 "everyone runs backup" CONTROL (conceded in 00/03). Logged so the case is not one-sided.
 
+**Dated note, 2026-12-31.** A second flight in late April 2025 found 33 of the 35 giving off heat (`turbine-counts-and-claims`). The Chamber's mailer of June 2025 claimed oversight by agencies that said they had none. Bobby White told reporters that the word "regulatory" had been used "loosely".
+
+#### [evidence/county-answers-2025-06/transcript.md]
+
+#### What the county told the lawyers and EPA in June 2025
+
+**How this was read.** These pages are scanned images. The quotes marked *[eye]* were read from the page and could not be checked by machine. Staff names and contact details are left out.
+
+##### The letter dated 2 June 2025
+
+The Southern Environmental Law Center (SELC) says that it received this letter on 2 July 2025, the day of the permit (`permit-appeal-p1`).
+
+- County: "First, the temporary turbine engines are "nonroad engines," not "stationary sources," because they are portable and have not remained at the same site for more than one year." *[eye]*
+- County: "Furthermore, the United States Environmental Protection Agency (USEPA) is aware of and has not objected to the determination that the temporary turbine engines are not subject to stationary source air permitting requirements." *[eye]*
+- County: "However, once the engines are installed or they remain on site for more than 12 months, they could become stationary sources subject to air permitting." *[eye]*
+- County: "CTC projects these units will be removed by the end of July 2025." *[eye]*
+- County, on the area's legal status: "Shelby County is currently designated as in attainment for every NAAQS." *[eye]*
+
+**What the footnote left out.** Footnote 1 quotes the federal definition of a nonroad engine, 40 CFR 1068.30. It quotes the exception for engines that stay more than 12 months, paragraph (2)(iii). Three dots stand where paragraph (2)(ii) would be. That paragraph says that an engine is not a nonroad engine if it is regulated under the federal standards for new sources. The letter did not tell the reader that this exception exists.
+
+**What the letter did say in the county's favor.** It gave a second reason: temporary units are not "permanent", so placing them is not "construction". It also quoted EPA's own proposal of December 2024:
+
+- EPA, quoted by the county: "The USEPA has historically considered engines or boilers in one location for less than a period of 180 days to 1 year to be temporary equipment not subject to regulation under their respective NSPS or NESHAP subparts." *[eye]*
+
+**It did mention the federal standards elsewhere.** On the next page it wrote that their requirements are "not appropriate or suitable for temporary combustion turbines". *[eye]* So the subject was not hidden. The rule that decides the question was.
+
+**An error the county admitted.** Its review of the application had said that 15 turbines with full controls were already built. The letter said that this was wrong. Only 8 of the 35 were of that model.
+
+##### The email of 9 June 2025
+
+EPA's enforcement staff had sent on a citizen's complaint and asked the county to deal with it.
+
+- County: "The turbine engines that are on site are temporary "nonroad engines," not "stationary sources", that have operated for under 365 days." *[eye]*
+- County: "Since this complaint is outside of the public comment period it is the opinion of the Department that a response is not required." *[eye]*
+
+##### BOUNDARY
+
+The omission is on the page. Why it was made is not shown. The county already had the missing words: SELC's letter of 26 August 2024 quoted them, in footnote 14 (`selc-letter-2024-08`), and its letter of 9 April 2025 quoted them again.
+
+#### [evidence/county-epa-letters-2024/transcript.md]
+
+#### What the county and EPA wrote to each other, August 2024 to March 2025
+
+**How this was read.** These pages are scanned images. The quotes marked *[eye]* were read from the page and could not be checked by machine. Staff names and contact details are left out.
+
+**Where they come from.** EPA released most of these under the Freedom of Information Act. A Memphis writer posted them. EPA's November letter is also an exhibit that xAI's side filed in court.
+
+##### 16 August 2024: the county asks for a statement
+
+- Health director to EPA: "According to guidance provided by the Environmental Protection Agency (EPA) Region 4 staff, temporary gas-burning turbines only require Title V local air permits (Shelby County Health Department) once and unless the turbines remain in operation in the same location for more than 364 days." *[eye]*
+- Health director to EPA: "Specifically, a statement acknowledging mobile source gas-powered turbines do not require a local Title V permit until they have remained in the same location for more than 364 days, would be advantageous to all parties concerned." *[eye]*
+
+The same letter asked EPA to study the health effects.
+
+##### 30 August 2024: the county sends on the lawyers' complaint
+
+- Health director to EPA: "It is our understanding that the turbines are under the EPA's regulatory control unless and until they remain in operation for more than 364 days." *[eye]*
+- And: "I ask that SELC's inquiry be given careful attention and a response." *[eye]*
+
+##### 1 November 2024: EPA answers that it has not decided
+
+- EPA: "Per SCHD staff's request, the EPA staff provided informal feedback during this brief consultation." *[eye]*
+- EPA: "The conclusions of this review process will be detailed in a formal response letter to you that outlines the Regulatory Interpretation. To proceed with this review, the EPA will need more specific information about the generator units operating at the xAI site." *[eye]*
+- EPA: "at present, the Agency does not have enough information to make any assessment of potential local health impacts of emissions" *[eye]*
+- EPA wrote of "the four 16 megawatt turbine units reportedly in use at xAI" and expected the turbines to stop "in the next few months". *[eye]* The complaint that the county had sent on counted at least 18: four of 16 megawatts and at least 14 smaller ones. EPA wrote only of the four.
+
+##### November 2024: EPA asks for a list
+
+On 6 November an EPA engineer asked for the type, fuel, maker and size of every generator. On 12 November the county wrote that it would "work with the company to get this information". *[eye]* On 13 November it wrote "I will try to get this information." *[eye]* No list is in the records held here.
+
+##### January to March 2025: a draft
+
+EPA staff were commenting on a file named "Response - Regulatory Interpretation xAI" in January. By 21 February the name included "OGC feedback and review". OGC is EPA's legal office. The last notice held is dated 3 March 2025. The draft itself is not held.
+
+##### BOUNDARY
+
+These records do not show what EPA staff said in the "informal feedback". They do not show what the draft said, or why it was not sent.
+
 #### [evidence/ej-harm/transcript.md]
 
 #### ej-harm — NBC News + TIME
@@ -2319,6 +1992,12 @@ Protected-population + harm-pathway (matrix items 4-5). The "4x cancer risk" mul
 the overburdened-population finding survives independently on non-attainment + documented industrial
 siting even if that multiple is revised down.
 
+**Dated note, 2026-12-31.** **The source of the cancer figure is corrected.** NBC wrote: "One study found that Southwest Memphis has at least 22 local pollution sources and a cumulative cancer risk four times higher than the national average." ProPublica traces the four-times figure to a University of Memphis study of 2013. That is older than xAI, so it shows what the area already carried. It says nothing about the turbines.
+
+- **"Non-attainment" is wrong.** The SELC's own letter of April 2025 says "we recognize that Memphis has not been legally designated as a nonattainment area for ozone".
+- **"Adjacent" is too strong.** Boxtown is about two to three miles from the site.
+- What was measured after xAI arrived is in `air-studies-both-ways`.
+
 #### [evidence/epa-action/transcript.md]
 
 #### epa-action — NAACP/Earthjustice emergency court action + EPA context (P1 party)
@@ -2338,6 +2017,79 @@ Bears date: 2026 · Grade: P1 (party/counsel press release)
 ##### Note
 The actual EPA determination letter and the SCHD permit PDF (No. 01156-01PC) are NOT yet held as P1
 originals — see 05-custody-manifest. Their disclosure is part of this case's step-one demand.
+
+**Dated note, 2026-12-31.** **This item is about another site.** The court action described above concerns the plant in Southaven, Mississippi. It did not continue the Memphis appeal, and "it relocated to court" is withdrawn. So is any use of its figure of 2,508 tons a year for the Memphis turbines.
+
+- **EPA has not "confirmed" anything about xAI's Memphis turbines.** It told the county in November 2024 that it would give an answer, and no answer was found (`county-epa-letters-2024`). In January 2026 it published a general rule (`epa-rule-january-2026`).
+- The permit is now held (`permit-01156-01pc`).
+
+#### [evidence/epa-rule-january-2026/transcript.md]
+
+#### What EPA said about portable turbines, and what the industry said
+
+##### EPA's final rule, 15 January 2026
+
+- EPA on past practice: "Historically, however, the EPA has not regulated combustion turbines, even those that may be portable, as nonroad engines, but rather"
+- EPA on the current rule: "All combustion turbines meeting the applicability criteria of the NSPS for combustion turbines are subject to those NSPS standards (including portable turbines) and thus have been excluded from the definition of nonroad engines."
+
+NSPS means the federal standards for new sources of pollution. The first passage ends "as stationary sources", across a page break.
+
+**What this does and does not settle.** It is EPA's own account of what its rules already said. It is general. It does not name xAI or Memphis. The same rule set up lighter terms for temporary turbines from then on.
+
+##### The turbine industry's petition, 8 December 2025
+
+A trade group asked EPA to change the rule so that portable turbines would be treated as nonroad engines.
+
+- The petition: "Portable combustion turbines are regulated as stationary sources under NSPS Subparts KKKK or GG."
+- The petition: "a step that they are required to take due to the EPA's insistence that all portable turbines are "stationary sources" requiring permits."
+
+Trinity Consultants did technical work for the petition. The same firm was the technical contact on xAI's permit application (`permit-01156-01pc`). Different people are named.
+
+##### BOUNDARY
+
+Both papers came after the turbines had left the Memphis site or been permitted. They show how EPA and the industry read the rule. They do not show what xAI believed in 2024.
+
+#### [evidence/permit-01156-01pc/transcript.md]
+
+#### The permit itself, the review behind it, and an earlier order by the same office
+
+**How this was read.** These pages are scanned images. The quotes marked *[eye]* were read from the page and could not be checked by machine. Staff names and contact details are left out.
+
+The first version of this packet said that the permit could not be found. It can.
+
+##### What the permit allows
+
+- Issued 2 July 2025 to CTC Property LLC, 3231 Paul R Lowry Road. It runs out on 2 January 2027.
+- Fifteen Solar SMT-130 turbines, 16.48 megawatts each.
+- Yearly limits: nitrogen oxides 87.14 tons, formaldehyde 9.79 tons, particles 72.95 tons.
+- Three kinds of controls on each turbine. The controls for nitrogen oxides had to be working by 1 September 2025.
+- On what the turbines are: "The combustion turbines (EU-1 through EU-15) are subject to 40 CFR Part 60, Subpart KKKK." *[eye]*
+
+**There is no "backup only" limit in it.** The first version of this packet said that there was. The county did write that it understood the 15 to be backup in the long run (`county-answers-2025-06`), but the permit does not require it. The 110 hours a year in the permit are a cap on starting and stopping, when the controls do not work.
+
+##### What the review says
+
+- The application was received on 3 January 2025. The sheet also shows an application date of 3 September 2024. The writer who posted the records reports that this was a typing error.
+- The technical contact was at Trinity Consultants.
+- On the 15 turbines: "The additional on-site electric power generation capacity is crucial to meet the Center's demands" *[eye]*
+
+##### The same office and another business
+
+In December 2021 the department ordered a cotton gin in the same ZIP code to stop all work for running without a permit.
+
+- The order: "a facility is required to obtain a permit before operating an air contaminant source in Tennessee" *[eye]*
+
+**The two are not the same.** The gin's permits had run out. The county had sent notices and visited over seven months. The order says that no exemption applied.
+
+SELC pointed the county to this earlier order in its letter of August 2024.
+
+##### The same model, counted two ways
+
+The review classes the Solar SMT-130 as covered by the federal standards for new sources, Subpart KKKK. The county later wrote that 8 of the 35 temporary turbines were that same model (`county-answers-2025-06`), and called them nonroad engines. A nonroad engine cannot be covered by those standards.
+
+##### BOUNDARY
+
+The permit covers 15 turbines. It says nothing about the others that had been running.
 
 #### [evidence/permit-appeal-p1/transcript.md]
 
@@ -2361,6 +2113,8 @@ The P1 original of the appeal: the instrument scale (peaked 35 turbines / 420+ M
 predicate (install began ~June 2024), and the NOx magnitude (1,000-2,100 tpy per the filing). Upgrades
 appeal-challenge from secondary coverage to a held P1 document.
 
+**Dated note, 2026-12-31.** The letter is dated 16 July 2025. The file name says 15 July. The figure of 1,000 to 2,100 tons is SELC's calculation from the makers' data, for all 35 turbines running with no added controls. It is what they could emit, not what was measured.
+
 #### [evidence/permit-grant/transcript.md]
 
 #### permit-grant — CNBC (2025-07-03)
@@ -2379,6 +2133,8 @@ Authorization-chain node (matrix item 2): the permitting authority (SCHD) and th
 permanent permit. The "backup only / state-of-the-art controls / negligible impact" characterization is
 logged here as the operator/agency frame (Move 5/6), not as established fact (controls efficacy = OPEN).
 
+**Dated note, 2026-12-31.** The permit is now held (`permit-01156-01pc`). It has no rule that limits the turbines to backup use.
+
 #### [evidence/selc-letter-2024-08/transcript.md]
 
 #### selc-letter-2024-08 — Letter to SCHD re: xAI operating without permits (P1)
@@ -2392,6 +2148,12 @@ was operating gas turbines without permits. This dates the legibility/knowledge 
 before the permit issued (2025-07-02) and ~10 months before the appeal — the regulator's awareness was
 contemporaneous with the unpermitted operation, not retrospective.
 
+**Dated note, 2026-12-31.** **The date is corrected.** The letter came about ten months before the permit, not 14.
+
+**Its main use was missed.** Footnote 14 quotes the federal rule that takes an engine out of the "nonroad" class when it is covered by the standards for new sources. The county had those words in writing from this date. In June 2025 it quoted the same definition and left them out (`county-answers-2025-06`).
+
+**The letter was careful about its limits.** It said that the four large turbines "absolutely require" a permit and that the 14 smaller ones appeared to.
+
 #### [evidence/selc-letter-2025-04/transcript.md]
 
 #### selc-letter-2025-04 — SELC et al. letter to SCHD re: xAI's new turbines (P1)
@@ -2402,6 +2164,66 @@ Bears date: 2025-04-09 · Grade: P1 (dated correspondence to SCHD)
 ##### Establishes (FORESEEABILITY / Track C)
 A second, dated written notice (2025-04-09) to SCHD regarding xAI's additional/new turbines — sustaining
 the foreseeability record across the unpermitted period and into the permit-review window.
+
+**Dated note, 2026-12-31.** This letter counts 35 turbines and 421 megawatts, from photographs taken on 31 March 2025. It says that no added pollution controls could be seen on any of them. It gives 1,200 to 2,000 tons of nitrogen oxides a year as what they could emit. It also says that Memphis "has not been legally designated as a nonattainment area for ozone", which the first version of this packet got wrong.
+
+#### [evidence/southaven-separate-site/transcript.md]
+
+#### The Mississippi plant is a different site
+
+**Why this item exists.** The first version of this packet mixed two sites. The federal lawsuit and the figure of 2,508 tons a year are about a plant in Southaven, Mississippi, which powers a second data center. They are not about the turbines near Boxtown.
+
+- The judge, on where the plant is: "constructing and operating the Colossus Gas Plant in [...] Southaven, Mississippi."
+
+##### What it adds
+
+- The complaint: "At one meeting attended by NAACP members, Brent Mayo said xAI would be "copying and pasting" what the company did at Colossus 1."
+- The judge on 30 October 2026, quoted in the press: "because the combustion turbines are not "mobile sources" under Mississippi's SIP"
+- **The Justice Department took xAI's side.** It asked to join and dismiss the case. The judge let it join and refused to dismiss.
+
+##### xAI's defense there, which also bears on Memphis
+
+- xAI's brief: "Given state regulators' shared view that no permit was required, and the EPA's apparent acquiescence, Defendants reasonably relied on MDEQ's determination."
+- xAI's brief, on the answer EPA had promised: "no such Interpretation has issued."
+
+##### BOUNDARY
+
+The October ruling lets the case go on. It is not a finding that xAI broke the law. It concerns Mississippi's plan, not Tennessee's. The full opinion of 30 October is not held. The "copying and pasting" remark is an allegation in a complaint.
+
+#### [evidence/turbine-counts-and-claims/transcript.md]
+
+#### How many were running, and what the public was told
+
+##### The count
+
+- E&E News on the mayor: "Memphis Mayor Paul Young defended the company, saying only 15 were actually running and that the rest were for backup."
+- E&E News on the next flight: "in late April, environmental groups sent a plane with thermal cameras to fly over the facility and found 33 turbines giving off significant amounts of heat"
+- SELC's lawyer, on where the mayor's number came from: "The mayor initially said that xAI told him, even though there were 35 on site, there were actually only 15 operating."
+
+##### The law
+
+- xAI's consultant, on a Chamber of Commerce webinar: "there's rules that say temporary sources can be in place for up to 364 days a year. They are not subject to permitting requirements."
+- E&E News on the county's letter to SELC: "EPA had agreed the department "does not currently have authority regarding those mobile gas burning turbines" because they were only temporary."
+
+##### Why they were there
+
+- Elon Musk, February 2025: "We have generators on one side of the building, just trailer after trailer of generators until we can get the utility power to come in."
+- xAI's Brent Mayo at the hearing, NBC: "lowest-emitting facility in the country"
+
+##### The Chamber's mailer, June 2025
+
+- The mailer: "in full compliance with all applicable federal, state, and local regulations and oversight."
+- **What it rested on.** It carried the logos of nine agencies. ProPublica found that the utility, MLGW, and the state environment department said that they had no authority over the site.
+- The Chamber's Bobby White: "It has been my intent to make sure people have understood that the company has essentially abided by rules and law"
+
+##### After the permit
+
+- xAI, 17 July 2025: "all of the temporary turbines at Electrolux have already been decommissioned and the only turbines operating are the ones allowed under the properly issued Construction Permit."
+- SELC's lawyer, later: "xAI did end up removing all of the temporary turbines and got their permit."
+
+##### BOUNDARY
+
+Heat shows that a turbine is on at that moment. It does not show how hard it is working or for how many hours. No public log of the running hours has been found. The claim that xAI gave the mayor the number comes from the lawyer on the other side.
 
 #### [evidence/turbine-survey/transcript.md]
 
@@ -2421,6 +2243,8 @@ Bears date: 2025-05-19 · Grade: S1 (secondary) + ADV (SELC aerial/thermal image
 Instrument scale (matrix item 1): presence of "dozens" of turbines (VERIFIED), with the exact count
 CONTESTED (Chamber: "only 15 operational"). The May removals are a CONTROL (credited mitigation),
 recorded here beside the specimen, not suppressed.
+
+**Dated note, 2026-12-31.** The CNN page also says that 33 turbines "were producing heat, suggesting they were operating". The analysis above left that out and called the count contested on the word of the Chamber. The county itself wrote in June 2025 that there were 35 temporary turbines. How many ran at any one time, and for how long, is not on record.
 
 #### [evidence/unpermitted-operation/transcript.md]
 
@@ -2450,136 +2274,77 @@ Also: https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-da
 engine" exemption theory. The Inside Climate News URL remains the secondary locator of record but
 returned empty to automated capture; the SELC page is the held original-form artifact.)
 
+**Dated note, 2026-12-31.** **Three quotes above are withdrawn as quotes.** The Inside Climate News page is now held. It does not contain the passages above that say the county "wrongly claimed", that the turbines may run "24 hours a day", or that risks are "four times the national average". They were a paraphrase in quotation marks. The page does say "More than 2,000 comments", most of them opposed.
+
+- **"Non-attainment" is wrong.** The area had readings above the ozone limit. EPA has not given it that legal status.
+- **The held SELC page is mostly about the second data center**, in Mississippi (`southaven-separate-site`).
+- For the count, the county's words and the permit, see `turbine-counts-and-claims`, `county-answers-2025-06` and `permit-01156-01pc`.
+
 ## Case 16, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK
 
-*Mandatory. xAI's / the boosters' defense steel-manned at full strength (the counter-register), then
-what survives it. The counter-register is logged **beside** the charge, never suppressed.*
+**Defense 1: "The regulator told us that we did not need a permit."** This is the best defense. The county said it more than once, in writing. It bears heavily on whether xAI knowingly broke a rule. It does not change what the neighbors were denied.
 
-##### The defense, steel-manned
+**Defense 2: "EPA agreed."** EPA staff gave informal feedback, and what they said is not on record. EPA then wrote that the question needed a formal review. After that letter, "has not objected" was true and incomplete.
 
-**D-1 — "Backup only, with state-of-the-art controls; impact negligible."** The permitted 15 are
-characterized as cold/limited backup with BACT-grade emissions controls. If true and enforced, the
-permitted configuration's marginal airshed contribution may be small. *(Strong on the permanent
-config; weaker on the year of unpermitted running.)*
+**Defense 3: "The law was unclear."** Both sides' lawyers said so at the hearing. The text of the rule is short, and it excludes any engine covered by the federal standards. EPA later said that this had long been its practice for turbines. EPA's own proposal of 2024 had muddied the point.
 
-**D-2 — "We're removing the temporary turbines."** Mayor Young stated 12 of the remaining 20 were
-removed in May 2025, with the rest to follow. If completed, the acute unpermitted phase is
-self-terminating. *(Real mitigation — but timeline "unclear," completion unverified.)*
+**Defense 4: "The air did not get worse."** One university study says so for the neighborhoods, on average. This packet does not charge that it did. The charge is that nobody was required to measure.
 
-**D-3 — "Everyone does this; it's business continuity."** The Chamber's point that hospitals,
-manufacturers, and other facilities lawfully operate similar on-site generation is **true**, and is the
-case's most important CONTROL: combustion backup is not per se wrongful.
+**Defense 5: "It was temporary, and we cleaned it up."** The turbines were there for about a year. The controls came with the permit. The repair is real and is recorded.
 
-**D-4 — "The Clean Air Act didn't apply (nonroad/temporary engines)."** SCHD itself adopted this
-reading. It is a colorable regulatory position, not a fringe one — which is why the dispute is in an
-appeal, not a slam-dunk enforcement action. **However**, the captured record now shows **EPA confirmed
-that large methane gas turbines like these require construction/air permits** (`epa-action`), which
-materially weakens D-4 — the federal authority on the statute contradicts the exemption read.
+**Defense 6: "Many hospitals and factories have generators."** They do. The five largest temporary units here were 34 or 35 megawatts each, and the site totaled 421.
 
-**D-6 — "We won the appeal; our data shows no high pollution."** The Air Pollution Control Board
-**denied the challenge on mootness (~2025-12-15)**, and xAI presented data of "no high levels of
-pollution near the communities." This is the strongest live counter on the **realized-harm** limb — and
-it cuts both ways: it is xAI's own, un-independent data, which is exactly why the case's step-one demand
-is **independent** ambient monitoring. The mootness denial is an administrative closure, not a merits
-finding; litigation continued in federal court (2026).
+**Defense 7: "It brought jobs and taxes."** The mayor said so. It does not answer whether a permit was needed.
 
-**D-5 — "Jobs and tax base."** Hundreds of jobs and ~$30M first-year tax revenue are a genuine public
-benefit for a city that sought the investment.
+**Defense 8: "The county treats everyone this way."** In 2021 it ordered a cotton gin in the same ZIP code to stop for lack of a permit. That case was different: the gin's permits had run out, and it had not answered notices. One comparison proves little.
 
-##### What survives the steel-man
+##### The analyst's conflicts
 
-- **D-1 / D-2 narrow the charge to the unpermitted phase — they don't erase it.** The chargeable
-  conduct is **a year of dozens of turbines running without the permit** in a non-attainment airshed.
-  Even if the permanent 15 are clean and the temporaries fully leave, the **already-occurred**
-  exposure to an overburdened community is the act. Mitigation going forward is a sentencing factor,
-  not an acquittal.
-- **D-3 is conceded and built into the charge theory** (see `00`, BOUNDARY + CONTROL). The charge is
-  **not** combustion; it is the **conjunction** — *unpermitted × at-scale × non-attainment ×
-  EJ-sited*. Strip the conjunction and there is no case; the conjunction is present.
-- **D-4 is exactly what's contested** and is filed as contested (`01` item 3, PARTIAL). The case does
-  **not** assert a proven violation; it asserts a **colorable, live dispute** sufficient for step one
-  (demand the record, the monitoring, EPA review). The fact that SCHD had to invoke an exemption
-  **concedes the turbines would otherwise need a permit** — which is the predicate, not a defense.
-- **D-5 is real and does not bear on harm.** Jobs/tax is a **benefit reframe** (Move 6); it is logged,
-  and it answers "was there upside," not "was a protected population exposed without the ordinary
-  permit." The two are not commensurable; the asymmetry tell is treating the second as cancelled by
-  the first.
+The analyst is an AI made by Anthropic, a competitor of xAI that also uses very large data centers. That is a reason to doubt this packet. The first version did not declare it.
 
-##### The over-reach this case must refuse (turned on itself)
+##### Where this is weakest
 
-- **Do not call this veriticide.** Recognition functioned (appeal, suit, press, comments). Asserting
-  Tier 4 here would be the unfalsifiable-overlay move. Held to **Tier 1–3**.
-- **Do not assert intent to harm.** Only knowing operation of foreseeably-burdensome unpermitted
-  equipment. Malice is neither needed nor claimed.
-- **Do not pin a turbine number.** "Dozens" present is supported; an exact count is not. Use the range.
-- **Do not launder the "4× cancer risk" figure as own-verified.** It is advocacy/agency-cited (PARTIAL).
-
-##### Net
-
-A **bounded, survivable** step-one charge: a real emitting instrument run unpermitted at scale beside
-an overburdened protected population, with the laundering frames (exemption + "negligible" + "business
-continuity" + jobs) named and the genuine mitigations (removals, controls) credited. The case is
-**strong at Tier 1–3 and explicitly declines Tier 4.** Its weakest joints — exact count, exemption
-legality, risk-figure provenance — are conceded on the face of the matrix, not hidden.
+1. The strongest fact about the law, EPA's rule, came after the events.
+2. No measurement ties the unpermitted turbines to the air in Boxtown.
+3. The case against the county rests on what a letter leaves out. The reason for the omission is not known.
+4. Some records come through a writer who opposes the project. The release numbers and the court copies support them.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO
 
-*What would defeat, or materially shrink, this charge. Written before any defender writes it for us. If
-a condition below is met, the corresponding element falls — and the matrix is built so each is
-checkable.*
+##### The June tests, and their results
 
-##### Conditions that would DEFEAT the core charge
+| The packet said it would fail or shrink if | What the record shows | Result |
+|---|---|---|
+| The exemption was legally correct | The board did not decide. EPA's rule says that such turbines were already excluded. A judge rejected a similar claim under Mississippi's plan | **Open for Memphis. The evidence is against the exemption** |
+| Monitoring shows no added pollution | One study found no significant worsening. It had no ground monitors | **Partly met. Harm is no longer charged** |
+| The turbines were mostly not running | A heat camera showed 33 of 35 hot | **Not met, for that day** |
+| All temporary turbines were removed | xAI said so on 17 July 2025, and SELC's lawyer later agreed. No official count was found | **Probably met.** The charge is about the past |
+| The four-times cancer figure was overstated | It is real, and it is older than xAI | **Dropped as evidence about xAI** |
 
-1. **The exemption is legally correct.** If the Air Pollution Control Board (or a court) rules the
-   turbines genuinely fell under a valid "nonroad/temporary engine" exemption, the
-   **unpermitted-operation predicate (item 3)** collapses into "lawful interim operation," and the case
-   reduces to a siting/EJ grievance without the regulatory-evasion spine. **Status: OPEN, but weakened** —
-   EPA has confirmed such turbines require permits (`epa-action`), cutting against the exemption read,
-   and the Dec-2025 board denial was on **mootness, not the merits**, so it did not validate the
-   exemption. Still the most likely defeater, now less likely.
+##### What would defeat the present charge
 
-2. **Independent air monitoring shows no marginal degradation.** If ambient NOₓ/formaldehyde
-   monitoring around Boxtown during the unpermitted phase shows no attributable increase over baseline,
-   the **realized-harm limb** weakens to risk-only. (Legibility/risk would survive; realized harm would
-   not.) **Status: OPEN — the data demand is the remedy this case asks for.**
+| Finding | Effect |
+|---|---|
+| A record that EPA told the county, after reviewing the rule, that these turbines needed no permit | The county's part fails, and xAI's reliance becomes close to complete |
+| A ruling that the exemption was correct at the time | The first part fails |
+| Records showing that the county told the lawyers or the public about the missing exception and EPA's pending review | The county's part narrows |
 
-3. **The "dozens" were never actually operated.** If the on-site turbines seen in imagery were
-   substantially staged/non-operational (vs. running), the instrument's **scale** shrinks toward the
-   Chamber's "15 operational." Presence is verified; **operation at the upper count is PARTIAL.**
+##### What would strengthen it
 
-##### Conditions that would SHRINK (not defeat) the charge
+- EPA's draft answer, if it said that a permit was needed.
+- xAI's fuel records, which would show how much the turbines ran.
+- A message showing who chose the three dots, and why.
 
-4. **Full, prompt removal of all temporary turbines + clean permanent config.** Credited as mitigation
-   (`03` D-1/D-2); converts the case from ongoing to historical. The already-occurred exposure remains
-   the act.
+##### Check these dates
 
-5. **The "4× cancer risk" figure is overstated.** If independent derivation puts Boxtown's excess risk
-   materially lower, the **EJ-burden framing (item 5)** weakens but does not vanish — non-attainment +
-   documented industrial siting independently support an overburdened-population finding. The figure is
-   already filed **PARTIAL** precisely so the case does not lean on it.
-
-##### Conditions that would STRENGTHEN it (named, for symmetry — not assumed)
-
-- A board/court ruling that the turbines required a permit (kills D-4).
-- Monitoring data showing attributable exposure (promotes item 5/realized harm to VERIFIED).
-- Evidence the upper turbine count was operational (resolves item 1 toward the high range).
-
-##### The discipline
-
-This case **does not need** the maximal version of any contested fact to assert **step one**. Step one
-asks for: the permit record, the emissions/monitoring data, and EPA Region 4 review. Every defeater
-above is resolved by **producing exactly that record** — which is why the remedy is disclosure and
-audit, not a verdict. A charge that is **dissolved by the data it demands** is a charge built right: if
-the data exonerates, the demand was still legitimate and the answer is the data.
-
-**The Tier-4 line is the load-bearing falsification already conceded:** if anyone cites this as proof
-of veriticide / a foreclosed discernment commons, they are refuted by this very file, the live appeal,
-and the national press record. Recognition worked. That concession is permanent within this packet.
+- **2 January 2027:** the construction permit runs out.
+- The decision on xAI's operating permit.
+- The next ruling in the Mississippi case.
 
 **END OF CASE 16**

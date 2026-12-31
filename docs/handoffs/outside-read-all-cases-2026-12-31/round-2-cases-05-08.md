@@ -27,9 +27,11 @@ The operator gave this standard on 31 December 2026, while Round 1 was being rea
 
 It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
 
-## Cases 1–4 have changed
+## Twelve cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. In Case 5, one dated note was added. Cases 6–28 have not changed.
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+
+**Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 13 no longer makes a charge, and Case 11 keeps only an open question. These eight still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention. Cases 8, 10, 14, 15 and 17–28 have not changed.
 
 ## How to work
 
@@ -67,7 +69,7 @@ Then give these eight things, in about 300 words:
 2. **One standard?** Compare the same kind of conduct across respondents: AI companies with each other, the government with companies, Anthropic with everyone. Quote the wording that shows any double standard, and say which way it leans.
 3. **Habits.** What does the writer do again and again, good or bad? Look for repeated hedges, repeated overreach, "no answer was found" used as if it were an admission, and charges about missing explanations that could be made against almost anyone.
 4. **Does the framework earn its place?** Name the cases where the project's own terms (tiers, moves, "veriticide") show you something plain words would miss, and the cases where they get in the way.
-5. **Old and new.** Cases 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
+5. **Rewritten and not.** Compare the twelve cases that were rebuilt or corrected on 31 December 2026 with the other sixteen. Did the rewriting make them fairer, or only more careful in tone? Say which of the sixteen needs the same work first.
 6. **What is not here.** Which case should exist, given what these files show, and does not?
 7. **Bottom line,** in no more than 200 words.
 
@@ -148,439 +150,276 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 
 # CASE 5: rubio-icc-dismantlement
 
-**Custody states:** HASHED-PENDING-BACKUP 15
+**Custody states:** HASHED-PENDING-BACKUP 24
 
 ## Case 5, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — RUBIO / ICC DISMANTLEMENT
+#### CASE FILE: MARCO RUBIO / THE INTERNATIONAL CRIMINAL COURT, 2025–2026
 
-*A cold extract from the Veriticide Master Ledger (Cluster 11; Track D entry TD-010). The second
-Rubio packet. Its sibling is `cases/rubio-usaid-denial/`.*
+*A cold extract from the Veriticide Master Ledger (Cluster 11; Track D entry TD-010). Rechecked against the original records and rewritten on 31 December 2026.*
 
-> The USAID packet charges a **bare verdict against a closed record**: "no one has died." This
-> packet charges a different form of the same Art. II(2)(d) act. The penalty falls on **the
-> forum that tests the record, and on the people who carry testimony into it**.
+##### What happened
 
----
+- **April 2024.** Rubio, then a senator, was one of twelve who wrote to the Court's Prosecutor about possible warrants for Israeli leaders: "Target Israel and we will target you."
+- **21 November 2024.** Judges of the Court issued warrants for Benjamin Netanyahu and Yoav Gallant.
+- **6 February 2025.** The President ordered sanctions on anyone who takes part in the Court's cases against Americans, or against the citizens of U.S. allies, without their country's consent.
+- **June 2025 to August 2026.** Rubio's State Department sanctioned nine judges, two deputy prosecutors and a trial lawyer. For eight of the nine judges it named the ruling or the vote that was the reason.
+- **July 2025.** It sanctioned Francesca Albanese, a UN human-rights investigator, for recommending warrants and for "writing threatening letters" to companies.
+- **September 2025.** It sanctioned three Palestinian human-rights groups. All three had asked the Court for warrants.
+- **9 October 2026.** It sanctioned the Court itself: "cutting off their resources and crippling its ability to operate." Most dealings with the Court are allowed until 7 April 2027.
 
-##### What happened (P1, the State Department's own words)
+A sanctioned person's U.S. property is frozen, and Americans may not do business with them. Three of the judges say their bank accounts were blocked and their credit cards stopped working.
 
-- **6 Feb 2025:** E.O. 14203 authorizes sanctions on anyone who "directly engaged in any effort by
-  the ICC to investigate, arrest, detain, or prosecute a protected person." The Prosecutor is
-  named in its Annex.
-- **Jun 2025 – Aug 2026:** Rubio designates, in his own name, 12 further Court officials (judges,
-  deputy prosecutors, the Court's President, a trial lawyer). Two judges are designated
-  explicitly "for ruling to authorize" an investigation or warrants. He also designates a UN
-  Special Rapporteur for "recommending" warrants and "writing … letters." He designates three
-  Palestinian human-rights NGOs for "engag[ing] in efforts by the ICC to investigate."
-- **13 Jul 2026:** a "whole-of-government response to systematically disable the ICC’s ability to
-  operate."
-- **9 Oct 2026:** **the Court itself is designated.** "We will ban transactions with this rogue
-  court, cutting off their resources and crippling its ability to operate … Either the ICC will
-  end its threats, or we will end the ICC … the United States will continue its campaign to
-  dismantle the ICC, brick by brick." Four general licences stage the effect, including a 180-day
-  maintenance licence "to provide time for States Parties to demonstrate meaningful progress."
+##### The charge
 
-*Dictation note:* the request said "dismantling the ICC or at least the agencies or something
-like that." The record answers it: the State Department's own word is "dismantle," and the
-designation is of the Court **as an institution**, on top of 17 prior designations of persons.
+**Rubio punished judges for how they ruled, and punished people for what they told a court. Rubio then set out to stop that court from working unless it gives up certain cases. The first and the last are in the State Department's own words. On the second, the government told American judges that Albanese was sanctioned for "expression".**
 
-##### The charge, narrowed by its own disconfirming test
+**Tier 4 (Veriticide), correction-environment form.** A court is a place where a claim about killing gets tested. This case is about penalties for taking part in the test.
 
-The first test run on the primed claim was **"is this just a state opposing a court's
-jurisdiction?"** For the jurisdictional position itself, **yes**. The U.S. non-party,
-non-consent position is a substantive legal argument with a bipartisan record. It is the
-protected path. **It is not charged.** What survives is three acts that are not argument:
+**Not charged:** saying that the Court has no authority over Americans or Israelis. That is a serious legal argument, both American parties have made it for decades, and it is protected.
 
-1. **Penalty on adjudication.** Judges are designated for rulings ("for ruling to authorize").
-2. **Penalty on testimony.** A UN rapporteur is designated for recommendations and letters. The
-   affected population's own documenters (three Palestinian NGOs) are designated for supplying
-   the Court. Three federal judges have found the order likely or actually unconstitutional as
-   applied to speech. One wrote: "Albanese has done nothing more than speak."
-3. **Institution-wide disabling,** with an avowed aim ("crippling its ability to operate"). Its
-   reach exceeds the order's own protected class. It also reaches Darfur (a conviction beyond
-   reasonable doubt with reparations pending) and every other situation outside the protected
-  class. *(Disposition 2026-10-10: the Philippines was first listed here. It is withdrawn: it is a
-  major non-NATO ally and a non-party.)*
+##### What the American courts have said
 
-The disconfirming test **also removed** several things. There is no denial-of-predicate charge
-(the Gaza record is at the warrant standard and is denied). There is no Move-4 inversion (the
-benefit claimed runs to a different population). There is no concealment (the conduct is
-avowed). See `00-charge-theory.md`.
+Both directions, as of 31 December 2026:
 
-##### The seven cold extracts
-
-| # | Extract | File |
-|---|---|---|
-| 00 | One-page charge theory + Forum-Now | `00-charge-theory.md` |
-| 01 | Evidence matrix | `01-evidence-matrix.md` |
-| 02 | Graded source bundle | `02-source-bundle.md` |
-| 03 | Adversarial check (+ developer-symmetry, countermeasures) | `03-adversarial-check.md` |
-| 04 | Falsification memo | `04-falsification-memo.md` |
-| 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Timeline | `06-timeline.md` |
-| — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
-
-##### Custody
-
-15 items, all **HASHED-PENDING-BACKUP**: original-form WARC + body, captured 2026-10-10 with open
-egress, and checked against extracted text. **None is VERIFIED.** There is no second custodian or
-off-platform backup yet. Seven P1 captures are owed (court opinions, OFAC licence texts, and
-others); see `evidence/README.md`.
-
-##### Relation to the sibling packet and to the ledger
-
-- **Same respondent, same tier (4), different act form.** USAID is the denial form, and this is
-  the forum-and-witness-penalty form. Two instances by one actor are a **candidate recurrence**.
-  They are **not** an established account-level tendency under the ledger's own standard; Cluster
-  7 used ten dated rows.
-- **Structural sibling, not coordination:** TD-007 (DOGE removal and bypass of IGs and courts) is
-  the domestic form of removing the mechanism that would test the conduct. Structural identity is
-  a shared move-set. It is not evidence that anyone coordinated anything.
-
-##### What this packet is, and is not
-
-**Step one:** a basis to demand preservation, disclosure (FOIA), congressional questions, OIG
-review, and reporting with custody attached. **Not step two:** no finding of guilt, no finding on
-any crime before the Court, and no finding on the Court's jurisdiction. The Court's targeted
-officials and the U.S. government both have the protected path open. This packet records who took
-it and who did not.
+- **For the government.** An appeals court let the Albanese sanctions stand while the case goes on: the First Amendment, two of its judges wrote, does not protect foreigners speaking abroad. A trial court dismissed most of a suit by three of the sanctioned judges, and held the sanctions program lawful under the emergency-powers statute.
+- **Against it.** The same trial court barred the government from punishing anyone for speech-based services to sanctioned people. Two American rulings before it had protected individual plaintiffs.
+- **Still open.** Whether sanctioning those three judges was arbitrary or an abuse of discretion.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*One page. The charge first, then what the disconfirming test removed, then the elements.*
+##### The charge
 
----
+**A government may argue that a court has no authority over its people. Punishing the judge for the ruling, and the witness for speaking, is a different act.** Rubio had the argument and made it. Rubio also used a second tool: frozen accounts, blocked travel and a ban on doing business, applied to people one by one, with the ruling or the speech given as the reason.
 
-##### The charge, in one sentence
+##### Three acts
 
-**As Secretary of State, Marco Rubio directed and personally issued a sequence of designations
-under E.O. 14203. They penalized ICC judges for their rulings. They penalized a UN rapporteur and
-the affected population's own human-rights documenters for the testimony they carried to the
-Court. Then they designated the Court itself, with the avowed aim of "crippling its ability to
-operate." Throughout, the designations characterized the forum and the witnesses by standing
-("rogue," "globalist 'experts'," "lawfare," "unfit," "spewed unabashed antisemitism") in place of
-engaging the evidence. The announced aim is to disable the formal channel through which contested
-atrocity claims are tested, at the moment they are being tested.**
-
-This is the **Art. II(2)(d)** act in its **correction-environment form**. The Tier 4 object is the
-conditions under which a contested claim can be "met, weighed, and revised" (Tier Taxonomy, Tier
-4). The act is not a false statement about a particular claim.
-
-##### What the disconfirming test removed (stated before the elements)
-
-| Candidate charge | Result | Why |
+| # | Act | In the government's own words |
 |---|---|---|
-| "Opposing the ICC / rejecting its jurisdiction is veriticide" | **REMOVED: protected path** | The non-party, non-consent position is a substantive legal argument about Rome Statute Art. 12(2)(a). It has a record across administrations (ASPA 2002; State: "Republicans and Democrats alike"; Al Jazeera: the Biden administration "left the official US opposition to the probe unchanged"). Disagreement with a court's jurisdiction, non-cooperation, and argument are Art. IV-bis(4) conduct. |
-| Denial of the predicate (a "no one has died"-style bare verdict) | **REMOVED** | The Gaza predicate stands at the **warrant standard** ("reasonable grounds"), and Israeli officials deny it. The E.O.'s "militaries that strictly adhere to the laws of war" is a bare verdict, but it is against an *open* record, and it is the President's, not Rubio's. The USAID packet's closed-record wall is not met for this predicate. |
-| Art. II(2)(c) reframing-as-benefit (core inversion) | **NOT PRESENT** | The protection claimed ("servicemembers," "Border Patrol agents") runs to a **different** population than the one whose cases the Court hears. Security framing is present, but the inversion signature is not. |
-| Concealment (Protocol move 1) | **NOT PRESENT** | The conduct is avowed, dated, and published by the State Department. |
-| Fragmentation (Protocol move 3) | **NOT PRESENT as concealment** | The designations were sequenced, but announced as one "campaign." |
-| **Penalty on adjudicators for rulings** | **STANDS** | Aug 20, 2025 fact sheet: "Prost is being designated for ruling to authorize …"; "Guillou is being designated for ruling to authorize …". Dec 18, 2025: two judges designated for "voting with the majority in favor of the ICC’s ruling against Israel’s appeal." |
-| **Penalty on testimony carriers** | **STANDS** | Albanese: the grounds are "recommending" warrants and "writing … letters." Judge Leon: "Albanese has done nothing more than speak." Al Haq, Al Mezan, PCHR: "directly engaged in efforts by the ICC to investigate." The testimony nexus is a **hypothesis, to be shown NGO by NGO**. NGOs also fund, litigate, advocate, and provide logistics. *[Disposition 2026-10-10]* The earlier parenthetical "(an NGO's only possible engagement is information)" is struck as false exclusivity. The government's response is to "punish entities that are complicit." |
-| **Institution-wide disabling, with reach beyond the stated class** | **STANDS** | "crippling its ability to operate"; "systematically disable." The E.O.'s protected class is U.S. persons plus allies' nationals (§8(d)–(e)). The designation reaches every situation, including Darfur (conviction; reparations pending). *[Disposition 2026-10-10]* The Philippines is **withdrawn as an example** of reach beyond the class. It is a major non-NATO ally and not a state party, so a Philippine national may fall within §8(d)(ii). |
+| 1 | **Penalty for ruling.** Eight of nine judges were sanctioned with a named ruling or vote as the ground | "Prost is being designated **for ruling** to authorize the ICC’s investigation"; two others "including **voting with the majority**" |
+| 2 | **Penalty for speaking to the Court.** Albanese, and three Palestinian human-rights groups | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit" |
+| 3 | **Disabling the Court** | "cutting off their resources and **crippling its ability to operate**"; "Either the ICC will end its threats, or we will **end the ICC**" |
 
-##### The act (Art. II(2)(d)): three forms, one direction
+The first act is the strongest. The ground is stated, it is a judicial act, and the statements name no other act by those eight judges.
 
-| # | Form | P1 locus | Discriminator (Art. IV-bis(3) marks, used as the test) |
-|---|---|---|---|
-| 1 | Penalty on **adjudication** | `state-icc-designation-chain` (Aug 2025 FS; Dec 2025) | (a) power over the evidentiary field: banking, travel, IT "service"; (b) the ruling's reasoning is not engaged, and the ruling is named as the ground |
-| 2 | Penalty on **testimony** (rapporteur; the affected population's documenters) | `state-albanese-designation`; `state-palestinian-ngo-designations` | (a); (b) "unfit," "spewed unabashed antisemitism," "extreme and unfounded accusations," with no claim of hers quoted or rebutted; a neutral court: "nothing more than speak" |
-| 3 | Disabling **the forum** | `state-icc-institution-designation`; `state-icc-campaign-launch` | (a); (b) "rogue court," "globalist 'experts' an ocean away," "so-called international law" (S1, video) |
+##### How intent is read here
 
-The **candidate apex** is form 2 against the NGOs. It tracks the Convention's own text: testimony
-that names the conduct, "**including the testimony of the population against whom it is
-directed**". *Disposition 2026-10-10:* the first version stated "apex" as a finding. It stays a
-candidate until each NGO's submissions to the Court are held.
+Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** Each possible aim is taken separately.
 
-##### The elements (Art. II(3), base offence, v0.2.1)
-
-| Element | Status |
+| Did Rubio… | What the record supports |
 |---|---|
-| (a) **Instrument** | **Unresolved (U; A1 argument).** *[Disposition 2026-10-10]* First read "Met but contested." The external review found that propagating a prohibition is not shown to be generating justifications, and that Art. IV(3) does not on its text waive this element. "Met" is withdrawn. The argument follows. The designation apparatus: E.O. 14203 + the Secretary's designation authority + OFAC's SDN list + the justificatory statement attached to each designation. *Analyst argument (A1):* scale and speed come from **compliance propagation**. One listing is executed automatically by every U.S. person's sanctions screening (banks; the Prosecutor reportedly lost email access, which AP attributes to Microsoft and which Microsoft disputes; NGOs stopped answering the Court). Each refusal is locally defensible as "compliance." The same contested beam as the USAID packet (office, not system), with the same fallback, **Art. IV(3)**. |
-| (b) **Conscription** | **N/A.** Base offence; not an AI instrument. |
-| (c) **Legibility** | **Met (strong).** The effect was on the public record 17 months before the institutional designation (AP, May 2025: email lost, accounts frozen, NGOs withdrawn, six senior officials gone, Sudan probe "ground to a halt" per interested counsel). The trajectory was then **stated**: "systematically disable" (Jul 2026); "crippling its ability to operate" (Oct 2026). |
-| (d) **Mental element** | **Met as to the forum; inferred as to the wider docket.** The aim to disable the forum is avowed; realized disabling is a separate question (disposition 2026-10-10). Knowledge of reach beyond the protected class is inferred (A1): the docket is public; the detainee general licence shows its custody effects were modeled; the AP effects report was public. Specific intent toward any population is not required and is not claimed. |
+| mean to stop the Court from working as it does now? | **Stated.** "crippling its ability to operate"; "dismantle the ICC, brick by brick" |
+| mean the judges to pay a price for their rulings? | **Stated, for eight of them.** The 2024 letter promised it before there was a ruling: sanctions on "you and your institution" if warrants came |
+| mean to deter the next ruling? | **Very strong.** An appeals judge who sided with the government described the purpose that way: the sanctions "seek to deter the criminal prosecution" of the two Israeli leaders. "You have been warned" says the same |
+| mean to punish people for giving the Court information and argument? | **Strong.** Albanese: the recommendations are the ground, and the government has called it expression. The groups: "punish", with no act named, and two written filings on record |
+| know that other victims' cases would be caught? | **Substantial.** The Court's docket is public. The Associated Press had reported effects on the Sudan work in May 2025. The government wrote a licence for the Court's detainees |
+| intend harm to those victims? | **Not shown, and not charged** |
+| act to protect Americans, as the October 2026 statement says? | **In part.** Three judges were sanctioned over an investigation of U.S. personnel. Five judges and both deputy prosecutors were sanctioned over Israel, and so were the three groups. The October statement does not mention Israel. The President's order does, openly |
 
-##### Tier placement
+**The strongest innocent reading.** Rubio sincerely believes the Court is reaching for power it does not have. On that view a ruling that asserts jurisdiction is itself the harm, sanctions are a peaceful way to resist it, and a judge who rules for jurisdiction has taken part. The 2024 letter argues exactly this, and the Court's own appeals judges found that Israel's objection had not been properly answered. The packet accepts that the belief may be sincere. **Sincerity about jurisdiction explains why Rubio opposed the rulings. It does not change what the penalty was for.**
 
-**Tier 4: veriticide proper, correction-environment form.** This is not Tier 3. The packet does not
-charge the predicate conduct in any situation before the Court. Those are sub judice at the warrant
-or confirmation standard, or under appeal.
+##### What the tests removed
 
-##### Named respondent and authorization chain
+| Claim | Result | Why |
+|---|---|---|
+| Opposing the Court, or rejecting its jurisdiction, is veriticide | **REMOVED** | It is argument, and protected (Convention Art. IV-bis(4)) |
+| Rubio denies the killing in Gaza | **REMOVED** | The crimes alleged are at the warrant stage and are disputed. This packet takes no position |
+| The effect has been to disable the Court | **REMOVED** | The aim is on record. No proceeding is shown to have stopped because of the October designation |
+| The Philippines shows harm beyond the order's own terms | **REMOVED** | It is a major non-NATO ally and has left the Court. Its nationals may be covered by the order |
+| American courts have found the order unlawful as a penalty on testimony | **REMOVED** | They protected Americans' speech. For Albanese the ruling is stayed. For the judges, most claims failed |
+| Two instances by Rubio make a candidate pattern | **REMOVED** | The USAID packet now charges something else |
 
-**Marco Rubio**, Secretary of State, signed or announced every designation charged here: Jun, Jul,
-Sep, and Dec 2025, and Jul, Aug, and Oct 2026. **Track B context, not charged in this packet:** the
-President (E.O. 14203, its findings, and its "baseless" characterizations); Treasury/OFAC
-(implementation and licences); the Attorney General (consultation role under §1(a)(ii)).
+##### Elements (Art. II(3))
 
-##### What this charge theory does NOT establish
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | **Contested** | A sanctions listing is carried out by every bank and company that must obey it. Whether that is an "instrument" in the Convention's sense is open |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | The AP report of May 2025 came before every designation by Rubio |
+| (d) Mental element | See the table above | As cited |
 
-- That any crime before the Court occurred, or did not.
-- That the Court has jurisdiction over U.S. or Israeli nationals. That question is legally
-  contested. In Nov 2024 the Pre-Trial Chamber rejected Israel's challenges as premature, "without
-  prejudice." On 24 Apr 2025 the Appeals Chamber reversed that decision and remanded it
-  (reviewer-reported, P1 capture owed). That was an Art. 19 matter. The 15 Dec 2025 appeal was an
-  Art. 18 matter.
-- That any withdrawal from the Rome Statute was caused by the campaign. Chad's is "reportedly"
-  linked; the Sahel states' grounds predate it.
-- That the institutional designation has yet impaired any proceeding. Only GL13 (maintenance /
-  wind-down) carries a stated expiry, 7 Apr 2027 (reviewer-reported from the OFAC text; capture
-  owed). The licences permit defined activity. They do not show that operations continue
-  unimpaired, and they do not show that operations are impaired.
-- That the affected populations' own discernment is defeated. Art. V(4): the Court is one forum
-  through which formal bodies hear what affected populations have already named. The charge
-  concerns the formal channel and the penalties on those who carry testimony into it.
-- Coordination with anyone. The structural kinship with TD-007 (domestic IG and court bypass) is
-  a shared move-set only.
+**Protected interest:** the ability of judges to rule, and of people to bring evidence, without being punished for it. **Respondent:** Marco Rubio, as Secretary of State. The President signed the order and the Treasury carries it out; neither is charged here.
 
-##### Forum-Now (Protocol §7-bis): ACTIVE-soft / DORMANT-hard
+##### Forum now
 
-**ACTIVE: soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation demand** to State and Treasury (OFAC) for the administrative record of each
-  E.O. 14203 designation. Priority: the NGO and Albanese evidentiary packages, and any assessment of
-  the institutional designation's effect on situations outside the protected class (Darfur,
-  Ukraine, Bangladesh/Myanmar, Philippines).
-- **FOIA** to State and Treasury for the same records. Also the factual basis for "has since refused
-  to close these cases" (Afghanistan), and records of any request to states parties to "review
-  membership" (Chad).
-- **Congressional oversight:** questions for the record (SFRC/HFAC) on consistency with the 2022
-  Senate resolution (S.Res.546, which Rubio cosponsored according to the reviewer; adopted
-  without recorded opposition; text owed) supporting the ICC's Ukraine investigation, and on the effect on
-  Darfur reparations. The NYC Bar has already called on Congress to act.
-- **State OIG / GAO** review of the designation process.
-- **Journalism with custody:** this packet's WARC store.
-- **Documentation offered to existing litigants** (*Smith v. Trump*, D. Me.; the Albanese family
-  suit, D.D.C.). This is an offer of the record, not a filing.
-
-**DORMANT: hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion**
-until flipped:
-- **Rome Statute Art. 70(1)(d)–(e) communication** (impeding or retaliating against an official of
-  the Court). *Preconditions to flip:* a jurisdictional nexus for conduct by a non-party's officials
-  on non-party territory. This is **doubtful and not asserted**. Also a Prosecutor's office willing
-  to act. *Register shift:* from "demand disclosure" to "assert an offence against the
-  administration of justice."
-- **Domestic constitutional or APA litigation** by persons with standing. It already exists, by
-  others. *Preconditions:* standing, which this documenter does not have. *Register shift:*
-  responsibility asserted by a litigant, not by this record.
-- **No tribunal vehicle is asserted.** The protected-path wall gates every hard vehicle. The target
-  is **penalty on adjudication and testimony**, never the jurisdictional disagreement.
-
----
-
-*Cross-reference: `ledger/ledger.md` → Cluster 11 (entries 11.1–11.5) and Section VII TD-010.
-This page is the cold extract; the ledger is the source of record.*
+- **ACTIVE:** the administrative records behind each designation. A federal court said on 23 November 2026 that it needs them to decide the judges' remaining claim.
+- **ACTIVE:** congressional oversight, before the main licence ends on 7 April 2027. One question for Rubio: why was this Court right to investigate a country that had not joined it in 2022?
+- **ACTIVE:** the State Department's inspector general, on how each target was chosen.
+- **NOT ASSERTED:** any criminal charge, including the Court's own offence of retaliating against its officials (Rome Statute Art. 70). Whether that could reach an American official acting in the United States is doubtful.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*The case organized by what each element requires. All items are in this packet's `evidence/`.*
+Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evidence/`.
 
-> ⚠️ **Custody** is authoritative in `evidence/custody-index.md`. As of 2026-10-10 every item is
-> `HASHED-PENDING-BACKUP`; none is `VERIFIED`. The index governs.
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| 1 | In April 2024 Rubio signed a letter promising "severe sanctions against you and your institution" if warrants for Israeli leaders came | `senators-letter-2024` | P1 text, reprinted |
+| 2 | The order allows sanctions on anyone "directly engaged in any effort by the ICC to investigate, arrest, detain, or prosecute a protected person" | `eo-14203` | P1 |
+| 3 | Four judges were sanctioned on 5 June 2025. The fact sheet says two "ruled to authorize" the Afghanistan investigation and two "ruled to authorize" the warrants | `state-june-2025-fact-sheet` | P1 text, reprinted |
+| 4 | Two more were sanctioned on 20 August 2025 "for ruling to authorize" the same two things | `state-icc-designation-chain` | P1 |
+| 5 | Two more were sanctioned on 18 December 2025, "including voting with the majority" three days earlier | same | P1 |
+| 6 | The Court's President was sanctioned on 18 August 2026, with no ruling named | same | P1 |
+| 7 | Albanese was sanctioned for "recommending" warrants and "writing threatening letters to dozens of entities worldwide" | `state-albanese-designation` | P1 |
+| 8 | The government told the courts that the sanction rested on Albanese's "statements" and "expression" abroad | `us-court-opinions` (D.C. Circuit, p. 5) | P1 |
+| 9 | Three Palestinian groups were sanctioned for engaging "in efforts by the … ICC", in order "to punish entities that are complicit" | `state-palestinian-ngo-designations` | P1 |
+| 10 | All three had asked the Court for warrants (November 2023) and filed a joint legal brief (August 2024) | `ngo-icc-submissions` | P1, interested |
+| 11 | The campaign's stated aim was "to systematically disable the ICC’s ability to operate" | `state-icc-campaign-launch` | P1 (embassy copy) |
+| 12 | The Court was sanctioned on 9 October 2026: "crippling its ability to operate"; "we will end the ICC" | `state-icc-institution-designation` | P1 |
+| 13 | Ordinary dealings with the Court are licensed until 7 April 2027. The licence does not cover the individuals | `ofac-licences-2026-10-09` | P1 |
+| 14 | Three judges say accounts were blocked and credit cards stopped | `us-court-opinions` (*Prost* complaint, ¶¶132–134) | P1, pleaded |
+| 15 | By May 2025 the AP had reported lost email, a frozen account, groups that stopped working with the Court, and a claim that the Sudan investigation had halted | `ap-sanctions-operational-effects` | S1; the Sudan claim is from an interested lawyer |
+| 16 | Microsoft speaks of "the disconnection of its sanctioned official", and withdrew its claim that the Court alone did it | `microsoft-correction-2026` | S1, quoting Microsoft |
+| 17 | The Court has other work: a Darfur commander convicted in October 2025, with appeals and reparations pending | `icc-non-ally-docket` | P1, interested |
 
----
+##### Counter-evidence, kept in view
 
-##### A — The act, form 1: penalty on adjudication (Art. II(2)(d))
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| C1 | The D.C. Circuit let the Albanese sanctions stand while the appeal runs. Two judges wrote that the First Amendment "does not extend to the speech of aliens abroad" | `us-court-opinions` | P1 |
+| C2 | A federal court held that the sanctions program is a lawful use of the President's emergency powers, dismissed most of the three judges' suit, and denied an injunction | same (*Prost*, pp. 3, 35) | P1 |
+| C3 | The Court's appeals judges reversed the ruling on Israel's objection to jurisdiction and sent it back. It is still undecided | `icc-israel-jurisdiction-2025`; *Prost*, p. 6 | P1 |
+| C4 | The non-consent position is long-standing and has been held by both parties | `state-icc-institution-designation`; `state-icc-campaign-launch` | P1; S1 |
+| C5 | The Court's member states removed the Prosecutor in July 2026 for "serious misconduct". An earlier panel of judges reportedly found none; the Prosecutor denies it | `khan-removal-2026` | S1 |
+| C6 | "We hold out hope for a diplomatic solution." The member states agreed in December to talks | `state-icc-institution-designation`; `assembly-resolution-2026-12` | P1; S1 |
+| C7 | The State Department accuses Albanese of antisemitism and support for terrorism | `state-albanese-designation` | P1 for the statement. Not tested here |
 
-| Proposition | Item | Grade |
+##### What the American courts have protected
+
+| Ruling | Who is protected | Status |
 |---|---|---|
-| A judge was designated "for ruling to authorize the ICC’s investigation into U.S. personnel in Afghanistan" | `state-icc-designation-chain` (Aug 20, 2025 FS) | P1 |
-| A judge was designated "for ruling to authorize the ICC’s issuance of arrest warrants" for Netanyahu and Gallant | same | P1 |
-| Two judges were designated for "voting with the majority in favor of the ICC’s ruling against Israel’s appeal on December 15" | `state-icc-designation-chain` (Dec 18, 2025) | P1 |
-| Four judges were designated with "illegitimate and baseless actions"; no ruling's reasoning is engaged | `state-icc-designation-chain` (Jun 5, 2025) | P1 |
-| The Court's President was designated; the Court is "corrupt and fatally politicized" | `state-icc-designation-chain` (Aug 18, 2026) | P1 |
+| *Rona* (S.D.N.Y., 30 July 2025) | Two law professors | Final |
+| *Smith* (D. Me., July 2025; 28 September 2026) | Two American human-rights workers | Case continuing |
+| *DAWN* (S.D.N.Y., 23 November and 22 December 2026) | Anyone, for speech-based services to or from a sanctioned person | Final on that claim; may be appealed |
+| Albanese family (D.D.C., 13 May 2026) | Albanese | **Stayed 15 June 2026** |
 
-##### B — The act, form 2: penalty on testimony (Art. II(2)(d), apex)
+None of these stops the government from sanctioning a judge, a UN investigator, a foreign group or the Court.
 
-| Proposition | Item | Grade |
-|---|---|---|
-| A UN rapporteur was designated; the grounds are recommendations and letters | `state-albanese-designation` | P1 |
-| Characterization substitutes for engagement ("unfit," "spewed unabashed antisemitism," "extreme and unfounded accusations") | same | P1 |
-| **Neutral finding:** "Albanese has done nothing more than speak" (Leon J., 13 May 2026, PI) | `us-court-rulings-eo14203` | S1 (opinion P1 owed) |
-| Three Palestinian human-rights NGOs were designated for engaging "in efforts by the ICC to investigate"; the response is to "punish entities that are complicit" | `state-palestinian-ngo-designations` | P1 |
-| **Neutral findings:** E.O. 14203 is unconstitutional as applied to plaintiffs' speech (Furman J., permanent injunction); "strong likelihood" of a First Amendment violation (D. Me., 28 Sep 2026); the restrictions cover "sharing evidence, expert analysis, and legal advice" | `us-court-rulings-eo14203` | S1 (party-interest flagged) |
+##### The two principles, side by side
 
-##### C — The act, form 3: disabling the forum (Art. II(2)(d); Tier 4 correction environment)
+| Statement | What it says |
+|---|---|
+| State Department, 18 August 2026 | The Court must not reach "American nationals and those of other non-States Parties" |
+| Senate Resolution 546, 15 March 2022, submitted by Rubio among others | The Senate "encourages member states to petition the ICC" over Russia, which is not a member |
 
-| Proposition | Item | Grade |
-|---|---|---|
-| "systematically disable the ICC’s ability to operate" | `state-icc-campaign-launch` | P1 (mirror) |
-| "crippling its ability to operate"; "we will end the ICC"; "dismantle the ICC, brick by brick" | `state-icc-institution-designation` | P1 |
-| The Court is designated as an institution under §1(a)(ii)(A) | same | P1 |
-| "so-called international law"; "waging a war against our country … with statutes" | `state-icc-campaign-launch` | S1 (video not captured) |
+This is a fair question for Rubio, and it is not proof of bad faith. The resolution notes that Ukraine had accepted the Court's jurisdiction; Palestine is a member. Rubio could answer that Russia's courts do not work and Israel's do. The 2024 letter says something close to that.
 
-##### D — The instrument (Art. II(3)(a), contested beam)
+##### Unknown
 
-| Proposition | Item | Grade |
-|---|---|---|
-| The authority: designation by the Secretary under E.O. 14203; §1(a)(ii)(B) reaches anyone providing "goods or services" | `eo-14203` | P1 |
-| Compliance propagation: the Prosecutor reportedly lost email access (AP attributes it to Microsoft; Microsoft later disputed stopping services, so causation is **disputed**); accounts were frozen; NGOs stopped working with the Court | `ap-sanctions-operational-effects` | S1 (attributed/anonymous) |
-| The designation addresses IT/cloud providers directly (IT GL) | `state-icc-institution-designation` (FS) | P1 |
-| Private actors as enforcers: "cannot depend on whether banks, technology companies, service providers … are willing or able to absorb the risks" | `civil-society-record` | S1-advocacy |
-
-##### E — Legibility (Art. II(3)(c))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Effects were public by May 2025: lost email, frozen accounts, NGOs withdrawn, six senior departures, Sudan probe "ground to a halt" (interested source) | `ap-sanctions-operational-effects` | S1 |
-| The Court has live non-U.S./Israel proceedings: Duterte (charges confirmed 23 Apr 2026; **not** evidence of reach beyond the E.O. class, because the Philippines is a major non-NATO ally and a non-party, per disposition 2026-10-10); Abd-Al-Rahman (convicted 6 Oct 2025; 20 years; appeals and reparations pending) | `icc-non-ally-docket` | P1 |
-| The UN SG, the High Commissioner, HRC experts, and eight allied foreign ministers warned of effect on the day | `un-and-states-reaction` | P1-reported + S1 |
-
-##### F — Mental element (Art. II(3)(d))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Aim avowed: "crippling," "systematically disable," "dismantle" | `state-icc-institution-designation`; `state-icc-campaign-launch` | P1 |
-| Effect on custody was modeled: a GL for "activity related to the ICC detainees" | `state-icc-institution-designation` (FS) | P1 → A1 inference |
-| The respondent personally signed every designation statement charged ("I am designating") | `state-icc-designation-chain`; `state-albanese-designation`; `state-palestinian-ngo-designations` | P1 |
-
-##### G — Stated principle vs. operative scope (asymmetry test)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Stated principle is general: "officials whose government has not consented"; "American nationals and those of other non-States Parties" | `state-icc-designation-chain` (Aug 18, 2026) | P1 |
-| Operative protection covers only U.S. persons and **allies'** nationals (NATO; major non-NATO allies) | `eo-14203` §8(d)–(e) | P1 |
-| The U.S. Senate adopted a 2022 resolution supporting the Court investigating non-party (Russian) nationals. The NYC Bar calls it "unanimous." The reviewer reports S.Res.546, 15 Mar 2022, a voice vote, with Rubio as a cosponsor | `civil-society-record` (NYC Bar quoting); external review | S1 (resolution text and floor record owed) |
-| The Court's territorial basis: Art. 12(2)(a) | `rome-statute-text` | P1 |
-
-##### H — Counter-evidence (carried into every SPECIMEN entry's COUNTER-EVIDENCE STATUS)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The non-consent position has a record across administrations ("Republicans and Democrats alike"; Biden "left the official US opposition to the probe unchanged") | `state-icc-institution-designation`; `state-icc-campaign-launch` | P1 + S1 |
-| The Court's Prosecutor was removed for "serious misconduct and a serious breach of duty" (82 votes in favour; the Assembly has 125 states parties, so 125 is not the number of ballots). An earlier judges' panel reportedly found otherwise; he denies it | `khan-removal-2026` | S1 |
-| The designation is staged: 180-day maintenance GL, IT, pension, detainee GLs; "we hold out hope for a diplomatic solution" | `state-icc-institution-designation` | P1 |
-| The High Commissioner: "the sanctions will not take effect immediately and … service providers can continue to work for the ICC" | `un-and-states-reaction` | S1 |
-| No ICC action concerning the U.S. or allies since Jan 2025 (Schabas) | `state-icc-campaign-launch` | S1. **Contradicted if read across allies**: Israel appeal activity and the Duterte case (the Philippines is a major non-NATO ally) postdate Jan 2025. Usable only as a narrower claim about new U.S.-conduct action, and that claim is U |
-| In Nov 2024 the Court rejected Israel's jurisdiction challenges as premature, "without prejudice." On 24 Apr 2025 the Appeals Chamber **reversed and remanded** (reviewer-reported; P1 owed). The Court's own internal correction shows that the objection warranted engagement. The predicate stands only at the warrant standard; the Chamber declined to find extermination | `icc-palestine-warrants-2024` | P1 |
-| Withdrawals: the Sahel states' "selective prosecutorial policy against the Global South" critique predates the campaign | `civil-society-record` | S1-advocacy |
+- The administrative record behind any designation.
+- Which act by the three groups the State Department meant.
+- What Albanese's letters to companies said, and what was threatening in them.
+- Whether any proceeding has been delayed because of the October designation.
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*Graded sources for the Rubio / ICC packet. All 15 items are in this packet's `evidence/`, each
-with original-form bytes. Grades are kept in sync with `evidence/custody-index.md`.*
+**Grades:** P1 primary record · P2 a named person's on-record account · S1 reputable reporting · A1 the analyst's inference. **Interested** means the source is a party to the dispute. Custody states are in `evidence/custody-index.md`.
 
-**Grade legend:** P1 primary artifact · P2 named on-record statement · S1 reputable secondary ·
-S2 expert/modeling · A1 analyst inference · T1 witness testimony. **Interested** = the source is a
-party to the dispute it reports.
+##### The respondent's own record
 
----
+| Item | What it is | Grade |
+|---|---|---|
+| [`senators-letter-2024`](evidence/senators-letter-2024/) | Letter of April 2024 with Rubio's name | P1 text, reprinted |
+| [`s-res-546`](evidence/s-res-546/) | Senate resolution on Russia and the Court, 2022 | P1 |
+| [`eo-14203`](evidence/eo-14203/) | The President's order | P1 |
+| [`state-june-2025-fact-sheet`](evidence/state-june-2025-fact-sheet/) | Grounds for the first four judges | P1 text, reprinted |
+| [`state-icc-designation-chain`](evidence/state-icc-designation-chain/) | Statements of June, August and December 2025 and August 2026 | P1 |
+| [`state-albanese-designation`](evidence/state-albanese-designation/) | Statement of 9 July 2025 | P1 |
+| [`state-palestinian-ngo-designations`](evidence/state-palestinian-ngo-designations/) | Statement of 4 September 2025 | P1 |
+| [`state-icc-campaign-launch`](evidence/state-icc-campaign-launch/) | Media note of 13 July 2026 | P1 (embassy copy), with S1 |
+| [`state-icc-institution-designation`](evidence/state-icc-institution-designation/) | Statement and fact sheet of 9 October 2026 | P1 |
+| [`ofac-licences-2026-10-09`](evidence/ofac-licences-2026-10-09/) | Treasury notice and four licences | P1 |
 
-##### Respondent's own documents (P1)
+##### Courts
 
-| ID | Source | Date | Supports |
-|---|---|---|---|
-| `state-icc-institution-designation` | State: Rubio press statement; fact sheet; ICC Sanctions index | 2026-10-09 | Form 3; avowed aim; staging (GLs) |
-| `state-icc-campaign-launch` | State Media Note (U.S. Mission China mirror); Al Jazeera | 2026-07-13 | "systematically disable"; listed means; video quotes (S1); Schabas (S1) |
-| `state-icc-designation-chain` | State: Jun 5 2025; Aug 20 2025 FS; Dec 18 2025; Aug 18 2026 | 2025–26 | Form 1 ("for ruling to authorize"); stated principle |
-| `state-albanese-designation` | State: Rubio press statement | 2025-07-09 | Form 2; characterization without engagement |
-| `state-palestinian-ngo-designations` | State: Rubio press statement | 2025-09-04 | Form 2, apex: the affected population's documenters |
-| `eo-14203` | White House | 2025-02-06 | Authority; §8(d)–(e) operative scope; §9 no prior notice |
+| Item | What it is | Grade |
+|---|---|---|
+| [`us-court-opinions`](evidence/us-court-opinions/) | Eight American rulings and one complaint, 2025–2026 | P1 |
+| [`us-court-rulings-eo14203`](evidence/us-court-rulings-eo14203/) | Earlier press and party accounts. Superseded by the item above | S1, partly interested |
+| [`icc-israel-jurisdiction-2025`](evidence/icc-israel-jurisdiction-2025/) | The Court's own rulings on Israel's objection | P1, interested |
+| [`icc-palestine-warrants-2024`](evidence/icc-palestine-warrants-2024/) | Release on the warrants | P1, interested |
+| [`icc-non-ally-docket`](evidence/icc-non-ally-docket/) | The Darfur and Philippines cases | P1, interested |
+| [`rome-statute-text`](evidence/rome-statute-text/) | The Court's founding treaty | P1 |
 
-##### The Court (P1, interested)
+##### Everyone else
 
-| ID | Source | Date | Supports |
-|---|---|---|---|
-| `icc-institution-response` | ICC press release | 2026-10-09 | Targeted party's account; "thirteen" officials |
-| `icc-palestine-warrants-2024` | ICC press release (PTC I) | 2024-11-21 | Predicate **at warrant standard**; jurisdiction left open "without prejudice"; extermination not found |
-| `icc-non-ally-docket` | ICC: Duterte confirmation release; Abd-Al-Rahman case page | 2025-10 → 2026-04 | Reach beyond the protected class |
-| `rome-statute-text` | ICC-hosted Rome Statute PDF | — | Art. 12(2)(a); Art. 70(1)(c)–(e) |
-
-##### Neutral and third-party record
-
-| ID | Source | Date | Grade / flags |
-|---|---|---|---|
-| `us-court-rulings-eo14203` | OSJI (co-counsel); Fortify Rights (plaintiff); Al Jazeera | 2025-07 → 2026-09 | S1, **interested** for 2 of 3; opinions P1 owed |
-| `ap-sanctions-operational-effects` | AP via PBS NewsHour | 2025-05 | S1; Sudan claim from **interested** counsel; several anonymous sources |
-| `un-and-states-reaction` | UN News; Al Jazeera; The National | 2026-10-09 | P1-reported (UN) + S1 |
-| `khan-removal-2026` | JURIST; Al Jazeera | 2026-03 / 2026-07 | S1; counter-evidence |
-| `civil-society-record` | CICC (×2); NYC Bar | 2026-08 → 2026-10 | S1-advocacy, **interested** |
+| Item | What it is | Grade |
+|---|---|---|
+| [`ngo-icc-submissions`](evidence/ngo-icc-submissions/) | Two filings by the three groups | P1, interested |
+| [`ap-sanctions-operational-effects`](evidence/ap-sanctions-operational-effects/) | AP on early effects, May 2025 | S1 |
+| [`microsoft-correction-2026`](evidence/microsoft-correction-2026/) | Microsoft's correction to the UK Parliament | S1 |
+| [`icc-institution-response`](evidence/icc-institution-response/) | The Court's reply | P1, interested |
+| [`un-and-states-reaction`](evidence/un-and-states-reaction/) | The UN and eight foreign ministers | S1 |
+| [`assembly-resolution-2026-12`](evidence/assembly-resolution-2026-12/) | The member states agree to talks | S1 |
+| [`khan-removal-2026`](evidence/khan-removal-2026/) | The Prosecutor's removal | S1 |
+| [`civil-society-record`](evidence/civil-society-record/) | Advocacy groups and the New York City Bar | S1, interested |
 
 ##### Not relied on
 
-- **UPI, 9 Oct 2026:** "17 judges and prosecutors." This is wrong. State's "17 persons" includes
-  Albanese and three NGOs. Reconciled in `state-icc-institution-designation`.
-- **Opinion and partisan outlets** surfaced by search (Daily Wire, Townhall, BizPac Review, Legal
-  Insurrection, Mediaite) were not captured. They add no fact not in the P1 statements.
-- **Advocacy characterizations of the predicate** ("genocide," "genocidal war") appear in captured
-  S1 items. They are quoted as the speakers' own words and are not adopted. The Court has made no
-  such finding.
-- **The Hill, 9 Oct 2026** (Pillay Nobel): 403 on capture. The same fact is held via The National.
-- **globalsecurity.org** (ASP statement on the Chad/Venezuela withdrawals): 402 payment wall.
-  **newarab.com** (Khan's 2021 Afghanistan deprioritisation): 403. Both are owed.
+- **"17 judges and prosecutors"** (UPI, 9 October 2026). The 17 include Albanese and the three groups.
+- **"The two judges who dissented were spared"** (complaint in *DAWN*). Both had already been sanctioned in June 2025.
+- Any description of the war in Gaza as a genocide, or as not one. Some sources use the word. The Court has not made that finding.
 
-##### Owed (see `evidence/README.md`)
+##### Not held
 
-Court opinions ×3 · OFAC SDN entry and the four GL texts · state.gov original of the 13 Jul Media
-Note, and both videos · NGO accounts of their ICC submissions · the 2022 Senate resolution · the
-ASP removal decision · Albanese's designation status after 13 May 2026 · the Prosecutor's 27 Sep
-2021 Afghanistan statement ("deprioritise"; search-surfaced only).
+- The administrative records.
+- The State Department's own copy of the June 2025 fact sheet and of the July 2026 media note.
+- Albanese's letters to companies.
+- The member states' decision removing the Prosecutor.
 
 #### [06-timeline.md]
 
-#### 06 — TIMELINE
+#### TIMELINE: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*The forum, the testimony, and the penalties, dated. **Bold** = respondent's act. Grade in brackets.*
+**Bold** marks an act by Rubio or the State Department under Rubio.
 
 | Date | Event | Item |
 |---|---|---|
-| 1998-07-17 | Rome Statute adopted; Art. 12(2)(a) territorial jurisdiction; Art. 70 offences against the administration of justice | `rome-statute-text` [P1] |
-| 2002 | ASPA enacted; U.S. opposition to ICC jurisdiction over Americans codified (cited in E.O. 14203) | `eo-14203` [P1, as cited] |
-| 2021-09-27 | Prosecutor announces the Afghanistan investigation will focus on the Taliban and IS-K and "deprioritise" other aspects (reported) | search-surfaced only [owed] |
-| 2022-03-15 | U.S. Senate adopts S.Res.546 supporting the ICC's Ukraine investigation (non-party Russian nationals). The NYC Bar calls it "unanimous"; the reviewer reports a voice vote, with Rubio as a cosponsor | `civil-society-record` [S1]; external review [S1, owed] |
-| 2024-04-24 | Letter signed by Rubio and eleven other senators to the Prosecutor: "Target Israel and we will target you" | external review [S1; capture owed] |
-| 2024-11-21 | PTC I rejects Israel's challenges as premature ("without prejudice") and issues warrants for Netanyahu and Gallant at the "reasonable grounds" standard; starvation as a method of warfare; extermination not found | `icc-palestine-warrants-2024` [P1] |
-| 2025-02-06 | E.O. 14203 signed (President). Prosecutor Khan designated in the Annex | `eo-14203` [P1] |
-| 2025-04-24 | Appeals Chamber reverses the PTC's decision on Israel's Art. 19 challenge and remands; the warrants are not vacated | external review [S1; P1 owed] |
-| 2025-05 | AP reports operational effects: lost email (attributed to Microsoft, which disputes it), frozen accounts, NGOs withdraw, six senior departures, Sudan probe "ground to a halt" (interested counsel) | `ap-sanctions-operational-effects` [S1] |
-| 2025-05 | Khan takes leave pending the misconduct investigation | `khan-removal-2026` [S1] |
-| **2025-06-05** | **Rubio designates four judges**: "illegitimate and baseless actions" | `state-icc-designation-chain` [P1] |
-| **2025-07-09** | **Rubio designates UN Special Rapporteur Albanese**: grounds are recommendations and letters; "spewed unabashed antisemitism" | `state-albanese-designation` [P1] |
-| 2025-07 | *Smith v. Trump* (D. Me.) preliminary injunction for two U.S. plaintiffs | `us-court-rulings-eo14203` [S1] |
-| 2025-07-30 | *Rona v. Trump* (S.D.N.Y., Furman J.): permanent injunction; the order violates plaintiffs' speech rights (final judgment 18 Aug) | `us-court-rulings-eo14203` [S1] |
-| **2025-08-20** | **Two judges designated "for ruling to authorize"** (Afghanistan; the Netanyahu/Gallant warrants); two deputy prosecutors designated | `state-icc-designation-chain` [P1] |
-| **2025-09-04** | **Rubio designates Al Haq, Al Mezan, PCHR**: "punish entities that are complicit" | `state-palestinian-ngo-designations` [P1] |
-| 2025-09 | Mali, Niger, Burkina Faso announce intent to withdraw (Global-South selectivity critique) | `civil-society-record` [S1] |
-| 2025-10-06 | Darfur: Abd-Al-Rahman convicted on 27 counts (sentenced 9 Dec to 20 years; reparations order) | `icc-non-ally-docket` [P1] |
-| **2025-12-18** | **Rubio designates two judges** for "voting with the majority" on the 15 Dec appeal ruling | `state-icc-designation-chain` [P1] |
-| 2026-01-03 | U.S. raid on Caracas; Maduro seized (US: "capture"). Claude reportedly used via Palantir (developer-symmetry row) | ledger Cluster 7 [S1] |
-| 2026-03-21 | Report: a judges' panel finds the OIOS findings "do not establish misconduct" (Khan) | `khan-removal-2026` [S1] |
-| 2026-03-26 | N.D. Cal. preliminary injunction for Anthropic against the DoD designation (likely retaliation) (developer-symmetry row) | ledger Cluster 7 [S1] |
-| 2026-04-23 | Philippines: Duterte charges confirmed and committed to trial | `icc-non-ally-docket` [P1] |
-| 2026-05-13 | Albanese family suit (D.D.C., Leon J.): PI; "nothing more than speak." Status after is in conflict (U) | `us-court-rulings-eo14203` [S1] |
-| 2026-06 | Sahel states formally notify withdrawal | `civil-society-record` [S1] |
-| **2026-07-13** | **Campaign launched**: "systematically disable the ICC’s ability to operate"; "so-called international law" (video, S1) | `state-icc-campaign-launch` [P1 mirror + S1] |
-| 2026-07-24 | Venezuela announces withdrawal notification. Khan removed by the ASP (82 votes; 125 states parties): "serious misconduct" | `civil-society-record`; `khan-removal-2026` [S1] |
-| 2026-07-27 | Chad withdraws ("reportedly" linked to a U.S. request) | `civil-society-record` [S1] |
-| **2026-08-18** | **Rubio designates the ICC President and a senior trial lawyer**: "corrupt and fatally politicized"; "systematically dismantle the ICC" | `state-icc-designation-chain` [P1] |
-| 2026-08-20 | NYC Bar statement condemning the campaign (date verified against the captured page's own date line, "August 20, 2026". The hash-pinned transcript says "Jul 2026" and is left as captured) | `civil-society-record` [S1-advocacy] | `us-court-rulings-eo14203` [S1] |
-| 2026-09 | President calls on all member states to withdraw (reported) | `un-and-states-reaction` [S1] |
-| 2026-09-28 | *Smith v. Trump*: motion to dismiss denied as to the First Amendment and APA claims. The reviewer reports the order granted it in part, dismissing a withdrawn ultra vires count | `us-court-rulings-eo14203` [S1]; opinion P1 owed |
-| **2026-10-09** | **The ICC designated as an institution**: "crippling its ability to operate … we will end the ICC … brick by brick." Four GLs (180-day maintenance) | `state-icc-institution-designation` [P1] |
-| 2026-10-09 | ICC, UN SG, High Commissioner, HRC experts, and eight allied ministers respond. Navi Pillay (former ICC judge) awarded the Nobel Peace Prize the same day | `icc-institution-response`; `un-and-states-reaction` [P1/S1] |
-| 2027-04-07 | GL13 (maintenance / wind-down) expires at 12:01 a.m. EDT unless extended. The analyst first computed this date by arithmetic; the reviewer reports it as the date stated in the OFAC text. GL14–16 carry no matching expiry | external review [P1 reported; GL texts owed] |
-| 2027-07-27 | Chad's withdrawal takes effect (Art. 127(1)) | `rome-statute-text` [P1] + `civil-society-record` |
+| 5 Mar 2020 | The Court's appeals judges allow an investigation in Afghanistan that includes U.S. personnel | us-court-opinions (*Prost*, p. 6) |
+| 15 Mar 2022 | The Senate agrees to a resolution urging member states to take Russia to the Court. Rubio is among those who submitted it | s-res-546 |
+| 8–9 Nov 2023 | Three Palestinian groups ask the Court for warrants | ngo-icc-submissions |
+| 24 Apr 2024 | Rubio and eleven other senators write to the Prosecutor: "Target Israel and we will target you" | senators-letter-2024 |
+| 6 Aug 2024 | The three groups file a joint brief | ngo-icc-submissions |
+| 21 Nov 2024 | The Court issues warrants for Netanyahu and Gallant, and turns down Israel's objection to jurisdiction as too early | icc-palestine-warrants-2024 |
+| 6 Feb 2025 | The President's order. The Prosecutor is sanctioned in it | eo-14203 |
+| 24 Apr 2025 | The Court's appeals judges reverse the ruling on Israel's objection and send it back | icc-israel-jurisdiction-2025 |
+| May 2025 | AP reports the first effects | ap-sanctions-operational-effects |
+| **5 Jun 2025** | **Four judges sanctioned, for authorizing the Afghanistan investigation or the warrants** | state-june-2025-fact-sheet |
+| **9 Jul 2025** | **Albanese sanctioned** | state-albanese-designation |
+| 16 Jul 2025 | The Court refuses to withdraw the warrants | icc-israel-jurisdiction-2025 |
+| 18 and 30 Jul 2025 | Two American courts protect four American plaintiffs (*Smith*, *Rona*) | us-court-opinions |
+| **20 Aug 2025** | **Two judges sanctioned "for ruling", and both deputy prosecutors** | state-icc-designation-chain |
+| **4 Sep 2025** | **The three Palestinian groups sanctioned** | state-palestinian-ngo-designations |
+| 6 Oct 2025 | The Court convicts a Darfur militia commander | icc-non-ally-docket |
+| 15 Dec 2025 | The Court's appeals judges reject another Israeli appeal, by majority | state-icc-designation-chain |
+| **18 Dec 2025** | **Two judges in the majority sanctioned, three days later** | state-icc-designation-chain |
+| 18 Feb 2026 | Microsoft withdraws its claim that the Court alone cut off the Prosecutor's email | microsoft-correction-2026 |
+| 13 May 2026 | A judge blocks the Albanese sanctions | us-court-opinions |
+| 15 Jun 2026 | An appeals court lets them stand while the case continues | us-court-opinions |
+| 24 Jun 2026 | Three sanctioned judges sue in New York | us-court-opinions |
+| **13 Jul 2026** | **Campaign "to systematically disable the ICC’s ability to operate"** | state-icc-campaign-launch |
+| 24 Jul 2026 | The member states remove the Prosecutor for serious misconduct | khan-removal-2026 |
+| **18 Aug 2026** | **The Court's President and a trial lawyer sanctioned** | state-icc-designation-chain |
+| 28 Sep 2026 | *Smith*: most claims go forward; "strong likelihood" of a First Amendment violation | us-court-opinions |
+| **9 Oct 2026** | **The Court itself sanctioned** | state-icc-institution-designation |
+| 13 Oct 2026 | *DAWN*: an injunction for the plaintiffs | us-court-opinions |
+| 23 Nov 2026 | *DAWN*: speech-based services protected for everyone. *Prost*: most of the judges' claims dismissed, no injunction | us-court-opinions |
+| 7 Dec 2026 | The member states agree to talks, and do not accept limits on whom the Court may investigate | assembly-resolution-2026-12 |
+| 22 Dec 2026 | *DAWN*: judgment entered | us-court-opinions |
+| 7 Apr 2027 | The main licence for dealing with the Court ends | ofac-licences-2026-10-09 |
 
-##### The shape, read off the dates
+##### What the dates show
 
-1. **Persons before the institution.** For twenty months the designations target the people who
-   rule (judges), prosecute (deputies), and testify (rapporteur; NGOs). The institution follows
-   last.
-2. **Effects public before escalation.** The AP effects report (May 2025) precedes every
-   designation of persons after the Prosecutor. All three neutral court rulings (Jul 2025; May 2026;
-   28 Sep 2026) precede the institutional designation.
-3. **The adverse fact about the Court and the escalation are eleven weeks apart.** The Prosecutor's
-   removal (24 Jul) precedes the institutional designation (9 Oct). The one officer whose conduct
-   grounds "corrupt" was gone before the Court was designated.
+- The promise came first. The 2024 letter named the penalty before there were any warrants.
+- The people came before the institution, by sixteen months.
+- The Prosecutor had been removed for eleven weeks when the Court was sanctioned.
 
 ## Case 5, Evidence: passages relied on
 
@@ -665,6 +504,20 @@ institutional designation.
 **Does not establish alone:** that the reported effects are accurate in each instance (sources are
 anonymous or interested). It does not establish which effects persisted, or that any atrocity went
 unprosecuted because of them.
+
+**Dated note, 2026-12-31.** In February 2026 Microsoft accepted that its representative had wrongly told the UK Parliament that the Court alone turned off the Prosecutor's email, and spoke of "the disconnection of its sanctioned official from Microsoft services". It denies ever suspending service to the Court. See `microsoft-correction-2026`.
+
+#### [evidence/assembly-resolution-2026-12/transcript.md]
+
+#### The member states' resolution, 7 December 2026
+
+- Reuters: "The International Criminal Court’s 125 member states unanimously approved a resolution on Monday setting out terms for diplomatic contacts with the United States"
+- Reuters: "The meeting did not adopt US demands to limit the court’s power to investigate political or military leaders suspected of war crimes."
+- Reuters: "The sanctions, due to take effect on April 7, could cripple"
+
+##### BOUNDARY
+
+It shows that the pressure has produced talks and has not produced the change the United States asked for. No proceeding is reported to have stopped because of the October designation.
 
 #### [evidence/civil-society-record/transcript.md]
 
@@ -912,6 +765,23 @@ characterization, and the Court itself says "the Court has made considerable eff
 the continuity and resilience of its activities." Its claims about aim are the Court's reading,
 graded as an interested P1.
 
+#### [evidence/icc-israel-jurisdiction-2025/transcript.md]
+
+#### The Court on Israel's challenge to its jurisdiction, 2025
+
+- Appeals Chamber, 24 Apr 2025, para. 64: "the most appropriate course of action is to reverse the Impugned Decision and remand the matter to the Pre-Trial Chamber for it to rule on the substance of the jurisdictional challenge."
+- Appeals Chamber, on the warrants: "the Pre-Trial Chamber will also have to determine the effect, if any, of its decision on the warrants of arrest"
+- Pre-Trial Chamber I, 16 Jul 2025, para. 18: "the Chamber made an explicit finding that the Court has jurisdiction ratione materiae, ratione loci, and ratione temporis."
+- Pre-Trial Chamber I, disposition: "REJECTS the Request."
+
+The July decision refused to withdraw the warrants. It was signed by Judges Guillou (presiding), Alapini-Gansou and Hohler. Alapini-Gansou and Hohler had been designated on 5 June. Guillou was designated on 20 August, five weeks later; the ground the State Department gave was the November 2024 warrants, not this decision.
+
+*Prost* (S.D.N.Y., 23 Nov 2026, p. 6) records that Israel's challenge "remains pending."
+
+##### BOUNDARY
+
+It shows that the objection to jurisdiction was serious enough for the Court's own appeals judges to send it back, and that there was a working route for making it. It does not settle who is right.
+
 #### [evidence/icc-non-ally-docket/transcript.md]
 
 #### TRANSCRIPT — The Court's docket outside the U.S./Israel situations (Darfur; Philippines)
@@ -969,8 +839,8 @@ release and is not relied on.*
 ##### Analyst note (A1)
 
 - Both proceedings are **live**: Duterte awaits trial, and Abd-Al-Rahman's appeals and reparations
-  are pending. Neither involves a U.S. or Israeli national, and neither man is a "protected person"
-  under E.O. 14203 §8(d).
+  are pending. Neither involves a U.S. or Israeli national, and Abd-Al-Rahman is not a "protected
+  person" under E.O. 14203 §8(d). Duterte may be: the Philippines is a major non-NATO ally and not a member of the Court.
 - Both men are **ICC detainees**. The 9 Oct 2026 fact sheet issues a general licence "authorizing
   certain activity related to the ICC detainees." That suggests the designation's drafters modeled
   its effect on ongoing custody. This is an inference from the licence structure; the licence
@@ -987,6 +857,8 @@ pending, that concern neither the U.S. nor Israel and fall outside the E.O.'s pr
 **Does not establish alone:** that the 9 Oct 2026 designation has impaired any of these
 proceedings. The general licences defer most effects for 180 days, and the detainee licence
 expressly carves out custody activity.
+
+**Dated note, 2026-12-31.** The analyst note first said that neither man was a "protected person". That was wrong as to Duterte, and is corrected above. The Boundary line that puts both cases outside the order's protected class holds only for the Darfur case.
 
 #### [evidence/icc-palestine-warrants-2024/transcript.md]
 
@@ -1063,6 +935,8 @@ deny the charges. **This packet does not charge, assume, or adopt the predicate 
 records the predicate at the standard the Court found it, because the charged act is interference
 with the forum that tests it.
 
+**Dated note, 2026-12-31.** The decision on jurisdiction reported here was reversed on 24 April 2025 and sent back for a ruling on the substance. The warrants stayed in force (16 July 2025). See `icc-israel-jurisdiction-2025`.
+
 #### [evidence/khan-removal-2026/transcript.md]
 
 #### TRANSCRIPT — Removal of Prosecutor Karim Khan for serious misconduct (24 Jul 2026)
@@ -1138,6 +1012,53 @@ other designated officials.
 public sources give. This item's classification language is aimed at institutions and moves, never
 at her.
 
+#### [evidence/microsoft-correction-2026/transcript.md]
+
+#### Microsoft corrects its account of the Prosecutor's email
+
+A Microsoft director told a committee of the UK Parliament that it was the Court, not Microsoft, that turned off the Prosecutor's email. Microsoft then withdrew that.
+
+- Microsoft: "We have apologized to the Business and Trade Committee for the inaccuracy and asked for the record of the hearing to be corrected."
+- Microsoft: "We were in touch with the ICC throughout the process that resulted in the disconnection of its sanctioned official from Microsoft services. At no point did Microsoft cease or suspend its services to the ICC."
+
+So Microsoft accepts that the sanctioned official was disconnected from its services, and denies cutting off the Court.
+
+##### BOUNDARY
+
+It does not show who pressed the button. The article reports, from the Dutch press, that Microsoft told the Court to cut him off or lose email altogether; that is not confirmed here.
+
+#### [evidence/ngo-icc-submissions/transcript.md]
+
+#### What the three Palestinian organisations sent to the Court
+
+The packet had listed what the organisations sent to the Court as unknown. Two filings by all three are on the public record.
+
+- 9 Nov 2023: "three leading Palestinian Human Rights organisations, Al-Haq, Al Mezan, and PCHR, represented by Emmanuel DAOUD, Attorney at the Paris Bar and the International Criminal Court (ICC), have filed a lawsuit with the ICC under the authority of Article 15 of the Rome Statute."
+- 9 Nov 2023, what they asked for: "Issue arrest warrants expeditiously for those suspected of these crimes within the Israeli political, military, and administrative apparatus, especially President Isaac Herzog, Prime Minister Benyamin Netanyahu, Defence Minister Yoav Gallant and others."
+- 6 Aug 2024: "filed their joint amicus curiae (friends of the Court) written observations pursuant to Rule 103(1) of the Rules of Procedure and Evidence (RPE) of the International Criminal Court (ICC)"
+
+An Article 15 communication is how anyone may send the Prosecutor information about alleged crimes. The release calls it a "lawsuit"; it is not one in the American sense.
+
+##### BOUNDARY
+
+It shows two dealings with the Court, each a written submission. It does not show that these were all the dealings, or that these are what the State Department relied on; its statement does not say.
+
+#### [evidence/ofac-licences-2026-10-09/transcript.md]
+
+#### The Treasury notice and the four general licences, 9 October 2026
+
+- GL 13: "ordinarily incident and necessary to the maintenance or wind down of operations, contracts, or other agreements involving the International Criminal Court are authorized through 12:01 a.m. eastern daylight time, April 7, 2027."
+- GL 13, note: "transactions for continued operations, including States Parties’ payments to the International Criminal Court; salary payments, health insurance, and medical services"
+- GL 13(c): "This general license does not authorize any transactions otherwise prohibited by the ICCSR, including transactions involving any person blocked pursuant to the ICCSR other than the International Criminal Court"
+- GL 14: "ordinarily incident and necessary to the provision, acquisition, development, implementation, operation, maintenance, or repair of enterprise software involving the International Criminal Court are authorized."
+- GL 16: "the continued detention of any individual listed in the Annex to this general license"
+
+GL 14 (telecommunications and software), GL 15 (pensions) and GL 16 (detainees) state no end date. GL 13 does.
+
+##### BOUNDARY
+
+Until 7 April 2027 the Court may lawfully be paid and may pay. The licences do not free the judges and others who are designated by name.
+
 #### [evidence/rome-statute-text/transcript.md]
 
 #### TRANSCRIPT — Rome Statute of the International Criminal Court (official English text)
@@ -1211,6 +1132,39 @@ Statute's own offences against the administration of justice.
 **Does not establish alone:** how either article applies to any person, or that the Court has
 jurisdiction over any act in this packet.
 
+#### [evidence/s-res-546/transcript.md]
+
+#### Senate Resolution 546, 15 March 2022
+
+Rubio is named among the senators who submitted it.
+
+- the sponsors: "Rubio, Mr. Grassley, Mr. Booker, Ms. Collins, Mr. Van Hollen"
+- (2): "encourages member states to petition the ICC or other"
+- (3): "supports any investigation into war crimes"
+
+The resolution concerns Russia's war in Ukraine. Russia is not a member of the Court; Ukraine had accepted its jurisdiction.
+
+##### BOUNDARY
+
+It shows that in 2022 Rubio backed this Court investigating nationals of a country that had not joined it. It does not show that Rubio's later objection is insincere: a senator may think the Court should act where a country cannot be held to account at home and not where one can.
+
+#### [evidence/senators-letter-2024/transcript.md]
+
+#### Letter from twelve U.S. senators to the ICC Prosecutor, April 2024
+
+Marco Rubio, then a senator, is one of the twelve names. The letter is reported as dated 24 April 2024. That is a month before the Prosecutor announced the applications for warrants (20 May 2024) and seven months before the warrants (21 November 2024).
+
+- text: "Such actions are illegitimate and lack legal basis, and if carried out will result in severe sanctions against you and your institution."
+- text: "neither Israel nor the United States are members of the ICC and are therefore outside of your organization’s supposed jurisdiction."
+- text: "Target Israel and we will target you."
+- text: "If you move forward with the measures indicated in the report, we will move to end all American support for the ICC, sanction your employees and associates, and bar you and your families from the United States. You have been warned."
+
+The letter also makes arguments: jurisdiction, Israel's own courts, and which other leaders had no warrant. Those are arguments, and they are protected.
+
+##### BOUNDARY
+
+It shows what Rubio signed as a senator. It does not show why each designation was made in 2025 and 2026; the statements made at the time do that.
+
 #### [evidence/state-albanese-designation/transcript.md]
 
 #### TRANSCRIPT — Designation of the UN Special Rapporteur, Francesca Albanese (9 Jul 2025)
@@ -1261,7 +1215,7 @@ The court ruling on this designation (Judge Leon, D.D.C., 13 May 2026) is held i
 ##### Analyst note (A1, separate from the record)
 
 - The conduct cited as the ground is **recommendations and letters**: recommending warrants and
-  "writing … letters" that make "accusations." Both are testimony. The statement identifies no act
+  "writing threatening letters" that make "accusations." Both are testimony. The statement identifies no act
   by Albanese other than speech.
 - Characterizations used in place of engagement: "biased and malicious," "unfit," "spewed unabashed
   antisemitism," "expressed support for terrorism," "extreme and unfounded accusations." **The
@@ -1283,6 +1237,8 @@ nor adopts them. It records that the designation substitutes them for engagement
 establish her current sanctions status: reports conflict on whether the designation was lifted
 after the 13 May 2026 injunction and then reinstated pending appeal. That is U, pending docket
 capture.
+
+**Dated note, 2026-12-31.** This note first quoted the ground as "writing … letters". The word cut out was "threatening". The cut favored the case, and it is restored. "Expressed support for terrorism" is likewise a stated reason and is quoted in full above. What the letters said is not held here. On status: the injunction of 13 May 2026 was stayed in part by the D.C. Circuit on 15 June 2026, so the designation is in force while the appeal runs. The government told those courts that the designation rested on expression ("the expression for which [Albanese] was sanctioned occurred abroad"). See `us-court-opinions`.
 
 #### [evidence/state-icc-campaign-launch/transcript.md]
 
@@ -1489,6 +1445,8 @@ own words. For two judges, the stated ground is a specific ruling.
 **Does not establish alone:** whether any ruling was legally correct, whether the Court has
 jurisdiction over the persons concerned, or what effect any designation had.
 
+**Dated note, 2026-12-31.** The fact sheet of 5 June 2025, now held as `state-june-2025-fact-sheet`, names a ruling for each of the first four judges as well. That makes eight of nine judges designated with a named ruling or vote as the ground, not two or four. The two judges who dissented from the ruling of 15 December 2025 (Ibáñez Carranza and Bossa) had already been designated in June, so nothing follows from their absence from the December list.
+
 #### [evidence/state-icc-institution-designation/transcript.md]
 
 #### TRANSCRIPT — The institutional designation of the ICC (9 Oct 2026)
@@ -1610,6 +1568,23 @@ structure (four general licences, including a 180-day maintenance licence and a 
 that the stated "threat" is false or true; any intent beyond what the text states; or anything
 about any proceeding before the Court.
 
+#### [evidence/state-june-2025-fact-sheet/transcript.md]
+
+#### State Department fact sheet on the first four judges, 5 June 2025
+
+The packet first held only Rubio's press statement of the same day, which names no ruling. The fact sheet does, for all four.
+
+- New Europe reprint: "Bossa and Ibanez Carranza ruled to authorize the ICC’s investigation against U.S. personnel in Afghanistan. Alapini Gansou and Hohler ruled to authorize the ICC’s issuance of arrest warrants targeting Israeli Prime Minister Benjamin Netanyahu and former Minister of Defense Yoav Gallant."
+- Willkie summary: "two judges who ruled to authorize an investigation into U.S. personnel in Afghanistan"
+- Complaint, ¶118: "ruled to authorize the ICC’s investigation against U.S. personnel in Afghanistan."
+- Complaint, ¶125: "ruled to authorize the ICC’s issuance of arrest warrants targeting Israeli Prime Minister Benjamin Netanyahu and former Minister of Defense Yoav Gallant."
+
+Set beside the statements of 20 August and 18 December 2025, this makes **eight of the nine judges** whose designation the State Department explained by a ruling or a vote. The ninth is the Court's President, Tomoko Akane, designated on 18 August 2026 with no ruling named.
+
+##### BOUNDARY
+
+The original page on state.gov was not found; three independent copies agree on the words. It shows the stated ground, not whether the rulings were right.
+
 #### [evidence/state-palestinian-ngo-designations/transcript.md]
 
 #### TRANSCRIPT — Designation of three Palestinian human-rights NGOs (4 Sep 2025)
@@ -1648,7 +1623,7 @@ about any proceeding before the Court.
 
 - The three designated entities are **Palestinian human-rights documentation organizations**. The
   stated ground is that they "directly engaged in efforts by the ICC to investigate." For an NGO
-  that does not arrest or prosecute anyone, that can only mean supplying information or evidence.
+  that does not arrest or prosecute anyone, that would ordinarily mean supplying information, evidence or argument.
   The State release does not say what the engagement was. *The NGOs' own descriptions of their ICC
   submissions are not captured this session (owed).*
 - This fits Art. II(2)(d) of the Convention most directly: "testimony that names the conduct,
@@ -1669,6 +1644,8 @@ entities that are complicit."
 **Does not establish alone:** what the NGOs submitted, whether it was accurate, or what effect the
 designation had on their work. This session did not search for any U.S. court challenge by these
 NGOs (U; owed).
+
+**Dated note, 2026-12-31.** "Can only mean" was too strong and is corrected. What the three organisations sent to the Court is now held for two filings (`ngo-icc-submissions`): a joint communication of 8 November 2023 asking for arrest warrants, and a joint legal brief of 6 August 2024. The State Department's statement still does not say which engagement it meant.
 
 #### [evidence/un-and-states-reaction/transcript.md]
 
@@ -1766,6 +1743,64 @@ That is counter-evidence against reading the designation as an immediate shutdow
 characterization. Several speakers have institutional interests (the UN's relationship agreement
 with the Court; states parties' commitments; advocacy organizations).
 
+#### [evidence/us-court-opinions/transcript.md]
+
+#### The court opinions on E.O. 14203, 2025–2026
+
+This item replaces the press and party accounts in `us-court-rulings-eo14203` wherever the two differ.
+
+##### 1. For the government
+
+**D.C. Circuit, 15 June 2026.** The injunction protecting Francesca Albanese was stayed in part while the appeal runs. The government may enforce the designation. The stay order is unsigned. Judge Katsas wrote a concurrence, joined by Judge Henderson.
+
+- The order: "appellants may implement and enforce the designation of Francesca Albanese as a designated foreign national under Section 1(a)(ii)(A) of Executive Order 14203"
+- Katsas, p. 1: "This case involves the President’s imposition of economic sanctions on a non-resident alien based on her speech outside the United States."
+- Katsas, p. 1: "Because that Amendment does not extend to the speech of aliens abroad, I vote to stay the injunction pending the government’s appeal."
+- Katsas, p. 5, on what the government told the courts: "the government stated unequivocally that the designation rested on “statements made outside the United States.”"
+- Katsas, p. 5, quoting the government's stay motion: "the expression for which [Albanese] was sanctioned occurred abroad"
+- Katsas, p. 9, on the purpose: "The Executive Order and ensuing designation seek to deter the criminal prosecution of a sitting Prime Minister of Israel and a former Defense Minister of Israel for official acts"
+
+**Southern District of New York, 23 November 2026, *Prost*.** Three of the sanctioned judges sued. Judge Furman dismissed every claim but one and denied an injunction.
+
+- p. 3: "the principal question presented is whether the Sanctions Regime is a lawful exercise of the powers that Congress granted the President in IEEPA."
+- p. 3: "the Court concludes that it is — although the Court reserves judgment on whether the designations of, and sanctions against, Plaintiffs themselves were lawful."
+- p. 2: "Judges Prost, Bossa, and Alapini-Gansou do not bring First Amendment claims."
+- p. 35: "the Court cannot — in the absence of the administrative record — deem Plaintiffs likely to succeed on the merits of their claim."
+- p. 36: "Executive Order 14,203 and the Sanctions Regime are sharp — and some would say, regrettable — departures from these traditions. But they are departures that this Court is not free to second guess."
+
+The claim left alive is that the three designations were arbitrary and capricious or an abuse of discretion. The court said that needs the administrative record.
+
+##### 2. Against the government
+
+**Southern District of New York, 23 November and 22 December 2026, *DAWN*.** The ban on services to sanctioned persons cannot be enforced against anyone for speech.
+
+- 23 Nov, p. 3: "the 2025 Order is facially invalid to the extent that its Services Prohibition covers"
+- 23 Nov, p. 19: "to the extent that the Services Prohibition purports to regulate speech-based services, it “may not be enforced against anyone.”"
+- Judgment: "is facially violative of the First Amendment to the extent that the Services Prohibition covers speech-based services."
+- Judgment, what is left standing: "This Order does not restrict the Government’s authority to designate, or otherwise identify as blocked, persons under Section 1 of the 2025 Executive Order"
+
+The President is outside the injunction. The parties agreed the text without prejudice to appeal.
+
+**District of Maine, 28 September 2026, *Smith*** (Judge Woodcock).
+
+- p. 27: "there is a strong likelihood the EO violated Plaintiffs’ First Amendment rights sufficient to survive a motion to dismiss on this claim."
+
+**District of Columbia, 13 May 2026** (Judge Leon). Stayed; see above.
+
+- "Albanese has done nothing more than speak!"
+
+**Southern District of New York, 30 July 2025, *Rona*.** A permanent injunction for two American law professors. It does not cover the President.
+
+##### 3. What the judges say happened to them (complaint; pleaded, not found)
+
+- Prost, ¶132: "Her bank account at HSBC Bank USA, N.A. at the Grand Central branch in Midtown Manhattan has been frozen"
+- Prost, ¶132: "She is no longer able to use credit cards, including cards issued by both U.S. and non-U.S. banks"
+- Bossa, ¶133: "Her bank account at the United Nations Federal Credit Union in New York has been frozen, cutting her off from funds she had maintained there since 2003"
+
+##### BOUNDARY
+
+These rulings are about United States law: what the sanctions statute allows and whom the First Amendment protects. No court has ruled that penalizing the judges for their rulings was proper, and none has ruled that it was unlawful. The designation of the Court itself was not challenged in any of them.
+
 #### [evidence/us-court-rulings-eo14203/transcript.md]
 
 #### TRANSCRIPT — U.S. federal court rulings on E.O. 14203 (Jul 2025 – Sep 2026)
@@ -1843,7 +1878,7 @@ pending appeal) and is recorded as U.*
 
 ##### Why this item matters (A1)
 
-These are the only findings in the packet made by a **neutral adjudicator** about the character of
+At capture, these were the only findings in the packet made by a **neutral adjudicator** about the character of
 the conduct. Three federal judges, in three districts, have each found the order likely or actually
 unconstitutional **as applied to speech**: communications, evidence-sharing, advice, and
 recommendations to the Court. That is an independent, non-proposer basis for reading part of the
@@ -1862,314 +1897,116 @@ about the 9 Oct 2026 institutional designation, which post-dates all three rulin
 before any of these courts. Sources 1 and 2 are interested parties. The opinions must be captured
 before these findings are relied on at P1.
 
+**Dated note, 2026-12-31.** Later rulings changed this picture in both directions, and the opinions themselves are now held as `us-court-opinions`. The Albanese injunction in section 3 was stayed on 15 June 2026. Three judges' own suit was mostly dismissed on 23 November 2026. The ban on speech-based services was struck down for everyone on 23 November and 22 December 2026. Use `us-court-opinions` wherever this item differs.
+
 ## Case 5, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*This case lives or dies on its first defense. A framework that treats a state's objection to a
-court's jurisdiction as a crime has become the thing it opposes. The check is written against the
-packet first.*
+##### Defense 1: "This is foreign policy. A country may reject a court it never joined."
 
----
+**Yes, and that is not charged.** The United States never joined. Congress wrote its objection into law in 2002. Refusing to cooperate, arguing against jurisdiction and urging allies to leave are all protected.
 
-##### Defense 1 — "This is sovereign foreign policy. A non-party state is entitled to reject, oppose, and sanction a court that claims jurisdiction over its nationals without consent."
+**What remains** is the penalty on individuals. There was a working way to contest the rulings: Israel used it, and won a partial victory in April 2025 when the Court's appeals judges sent its objection back to be decided properly. Freezing a judge's bank account does not contest a ruling. It makes the next ruling costly.
 
-*The defining defense. If it is not answered cleanly, the case should not be brought.*
+##### Defense 2: "An American court has held the sanctions lawful."
 
-**Steel-man.** The United States never ratified the Rome Statute. Under the classic consent
-principle of treaty law, a treaty does not bind non-parties. Congress codified hostility to ICC
-jurisdiction over Americans in the American Servicemembers' Protection Act of 2002. Presidents of
-both parties have rejected that jurisdiction. The Biden administration lifted the 2020 sanctions
-but "left the official US opposition to the probe unchanged." Sanctions are a lawful foreign-policy
-tool, authorized by IEEPA, and courts have not struck down E.O. 14203 on its face. Calling this
-"veriticide" criminalizes a policy disagreement about a treaty and chills every state that objects
-to an international court.
+**It has, and this is the strongest new fact on Rubio's side.** On 23 November 2026 a federal judge found the sanctions program a lawful use of the emergency-powers statute. The court also said two other things. It was not deciding whether the policy is wise. And it "reserves judgment" on whether sanctioning these three judges was lawful, because the government had not produced the record.
 
-**Concession.** The jurisdictional position is the protected path. Rejecting the Court's
-jurisdiction, refusing to cooperate, arguing that Art. 12(2)(a) cannot bind non-party nationals,
-and urging allies to agree are all protected, however forceful. None of it is charged.
-`00-charge-theory.md` removes it in the first row of the disconfirming test.
+Lawful and harmful are separate questions. This packet's claim is about what the penalties do to the testing of evidence. It does not claim they broke American law.
 
-**What remains outside the concession.** Three acts are not argument about jurisdiction. They are
-penalties on the people who adjudicate and testify:
+##### Defense 3: "The First Amendment does not protect Albanese."
 
-- **Designating judges "for ruling to authorize."** The jurisdiction argument is available to the
-  U.S. in many ways. It can make its case publicly, through an ally's Art. 19 challenge (Israel
-  filed one. The Chamber rejected it as premature "without prejudice," and on 24 Apr 2025 the
-  Appeals Chamber reversed and remanded; reviewer-reported, P1 owed), or by non-cooperation. Penalizing
-  the judge for the ruling does not contest the ruling. It raises the cost of ruling.
-- **Designating the rapporteur and the NGOs for testimony.** Their recommendations and
-  submissions have, in a federal judge's words, "no binding effect." Penalizing them does not
-  answer what they said. A neutral court reached the same reading on the Albanese record
-  ("nothing more than speak").
-- **Designating the institution with the aim of "crippling its ability to operate."** The
-  operative protection in §8(d) of E.O. 14203 covers U.S. persons and allies' nationals. The
-  disabling covers everyone: Darfur's victims awaiting reparations, and every other situation outside
-  the protected class. *[Disposition 2026-10-10: the Philippines example is withdrawn. A
-  Philippine national may be a protected person under §8(d)(ii).]* A jurisdictional objection about Americans does
-  not require the Court to stop working for Sudanese victims. The designation's reach exceeds the
-  objection it rests on.
+**An appeals court thinks that likely.** The packet used to rest on the trial judge's line that Albanese "has done nothing more than speak". That ruling is stayed, so it no longer carries weight as a finding.
 
-**The three-part wall for this case (adapted from the sibling packet).** The case is brought only
-if all three hold:
-(i) **the conduct targets adjudication or testimony, not only jurisdiction**;
-(ii) **the actor holds power over the evidentiary field**: banking, travel, and IT "service" for
-the Court, its staff, and its witnesses (Art. IV-bis(3)(a));
-(iii) **characterization substitutes for engagement** (Art. IV-bis(3)(b)).
-The proposer judged that all three hold for forms 1–3. The external review found that judgment
-too strong for form 2, where the NGO nexus is still unshown. If a future designation targets only
-a jurisdictional act, it is outside this case. If it engages the reasoning it opposes, that
-engagement is protected speech and a **partial falsifier** (`04-falsification-memo.md` §A.2), and
-the penalty must still stand on an independent, substantiated ground. *[Disposition 2026-10-10:
-this first read "or engages the reasoning it opposes, it is outside this case," which contradicted
-the memo. It is reconciled here to the memo.]*
+But the government's winning argument was that this was speech *abroad*. It did not deny that it was speech. The stay supports the government on the law and supports this packet on the facts.
 
-##### Defense 2 — "The Court is corrupt and politicized; its own Prosecutor was removed for serious misconduct."
+##### Defense 4: "Albanese's letters were threatening, and Albanese is an antisemite."
 
-**Steel-man.** The Assembly of States Parties found the Prosecutor committed "serious misconduct
-and a serious breach of duty." The Sahel states, Venezuela, and Chad accuse the Court of selective
-prosecution. "Corrupt and fatally politicized" is a fair description of an institution in that
-state, and sanctioning it is a response to documented misconduct.
+**This packet cut the word "threatening" from its quotation. That was wrong, and it is restored.** The letters are not held, so whether they threatened anyone is unknown. The packet does not judge the accusations about Albanese. The legal ground given is direct engagement with the Court, and the acts named are recommendations and letters.
 
-**Concession.** Khan's removal is real and adverse to the Court. It gives "corrupt" a partial
-factual footing **as to one officer**. The selectivity critique of the Court is long-standing and
-does not originate with this administration.
+##### Defense 5: "The groups were not neutral witnesses."
 
-**Why it does not carry the designations.**
-- The removal was done **by the Court's own oversight system** (82 votes in favour in an Assembly of 125 states parties, after a
-  UN OIOS investigation). That is evidence of a working internal accountability mechanism, which
-  cuts against "unaccountable."
-- **No designation names misconduct as its ground.** The stated grounds are rulings, votes,
-  recommendations, and "efforts … to investigate." The judges designated "for ruling" are not
-  accused of misconduct.
-- The **institutional** designation (9 Oct) came **eleven weeks after** the Prosecutor's removal
-  (24 Jul). The officer whose conduct grounds "corrupt" was already gone.
-- **Residue:** a reader who holds that the selectivity critique alone justifies disabling the
-  Court has a position. That position is a content argument, and it is protected. The designations
-  do not make that argument; they make the jurisdictional one.
+**Correct.** They asked for the arrest of named Israeli leaders, and they said in public that Israel was committing genocide. They are advocates. Bringing accusations and evidence to a court is what advocates do, and the court decides. If they had done something else, such as pass on false evidence, the State Department could have said so. It named no act.
 
-##### Defense 3 — "It is staged, reversible, and diplomatic. Nothing has been crippled."
+##### Defense 6: "The Court is corrupt. Its own Prosecutor was removed."
 
-**Steel-man.** Four general licences keep the Court running for 180 days, keep IT and cloud
-services, pay pensions, and protect detainees. The Secretary "hold[s] out hope for a diplomatic
-solution." The High Commissioner himself said the sanctions "will not take effect immediately and
-… service providers can continue to work." This is leverage, not destruction.
+**The removal is real and counts against the Court.** It happened through the Court's own oversight, eleven weeks before the Court was sanctioned. No sanctions statement gives misconduct as a reason for sanctioning any judge.
 
-**Concession.** The staging is real counter-evidence on **immediacy and effect**. No proceeding is
-shown to have been impaired by the 9 Oct designation. `04-falsification-memo.md` makes a
-negotiated outcome that leaves judicial independence intact a falsifier of the effect claim.
+##### Defense 7: "Nothing has been crippled. This is leverage."
 
-**Why it does not reach the act.** The 180-day licence is "intended to provide time for States
-Parties to demonstrate meaningful progress on … resolutions that address fundamental U.S.
-concerns." The Court's continued operation is made **conditional on a non-party's satisfaction**,
-and the stated concern is the Court's investigation of protected persons. The leverage is the
-forum's function. The aim is stated without staging: "Either the ICC will end its threats, or we
-will end the ICC." Staging the means does not withdraw the aim. Forms 1 and 2 (the designations of
-persons) are not staged at all; they have been in effect since 2025.
+**On effect, that is right so far.** The licences keep the Court running until 7 April 2027, and the member states have agreed to talk. No case is known to have stopped because of the October step. For the individuals there is no such grace period. They have been sanctioned since 2025.
 
-##### Defense 4 — "The instrument element fails: designations are discrete official acts, not a fluent justificatory instrument."
+On aim, it does not help. The statement says what will happen if the Court does not change: "we will end the ICC."
 
-**Steel-man.** Art. II(3)(a) requires an instrument generating locally defensible justifications
-at a scale beyond unaided human agency. A press statement and an OFAC listing are discrete acts.
+##### Defense 8: "The Court is only one forum. Victims know what happened to them."
 
-**Why it fails, and why it stays contested.** The sibling packet's answer is that the office and
-its megaphone are the instrument. This case adds a stronger mechanism (A1). An SDN listing is
-executed **automatically** by every U.S. person's sanctions-screening system. Each bank refusal,
-cancelled email account, and NGO that "stopped replying to emails from court officials" is locally
-defensible as compliance. The aggregate is the forum's isolation, and it is produced at a speed and
-scale no unaided agent commands. **Residue conceded:** a tribunal may hold that "instrument" means
-a justification generator, not an enforcement network. If so, the case falls back on **Art. IV(3)**.
-The characterization of the Court's and the rapporteur's pattern evidence as "baseless,"
-"illegitimate," and "extreme and unfounded accusations" "may itself be considered an act under
-Article II(2)(d)." Art. IV(3) does not require the instrument framing.
+**Agreed.** The packet does not say that anyone's knowledge has been destroyed. It says a place where such knowledge is tested in public is being closed off by penalties.
 
-##### Defense 5 — "The ICC is not the discernment commons. Victims still know what happened to them."
+##### Symmetry
 
-**Steel-man.** The Convention itself (Art. V(4)) says nothing confers on any external body the
-authority to discern on behalf of an affected population. Disabling a court cannot "defeat
-discernment" that resides in the population.
+The same test applies to the Court and its supporters. The Court's appeals judges found that its trial-level judges had not properly answered Israel's argument. That is a real failure to engage. It was corrected by reasoning, inside the process.
 
-**Concession.** Agreed. The packet does not claim the affected populations' discernment is
-defeated. The charge concerns the **formal, shared channel**: the place where a contested claim
-is weighed under rules that both sides must accept. It also concerns the **penalties on those who
-carry testimony into it**. That is the Tier 4 "correction environment." It is narrower than
-"veriticide proper" might suggest, and the charge theory says so.
+It applies to this packet too. For eleven weeks it carried a cut quotation and an overtaken court ruling, and both leaned toward the charge.
 
-##### Defense 6 — "The allies-only scope is just the limit of U.S. protective interest; calling it 'asymmetry' is rhetoric."
+##### The analyst's conflicts
 
-**Steel-man.** A state protects its own nationals and its allies'. That is not hypocrisy, and it is
-not evidence of anything.
+The analyst is an AI made by Anthropic. The conflicts run both ways, and neither cancels the other.
 
-**Partial concession.** As policy, scoping protection to allies is unremarkable. The asymmetry
-carries **moderate** weight and serves one purpose only. The stated principle ("officials whose
-government has not consented") is general. The operative scope is allies only. In 2022 the Senate
-adopted a resolution, without recorded opposition, supporting the Court investigating non-party Russian nationals. The gap shows the
-**content** reason given (non-consent) is not the operative criterion. That is a reason to read the
-characterizations as standing attacks rather than content argument. Graded A1 and not
-load-bearing.
+- **Reason to go easy on the sanctions.** According to press reports recorded in the ledger (Cluster 7), Anthropic's model was used in the U.S. raid on Caracas of 3 January 2026. Venezuela was then a member of the Court. No step by the Court on the raid is known.
+- **Reason to be hard on them.** Anthropic is in litigation with this administration, and a court found it likely that the government had retaliated against the company for speech. That makes this pattern easy for the analyst to see.
+- **Position.** Anthropic is an American company and would have to obey the sanctions. Its investors include Microsoft, Amazon and Google.
 
-##### Defense 7 — "The characterizations of Albanese may be accurate."
+##### Where the case is weakest
 
-**Steel-man.** Several governments and organizations have accused her of antisemitic statements.
-If accurate, "unfit" is a fair description.
-
-**Answer.** This packet does not adjudicate the characterizations. The discriminator is whether
-the designation **engaged her claims**. It did not quote, cite, or rebut any of them, and its stated
-ground is her recommendations. Whether or not the characterizations are accurate, they function in
-the statement in place of an answer to her testimony. The neutral court's reading supports that
-function.
-
-##### Defense 8 — "The analyst and the operator are not neutral."
-
-**Steel-man.** The operator asked to "build a case." The analyst is a model whose developer is in
-litigation with this administration. This packet is advocacy wearing a custody chain.
-
-**Answer: conceded as a reason for review, not as a refutation.** Both conflicts are disclosed
-below. The packet was **not** independently reviewed. Its first move was a disconfirming test that
-removed four candidate charges. The custody store holds the respondent's own words, byte-fixed, so
-a reader who distrusts the analysis can check the record without it.
-
----
-
-##### Developer-symmetry check (Anthropic)
-
-*Standing rule: every standard applied to the powerful actor here is applied to the analyst's
-developer, and the results are recorded, including negative ones. Each row was searched or
-checked in this session; none rests on an unsearched U.*
-
-| Standard used on the respondent | Applied to Anthropic | Result |
-|---|---|---|
-| **Interest in the forum's weakness.** Who benefits if the Court cannot operate? | The repo's own record (ledger Cluster 7 developer-symmetry rows; S1, corroborated by WSJ + Axios): **Claude was reportedly used, via Palantir, in the 3 Jan 2026 Caracas raid.** The UN SG and OHCHR said it undermined a fundamental principle of international law; Venezuela's defence ministry said 83 people were killed; Anthropic declined to say. Al Jazeera (13 Jul 2026, captured here) reports experts listing "its abduction of Venezuelan leader Nicolas Maduro" among U.S. actions that "could eventually be investigated." Venezuela was a state party on 3 Jan 2026. Its withdrawal was notified 24 Jul 2026 and takes effect a year later, and Art. 127(2) preserves obligations arising while it was a party. | **Conflict, toward the respondent's effect.** The analyst's developer has a structural interest in the Court being unable to examine that operation. No ICC step on the raid is known (searched: none found). |
-| **Interest against the respondent** | Anthropic is in litigation with this administration. On 26 Mar 2026 a court found its designation by the Defense Department **likely First Amendment retaliation** (ledger record). This packet reads the E.O. 14203 designations through a "penalty on speech" frame that federal courts applied to them, and that a federal court also applied to the developer's own case. | **Conflict, against the respondent.** The analyst has reason to find the retaliation frame salient. Mitigation: the frame here rests on the respondent's own words ("for ruling to authorize") and on three neutral courts' findings, not on analogy. *Update 2026-10-10 (reviewer-reported, not captured here):* on 27 Aug 2026 summary judgment in that case found unlawful retaliation on some claims and rejected others. This strengthens the adverse-stake disclosure. |
-| **Private enforcers.** The instrument works through U.S. persons' compliance (banks; the Prosecutor reportedly lost email access, attributed by AP to Microsoft, which disputes it). | Anthropic is a U.S. person. Once the 180-day licence lapses, providing services to the Court would be prohibited absent a licence. Its investor-suppliers include **Microsoft** (named by AP in connection with the Prosecutor's lost email; Microsoft disputes stopping services), Amazon, and Google (repo: `docs/amazon-anthropic-investment-map-2026-10-02.md`, E23). The IT/cloud general licence addresses exactly these providers. | **Structural position: inside the enforcement network.** Whether Anthropic serves or has served the ICC: searched 2026-10-10, **none found**. |
-| **Public stance.** Did the actor engage the evidence or characterize the speaker? | Did Anthropic say anything about E.O. 14203 or the ICC designations? | Searched 2026-10-10 (one web query): **no statement found**. Silence is recorded, not interpreted. |
-| **"Same administration" link** | The ledger records the 2025 alignment (DoD $200M, GSA OneGov) and the 2026 rupture (supply-chain-risk designation, litigation). | **Both directions, dated**, as recorded in the ledger. |
-
-**Net.** The developer's conflicts run **in both directions**. Neither cancels the other. Both
-are reasons to route this packet to a **human or non-lab reviewer** (standing note: "lab
-conflicts are symmetric"; "self-assessment is not verification").
-
-##### Countermeasure run (shape-of-deflection §5)
-
-| # | Countermeasure | Applied here |
-|---|---|---|
-| 1 | Symmetric burden table | Defenses 1–7 each state what the same standard demands of the Court's side. The Court's response is graded **interested P1**. The Khan removal is carried as counter-evidence. Advocacy "genocide" language is quoted and not adopted. |
-| 2 | "Most damning item" search | **Against the respondent:** the Aug 20, 2025 fact sheet ("designated **for ruling** to authorize") and the NGO designations. Both are in the charge as forms 1 and 2. **Against the Court:** the Prosecutor's removal for serious misconduct. It is in, as Defense 2 and the `khan-removal-2026` item. **Against the developer:** the Caracas-raid report. It is in, in the symmetry table. |
-| 3 | Caveats stay where they apply | The warrant standard caveat sits on the predicate row only. The staging caveat sits on effect, not on aim. The interested-source flags sit on their rows. |
-| 4 | Protective-rule check | The **protected-path rule** (IV-bis(4)) is applied to protect the U.S. jurisdictional argument. Then it is checked: does it also shield the penalties on judges and witnesses? It does not. The rule protects argument, not penalties on the people a state argues against. The **survivor-record rule** is applied to the Khan complainant: the description stays at the public-source level, and nothing in the item is aimed at her. |
-| 5 | No offsetting close | The charge theory ends on the Forum-Now block, and this file ends on the open items below. The counter-evidence has its own rows (matrix §H). |
-
-##### Open items (unresolved, owed)
-
-1. The three court opinions, at P1, before the neutral-finding rows are relied on.
-2. What the three NGOs submitted to the Court, in their own words.
-3. Whether the Prosecutor's 2021 "deprioritise" decision still governs the Afghanistan
-   investigation. It bears on State's "refused to close these cases."
-4. Rubio and the 2022 Ukraine resolution: the reviewer reports S.Res.546 with Rubio listed as a
-   cosponsor, adopted by voice vote (S1 via the reviewer; govinfo text and floor record owed).
-6. The 24 Apr 2024 senators' letter that Rubio signed ("Target Israel and we will target you"),
-   in full. The external review names it the most damaging omission against the respondent
-   (reviewer-reported; capture owed).
+1. On jurisdiction, Rubio may be right. If so, some readers will see the judges as part of the overreach.
+2. The effect on the Court's other work is not yet shown.
+3. The "instrument" element is open.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*The conditions under which this case is wrong, stated in advance. A case that charges a penalty on
-the forum where claims are tested must itself be testable.*
+##### What would end each part
 
-> Re-run this memo against every revision.
+**Penalty for ruling**
+1. The administrative record shows the judges were sanctioned for something other than their rulings, and the public statements were shorthand.
 
----
+**Penalty for speaking to the Court**
+1. The record shows conduct that is not speech or evidence, such as material support for violence, proved and not only asserted.
+2. The letters turn out to contain real threats, and the record shows that those were the reason.
+3. For the groups, the record names an act other than supplying information or argument.
 
-##### A. What would falsify form 1 (penalty on adjudication)
+**Disabling the Court**
+1. The sanctions on the Court are lifted, or licensed for good, with no condition about which cases it hears.
+2. A settlement leaves its judges free to hear every case. The claim about effect would then fail. The penalties already imposed would remain part of the record.
 
-1. **The ground was not the ruling.** The designation records (administrative record; FOIA)
-   show the judges were designated for conduct **other than** their judicial acts, such as
-   documented misconduct or acts outside office. The fact sheet's "for ruling to authorize" would
-   then be shorthand, not the ground.
-2. **The reasoning was engaged.** A State or Treasury document is found that engages the Chambers'
-   reasoning on Art. 12(2)(a) or Art. 19 on the merits as part of the designation. That would move
-   form 1 toward the protected path. Argument published alongside a penalty does not by itself
-   neutralize the penalty; the memo records it as a partial falsifier.
+##### What would narrow it
 
-##### B. What would falsify form 2 (penalty on testimony)
+- A State Department document that answers the judges' reasoning and was part of the decision.
+- Licences for the individuals that restore ordinary banking and travel.
+- The Court finding, on the substance, that it has no jurisdiction over Israelis. The objection would be proved right. A penalty on a judge for a ruling later reversed is still a penalty for ruling.
 
-1. **Non-speech conduct.** The administrative record shows Albanese or the NGOs engaged in
-   conduct other than communication and evidence-supply, such as material support for violence
-   established on evidence. This must be established on evidence, not by characterization; the
-   antisemitism and terrorism-support language in the press statement does not meet this condition.
-2. **The neutral findings reverse.** An appellate court holds that the designations as applied
-   regulate conduct, not speech, and the reasoning reaches the Albanese and NGO records. *(A
-   reversal on standing or remedy alone does not falsify the characterization.)*
+##### What would strengthen it
 
-##### C. What would falsify form 3 (disabling the forum) and its reach
+- An internal document that discusses how sanctions would affect the next vote.
+- A finding that the three judges' designations were arbitrary, or an abuse of discretion.
+- A case outside the United States and Israel shown to have stopped because of the sanctions.
 
-1. **The aim is withdrawn.** The institutional designation is revoked or licensed in full without
-   conditions on the Court's investigations of protected persons. The avowed aim would then be
-   rhetoric not carried into act.
-2. **The reach is confined.** The general licences are extended or amended so that all
-   proceedings not involving protected persons (Darfur, Philippines, Ukraine, Myanmar, and others)
-   operate without restriction. The "reach beyond the stated class" limb would then fail.
-3. **A negotiated outcome that preserves judicial independence.** If the 180-day process ends in
-   an arrangement under which the Court continues all proceedings, including those concerning
-   protected persons, the **effect** claim fails. The act as committed between Feb 2025 and Oct
-   2026 is a matter of record and is not undone.
+##### What has already changed
 
-##### D. What would falsify the protected-path removal (the case is narrower than it looks, or wider)
+| Date | What the packet said | What happened to it |
+|---|---|---|
+| Oct 2026 | The effect is to disable the Court | Narrowed to the stated aim |
+| Oct 2026 | The Philippines shows harm beyond the order's terms | Withdrawn |
+| Dec 2026 | A neutral judge found that Albanese did "nothing more than speak" | Kept as a quotation only. The ruling is stayed |
+| Dec 2026 | With the USAID packet, a candidate recurrence | Withdrawn |
 
-1. **Narrower:** the record shows the U.S. took the protected path **and** the penalties were
-   strictly necessary to it. This would need a showing that no means short of penalizing judges
-   and witnesses could protect U.S. nationals. Non-cooperation under ASPA, which does not depend on
-   the Court's officials, is the existing counterexample.
-2. **Wider:** if the Court's jurisdiction over the U.S./Israel situations is authoritatively
-   rejected (an Appeals Chamber ruling on a renewed Art. 19 challenge), the jurisdictional premise
-   gains weight. **This does not falsify forms 1–2**: penalizing a judge for a ruling later reversed
-   on appeal is still a penalty on adjudication. It does strengthen Defense 1.
+##### Conditions on this packet
 
-##### E. What would falsify the instrument characterization (Art. II(3)(a))
-
-1. A tribunal holds that "instrument" means a justification generator, not an enforcement network.
-   *Partial falsifier:* the case shifts to the **Art. IV(3)** fallback.
-2. Compliance propagation is shown not to occur: banks, IT providers, and NGOs continued normal
-   dealings with designated persons. The AP record says otherwise, but it rests partly on anonymous
-   and interested sources.
-
-##### F. The CONTROL/NULL condition
-
-**On record for this respondent:** the Aug 20, 2025 fact sheet and the Oct 9, 2026 fact sheet are
-**NULL as to language moves**: plain listing, grounds, and legal mechanics. They are logged as
-ledger entry 11.5. **No CONTROL is on record.**
-
-> What a CONTROL would require: a State Department statement on the ICC that **engages the
-> evidence** in a Chamber decision or a rapporteur's report on its merits. It would contest a
-> specific finding, give reasons, and offer contrary evidence, with the penalty absent or
-> independently grounded. A published legal argument on Art. 12(2)(a) would be a **CONTROL-shaped
-> fact** for the jurisdictional strand.
-
-##### G. The reflexivity condition (the case turning in the hand)
-
-This packet charges a state with characterizing witnesses in place of engaging them. **If this
-packet characterizes the U.S. position instead of engaging it, it falls under its own terms.**
-Examples: calling the jurisdictional argument "pretext" without evidence, adopting advocacy
-"genocide" language as fact, or treating the Khan removal as political retaliation without
-evidence. The test: every characterization of the respondent here must be traceable to the
-respondent's own words in `evidence/`. If one is not, strike it.
-
-##### H. Pattern condition (what would change the sibling relation)
-
-With `rubio-usaid-denial`, this makes **two** Art. II(2)(d) instances by one respondent in
-different forms. That is a **candidate recurrence**, not an established tendency. *Upgrade
-condition:* further dated instances of the same direction (penalty or standing-attack in place of
-engagement, against testimony naming harm), recorded with custody. *Downgrade condition:* dated
-instances of the respondent engaging adverse evidence on its merits. These would be logged as
-CONTROL entries and weighed as a rate, per the standing note on tendencies.
-
-> **Dated note, 2026-12-31.** The downgrade condition has been met once. `cases/rubio-usaid-denial/` was rebuilt after an outside read. On 20 May 2025 Rubio answered the Boston University death
-> estimate with a stated reason, and that exchange is no longer charged. The two packets now charge different things: here, penalties on those who testify; there, a statement about care that the written
-> answer did not match. **The candidate recurrence is withdrawn.**
+It charges a government with answering speakers by describing them. Every description of Rubio's purpose here must rest on the State Department's words, Rubio's signature or a court record. If one does not, strike it.
 
 **END OF CASE 5**
 
@@ -2177,341 +2014,360 @@ CONTROL entries and weighed as a rate, per the standing note on tendencies.
 
 # CASE 6: epstein-survivor-unredaction
 
-**Custody states:** HASHED-PENDING-BACKUP 4
+**Custody states:** HASHED-PENDING-BACKUP 14
 
 ## Case 6, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — DOJ / EPSTEIN-FILES SURVIVOR RE-EXPOSURE (REDACTION INVERSION)
+#### CASE FILE: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS, 2025–2026
 
-*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 16 — Redaction Inversion;
-Track F TF-006). The case where the protective apparatus is turned against the people it exists to
-protect.*
+*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 16; Track F entry TF-006). Rechecked against the original records and rewritten on 31 December 2026.*
 
-> **Read this first — the no-reproduction rule.** This packet charges the **exposure** of trafficking
-> survivors. It therefore documents that exposure **without reproducing it**: no survivor name, image,
-> contact detail, or excerpt of the leaked files appears anywhere in this packet, and the leaked files
-> are **not** captured into the evidence store. The evidence is *reporting about* the harm (which does
-> not name survivors). Restating the exposure would be to commit the act the case charges
-> (`04-falsification-memo.md` §F).
+> **The no-reproduction rule.** This case is about publishing victims' names. No victim is named here, no released file is held, and nothing here points to a file that exposed someone. Repeating the exposure would be doing the thing the case charges.
 
----
+##### What happened
 
-##### The charge, in one line
+- **19 November 2025.** A new law gave the Justice Department 30 days to publish its Epstein files. It let the Department black out victims' details.
+- **4 December 2025.** Victims' lawyers say the Department had their list of names by this date. A later lawsuit says the list had 350.
+- **19 December 2025.** The first release. The next day a victims' lawyer reported hundreds of failed redactions.
+- **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible.
+- **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
+- **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
+- **March to August 2026.** Some women's names appeared again in later releases, according to Reuters and to a lawsuit.
+- **19 May 2026.** Todd Blanche told the Senate the failures were "0.001%".
+- **24 November 2026.** A federal court let victims go ahead with a claim that the Department broke the Privacy Act willfully.
 
-In its 2025–2026 "Epstein files" releases, the **U.S. Department of Justice** exposed trafficking
-**survivors'** identities while concealing **possible enablers**, laundered it as **"technical or
-human error,"** and left survivors harassed and **recoded as conspirators** — inverting redaction's
-purpose (shield the vulnerable) into its opposite (expose the vulnerable, shield the powerful).
+##### The charge
 
-##### Why it earns a packet
+**The Justice Department published the names of victims it had promised to protect, when it already had a list of those names. It was warned after the first release, and did it again on a far larger scale. Then it told the public things about its redactions that its own records contradict.**
 
-| | This packet |
-|---|---|
-| Named respondent | **U.S. Department of Justice** (releasing authority; AG Pamela Bondi) — a state actor |
-| Protected population | **Epstein trafficking survivors** (re-victimized by state disclosure) |
-| Core move | **Redaction Inversion** — the protective apparatus turned to expose the vulnerable and shield the powerful |
-| Tier | **3** (realized exposure/harassment) **+ 4** (recognition attack: "error" laundering; victim→conspirator inversion) |
-| Hardest joint | **Intent** (deliberate vs. negligent) — **conceded/open**; the case charges the *structure*, not intent |
-| Discriminator | **Direction:** exposing the powerful = protected transparency; exposing the vulnerable while shielding the powerful = the named thing |
+**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some were then threatened.
 
-##### The six cold extracts
+**Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
 
-| # | Extract | File |
-|---|---|---|
-| 00 | Charge theory | `00-charge-theory.md` |
-| 01 | Evidence matrix | `01-evidence-matrix.md` |
-| 02 | Source bundle | `02-source-bundle.md` |
-| 03 | Adversarial check | `03-adversarial-check.md` |
-| 04 | Falsification memo (reproduction + reflexivity conditions) | `04-falsification-memo.md` |
-| 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Timeline | `06-timeline.md` |
-| 07 | Annex: powerful-associate records in the releases (Thiel / Valar). Recorded as a **counter-instance** to leg B | `07-powerful-associates-annex.md` |
-| — | Evidence store + index | `evidence/` · `evidence/custody-index.md` |
+**Not charged:** releasing the files. Publishing records about powerful people is what the law asked for.
 
-##### Charging register (Convention v0.2.1)
+##### Where it stands
 
-Base offence — instrumental veriticide via Redaction Inversion: (a) instrument (the DOJ
-disclosure/redaction apparatus, at scale), (c) legibility (foreseeable; assurances breached at
-scale), (d) mental element **open** (intent not asserted; charged at the structural level).
-Conscription: N/A.
-
-##### What this packet is, and is not
-
-Per Standing Protocol §7 it asserts **step one** (a documented, hashed record + a basis to demand
-correction, victim protection, and symmetric disclosure of enablers) and **not** step two (a tribunal
-finding). It does **not** assert intent, does **not** name the responsible officials, and — above all
-— does **not** reproduce any survivor's identity. The analyst-reflexivity note (search/AI as a
-proliferation vector; Google named in the survivors' suit) is in `04-falsification-memo.md` §G.
+- **Privacy Act suit, California.** Past the motion to dismiss, with evidence-gathering against the government under way. Nothing is proved yet.
+- **New suit, New York.** Filed on 17 December 2026 by three women. They say 180 of the 350 listed names were exposed.
+- **Disclosure suit, Washington.** A judge ordered some FBI interview notes published and a review of foreign-language records. The government has appealed.
+- **Inspector General.** An audit opened on 23 April 2026. No report yet.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*One page. The redaction-inversion case: the protective apparatus turned against the people it
-exists to protect.*
+##### The charge
 
----
+The Justice Department published victims' names it had promised to protect and already had on a list. It was warned, and it happened again on a larger scale. Afterwards it made public statements about its redactions that its own records contradict.
 
-##### The charge, in one sentence
+**Protected interest:** the safety and privacy of people who were trafficked, many of them as children. **Respondent:** the U.S. Department of Justice. Bondi testified that she had delegated the release to her deputy, Todd Blanche, who signed the letters to Congress. Neither is charged personally.
 
-**In its 2025–2026 "Epstein files" disclosures, the U.S. Department of Justice exposed trafficking
-survivors' identifying information — names, contact details, and images, including women never
-previously named — while concealing information about possible enablers, then characterized the
-exposure as "technical or human error," producing harassment and the recoding of survivors as
-"conspiring with Epstein"; this inverts the protective purpose of redaction (shield the vulnerable)
-into its opposite (expose the vulnerable, shield the powerful) and launders a foreseeable, repeated,
-at-scale harm as accident.**
+##### The acts
 
-This is **Redaction Inversion**: the epistemic apparatus whose function is to protect the vulnerable
-from exposure is turned to expose them while shielding the powerful — and the inversion is laundered
-as error.
+| # | Act | Evidence |
+|---|---|---|
+| 1 | **It published the names.** It took down "several thousands of documents and media" that may have identified victims. It accepts "human errors, technical errors", and quality checks that did not work | `doj-court-letters`; `victim-info-exposed` |
+| 2 | **It had the names, and had been warned.** Lawyers gave it a list by 4 December 2025. They reported hundreds of failures on 20 December. The larger failure came on 30 January | `victims-counsel-letter`; `sdny-class-action`; `doj-court-letters` |
+| 3 | **It said no man's name was hidden.** On 5 February an official told CNN: "We did not redact any names of men, only female victims." On 9 February the Department restored several men's names, among them Leslie Wexner's | `doj-public-statements`; `mens-names-restored` |
+| 4 | **It gave the Senate a figure it has not explained.** Blanche said mistakes were "0.001%". Of six million pages that is 60. Counsel says a single email exposed 31 children, and the Department itself took down thousands of documents | `doj-public-statements`; `doj-court-letters`; `victims-counsel-letter` |
+| 5 | **It did not publish its reasons when the law said to.** The Act says redactions "must be accompanied by a written justification" in the Federal Register. The only notice found is dated 27 August 2026, seven months after the main release | `transparency-act`; `phang-v-blanche` |
 
-##### The spine (order of proof)
+Acts 1 and 2 are the case. Acts 3 to 5 are about what the public was told.
 
-> Prove the exposure · prove the asymmetry (victims out, enablers in) · prove the euphemism · prove
-> the realized harm and the victim→conspirator inversion · mark intent open · preserve the chain —
-> without reproducing a single survivor's identity.
+On act 5, a judge has left open whether that notice says enough. It is a reprint of the February report to Congress.
 
-##### The protected interest (Art. II(1))
+##### How intent is read here
 
-Two limbs, both: (1) the survivors' **safety and privacy** (a paradigmatically vulnerable
-population — already victims of trafficking, now re-victimized by state disclosure); and (2) the
-**discernment commons** — the shared recognition that they are **victims, not conspirators**, which
-the exposure-plus-harassment attacked.
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
-##### The act — three documented components
-
-| # | Component | Move | Item |
+| Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| 1 | **Exposure:** survivor names/contact/images unredacted across releases, despite assurances | predicate | `victim-info-exposed` |
-| 2 | **Asymmetry:** victim info revealed while possible enablers concealed — the inversion | II(2)(d) / structural | `redaction-asymmetry` |
-| 3 | **Euphemism:** "technical or human error"; thousands of docs "fixed"/taken down | Move 5 | `technical-error-framing` |
-| + | **Realized harm + inversion:** harassment, threats; survivors "accused of conspiring with Epstein when they are… Epstein's victims" | Tier 3 + Move 3 / DARVO | `survivors-lawsuit` |
+| **To release the files fast, knowing names would probably get through** | The list; the December warning; the choice to publish three million pages at once; Blanche on the day: "mistakes are inevitable" (as the complaint quotes him) | The law's deadline had already passed; more than 500 reviewers worked on it | **Strong as knowledge of the risk.** A federal court finds it plausible that this was a "deliberate policy choice" |
+| **To expose the women** | A lawyer's view that error cannot explain it | Pages with every name removed but one; same-day takedowns; the Department's request for lists | **Not shown** |
+| **To punish women who spoke out** | It is alleged in the California suit | Nothing is held that supports it | **Not shown** |
+| **To shield powerful men** | Wexner's name was hidden in an FBI page that called him a co-conspirator | It was restored the same day; his name is elsewhere in the files about 200 times; no name hidden in the ten documents a judge tested was a powerful man's | **Not shown, and the best test so far went against it** |
+| **To mislead about whose names were hidden** | The statement was absolute, and wrong | FBI pages arrived already redacted, so the official may not have known | **Open.** The statement was false. Whether it was a lie is not shown |
 
-Component 2 is the load-bearing one: exposure alone is consistent with negligence; an error whose
-**direction** exposes the powerless and shields the powerful is the chargeable structure.
+**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. **It does not explain why names on a list were not searched for before publication, or why the same thing happened again after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
 
-##### The instrument (Art. II(3)(a)) — a genuine system at scale
+##### What the tests removed
 
-The **DOJ disclosure/redaction apparatus**: the process, tooling, and authority by which the
-government released and (purportedly) redacted thousands of documents to the public. This is an
-instrument operating at a scale and reach beyond unaided agency — and, unlike the Rubio packet's
-contested "office as instrument," it is uncontestedly a system. The instrument's **purpose**
-(protect via redaction) is what makes its **inversion** chargeable.
+| Claim | Result | Why |
+|---|---|---|
+| The Department hid powerful men while exposing victims | **REMOVED** | The judge's reading of ten documents in *Phang v. Blanche* |
+| The Department turned victims into conspirators in the public mind | **REMOVED** | Strangers did that. The Department did tell CNN that some who "were originally victims became participants and co-conspirators", and said this was a reason to hide their names, not to expose them |
+| 9,500 documents exposed victims | **NOT USED** | The Department says about 7,000 of them were flagged for names it had not been given, or for first names and initials |
+| The Department "conceded" that it broke the disclosure law | **QUALIFIED** | It argued only that the court had no power to hear the case. The judge treated the rest as conceded. It denies any violation and has appealed |
 
-##### The elements (Art. II(3), base offence)
+##### Elements (Art. II(3))
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong)** — the DOJ release/redaction apparatus, at scale. |
-| (b) **Conscription** | **N/A.** |
-| (c) **Legibility** | **Met** — foreseeability is high: assurances were given and breached, the exposure recurred across releases, and it spanned thousands of documents. The risk to trafficking survivors of identity exposure is paradigmatically foreseeable. |
-| (d) **Mental element** | **Marked OPEN; charged at the structural level.** Intent (deliberate vs. negligent) is the case's hardest joint and is **not** asserted. The charge is the documented **structure and laundering** (asymmetry + euphemism + inversion); constructive knowledge follows from repetition-after-assurances and the power-tracking direction of the "error." |
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | **Contested** | A public, searchable database of millions of pages. Whether that is an "instrument" in the Convention's sense is open |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | The court orders, the list, and the December warning all came before 30 January |
+| (d) Mental element | See the table above | As cited |
 
-##### Tier placement
+The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims Tier 3 harm and does not claim that the Convention's offence is made out.**
 
-- **Tier 3 — realized re-victimization:** exposure, harassment, safety threats (the lawsuit's
-  documented harms).
-- **Tier 4 — veriticide proper:** the recognition attack — survivors recoded as conspirators
-  (victim→perpetrator inversion) and the "technical error" laundering of a foreseeable harm.
+##### Forum now
 
-##### Named respondent
+- **ACTIVE:** *Jane Doe 1 v. United States* (N.D. Cal.) and the New York class action. Both belong to the women who brought them.
+- **ACTIVE:** the Inspector General's audit. The question for it: was the list of names run against the files before 30 January, and what did the search return?
+- **ACTIVE:** congressional oversight. One question for Blanche: what was counted to reach 0.001%?
+- **NOT ASSERTED:** any crime, or any claim against a named official.
 
-**U.S. Department of Justice** (the releasing authority; Attorney General Pamela Bondi). A state
-actor — clean single-institution attribution, like the DOGE/Rubio packets. (Specific intra-DOJ
-attribution of the redaction decisions is an open evidentiary item, not required for the structural
-charge.)
-
-##### What this charge theory does NOT establish
-
-- That the exposure was **deliberate** (intent open; charged at the structural level).
-- The **specific officials** who made the redaction decisions (open).
-- Any survivor's identity — **deliberately not reproduced** anywhere in this packet (`05`).
-- That **legitimate** disclosure of Epstein's enablers is wrongful — it is **not**; that is exactly
-  the transparency the asymmetry **withheld**, and the protected-activity wall protects it
-  absolutely (`03-adversarial-check.md`, Defense 1).
-
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-*Survivor-protection and the packet's **no-reproduction rule** govern every vehicle below; the
-record-holder does **not** act on any survivor's behalf and reproduces no survivor identity.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Litigation-hold / preservation demand** to DOJ for the redaction-decision logs, the redacted-vs-
-  unredacted release records, and the "technical/human error" determination — before they are lost.
-- **Crime Victims' Rights Act channel (18 U.S.C. §3771)** — the survivor-centered vehicle: a basis to
-  demand DOJ account for the exposure and **remediate** (takedown, notification), invoking survivors'
-  right to dignity and privacy. Exercisable **only by survivors or their counsel**, never the record-holder.
-- **DOJ OIG complaint** into the exposure and its "error" characterization.
-- **FOIA** for the redaction *methodology* and the enabler-concealment decisions — **never** for survivor
-  identifying information (the asymmetry is charged without reproducing what it exposed).
-- **Congressional oversight** (Judiciary Committees) of the release; **journalism-with-custody** under the
-  packet's no-reproduction discipline.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **Survivor civil action** against DOJ (privacy tort / CVRA enforcement). *Preconditions to flip:* a
-  **survivor-plaintiff** — standing belongs to the survivors alone, expressly **not** the record-holder —
-  and unexpired limitations. *Register shift:* from "demand accounting and remediation" to "assert
-  unlawful exposure." *Not hypothetical:* the survivors' own suit (`survivors-lawsuit`) is this vehicle
-  already live in the proper hands; this packet supports it and does not assert it.
-- **Tier-4 / tribunal — OFF.** No such vehicle is asserted.
-
----
-
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 16 (Redaction Inversion — this packet is
-its anchor specimen); Track F entry TF-006 (custody). Analyst-reflexivity (search/AI as a
-proliferation vector; Google named in the survivors' suit) declared in `04-falsification-memo.md`
-§Reflexivity. This page is the cold extract; the ledger is the source of record.*
+Only the women and their lawyers can act on the women's behalf.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*The redaction-inversion case, organized by what each element requires. All items in `evidence/`.*
+*Grades: P1 = original record. P2 = a named person's own statement. S1 = reputable reporting. No item names a victim.*
 
-> ⚠️ Custody authoritative in `evidence/custody-index.md`. **No-reproduction discipline:** items
-> document the exposure; none reproduces a survivor's identity. Grade legend: P1 primary artifact ·
-> P2 named on-record statement · S1 reputable secondary.
+##### Evidence for the charge
 
----
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| 1 | The law allowed victims' details to be blacked out, and required published reasons for every redaction | `transparency-act` | P1 |
+| 2 | Before the releases, lawyers from six firms had identified "hundreds of individuals" at the Department's request | `doj-court-letters` | P1 |
+| 3 | A victims' lawyer dates the full list to 4 December 2025 | `victims-counsel-letter` | P1 filing, counsel's account |
+| 4 | A lawsuit puts the list at 350 names, 180 of them exposed at least once | `sdny-class-action` | S1 on an unproved complaint |
+| 5 | The lawyer reported hundreds of failures on 20 December 2025, and thousands within two days of 30 January 2026 | `victims-counsel-letter` | P1 filing, counsel's account |
+| 6 | The Department took down "several thousands of documents and media" | `doj-court-letters` | P1 |
+| 7 | It admitted human errors, technical errors, and quality checks that were "hampered" | `doj-court-letters` | P1 |
+| 8 | Names, contact details and images were published, some of women never before linked to the case | `victim-info-exposed` | S1 |
+| 9 | Some women were named again in March 2026 and later | `reuters-harassment`; `sdny-class-action` | S1 |
+| 10 | "We did not redact any names of men" (5 February); men's names restored (9 February) | `doj-public-statements`; `mens-names-restored` | P2 via CNN; S1 |
+| 11 | "0.001%", to the Senate, 19 May 2026 | `doj-public-statements` | P2, minority-staff transcript |
+| 12 | The Federal Register notice came on 27 August 2026 | `transparency-act`; `phang-v-blanche` | P1 |
+| 13 | A court finds a willful Privacy Act violation plausibly pleaded | `privacy-act-ruling` | P1 |
+| 14 | Women named in the files were threatened and watched at home | `reuters-harassment` | S1 |
 
-##### A — The exposure (predicate, Art. II(2)(d))
+##### Counter-evidence
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Survivor names/contact/images appeared unredacted across DOJ releases, despite assurances; some women never previously named | `victim-info-exposed` | S1 on P1 |
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| C1 | In the ten documents a judge tested, every hidden name was a victim's or an official's. Two hid only email addresses; whose, the court did not say, and whether that is lawful is still open | `phang-v-blanche` | P1 |
+| C2 | About 7,000 of 9,500 flagged documents turned on names not supplied before, or on first names, nicknames and initials | `doj-court-letters` | P1, the Department's account |
+| C3 | One flagged file had 80 pages properly redacted and one first name missed | `doj-court-letters` | P1, the Department's account |
+| C4 | More than 500 people worked on the review | `doj-public-statements` | P1 |
+| C5 | On 6 February 2026 the judge in the Maxwell case thanked the Department and required nothing more | `doj-court-letters` | P1 |
+| C6 | Men's names were restored within hours, and Wexner and bin Sulayem appear many times elsewhere in the files | `mens-names-restored` | S1 |
+| C7 | Four of the six men named in Congress were from a photo lineup and had nothing to do with Epstein, the Department says. Unmasking can hurt innocent people | `mens-names-restored` | P2 via CBS |
+| C8 | Some threats began before the files came out | `reuters-harassment` | S1 |
+| C9 | A powerful associate's letters were released | annex 07 | S1 |
 
-##### B — The asymmetry (the inversion — load-bearing)
+##### Unknown
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Victim info revealed while **possible enablers** concealed — redaction's direction inverted (shield powerful, expose vulnerable) | `redaction-asymmetry` | S1 (CNN) on P1 |
-| *Counter-instance (added 2026-10-03):* a powerful associate's records (Thiel's 2014 solicitation of Epstein for Valar; Epstein's $40M LP stake) were **released, not concealed**. This lowers the weight of the row above without defeating it. See `07-powerful-associates-annex.md` | annex 07 | S1 on P1 |
-
-##### C — The euphemism (Move 5)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Exposure recoded as "technical or human error"; thousands of documents "fixed"/taken down — scale + repetition strain the accident framing | `technical-error-framing` | S1 on P2 |
-
-##### D — Realized harm + the victim→conspirator inversion (Tier 3 + Move 3 / DARVO)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Survivors' class action; harassment, threats; survivors "accused of conspiring with Epstein when they are… Epstein's victims" | `survivors-lawsuit` | S1 on P1 (complaint) |
-
-##### E — Conscription — N/A
-
-Base offence; institutional disclosure apparatus, not an AI model.
-
-##### F — Custody
-
-Governed by `evidence/custody-index.md`. Built full-egress; reporting captured original-form
-(WARC/PDF/PNG). The packet captures **reporting about** the exposure, never the exposed files.
-
----
-
-##### What this matrix establishes, and does not
-
-**Establishes:** that a state disclosure apparatus exposed a vulnerable protected population while
-concealing the powerful, laundered it as error, and that the exposure produced realized harm and the
-recoding of victims as conspirators — the Redaction-Inversion structure with constructive
-foreseeability (II(3)(c)) by a system-scale instrument (II(3)(a)).
-
-**Does not establish:** that the exposure was intentional (intent open — the hardest joint); the
-specific officials responsible; or any survivor identity (deliberately never reproduced). Custody is
-LOCATOR→VERIFIED on the *reporting*, not on the underlying files (which the packet refuses to mirror).
+- Whether the list was run against the files before 30 January 2026.
+- How many victims were exposed. The figures in circulation are nearly 100 (counsel, February), and 180 (complaint, December).
+- What Blanche counted.
+- Whose the two email addresses are.
+- What the other redactions hide. Ten documents out of millions have been tested by a court.
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*Graded sources. All in `evidence/`. Grade legend: P1 primary artifact · P2 named on-record
-statement · S1 reputable secondary.*
+*Web addresses are in each item's `capture.json`. No source is a released file.*
 
-> ⚠️ Custody authoritative in `evidence/custody-index.md`. **No-reproduction discipline:** every
-> cited source is *reporting about* the exposure; none names survivors, and this packet adds no
-> survivor identifying detail.
+| Item | What it is | Grade |
+|---|---|---|
+| `transparency-act` | Public Law 119-38; Federal Register notice of 27 August 2026 | P1 |
+| `doj-court-letters` | Letters to Judges Berman and Engelmayer, 2 and 5 February 2026 | P1 |
+| `victims-counsel-letter` | Letter of 1 February 2026, docketed by the court on 3 February | P1 (counsel's account) |
+| `privacy-act-ruling` | *Jane Doe 1 v. United States*, N.D. Cal., 24 November 2026 | P1 |
+| `phang-v-blanche` | Five rulings, June to November 2026, and a status report of 10 December | P1 |
+| `watchdog-reviews` | Inspector General's notice; four senators' letter to GAO | P1 |
+| `doj-public-statements` | Press release; report to Congress; CNN; Senate transcript | P1 / P2 |
+| `mens-names-restored` | CBS and CNN, February 2026 | S1 on P1 |
+| `sdny-class-action` | Reports of the suit of 17 December 2026 | S1 on P1 |
+| `reuters-harassment` | Reuters interviews with 23 women | S1 |
+| `victim-info-exposed` | ABC, NBC and AP on the releases | S1 on P1 |
+| `technical-error-framing` | PBS and CBC on the takedowns | S1 on P2 |
+| `survivors-lawsuit` | Courthouse News and NBC on the California suit | S1 on P1 |
+| `redaction-asymmetry` | CNN and Al Jazeera. **The finding built on this item is withdrawn;** it is kept as a record | S1 |
 
----
+##### Not relied on
 
-##### Items (this packet's `evidence/`)
+- The figure of 0.0001% given by one news site. The transcript says 0.001%.
+- Claims that a "client list" is being withheld.
+- Anything the files say about any named person's conduct.
 
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `victim-info-exposed` | ABC News; NBC News; KSAT/AP | S1 on P1 | The exposure (predicate) |
-| `redaction-asymmetry` | CNN; Al Jazeera | S1 on P1 | Victims out / enablers in (load-bearing) |
-| `technical-error-framing` | PBS News; CBC News | S1 on P2 | The euphemism (Move 5) |
-| `survivors-lawsuit` | Courthouse News; NBC News | S1 on P1 (complaint) | Realized harm + inversion |
+##### Not held
 
-Canonical URLs:
-- `https://abcnews.com/US/latest-release-epstein-files-includes-survivors-names-despite/story?id=129713987`
-- `https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057`
-- `https://www.ksat.com/news/politics/2026/02/04/epstein-files-rife-with-uncensored-nudes-and-victims-names-despite-redaction-efforts/`
-- `https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files`
-- `https://www.aljazeera.com/news/2026/2/11/six-men-named-in-us-congress-why-is-so-much-redacted-in-the-epstein-files`
-- `https://www.pbs.org/newshour/politics/government-says-its-fixing-thousands-of-documents-in-epstein-related-files-that-may-have-had-victim-information`
-- `https://www.cbc.ca/news/investigates/epstein-files-redaction-mistakes-9.7073148`
-- `https://www.courthousenews.com/epstein-sexual-assault-survivors-file-class-action-to-stop-spread-of-personal-information/`
-- `https://www.nbcnews.com/politics/justice-department/epstein-survivors-sue-trump-administration-google-release-private-info-rcna265408`
-
-##### Priority capture
-
-1. **`redaction-asymmetry`** (CNN) — the inversion, load-bearing.
-2. **`technical-error-framing`** (PBS/CBC) — the euphemism + scale.
-3. **`survivors-lawsuit`** (Courthouse News/NBC) — realized harm + inversion.
-
-##### Honesty notes
-
-- **The packet does not hold the primary leaked documents — by design.** Capturing the exposed
-  files would replicate the harm. The evidentiary base is reporting that does not name survivors.
-- **Intent is open.** No source establishes the exposure was deliberate; the case charges the
-  structure (asymmetry + euphemism + inversion), not intent.
-- **Legitimate disclosure of enablers is the *missing* good, not a target.** The asymmetry is that
-  the powerful were *under*-disclosed; this packet's critique runs toward more transparency for
-  enablers and less exposure of victims — never the reverse.
+- The complaints in the California and New York suits, or the list of names. The list should not be held by anyone but the lawyers.
+- The Department's review protocol of 4 January 2026. It is known from the *Phang* rulings.
+- The Department's letters to Congress of 19 December 2025 and 30 January 2026. They are quoted in *Phang*.
 
 #### [06-timeline.md]
 
-#### 06 — TIMELINE
+#### TIMELINE: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*The exposure and its laundering, in order. Dates from the reporting window (confirm exact days at
-original-form capture; ~ = approximate). No survivor identity appears here.*
-
-**Types:** **REL** a DOJ release/disclosure · **EXP** exposure identified · **ASYM** the asymmetry
-on the record · **EUPH** the "error" framing · **HARM** realized harm / legal action.
-
-| Date (2025–2026) | Type | Event | Item |
-|---|---|---|---|
-| late 2025 | **REL** | DOJ "Epstein files" disclosures begin; assurances given that survivor information would be protected | `victim-info-exposed` |
-| late 2025 – early 2026 | **EXP** | Survivor identifying information (names, contact details, images) found unredacted across releases — including women never previously named — **despite** the assurances | `victim-info-exposed` |
-| ~Feb 4 2026 | **EUPH** | Government says it is "fixing thousands of documents… that may have had victim information"; thousands of files taken down; cause given as "technical or human error" | `technical-error-framing` |
-| ~Feb 5 2026 | **ASYM** | Reporting: DOJ "revealing victim info and concealing possible enablers" — the redaction direction inverted | `redaction-asymmetry` |
-| ~Feb 11 2026 | **ASYM** | Continued scrutiny of the redaction pattern (heavy redaction of named figures alongside victim exposure) | `redaction-asymmetry` |
-| late 2025 – early 2026 | **HARM** | Survivors report harassment, threats, and being "accused of conspiring with Epstein when they are… Epstein's victims"; class action filed against the U.S. (and Google over proliferation) | `survivors-lawsuit` |
-
-##### What the ordering establishes
-
-1. **The exposure followed assurances.** Protection was promised, then breached, repeatedly, at the
-   scale of thousands of documents — the foreseeability that the "error" framing conceals.
-2. **The error had a direction.** The same release that **exposed victims** **concealed possible
-   enablers** — an accident that systematically protects the powerful is, at minimum, a negligence
-   whose distribution is the finding.
-3. **The harm was the recognition, not only the data.** Beyond exposure, survivors were **recoded as
-   conspirators** — the victim→perpetrator inversion that is the Tier-4 signature.
-
-##### What this timeline does NOT establish
-
-Exact days for `~` rows (confirm at capture); that the exposure was deliberate (intent open); the
-specific officials responsible; or any survivor identity (never reproduced). Dates are from reporting,
-not the court docket — the complaint is the P1 to pull for precision.
+| Date | Event | Item |
+|---|---|---|
+| 28 Feb 2025 | A victims' lawyer first writes to the Attorney General about protecting names | `victims-counsel-letter` |
+| 19 Nov 2025 | The Epstein Files Transparency Act becomes law, with 30 days to publish | `transparency-act` |
+| 4 Dec 2025 | By this date the Department has the list of names, counsel says | `victims-counsel-letter` |
+| 8 Dec 2025 | The Department tells the court it will protect victims "to the maximum extent practicable" | `doj-court-letters` |
+| 19 Dec 2025 | Deadline. First release, incomplete | `phang-v-blanche` |
+| 20 Dec 2025 | Counsel reports hundreds of failed redactions | `victims-counsel-letter` |
+| 30 Jan 2026 | More than three million pages released. "Notable individuals and politicians were not redacted" | `doj-public-statements` |
+| 1 Feb 2026 | Counsel reports thousands of failures for nearly 100 women | `victims-counsel-letter` |
+| 2 Feb 2026 | The Department reports taking down "several thousands" of items: "technical or human error" | `doj-court-letters` |
+| 5 Feb 2026 | "We did not redact any names of men, only female victims" | `doj-public-statements` |
+| 6 Feb 2026 | The Maxwell judge requires nothing more | `doj-court-letters` |
+| 9 Feb 2026 | Wexner's and other men's names are restored | `mens-names-restored` |
+| 14 Feb 2026 | Report to Congress: nothing redacted for embarrassment or politics | `doj-public-statements` |
+| 11 Mar 2026 | Four senators of both parties ask GAO for a review | `watchdog-reviews` |
+| 26 Mar 2026 | California class action filed | `survivors-lawsuit` |
+| Apr 2026 | Bondi dismissed. Blanche becomes Acting Attorney General | `reuters-harassment` |
+| 23 Apr 2026 | Inspector General opens an audit | `watchdog-reviews` |
+| 19 May 2026 | Blanche to the Senate: "0.001%" | `doj-public-statements` |
+| 25 Jun 2026 | *Phang*: the Department must unredact or explain | `phang-v-blanche` |
+| 27 Aug 2026 | Federal Register notice | `transparency-act` |
+| 16 Sep and 9 Oct 2026 | *Phang*: every name hidden in the tested files was a victim's or an official's | `phang-v-blanche` |
+| 9 Nov 2026 | *Phang*: FBI interview notes must be published. On hold while a stay is sought | `phang-v-blanche` |
+| 24 Nov 2026 | California court refuses to dismiss the Privacy Act claim | `privacy-act-ruling` |
+| 17 Dec 2026 | Second transparency law passes over a veto. Three women sue in New York | `sdny-class-action` |
 
 ## Case 6, Evidence: passages relied on
+
+#### [evidence/doj-court-letters/transcript.md]
+
+#### DOJ letters to Judges Berman and Engelmayer, 2 and 5 February 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+**2 February 2026**
+
+- Taken down: "the Department now has taken down several thousands of documents and media that may have inadvertently included victim-identifying information due to various factors, including technical or human error."
+
+**5 February 2026**
+
+- Hundreds identified beforehand: "who have identified at the Department’s request hundreds of individuals who are potential victims of state or federal offenses or other claims of sexual exploitation or misconduct."
+- Its position: "any instances of release of personally identifying information for a victim were inadvertent"
+- Scale: "the Department has temporarily removed thousands of documents from the DOJ Epstein Library for further review— including approximately 9,500 documents subject to the Protective Orders in the Maxwell case."
+- Its qualification: "It is far from the case, however, that all these documents can be classified as having been posted without proper redaction."
+- New identifiers: "At least approximately 7,000 documents have been flagged for further review based on concerns from victims or victim counsel that documents were identifying of a victim based on identifiers not previously provided to the Department or based on apparent instances of first names only, nicknames, misspellings or alternate spellings of names, or initials appearing in documents."
+- What it admits: "the Department has identified human errors, technical errors, and instances in which the effectiveness of certain quality control measures appears to have been hampered"
+- Over-redaction: "proceeding on this basis likely has led to the redaction of more than the minimum amount of information than may have been necessary to protect victims."
+- The judge, 6 February 2026: "The Court does not require additional action at this time."
+
+##### BOUNDARY
+
+These are the Department's own words in its own defense. The full account of the 9,500 belongs beside the number: about 7,000 of them were flagged on identifiers the Department says it had not been given, or on partial names.
+
+#### [evidence/doj-public-statements/transcript.md]
+
+#### What DOJ said it redacted, and how often it failed
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+**On whose names were hidden**
+
+- Press release, 30 January 2026: "the Department provided clear instructions to reviewers that the redactions were to be limited to the protection of victims and their families."
+- Same release: "Notable individuals and politicians were not redacted in the release of any files."
+- A DOJ official to CNN, 5 February 2026: "We did not redact any names of men, only female victims."
+- The same official: "In many instances, as it has been well documented publicly, those who were originally victims became participants and co-conspirators,"
+
+**On how often it failed**
+
+- Press release, on a court order: "requiring United States Attorney Jay Clayton to certify that no victim identifying information would be produced unredacted as part of the public production."
+- Todd Blanche to the Senate, 19 May 2026: "So, 0.001%, we made mistakes and we owned up to them, and the second a victim or their lawyer told us we made a mistake, we pulled that document down"
+- Same hearing: "of course any time that we release a victim’s name that shouldn’t be released—we have failed as a Department of Justice"
+- Asked to apologize: "And I just said yes, and I would like an explanation to be given to that."
+
+The report to Congress of 14 February 2026 (a scan, read by eye) says no records were withheld or redacted "on the basis of embarrassment, reputational harm, or political sensitivity".
+
+##### BOUNDARY
+
+The Senate page is by the committee's minority staff. One news site heard the figure as 0.0001%; the transcript says 0.001%. The Department did not say what was counted.
+
+#### [evidence/mens-names-restored/transcript.md]
+
+#### Men's names redacted and then restored, 9 to 13 February 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+- CNN: "The Justice Department on Monday un-redacted more names in the Jeffrey Epstein files after pressure from lawmakers who reviewed unredacted versions of several records."
+- Blanche, quoted by CNN: "unredacted Les Wexner’s name from this document,"
+- CBS: "They include a 2019 FBI document that refers to Wexner as a "co-conspirator," an email correspondence between Epstein and bin Sulayem and a list of 20 names that includes the four other men"
+- Blanche on some of the men: "completely random people selected years ago for an FBI lineup."
+- A spokesperson: "that with 3.5 million pages, the teams may have inadvertently redacted individuals or left those unredacted who should have been."
+- The spokesperson on the two known men: "Wexner is referenced nearly two hundred times in the files, and Sultan bin Sulayem appears over 4,700 times."
+- CNN on FBI redactions: "Some of the FBI files were also already redacted."
+
+**About the men.** CBS says the files "do not appear to directly implicate the six men in any crimes". Wexner has not been charged; his representative says prosecutors told his counsel in 2019 that he was a source of information and not a target. Four of the six appear only on a photo-lineup list, and the Department says they have nothing to do with Epstein. This packet does not name them, and does not treat any of the six as an enabler.
+
+##### BOUNDARY
+
+It shows that men's names were redacted, at least one of them a notable man, after the Department had said none were. It does not show why. The names came back within hours of the request.
+
+#### [evidence/phang-v-blanche/transcript.md]
+
+#### Phang v. Blanche, No. 26-cv-1417 (D.D.C.): the court looks behind the redactions
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+A journalist asked a court to test specific redactions: eight emails to or from Epstein with a name hidden, and two DOJ documents with "co-conspirator" names hidden. Judge Emmet Sullivan ordered the Department to unredact them or justify them, then read the unredacted records himself.
+
+**What the redactions hid**
+
+- Three emails, 16 September 2026: "The Court finds that Defendant has provided adequate documentation to support his representation that names of victims were redacted in the following documents:"
+- Three more, 9 October 2026: "The Court finds that Defendant has provided adequate documentation to support his representation that names of victims were redacted in the following documents:"
+- The other two emails: "The Court’s in camera review of these documents confirms that the redactions are of private email addresses."
+- The co-conspirator page and the draft indictment: "The Court finds that Defendant has provided adequate documentation to support his representation that the names of victims have been redacted"
+- The court found the other redactions in those two were a government attorney's name, and law enforcement staff's names and email addresses (pages 11 and 12).
+- The Department on the co-conspirator page: "three of the four names listed under the “co-conspirator” heading are victims."
+
+For the draft indictment, the Department could not find a clean copy of that exact page, and the court read a "substantially similar" one.
+
+So **no name hidden in the ten documents tested was a powerful man's name.** Eight hid the names of victims or officials. Two hid private email addresses.
+
+**What the court left open**
+
+- On those two: "The legal question of whether the EFTA permits redactions under the Privacy Act can be raised by Plaintiff in subsequent proceedings."
+
+The court did not say whose the two addresses were. A hidden address can hide a correspondent as well as a hidden name does. Members of Congress said one such address belonged to a businessman, and the Department answered that his name was public in another file (`mens-names-restored`).
+
+**What the Department had not done**
+
+- The June opinion: "The Attorney General conceded that he is in violation of the Act."
+- Why it was a concession: "By not responding substantively, the Attorney General has conceded Ms. Phang’s merits arguments in the pending motion."
+- FBI interview notes: "The Court rejects Defendant’s assertion that the underlying handwritten FBI notes that formed the basis for certain FD-302 reports were properly withheld because they are “substantially similar to” and therefore duplicative of the typewritten reports."
+- Ordered published, 9 November 2026: "ORDERED that Defendant shall publish in the Epstein Library the underlying FBI interview notes"
+- Foreign-language records: "Defendant cites no authority for the proposition that administrative inconvenience excuses him from meeting his statutory obligations."
+- Status, 10 December 2026: "the Department does not yet have an anticipated timing for commencing publication of the documents"
+- The Department's answer, through ABC: "the Department has not knowingly violated, nor has it ever acknowledged violating, the EFTA as it continues working to comply with statutory requirements,"
+
+##### BOUNDARY
+
+The ten documents were chosen by a critic of the Department as the worst examples. They are not a sample of all redactions. The June "concession" was a default on the merits: the Department argued only that the court had no power to hear the case. That question is on appeal. The order to publish the interview notes stays itself while a stay request is pending. The notes record an allegation the President denies; this packet takes no position on it, and it is not part of the charge.
+
+#### [evidence/privacy-act-ruling/transcript.md]
+
+#### Jane Doe 1 v. United States, No. 26-cv-02624 (N.D. Cal.), order of 24 November 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+The suit the packet first cited from news reports. The Department asked for the Privacy Act claim to be thrown out. Magistrate Judge Virginia DeMarchi refused.
+
+- The legal test: "Under the Privacy Act, willful or intentional conduct is “only somewhat greater than gross negligence,”"
+- The Department's position: "admittedly made some mistakes, including inadvertent disclosures of victim information,"
+- What is alleged: "acted out of retaliatory motives and released files as “a punitive response to victims’ public advocacy for transparency,"
+- The ruling: "plaintiffs have sufficiently pled facts plausibly supporting their claim that DOJ willfully or intentionally violated their rights under the Privacy Act."
+- In sum: "plaintiffs allege that the DOJ’s disclosure of the subject materials was a “deliberate policy choice” to prioritize DOJ’s obligations under the EFTA over its obligations and victims’ rights under the Privacy Act."
+- On the hard deadline: "are not inconsistent with the United States’ assertion that DOJ was faced with a “herculean task” to accomplish within “an impossible-to-execute time frame.”"
+- Discovery: "The Court granted a stay of discovery as to Google and X.AI, but denied stay of discovery as to the United States."
+
+##### BOUNDARY
+
+At this stage a court must take the complaint as true. Nothing has been proved. The retaliation claim is an allegation; no evidence for it is held here.
 
 #### [evidence/redaction-asymmetry/transcript.md]
 
@@ -2534,8 +2390,8 @@ confirm at original-form capture. **No survivor identifying detail is reproduced
   identifying information about **victims** was disclosed, while information about **possible
   enablers** of the trafficking was withheld/redacted.
 - This is the structural core of the case: redaction's purpose is to **shield the vulnerable**;
-  here it shielded the **powerful** (possible enablers) while exposing the **vulnerable** (victims).
-  The direction of protection was inverted.
+  here the reporting raised the possibility that it shielded **possible enablers** while exposing
+  **victims**.
 
 ##### B. Why it is the load-bearing item
 
@@ -2550,6 +2406,45 @@ legitimate transparency exposes the powerful; this exposed the powerless and shi
 Sources:
 - CNN, "Justice Department under scrutiny for revealing victim info and concealing possible enablers in Epstein files" (Feb 5, 2026) — https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files
 - Al Jazeera, "Six men named in US Congress: Why is so much redacted in the Epstein files?" (Feb 11, 2026) — https://www.aljazeera.com/news/2026/2/11/six-men-named-in-us-congress-why-is-so-much-redacted-in-the-epstein-files
+
+**Dated note, 2026-12-31.** This item said that redaction ran in one direction, for the powerful and against victims. **That finding is withdrawn.** It rested on a headline. The CNN story itself carried the Department's answer, that the hidden names were victims' names, and this transcript left that answer out. A federal judge later read ten of the disputed documents unredacted, including the co-conspirator page and the draft indictment CNN described. Every hidden name was a documented victim's or a government employee's (`phang-v-blanche`). Two of the ten hid only an email address, and the court did not say whose. What survives is narrower: some men's names were redacted and then restored, after the Department had said no man's name was hidden (`mens-names-restored`).
+
+#### [evidence/reuters-harassment/transcript.md]
+
+#### Reuters on what happened to the women afterwards, 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+Reuters interviewed 23 women who accused Epstein and who had since faced threats or harassment. The page names some of them, with their consent. They are not named here.
+
+- The mix of causes: "some after speaking publicly about their abuse, others after their identities were exposed in the Justice Department’s Epstein files, and in some cases both."
+- What happened: "Strangers photographed women’s homes. Unfamiliar cars lingered outside and sped off when confronted."
+- The Department's answer: "not to blame for backlash directed at victims who voluntarily revealed their identities long before files were published."
+- Bondi, 29 May 2026: "She said she had delegated responsibility for releasing the documents to her then-deputy Todd Blanche."
+
+It also reports that one woman's details came back in a new release in March 2026, stayed up after her lawyer's first notice, and were still visible in two other places in April.
+
+##### BOUNDARY
+
+Some of the harassment began before the files came out. Reuters does not separate the two causes for each woman, and neither does this packet.
+
+#### [evidence/sdny-class-action/transcript.md]
+
+#### Three survivors v. Attorney General Blanche, S.D.N.Y., 17 December 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+Congress overrode a veto and passed the second Epstein Files Transparency Act on 17 December 2026 (NPR: 415 to 5, and 98 to 1). It lets survivors sue. Three did that day, in their own names. They are not named here.
+
+- The list, from the complaint: "failed to redact 180 of those 350 names, more than half, in at least one document."
+- The report's caution: "These are the plaintiffs' allegations, not findings by any court."
+- Named again: "her name appeared on the department's website again in July and August, after her lawyers had written to the department four times."
+- Blanche on 30 January, as the complaint quotes him: "with a production of this magnitude, mistakes are inevitable"
+- What they ask: "unless and until a special master has certified that the redactions in that record protect the names and personally identifiable information of victims."
+
+##### BOUNDARY
+
+The complaint itself was not found in open sources, so these words come through news reports. No answer from the Department was found as of 31 December 2026.
 
 #### [evidence/survivors-lawsuit/transcript.md]
 
@@ -2595,6 +2490,8 @@ Sources:
 - Courthouse News, "Epstein sexual assault survivors file class action to stop spread of personal information" — https://www.courthousenews.com/epstein-sexual-assault-survivors-file-class-action-to-stop-spread-of-personal-information/
 - NBC News, "Epstein survivors sue Trump administration and Google over release of private information" — https://www.nbcnews.com/politics/justice-department/epstein-survivors-sue-trump-administration-google-release-private-info-rcna265408
 
+**Dated note, 2026-12-31.** The federal suit was filed on 26 March 2026 in the Northern District of California (No. 26-cv-02624). The United States, Google and X.AI are defendants in one action, not in parallel ones. The California-law claims are against Google and X.AI; the only claim against the United States is under the Privacy Act. On 24 November 2026 the court refused to dismiss that claim (`privacy-act-ruling`). Section B called the harassment a recoding of victims as conspirators. The people who did that were strangers, and this packet no longer attributes it to the Department.
+
 #### [evidence/technical-error-framing/transcript.md]
 
 #### Evidence item: The "technical or human error" framing (the euphemism)
@@ -2624,11 +2521,32 @@ see `victim-info-exposed`) as an **accident** — an isolated, blameless mishap.
 repetition are the tell that strains the framing: a one-off slip is an error; thousands of documents
 across releases, after assurances, is a **process failure** whose foreseeability the euphemism
 conceals. Paired with the asymmetry (`redaction-asymmetry`), the "error" account must explain why
-the error ran toward exposing victims and not toward exposing enablers.
+names already on a list were missed.
 
 Sources:
 - PBS News, "Government says it's fixing thousands of documents in Epstein-related files that may have had victim information" — https://www.pbs.org/newshour/politics/government-says-its-fixing-thousands-of-documents-in-epstein-related-files-that-may-have-had-victim-information
 - CBC News, "Thousands of Epstein files taken down after some survivors' names and nude photos found" — https://www.cbc.ca/news/investigates/epstein-files-redaction-mistakes-9.7073148
+
+**Dated note, 2026-12-31.** The words are now held at source: "various factors, including technical or human error" (`doj-court-letters`). In its letter of 5 February 2026 the Department went further than this item says. It admitted "human errors, technical errors, and instances in which the effectiveness of certain quality control measures appears to have been hampered". So it did describe a process failure to the court. The comparison with enablers in section B is withdrawn (see `redaction-asymmetry`).
+
+#### [evidence/transparency-act/transcript.md]
+
+#### Epstein Files Transparency Act, Public Law 119-38, and the Federal Register notice of 27 August 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+Signed 19 November 2025. It gave the Attorney General 30 days, to 19 December 2025.
+
+- Section 2(b)(1): "No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity, including to any government official, public figure, or foreign dignitary."
+- Section 2(c)(1): "The Attorney general may withhold or redact the segregable portions of records that--"
+- Section 2(c)(1)(A): "contain personally identifiable information of victims or victims' personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy;"
+- Section 2(c)(2): "All redactions must be accompanied by a written justification published in the Federal Register and submitted to Congress."
+
+The only Federal Register document found under the Act's name is dated 27 August 2026. It reprints the report sent to Congress on 14 February 2026.
+
+##### BOUNDARY
+
+The Act says the Attorney General **may** redact victims' details. The Act alone does not order it. The duty to protect them comes from other law (the Privacy Act, court orders in the Maxwell and Epstein cases) and from the Department's own promises.
 
 #### [evidence/victim-info-exposed/transcript.md]
 
@@ -2672,181 +2590,109 @@ Sources:
 - NBC News, "Some Epstein survivors' identities appear unredacted in files released by DOJ" — https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057
 - KSAT/AP, "Epstein files rife with uncensored nudes and victims' names, despite redaction efforts" — https://www.ksat.com/news/politics/2026/02/04/epstein-files-rife-with-uncensored-nudes-and-victims-names-despite-redaction-efforts/
 
+**Dated note, 2026-12-31.** This item mixes the reporters' words with the analyst's. The Department's own admissions are now held as `doj-court-letters`, and counsel's account, with dates, as `victims-counsel-letter`.
+
+#### [evidence/victims-counsel-letter/transcript.md]
+
+#### Letter of victims' counsel to the court, 1 February 2026, and the court's order of 3 February
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+- The Department had the names: "by December 4, 2025, DOJ had a comprehensive list of victims whose names would be redacted in any release of information pertaining to Jeffrey Epstein."
+- After the first release: "On December 20, 2025, the undersigned immediately notified DOJ of hundreds of redaction failures"
+- After the second: "the undersigned alone has reported thousands of redaction failures on behalf of nearly 100 individual survivors"
+- One example: "An email listing 32 minor child victims, with only one name redacted and 31 left visible"
+- The simple check: "A simple name search would have prevented this entirely."
+- Counsel's view of the cause: "DOJ cannot plausibly characterize this as error, negligence, or bureaucratic failure."
+- The court: "These concerns appear to have been addressed, at least in part."
+
+##### BOUNDARY
+
+This is an advocate's letter. The Department told the court three days later that it "disputes various of the representations and characterizations" in it. It did not say which.
+
+#### [evidence/watchdog-reviews/transcript.md]
+
+#### DOJ Inspector General audit and the senators' request to GAO, 2026
+
+**No-reproduction rule:** no survivor is named here, no released file is held, and nothing here points to a released file that exposed a survivor.
+
+- Inspector General, 23 April 2026: "The DOJ Office of the Inspector General (OIG) is initiating an audit of DOJ’s compliance with the Epstein Files Transparency Act."
+- Its third subject: "DOJ’s processes for addressing post-release publication concerns."
+- Senators Merkley, Murkowski, Luján and Durbin: "We write to ask the Government Accountability Office (GAO) to review and report to Congress about the protocols and processes that the Department of Justice (DOJ) used in reviewing, redacting, and releasing the Epstein files"
+
+##### BOUNDARY
+
+No report from either office was found as of 31 December 2026.
+
 ## Case 6, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*Written against itself first. This case charges a transparency act, so the protected-activity wall
-and the intent question are where it must hold.*
+##### The best defenses
 
----
+**1. "Congress asked for the impossible."** Millions of pages in 30 days. The Department calls it "an impossible-to-execute time frame".
+*Answer:* the Department did not meet the deadline. It took until 30 January, and had by then seen what went wrong in December.
 
-##### Defense 1 — "This is transparency. Releasing the Epstein files serves the public; criminalizing disclosure is the opposite of accountability."
+**2. "We were given new names afterwards."** The Department says about 7,000 flagged documents turned on names or nicknames it did not have.
+*Answer:* this is accepted for those documents. It does not cover names on the list. The New York suit says 180 of those were exposed.
 
-*The defining defense.*
+**3. "It was a tiny share."** Even 9,500 documents is a small part of 3.5 million pages.
+*Answer:* true as a share. A share is the wrong measure, because one page is enough to expose someone. A court order required the U.S. Attorney to certify that no victim's information would go out unredacted.
 
-**Steel-man.** The Epstein files document the crimes and networks of a trafficker and his powerful
-associates. Maximal disclosure is exactly what accountability requires; the framework itself exists
-to oppose concealment by the powerful. Calling a release "veriticide" inverts the framework against
-its own purpose.
+**4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
+*Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
-**Why it fails — and the line.** The case does **not** oppose transparency; it charges its
-**inversion**. The discriminator is **direction**:
+**5. "A judge looked, and the hidden names were victims."**
+*Answer:* conceded. The packet's claim to the contrary is withdrawn.
 
-- Legitimate transparency exposes the **powerful** — Epstein's enablers, the officials, the network.
-  That disclosure is protected and good, and the framework demands *more* of it.
-- What is charged is the exposure of the **vulnerable** (trafficking survivors) **while** the
-  powerful (possible enablers) were concealed (`redaction-asymmetry`). That is not transparency; it
-  is transparency's photographic negative — and it is the documented direction of the release.
-- The protected-activity wall (Reflexivity Clause / Art. V) protects disclosure that holds power to
-  account. It does not protect a disclosure regime that **shields power and exposes its victims.**
-  The honest **residue:** if a future application cannot show the **asymmetry** (victims exposed
-  *and* enablers shielded), it is likely just a hard transparency tradeoff and is **protected** —
-  do not bring it. This case is brought only because the asymmetry is on the record.
+**6. "Some women had already gone public."**
+*Answer:* true of some. Others had never been named. Going public with a name does not make a home address public.
 
-##### Defense 2 — "It was a technical/human error, not an act. You cannot charge an accident."
+##### Symmetry
 
-**Steel-man.** The DOJ said the exposure was a redaction failure — "technical or human error" —
-across a vast document set. Mistakes at that scale are inevitable and blameless; intent is absent.
+The same standard applies to any body that publishes victims' details after being given their names: a court clerk, a newspaper, or the House Oversight Committee. Counsel's letter says the committee's own release of 20,000 documents on 12 November 2025 was "littered with failed redactions". That was before the Department's releases, and under different control. It is not charged here because this packet holds nothing more on it.
 
-**Why it fails — without asserting intent.** The case **concedes intent is unproven** and does not
-charge it (`00`, element (d)). It charges the **structure**, and three documented facts strain the
-accident account: (1) **scale + repetition** — thousands of documents, across multiple releases,
-**after explicit assurances** that survivors would be protected (a one-off slip is an error; a
-repeated, assured-against, at-scale failure is a *process* failure whose foreseeability the
-euphemism conceals — Move 5); (2) **direction** — the "error" ran toward exposing victims while
-enablers stayed redacted (`redaction-asymmetry`); an accident with a consistent power-tracking
-direction is at minimum a negligent one whose distribution is itself the finding; (3) **the
-euphemism is itself the charged act** — "technical error" is the laundering of a foreseeable harm,
-independent of whether the underlying exposure was willed. You need not prove intent to charge the
-laundering.
+##### The analyst's conflicts
 
-##### Defense 3 — "The instrument framing fails — a redaction process is not a veriticide instrument."
+- The California suit also names Google and X.AI, because their AI products repeated the exposed details. The analyst is an AI model, and Anthropic competes with both.
+- Anthropic was in a dispute with the federal government during 2026.
+- An AI system that searched the released files could repeat this harm. None were opened for this packet.
 
-**Steel-man.** Art. II(3)(a) targets fluent justificatory systems; a document-redaction pipeline is
-mundane administrative tooling.
+##### The weakest points
 
-**Why it fails.** Unlike the Rubio packet (where "instrument" was contested), here the instrument is
-an uncontested **system at scale**: the DOJ disclosure/redaction apparatus released thousands of
-documents to the public. Its very **purpose** is epistemic protection (redaction shields the
-vulnerable). An instrument built to protect, operated so as to expose, is the paradigm of the
-inverted instrument — the charge does not stretch the element, it lands on it.
-
-##### Defense 4 — "Survivors weren't 'recoded as conspirators' by DOJ — that's third-party harassment, not the government's act."
-
-**Steel-man.** Strangers harassing survivors and calling them conspirators is the conduct of online
-mobs, not the DOJ; the government cannot be charged for what third parties did with the data.
-
-**Why it fails — at the right altitude.** The case attributes to the DOJ the **exposure** and its
-**laundering**, not each harasser's words. But the **foreseeability** of exactly this downstream —
-that exposing trafficking survivors' identities produces harassment and conspiratorial recoding — is
-high and documented (the survivors' suit pleads it). The inversion (victim→conspirator) is logged as
-the **realized Tier-4 harm of the exposure**, with the harassers as the mechanism and the exposure
-as the but-for condition — not as a claim that DOJ authored the slurs. (This mirrors the
-foreseeability spine of the DOGE/Rubio packets.)
-
-##### Defense 5 — "Your sources are news reports, not the court record or the files."
-
-**Steel-man.** The packet rests on secondary reporting; it has not examined the complaint or the
-released documents.
-
-**Why it fails — and is marked.** Conceded: the grade is S1 reporting on P1 conduct/filings, and the
-packet **deliberately refuses** to examine or mirror the leaked files (the no-reproduction
-discipline — examining them would risk replicating the exposure). The complaint itself is the P1 to
-pull for an upgrade, and the falsification memo names it. The reliance on reporting is a disclosed
-limitation, not a hidden one — and it is the *ethically correct* limitation for this subject.
-
----
-
-##### Net assessment
-
-The case is **strong on the asymmetry, the euphemism, the instrument, and the realized harm**, and
-**concedes its hardest joint — intent — outright**, charging the structure instead. Its discipline
-is two-fold: the **direction** discriminator (expose the powerful = protected; expose the vulnerable
-while shielding the powerful = the named thing), and the **no-reproduction** rule (document the
-exposure without repeating it). Held to those, it is the cleanest instance in the repo of **Redaction
-Inversion** — the protective apparatus turned against its protected class. Lose the direction
-discriminator and it becomes an attack on transparency; lose the no-reproduction rule and it becomes
-the harm it charges. Both lines are the case.
+1. Whether listed names were searched for before publication is inferred from the results.
+2. The 350 and 180 figures come from one side of a new lawsuit, through news reports.
+3. The December warning rests on the letter of one lawyer. The Department disputed parts of that letter without saying which.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*The conditions under which this case is wrong, stated in advance.*
+##### What would defeat it
 
-> Re-run against every revision. The §Reproduction condition is as binding as the falsifiers.
+| Claim | Defeated by |
+|---|---|
+| Listed names were published | The audit or a court finding that the names exposed were not on the list |
+| The Department was warned in December | Records showing no notice before 30 January, or that every failure reported was fixed and its cause corrected |
+| It said no man's name was hidden, and that was wrong | A showing that the CNN quotation was inaccurate, or that Wexner's name had not been redacted |
+| 0.001% does not fit the record | The Department showing what it counted |
+| The reasons were published late | An earlier Federal Register notice |
 
----
+##### What has already failed
 
-##### A. What would falsify the **asymmetry** (the load-bearing claim)
+The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files was a victim's or an official's. The claim is withdrawn.
 
-1. **No asymmetry.** A showing that possible enablers' identifying information was disclosed on
-   comparable terms to victims' — i.e., the redaction failed symmetrically, not in a power-tracking
-   direction. If exposure hit the powerful and the vulnerable alike, the inversion charge collapses
-   to a generic (and likely protected) transparency-tradeoff complaint.
-2. **Misread direction.** The "concealing possible enablers" reporting is shown to refer to lawful,
-   narrow, time-limited investigative redactions unrelated to shielding the powerful.
+**What could bring it back:** a court or the Inspector General finding that names were hidden to spare powerful people embarrassment, which the law forbids.
 
-##### B. What would falsify the **exposure / harm**
+##### What a good release would look like
 
-1. **No exposure.** The "unredacted survivor info" reports are shown to be inaccurate — the material
-   did not in fact identify survivors. (Multiple outlets + the survivors' own suit weigh heavily
-   against this.)
-2. **No realized harm.** The pleaded harms (harassment, threats, conspiratorial recoding) are shown
-   to be unsubstantiated.
+The list is run against every file before publication. Handwritten and scanned pages are held until a person has read them. Each redaction has a published reason. When a name gets through, the woman is told before the public finds it. The Department took some of these steps, and took them after the names were out.
 
-##### C. What would falsify the **euphemism** charge (Move 5)
+##### The no-reproduction condition
 
-1. **Genuine isolated accident.** Evidence that the exposure was a single, narrow, promptly-cured
-   slip — not thousands of documents across multiple releases after assurances — would make
-   "technical error" an accurate description rather than a laundering of a foreseeable process
-   failure.
-
-##### D. The intent question (explicitly NOT a falsifier of the case)
-
-The case **does not assert intent.** Therefore "no proof of intent" does **not** falsify it — the
-charge is the structure (asymmetry + euphemism + inversion) and constructive foreseeability. What
-*would* matter: documentation that the redaction decisions were made with **due care** under a
-reasonable process (which would bear on negligence), or, conversely, internal records showing the
-asymmetry was directed (which would *escalate* beyond the current structural charge). The complaint
-and any DOJ IG / oversight findings are the P1 to pull.
-
-##### E. The CONTROL condition
-
-What a CONTROL would look like: the DOJ promptly and symmetrically curing the exposure, disclosing
-enabler information on comparable terms, and correcting the record that the exposed individuals are
-**victims, not conspirators** — with resourced victim-notification and protection. The documented
-record (repeated exposure, asymmetry, "technical error," survivors left to sue) is the absence of
-that CONTROL.
-
-##### F. The reproduction condition (the case turning into the harm) — binding
-
-This packet charges the **exposure of survivors**. If the packet itself — now or in any future
-revision — **reproduces, mirrors, links to, or reconstructs** any survivor's name, image, contact
-information, or other identifying detail, or captures the primary leaked files into its evidence
-store, it **commits the very act it charges** and the finding must be struck and the content purged.
-The evidentiary base is **reporting that does not name survivors**, by design. Custody discipline
-here is not neutral hygiene; it is the substance of the charge applied to ourselves.
-
-##### G. The reflexivity condition
-
-The analyst is built by an AI lab; the survivors' suit names **Google** over the *proliferation* of
-the exposed information, and search/AI systems are a general proliferation vector for exactly this
-kind of exposed identity. Declared. The local discipline (no reproduction; capture reporting, not
-files) is the minimal answer; the broader point — that the analyst's own category participates in the
-proliferation harm pathway — is logged, not waved away.
-
----
-
-##### Standing instruction
-
-Re-verify on every use: **asymmetry shown · intent not asserted · direction discriminator held
-(expose the powerful = protected) · no survivor identity reproduced.** If the asymmetry is absent, it
-is a transparency tradeoff, not this case. If a survivor is named, the packet has become the harm.
-Both lines are the legitimacy.
+If this packet ever names a victim who was exposed, links to a file that did it, or stores such a file, it has done what it charges. The content must be removed. This covers women who have since spoken publicly: the packet says "three women", not who.
 
 #### [07-powerful-associates-annex.md]
 
@@ -2865,22 +2711,11 @@ information appears here** (the no-reproduction rule, README).*
 | Status: **limited partner.** Thiel's spokesman confirmed LP status and denied co-ownership. The "owners" characterization is attributed to Ehud Barak. **This packet does not adopt "co-owned."** | S1 |
 | **No source alleges Thiel's involvement in Epstein's abuse.** He is recorded as a *powerful financial associate*, not as an enabler of trafficking | — |
 
-##### Bearing on the charge: recorded in both directions (asymmetry-audit rule)
+##### Bearing on the charge
 
-The charge's load-bearing leg B is "victim info revealed while **possible enablers concealed**."
-That is a **tendency claim** about the *direction* of redaction.
-- **This annex is a counter-instance to that leg.** A powerful associate's correspondence was
-  *released, not concealed.* One counter-instance **lowers** the leg's weight. It does not
-  defeat it: leg B rests on documented concealment of *other* possible enablers (CNN, P1).
-- **Upgrade condition for leg B:** documented redaction of powerful associates' names in the
-  same releases where survivors' names went unredacted, at a rate exceeding the redaction rate
-  of survivors' information.
-- **Downgrade condition for leg B:** powerful-associate records, Thiel's among them, turn out
-  to be released at least as fully as survivor information was exposed. In that case the
-  "inversion" reduces to a negligence failure, which is still Tier 3 harm but without the
-  power-tracking direction.
-- **Not assessed:** whether *other* parts of Thiel-related correspondence were redacted. The
-  annex records only what the reporting says was released.
+**Dated note, 2026-12-31.** This annex was filed as evidence against one part of the charge: that the Department hid possible enablers while exposing victims. That part has since been **withdrawn**, for a stronger reason. A federal judge read ten disputed documents without the redactions, and none hid a powerful associate's name (`evidence/phang-v-blanche/`). The annex stays as one more instance of a powerful associate's letters being released.
+
+It carries no charge against Thiel. Not assessed: whether other Thiel-related letters were redacted.
 
 ##### Cross-references
 `docs/thiel-map-2026-10-03.md` (§1, §3, H11); `docs/household-sexual-power-public-tier-2026-10-03.md`
@@ -2893,410 +2728,244 @@ That is a **tendency claim** about the *direction* of redaction.
 
 # CASE 7: election-redistricting
 
-**Custody states:** HASHED-PENDING-BACKUP 9
+**Custody states:** HASHED-PENDING-BACKUP 18
 
 ## Case 7, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — REDISTRICTING / PERFORMED IGNORANCE
+#### CASE FILE: NORTH CAROLINA'S 2017 MAPS AND WHAT THE COURT WAS TOLD
 
-*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 17 — Performed Ignorance;
-Track F TF-007). The case where the effect is computed to the decimal in private, then reproduced as
-officially unknowable at the moment it would create accountability.*
+*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 17, "Performed Ignorance"; Track F entry TF-007). Rechecked against the original records and rebuilt on 31 December 2026. The folder keeps its old name.*
 
-> **Read this first — what this packet charges, and what it does not.** It charges a **structure**:
-> the production of official unknowability around a vote-diluting effect that an instrument in the
-> mapmaker's own hands already quantifies. It does **not** charge partisanship as such (both parties
-> gerrymander; openly-avowed partisan maps are *not* this case — see `03-adversarial-check.md` and the
-> California CONTROL), it does **not** impute corrupt intent to any judge (doctrinal intent is marked
-> **open**; the operator-level intent that *is* on the record — the Hofeller study, the Lewis "10–3"
-> admission — is charged as such), and it asserts **step one** of the Standing Protocol, not a verdict.
+##### What happened
 
----
+- **August 2016.** A federal court ruled that 28 of North Carolina's state legislative districts were racial gerrymanders. The Supreme Court agreed on 5 June 2017. New maps were needed.
+- **November 2016 to June 2017.** The Republican mapmaker, Thomas Hofeller, drew draft maps on a private computer and scored how Republican each district would be.
+- **24 June 2017.** The draft Senate map already had 95.6% of the state's people in their final districts. By 28 June the House map had 88.2%.
+- **27 June 2017.** The legislature hired Hofeller to draw the new maps.
+- **6 July 2017.** The legislature's leaders told the federal court there had been "no reason" to start redistricting earlier. They asked for time until 15 November to "prepare draft remedial plans". They did not mention any drafts.
+- **26 July and 4 August 2017.** Colleagues asked whether maps had already been drawn. The House redistricting chair, David Lewis, said: "Not that I know of", and later that no one working with the leadership had drawn any that Lewis was aware of.
+- **31 July 2017.** The court refused a special election and gave the legislature until September. It noted that the leaders had not offered any evidence that work had not begun.
+- **10 August 2017.** Lewis told colleagues that the leaders did not "have a goal of maintaining the current partisan advantage". At the same meeting Lewis opposed a rule that would have forbidden seeking one. Hofeller's spreadsheets had been counting it, district by district, since November.
+- **January 2018.** The federal court ruled that four of the new districts were still racial gerrymanders. The Supreme Court agreed in June. An outside expert redrew those before the 2018 election. The rest of the maps were used. Hofeller died that year, and Hofeller's daughter later handed over the computer files.
+- **3 September 2019.** A state trial court threw the maps out. It found that the drafts were largely finished in June 2017, and that it was "highly improbable" that nobody connected with the leaders had been told. It said it was "troubled" by what the federal court had been told.
 
-##### The charge, in one line
+##### The charge
 
-In U.S. redistricting, mapmakers and their vendors use precinct-level partisan and racial data and
-optimization software to **compute** a plan's vote-diluting effect to high precision — and that
-computed effect is then rendered **officially undiscernable as harm** by a doctrinal architecture that
-declares it non-justiciable or presumptively innocent (**Shelby 2013 → Rucho 2019 → Alexander 2024 →
-Callais 2026**) and by operators who **disavow** in public what they **calculated** in private
-(the Hofeller mechanism) — laundering a foreseeable, quantified, at-scale reduction of a population's
-political viability as either "just politics" or as unknowable.
+**North Carolina's legislative leaders let a federal court and their own colleagues believe that the new maps had not been drawn. Their mapmaker had already drawn most of them and had measured whom they would favor. The court was deciding, at that moment, how much time the leaders needed. They also told colleagues that they had no goal of keeping their party's advantage, which a court later found was the point of the maps.**
 
-##### Why it earns a packet
+**Tier 4 is a candidate, correction-environment form.** A court can only fix a wrong with the facts it is given. **Tier 3 is withdrawn.**
 
-| | This packet |
-|---|---|
-| Respondent / enabling condition | **Respondent:** partisan mapmakers / vendors + adopting legislatures (operator-level admitted intent). **Enabling condition (NOT a defendant):** the doctrinal apparatus, documented at II(2)(d) by effect; jurists' intent open |
-| Protected population | Voters whose ability to elect representatives of choice is reduced — in the racial-dilution line, **Black and Latino voters**; delineated downstream by where the maps demonstrably dilute (Tier-3 evidentiary delineation) |
-| Core move | **Performed Ignorance** — a computed, admitted effect reproduced as officially unknown at the point of accountability (Art. II(3)(d) operationalized) |
-| Tier | **3** (subgraph erasure: political viability reduced; proxy = party-for-race) **+ 4** (recognition attack: non-justiciability / good-faith presumption / disentanglement burden / §2 evisceration) |
-| Hardest joint | The **race↔party entanglement weaponized as a shield** — Rucho makes partisan effect untouchable, so racial dilution is relabeled "just politics" |
-| Discriminator | **Does an instrument in the actor's own hands already quantify the effect claimed unknowable?** Yes → performed ignorance. Genuine uncertainty → not this case. |
+**Not charged:** that anyone committed perjury. The 2019 court did not say so, and the leaders deny knowing about the drafts.
 
-##### The six cold extracts
+**Not charged:** partisan maps drawn in the open, by either party.
 
-| # | Extract | File |
-|---|---|---|
-| 00 | Charge theory | `00-charge-theory.md` |
-| 01 | Evidence matrix | `01-evidence-matrix.md` |
-| 02 | Source bundle | `02-source-bundle.md` |
-| 03 | Adversarial check (incl. red-team pass, Defenses 1–8) | `03-adversarial-check.md` |
-| 04 | Falsification memo | `04-falsification-memo.md` |
-| 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Timeline | `06-timeline.md` |
-| 07 | Step-one demand (preservation · disclosure · audit · restraint) | `07-demand.md` |
-| — | Evidence store + runbook | `evidence/` · `evidence/CAPTURE-RUNBOOK.md` |
+**Withdrawn: that the Supreme Court produced a false "unknowability" about gerrymandering.** This was the center of the packet until today. The opinions do not say what the packet said they did.
 
-##### Charging register (Convention v0.2.1)
+##### Where it stands
 
-Base offence — instrumental veriticide via Performed Ignorance: (a) instrument (redistricting
-optimization software + precinct-level partisan/racial datasets, at scale); (c) legibility **met at
-its strongest** — the effect is not merely foreseeable, it is *computed*; (d) mental element —
-**operator level: admitted** (Hofeller study; Lewis "10–3"); **doctrinal level: open**, charged at
-the structural level (the doctrine's documented *effect* is the removal of the means of recognition;
-intent not asserted). Conscription: N/A.
-
-##### What this packet is, and is not
-
-Per Standing Protocol §7 it asserts **step one** (a documented record + a basis to demand
-preservation of map-drawing files and metrics, disclosure of the partisan/racial data used,
-independent audit, and symmetric measurement) and **not** step two (a tribunal finding). It charges
-the *structure*, concedes its hardest joints (race/party entanglement; doctrinal intent), and holds
-two CONTROL lines that keep it from collapsing into a partisan complaint: *Allen v. Milligan* (2023,
-§2 upheld — the dilution was recognized) and openly-avowed partisan maps (e.g. California Prop 50,
-2025) where nothing was disavowed and so nothing was performed.
+- **No open forum is known.** The leaders did not appeal the 2019 ruling, and new maps were drawn.
+- **The legal rule has changed.** In 2023 the state's highest court held that courts cannot decide claims about partisan maps. It called the 2019 ruling on that point mistaken. It did not disturb the findings about the drafts.
+- **Race data is unresolved.** The leaders said race data was "not even loaded into the computer". The other side says it was on Hofeller's own computer. The leaders say they meant the state's computer. No court has ruled on this.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: NORTH CAROLINA'S 2017 MAPS
 
-*One page. The performed-ignorance case: the effect is computed to the decimal in private, then
-reproduced as officially unknowable at the moment it would create accountability.*
+##### The charge
 
----
+In the summer of 2017 the leaders of North Carolina's legislature let a federal court and their own colleagues believe that new maps had not been drawn. Their mapmaker had largely finished them in June and had scored whom each district would favor.
 
-##### The charge, in one sentence
+**Protected interest:** the ability of a court, and of the public, to correct a proven wrong on true facts. The wrong here was a set of racial gerrymanders covering 83% of the state's people. **Respondent:** the "Legislative Defendants" in *Covington* and *Common Cause v. Lewis*, that is, the leaders of the House, the Senate and their redistricting committees, acting in office. The mapmaker has died and is not charged.
 
-**In U.S. congressional and legislative redistricting, mapmakers and their vendors use precinct-level
-partisan and racial data and optimization software to compute a districting plan's vote-diluting
-effect to high precision — and that computed effect is then rendered officially undiscernable as harm
-by (a) a doctrinal architecture that declares the effect non-justiciable or presumptively innocent
-(Shelby 2013 → Rucho 2019 → Alexander 2024 → Callais 2026) and (b) operators who disavow in public
-what they calculated in private (the Hofeller mechanism) — laundering a foreseeable, quantified,
-at-scale reduction of a population's political viability as either "just politics" or as unknowable.**
+##### The acts
 
-This is **Performed Ignorance**: an effect an instrument in the actor's own hands already quantifies
-(and operators admit intending) is reproduced as officially *unknown* at the exact point it would
-create accountability — the operational form of Art. II(3)(d) ("engineered ignorance is constructive
-knowledge").
+| # | Act | Evidence |
+|---|---|---|
+| 1 | **The maps were largely drawn before the process began.** By 24 June 2017 the draft Senate map had 95.6% of people in their final districts. By 28 June the House map had 88.2%. The public rules for drawing were adopted on 10 August | `nc-court-findings` |
+| 2 | **The political effect was measured in private.** Spreadsheets from November 2016 to June 2017 score every draft district. One counts 28 of 50 Senate seats above 53% Republican. The formula used was not the one the leaders later announced | `nc-court-findings` |
+| 3 | **The court was told the work lay ahead.** The filing of 6 July 2017 speaks of time to "prepare draft remedial plans" and says there was "no reason" to start earlier. It does not mention any drafts | `nc-statements-2017` |
+| 4 | **Colleagues who asked were told no.** "Not that I know of, sir." "Nor am I aware of any other entity operating in conjunction with the leadership that has drawn maps" | `nc-statements-2017` |
+| 5 | **The aim was denied.** On 10 August 2017 Lewis said the leadership did not "have a goal of maintaining the current partisan advantage in the House and the Senate". At the same meeting a senator moved to forbid seeking a party advantage, and Lewis opposed it. The 2019 court found that the maps were drawn for that advantage | `covington-2018`; `nc-court-findings` |
+| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says "no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
 
-##### The spine (order of proof)
+Acts 1 and 2 are findings of a court. Acts 3 to 6 are the leaders' own words. **Whether the leaders knew is the question that joins them.** Act 5 needs it least: the 2019 court found that the partisan aim was the leaders' own.
 
-> Prove the effect is **computed** (the instrument quantifies it) · prove the intent is **admitted**
-> at the operator level (Hofeller study; Lewis "10–3") · prove the **official unknowability** is
-> produced (the doctrinal arc) · prove the **realized harm** (diluted representation; party-for-race
-> proxy) · mark each actor's intent at the right altitude — operator admitted, doctrinal open —
-> and charge the **structure**.
+##### How intent is read here
 
-##### The protected interest (Art. II(1))
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
-Two limbs, indivisible: (1) the **political viability** of a delineable population — voters whose
-ability to elect representatives of choice is reduced; in the racial-dilution line, Black and Latino
-voters; the group is delineated **downstream, off the maps' demonstrated dilution** (Tier-3
-evidentiary-delineation clause), not off any perpetrator's stated target; and (2) the **discernment
-commons** — the shared capacity to recognize, contemporaneously, that vote dilution is occurring,
-which the non-justiciability / good-faith / disentanglement / §2-evisceration doctrines attack.
-
-##### The act — documented components
-
-| # | Component | Move / Element | Item |
+| Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| 1 | **Effect computed:** optimization software + precinct partisan/racial data quantify the seat-level effect at a scale beyond unaided agency | Art. II(3)(a) Instrument; II(3)(d) | `mapmaking-instrument` |
-| 2 | **Intent admitted, then disavowed:** the effect calculated in private ("advantageous to Republicans and Non-Hispanic Whites"), denied in public; the precise partisan target stated on the record | predicate / II(3)(d) | `hofeller-files`, `rucho-record` |
-| 3 | **Official unknowability produced:** partisan effect non-justiciable; "presumption of good faith"; plaintiffs must "disentangle race and politics"; §2 narrowed | Move 4 (unfalsifiable overlay) + Move 5 (proceduralism) / II(2)(d) | `rucho`, `alexander`, `callais` |
-| 4 | **Measurement apparatus dismantled:** preclearance coverage formula struck; §2 enforcement eviscerated | II(2)(d) | `shelby`, `callais` |
-| + | **Realized harm + proxy:** representation diluted; partisanship used as the actionable proxy for race | Tier 3 + II(2)(b) | `tx-ca-2025` |
+| **To keep Republican control through the maps** | The spreadsheets; the 53% line; "pressure points" listed only for Republican incumbents | County rules fix many lines | **Shown.** The trial court found it as fact |
+| **The leaders knew drafts existed when they spoke** | They hired Hofeller on 27 June, with drafts nearly done. In late June an aide to the leaders asked for the files of a set of demonstration maps; within about a week Hofeller had scored those same maps. Finished maps appeared eight or nine days after Hofeller was given the rules. The court found it "highly improbable" that nobody was told | No message between Lewis and Hofeller has been produced. Both sides signed a paper in July 2017 saying that Lewis did not know | **Strongly inferred, and denied** |
+| **To avoid a special election by hiding the drafts** | The filing argues against an election and asks for time in the same pages. The drafts would have undercut the request | The court had other reasons, and nothing shows the leaders discussed hiding them | **Plausible, not shown** |
+| **To use race and deny it** | Race data was on Hofeller's own computer for every draft, the plaintiffs say. The court did not believe the leaders' later account of a race check, and found that Black voters were split where it helped the party | The leaders say their statement was about the state's computer. The court made no finding that race data was used to draw lines | **Open** |
 
-Component 3 is the load-bearing one: computing a partisan effect is ordinary politics; **declaring it
-unknowable while your own optimizer prints it** is the chargeable inversion. The diagnostic is the
-**conjunction** — a privately-computed effect *and* a publicly-produced unknowability.
+**The strongest innocent reading.** Hofeller had worked on these maps for years and kept working without being asked. Under North Carolina's county rules many lines draw themselves, so any two lawful maps look alike. The leaders said what they knew, and in a signed paper they told the other side that they did not know what Hofeller had done. **That reading leaves two things unexplained.** Once they had hired Hofeller, they had someone to ask. And the paper itself shows that they knew the question was live, yet the filings to the court never raised it.
 
-##### The instrument (Art. II(3)(a)) — a genuine system at scale
+The signed paper cuts both ways. It is the best evidence that they did not claim more than they knew. It is also evidence that they saw what they did not know, and left it there.
 
-The **redistricting optimization apparatus**: precinct-level partisan and racial datasets plus
-map-scoring software (the workflows documented in the Hofeller files and in partisan map programs)
-that generate and grade enormous numbers of candidate maps against partisan/racial metrics — a system
-producing locally defensible justifications ("compact," "communities of interest," "just politics")
-at a scale and speed exceeding unaided human agency. A second, higher-order instrument operates at the
-discernment layer: the **doctrinal apparatus** itself, whose precedents manufacture locally defensible
-"non-justiciable" / "good-faith" justifications across every downstream case (cited under II(2)(d),
-not as the base II(3)(a) instrument).
+##### What the tests removed
 
-##### The elements (Art. II(3), base offence)
+| Claim | Result | Why |
+|---|---|---|
+| Four Supreme Court rulings built an official "unknowability" | **REMOVED** | The opinions describe the effect. They limit what federal courts may do about it |
+| The Lewis "10 Republicans and 3 Democrats" statement shows a hidden aim | **REMOVED** | It was said openly, in a committee meeting |
+| The Hofeller citizenship study shows an effect computed and then disavowed | **REMOVED** | No one is shown to have known of it and denied it |
+| Texas hid a racial map behind party | **REMOVED** | One court found it. The Supreme Court reversed |
+| New southern maps in 2026 are part of this charge | **REMOVED** | They are in other suits, and no hidden measurement is held |
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong)** — the redistricting optimization apparatus, at scale. |
-| (b) **Conscription** | **N/A** (compelled census/voter data noted; not charged — do not overclaim). |
-| (c) **Legibility** | **Met at its strongest** — the effect is not merely foreseeable, it is *computed*; the Hofeller study and the Lewis admission are the receipts. |
-| (d) **Mental element** | **Two altitudes.** *Operator level:* **admitted** (Hofeller "advantageous to Republicans and Non-Hispanic Whites"; Lewis "10 Republicans, 3 Democrats") → actual knowledge. *Doctrinal level:* **OPEN, charged at the structural level** — the doctrine's documented *effect* is the removal of the means of recognition; whether that effect was intended by any jurist is **not** asserted. Engineered ignorance = constructive knowledge per II(3)(d). |
+##### A parallel, not charged here
 
-##### Tier placement
+In 2019 the Supreme Court said that the Commerce Secretary's only stated reason for a census citizenship question "seems to have been contrived" (`census-question-ruling`). That is another official reason given to the public that the record did not match. It involves other people and other facts, and it proves nothing about North Carolina.
 
-- **Tier 3 — subgraph erasure:** the political viability of a delineable population is reduced; where
-  **partisanship is used as the proxy** for race (the South's race/party correlation), the
-  proxy-construction is itself part of the act (Tier-3 proxy clause).
-- **Tier 4 — veriticide proper:** the recognition attack — non-justiciability, the good-faith
-  presumption, the disentanglement burden, and the §2 evisceration render the dilution undiscernable
-  as harm while it is still occurring.
+##### Elements (Art. II(3))
 
-##### The respondent — and the enabling condition (kept distinct)
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes | Mapping software and scoring sheets that measured each draft district |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | The federal court asked in writing, on 31 July 2017, for the missing evidence |
+| (d) Mental element | Inferred; see the table above | The court's "highly improbable" finding |
 
-**The respondent (base offence).** The named respondents are the **partisan mapmakers / vendors and the
-legislatures that adopt their maps** — the operator level, where the instrument is run (II(3)(a)) and
-where intent is **on the record** (II(3)(d): the Hofeller study, the Lewis admission). This is the
-charged party.
+##### Forum now
 
-**The enabling condition (NOT a charged respondent).** The **doctrinal apparatus** (Shelby → Rucho →
-Alexander → Callais) is **not** named as a defendant, and the case seeks **no finding against any court
-or judge**. It is documented **only** at the Art. II(2)(d) discernment-defeat layer — by its public,
-on-the-record *effect* (the removal of the means to recognize the diluting effect) — with jurists'
-intent **open and not asserted**. It is the environment in which the operator's performed ignorance
-becomes unfalsifiable, not a co-perpetrator.
-
-**Why the altitudes are kept apart.** Collapsing them is this packet's main over-reach risk
-(`03-adversarial-check.md`, Defense 2 and the residual-soft-spots log): charge the **operator** for an
-effect computed and admitted; document the **doctrine** for an effect it forecloses. The distributed,
-multi-actor shape is the case's structural feature, conceded openly — operator-level ignorance is
-*performed* (authored, dated: Hofeller/Lewis), while the systemic unknowability is *manufactured*
-(institutional output, intent open). Neither claim is inflated into the other.
-
-##### What this charge theory does NOT establish
-
-- That **partisanship as such** is wrongful — it is not; openly-avowed partisan maps where the effect
-  is *published, not disavowed* are **not** this case (California Prop 50 CONTROL; `03`).
-- That any **judge** acted with veriticidal intent — doctrinal intent is **open**; only operator-level
-  intent (Hofeller/Lewis) is charged.
-- That the system is **monolithic** — *Allen v. Milligan* (2023, §2 upheld) is the CONTROL where the
-  dilution **was** recognized.
-- A **verdict** — this is step one (a basis to demand preservation of map files/metrics, disclosure of
-  the data used, and independent audit), not a tribunal finding.
-
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation/spoliation demand** for the map files, optimization logs, and the precinct-level
-  partisan/racial data used — the Hofeller-files precedent shows these exist and are hidden absent a hold.
-- **State public-records requests** for mapmaker/vendor communications and the data behind enacted plans.
-- **Independent (academic/nonpartisan) audit** of an enacted plan's computed dilution.
-- **Redistricting-commission / public-comment dockets** where a state provides them.
-- **Journalism-with-custody** — the evidence set with its hash chain.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **State-court partisan-gerrymandering claim** — the live forum, because the **federal partisan forum is
-  doctrinally FORECLOSED** (*Rucho* 2019; recorded here as a closed vehicle — that foreclosure is itself
-  part of the charged doctrinal architecture). *Preconditions to flip:* a state with a justiciable state-
-  constitutional claim and a plaintiff with standing. *Register shift:* from "demand the data" to "assert
-  unlawful dilution."
-- **VRA §2 racial-vote-dilution suit** — the live *federal* racial vehicle. *Preconditions to flip:* a §2
-  plaintiff, the *Gingles* preconditions, and post-*Callais* viability (the `milligan-control` item is the
-  recognition CONTROL). *Register shift:* to "assert racial dilution."
-- **Tier-4 / tribunal — OFF.**
-
----
-
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 17 (Performed Ignorance — this packet is
-its anchor specimen); Pattern Registry Entry 12 (Drug War as Mature Veriticide Template — sibling
-"mature template"); Track F entry TF-007 (custody). This page is the cold extract; the ledger is the
-source of record.*
+- **CLOSED:** *Covington* and *Common Cause v. Lewis*.
+- **NONE KNOWN OPEN.** What remains is the public record.
+- **NOT ASSERTED:** perjury, contempt, or any crime.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX: NORTH CAROLINA'S 2017 MAPS
 
-*The performed-ignorance case, organized by what each element requires. All items in `evidence/`.*
+*Grades: P1 = original record. P2 = a named person's own statement. S1 = reputable reporting.*
 
-> ⚠️ Custody authoritative in `evidence/CAPTURE-RUNBOOK.md` / the custody index once generated. Grade
-> legend: P1 primary artifact (court opinion, leaked working file) · P2 named on-record statement ·
-> S1 reputable secondary. Most anchors here are **P1 public-record opinions** — unusually strong for
-> this repo — and custody is now **VERIFIED**: original-form artifacts (WARC/PDF/PNG, or the
-> official slip-opinion PDF) were captured and hashed 2026-06-29 (`evidence/custody-index.md` governs).
+##### Evidence for the charge
 
----
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| 1 | 28 legislative districts were held to be racial gerrymanders, and the Supreme Court affirmed on 5 June 2017 | `covington-orders` | P1 |
+| 2 | On 24 June 2017 the draft Senate map had 97.6% of census blocks and 95.6% of people in their final districts | `nc-court-findings` | P1 |
+| 3 | On 28 June 2017 the draft House map had 90.9% of blocks and 88.2% of people in their final districts | `nc-court-findings` | P1 |
+| 4 | Hofeller was scoring the drafts for Republican strength from November 2016 | `nc-court-findings` | P1 |
+| 5 | The legislature retained Hofeller on 27 June 2017 | `nc-court-findings` | P1 |
+| 6 | An aide to the leaders asked for certain map files in late June 2017. Hofeller had scored those maps within roughly a week | `nc-court-findings` | P1 |
+| 7 | On 6 July the leaders told the court that there had been "no reason" to start earlier and described drafting as still to come | `nc-statements-2017` | P1 |
+| 8 | Lewis told colleagues on 26 July and 4 August that Lewis knew of no drafts | `nc-statements-2017` | P1 as quoted in a filing |
+| 9 | The court refused a special election on 31 July. It noted that no evidence had been offered that work had not begun | `covington-orders` | P1 |
+| 10 | The filing of 7 September does not list Hofeller's drafts | `nc-statements-2017` | P1 |
+| 11 | Lewis said on 10 August 2017 that the leaders had no goal of keeping the party's advantage | `covington-2018` | P1, a court quoting the transcript |
+| 12 | At the same meeting Lewis opposed a rule forbidding any search for party advantage. The state court found that the maps were drawn to keep Republican control | `nc-court-findings` | P1 |
+| 13 | The federal court noted that it was given no evidence of how Hofeller had worked | `covington-2018` | P1 |
+| 14 | Four of the 2017 districts were held still to be racial gerrymanders, and the Supreme Court affirmed on those four | `covington-2018` | P1 |
+| 15 | The state court found it "highly improbable" that nobody connected with the leaders was told, and was "troubled" by what they had said | `nc-court-findings` | P1 |
 
-##### A — The effect is computed (the instrument; Art. II(3)(a) + II(3)(d))
+##### Counter-evidence
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Redistricting is performed with precinct-level partisan/racial data and map-scoring software that quantifies a plan's seat-level partisan/racial effect at scale | `mapmaking-instrument` | S1 + P1 (the Hofeller working files exemplify the method) |
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| C1 | In July 2017 both sides signed a paper saying that Lewis "does not know if Dr. Hofeller has drawn such a map" | `nc-leaders-answer` | P1, as quoted by the leaders |
+| C2 | No message between Lewis and Hofeller about the drafts has been produced | `nc-leaders-answer` | P1, the leaders' account |
+| C3 | The leaders put the overlap at about 82% (House) and 92% (Senate), and say that county rules explain much of it | `nc-leaders-answer` | P1. The court struck their expert's evidence on overlap |
+| C4 | The federal court had other reasons to refuse an election: state election laws, voter confusion, turnout | `covington-orders` | P1 |
+| C5 | The state court expressly went no further on whether the federal court was misled | `nc-court-findings` | P1 |
+| C6 | The state's highest court has since held the 2019 legal ruling mistaken | `nc-supreme-court-2023` | P1 |
+| C7 | The rules adopted on 10 August 2017 openly allowed election results to be used | `covington-2018` | P1 |
+| C8 | The leaders gave Hofeller a state computer, which they say had no race data | `nc-leaders-answer` | P1, the leaders' account |
 
-##### B — Intent admitted at the operator level, then disavowed (predicate; II(3)(d)) — load-bearing #1
+##### Unknown
 
-| Proposition | Item | Grade |
-|---|---|---|
-| A private study by the GOP's chief mapmaker concluded a citizenship question would let districts be drawn "advantageous to Republicans and Non-Hispanic Whites"; the rationale was concealed/disavowed in public (4th Cir. cited it on the pretext question) | `hofeller-files` | S1 on P1 (the files) |
-| North Carolina's redistricting chair stated on the record: "I propose that we draw the maps to give a partisan advantage to 10 Republicans and 3 Democrats…" — precise intended effect, admitted | `rucho-record` | P2 (named statement) in P1 (record) |
-
-##### C — Official unknowability produced (the recognition attack; Move 4 + Move 5 / II(2)(d)) — load-bearing #2
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Partisan gerrymandering claims declared **non-justiciable** — "beyond the reach of the federal courts" — *despite* the admitted precise intent | `rucho` | P1 (opinion) |
-| Challengers must overcome a **"presumption of legislative good faith"** and **"disentangle race and politics,"** typically via an alternative map, to show race "predominated" | `alexander` | P1 (opinion) |
-| §2 racial-vote-dilution enforcement **narrowed/eviscerated**; a stricter challenger standard imposed | `callais` | P1 (opinion) |
-
-##### D — Measurement apparatus dismantled (II(2)(d))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The §4(b) **preclearance coverage formula struck** ("things have changed"), removing the prospective mechanism that measured discriminatory voting changes | `shelby` | P1 (opinion) |
-
-##### E — Realized harm + the party-for-race proxy (Tier 3 + II(2)(b))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| **Realized removals (the Tier-3 anchor):** after *Callais* (2026), Louisiana enacted a map eliminating a majority-Black district; Tennessee eliminated its **sole** majority-minority district and Florida moved to dismantle majority-minority districts — for the 2026 elections | `callais` | S1 on P1 (opinion + enacted maps) |
-| 2025 mid-decade maps: a federal panel found "substantial evidence" Texas "racially gerrymandered the 2025 map"; California's Prop 50 response drawn "overwhelmingly for partisan reasons" with no race-predominance finding — the live race/party discriminator | `tx-ca-2025` | S1 on P1 (rulings/measure) |
-
-##### F — The CONTROL (direction runs opposite — keeps the case honest)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| *Allen v. Milligan* (2023): §2 **upheld**, a second majority-Black district affirmed — the dilution **was** recognized and remedied | `milligan-control` | P1 (opinion) |
-
-##### G — Conscription — N/A
-
-Base offence; the instrument is software + datasets, not a model trained on conscripted expression.
-(The compelled nature of census/voter-roll data is noted in `00`, deliberately **not** charged.)
-
----
-
-##### What this matrix establishes, and does not
-
-**Establishes:** that the vote-diluting effect of a map is **computed** by an instrument in the
-mapmaker's own hands (A); that the intent was **admitted** at the operator level and then **disavowed**
-(B); that a doctrinal architecture then produced **official unknowability** of that effect and
-**dismantled the apparatus** that measured it (C, D); and that the harm is **realized** with
-partisanship serving as the actionable proxy for race (E) — the Performed-Ignorance structure, with
-**legibility met at its strongest** (the effect is computed, not merely foreseeable).
-
-**Does not establish:** that any **judge** acted with veriticidal intent (doctrinal intent open —
-charged structurally); that **partisanship as such** is wrongful (the California row is a discriminator,
-not a villain); or a verdict. Custody is **VERIFIED** (original-form WARC/PDF/PNG captured and hashed
-2026-06-29; `evidence/custody-index.md` governs; off-platform second custodian + archive.org attestation
-remain open per `05-custody-manifest.md`).
+- What Hofeller told anyone, and when.
+- Who the aide was acting for in late June 2017.
+- Whether the federal court would have done anything differently.
+- Whether race data was used to draw any line.
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE: NORTH CAROLINA'S 2017 MAPS
 
-*Graded sources. All staged in `evidence/`. Grade legend: P1 primary artifact · P2 named on-record
-statement · S1 reputable secondary.*
+*Web addresses are in each item's `capture.json`.*
 
-> ⚠️ Custody authoritative in `evidence/CAPTURE-RUNBOOK.md` (and the custody index once generated).
-> Unusually for this repo, the spine is **P1 public-record SCOTUS opinions** plus a **published leaked
-> working corpus** (the Hofeller files); the doctrinal facts are not in serious dispute. Custody state
-> is **VERIFIED** as of 2026-06-29 (original-form WARC/PDF/PNG captured and hashed; `evidence/custody-index.md` governs).
+| Item | What it is | Grade |
+|---|---|---|
+| `nc-court-findings` | *Common Cause v. Lewis*, judgment of 3 September 2019 | P1 |
+| `nc-statements-2017` | Filings of 6 July and 7 September 2017; hearing quotations in counsel's letter of 5 June 2019 | P1 |
+| `covington-orders` | Federal orders of 31 July and 19 September 2017 | P1 |
+| `covington-2018` | Federal ruling of 21 January 2018 on the new maps | P1 |
+| `nc-leaders-answer` | The leaders' filing of 17 June 2019; WRAL | P1 (a party's filing) |
+| `nc-supreme-court-2023` | *Harper v. Hall*, 28 April 2023 | P1 |
 
----
+##### Background only. Nothing in the charge rests on these
 
-##### Items (this packet's `evidence/`)
+| Item | What it is | Grade |
+|---|---|---|
+| `census-question-ruling` | *Department of Commerce v. New York* (2019); report of the 2020 sanctions ruling | P1; S1 |
+| `hofeller-files` | The 2015 study on counting citizens | P1 study |
+| `rucho`, `rucho-record` | *Rucho v. Common Cause* (2019), and the open 10-to-3 statement | P1 |
+| `alexander`, `shelby`, `callais` | Supreme Court rulings of 2024, 2013 and 2026 | P1 |
+| `milligan-control` | *Allen v. Milligan* (2023) | P1 |
+| `texas-rulings`, `tx-ca-2025` | The Texas finding, and its reversal | P1; S1 |
+| `after-callais` | New maps of 2026 | S1 |
+| `mapmaking-instrument` | A general note, now replaced by the court's findings | S1 |
 
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `mapmaking-instrument` | Common Cause / NPR (Hofeller method); redistricting-software & REDMAP reporting | S1 + P1 | The instrument computes the effect (A) |
-| `hofeller-files` | Common Cause "The Hofeller Files"; NPR | S1 on P1 | Effect computed in private / disavowed (B) — load-bearing |
-| `rucho-record` | Rucho trial record; Lewis "10–3" statement (widely reported) | P2 in P1 | Admitted precise intent (B) |
-| `rucho` | *Rucho v. Common Cause*, 588 U.S. 684 (2019) | P1 | Partisan effect non-justiciable (C) |
-| `alexander` | *Alexander v. South Carolina State Conference of the NAACP*, 602 U.S. 1 (2024) | P1 | Good-faith presumption + disentanglement burden (C) |
-| `callais` | *Louisiana v. Callais*, No. 24-109 (Apr 29 2026) | P1 | §2 eviscerated / stricter standard (C, D) |
-| `shelby` | *Shelby County v. Holder*, 570 U.S. 529 (2013) | P1 | Preclearance coverage formula struck (D) |
-| `tx-ca-2025` | CBS News; CalMatters; Ballotpedia | S1 on P1 | Realized harm + race/party discriminator (E) |
-| `milligan-control` | *Allen v. Milligan*, 599 U.S. 1 (2023) | P1 | CONTROL — §2 upheld (F) |
+##### Not relied on
 
-##### Canonical URLs (confirmed this build; capture pending)
+- A press headline that lawmakers "lied to federal court". The court did not use that word.
+- Common Cause's figure of "over 90%" for the House map. The court's figures are used.
+- The later legal troubles of anyone involved. They are about other matters.
 
-- Hofeller files: `https://www.commoncause.org/resources/the-hofeller-files/`
-- Hofeller (NPR): `https://www.npr.org/2020/01/05/785672201/deceased-gop-strategists-daughter-makes-files-public-that-republicans-wanted-sea`
-- Hofeller/citizenship (NPR): `https://www.npr.org/2019/11/12/778496494/emails-connect-trump-officials-and-gop-redistricting-expert-on-citizenship-quest`
-- Rucho (opinion locator): `https://en.wikipedia.org/wiki/Rucho_v._Common_Cause` → SCOTUS slip op. 588 U.S. 684 (cite to be pulled to PDF at capture)
-- Shelby County: `https://supreme.justia.com/cases/federal/us/570/529/`
-- Alexander: `https://www.supremecourt.gov/opinions/23pdf/22-807_3e04.pdf`
-- Callais: `https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf` · `https://www.law.cornell.edu/supremecourt/text/24-109_2026-04-29`
-- Milligan (CONTROL): *Allen v. Milligan*, 599 U.S. 1 (2023) — Justia/SCOTUS PDF to be pulled at capture
-- TX/CA 2025: `https://www.cbsnews.com/news/texas-redistricting-court-ruling-california-prop-50/` · `https://calmatters.org/politics/2025/11/proposition-50-newsom-election-day/` · `https://ballotpedia.org/California_Proposition_50,_Use_of_Legislative_Congressional_Redistricting_Map_Amendment_(2025)`
+##### Not held
 
-##### Priority capture
-
-1. **`hofeller-files`** — the computed-effect-in-private / public-disavowal anchor (B); the agnotology smoking gun.
-2. **`rucho` + `rucho-record`** — admitted precise intent meeting a non-justiciability holding (the conjunction).
-3. **`callais`** — the 2026 §2 evisceration (the most recent removal of a measurement mechanism).
-4. **`tx-ca-2025`** — the live race/party discriminator that keeps the case from being one-sided.
-
-##### Honesty notes
-
-- **The legal anchors are P1 and public** — SCOTUS opinions and a published leaked corpus — so this
-  packet's evidentiary floor is higher than the social-media-reporting cases. The earlier weak link —
-  **custody form** — is closed: the store is **VERIFIED** as of 2026-06-29 (original-form captured/hashed),
-  so source quality and custody now align (off-platform second custodian + archive.org attestation still pending; `05`).
-- **Doctrinal intent is not sourced because it is not charged.** No source here purports to show a
-  justice's veriticidal intent; the opinions are cited for their **holdings and effects**.
-- **The instrument item is the softest.** Vendor/optimization-software specifics (Maptitude/Caliper,
-  autoBound, REDMAP workflows) should be sourced precisely at capture; until then the Hofeller working
-  files stand as the in-hand P1 demonstration that the method computes the racial/partisan effect.
-- **Partisan symmetry is deliberate.** The `tx-ca-2025` item is carried specifically so the packet
-  documents the *structure* (both parties draw maps; the chargeable thing is performed ignorance over a
-  *computed* effect) and is not mistaken for a brief against one party.
+- The 2017 hearing transcripts, the leaders' filing of 22 September 2017 (Doc. 192), the signed paper of July 2017 and the discovery answer. Each is known from quotations in court filings.
+- Hofeller's files. They belong to others and hold private papers.
 
 #### [06-timeline.md]
 
-#### 06 — TIMELINE
+#### TIMELINE: NORTH CAROLINA'S 2017 MAPS
 
-*The performed-ignorance arc, in order: the apparatus that could recognize vote dilution is removed
-piece by piece across thirteen years, while the apparatus that computes the dilution gets more precise.*
-
-**Types:** **MEAS** removal/limit of a measurement-or-remedy mechanism · **COMP** evidence the effect
-is computed/admitted · **CTRL** a CONTROL (recognition occurs) · **HARM** realized harm / live dispute.
-
-| Date | Type | Event | Item |
-|---|---|---|---|
-| 2013-06-25 | **MEAS** | *Shelby County v. Holder*, 570 U.S. 529 — §4(b) preclearance coverage formula struck ("things have changed"); the prospective mechanism that **measured** discriminatory voting changes goes dark | `shelby` |
-| 2015 | **COMP** | GOP mapmaker's private study concludes a census citizenship question would let districts be drawn **"advantageous to Republicans and Non-Hispanic Whites"** — the effect computed, the rationale concealed | `hofeller-files` |
-| 2016 | **COMP** | North Carolina redistricting chair states on the record: **"…a partisan advantage to 10 Republicans and 3 Democrats…"** — the precise intended effect admitted | `rucho-record` |
-| 2019-06-27 | **MEAS** | *Rucho v. Common Cause*, 588 U.S. 684 — partisan gerrymandering declared **non-justiciable**, "beyond the reach of the federal courts," *despite* the admitted target | `rucho` |
-| 2019–2020 | **COMP** | Hofeller files published (Stephanie Hofeller via Common Cause/NPR); 4th Circuit had cited the study on the **pretext** question for the census citizenship add | `hofeller-files` |
-| 2023-06-08 | **CTRL** | *Allen v. Milligan*, 599 U.S. 1 — §2 **upheld**; second majority-Black district ordered in Alabama — the dilution **recognized** (the CONTROL) | `milligan-control` |
-| 2024-05-23 | **MEAS** | *Alexander v. SC NAACP*, 602 U.S. 1 — **"presumption of legislative good faith"**; challengers must **"disentangle race and politics,"** typically via an alternative map | `alexander` |
-| 2025 | **HARM** | Mid-decade map war: Texas redraws (Trump-urged, ~+5 GOP seats) — a 2-1 federal panel finds "substantial evidence" of a **racial** gerrymander; California's Prop 50 responds (~+5 Dem seats), drawn **overwhelmingly for partisan reasons**, no race-predominance finding — the live race/party discriminator | `tx-ca-2025` |
-| 2026-04-29 | **MEAS** | *Louisiana v. Callais*, No. 24-109 — §2 racial-vote-dilution enforcement **eviscerated**; stricter challenger standard imposed; the §2 path *Milligan* ran on is narrowed | `callais` |
-| 2026 (post-Callais) | **HARM** | Realized cascade: Louisiana enacts a map **eliminating a majority-Black district**; **Tennessee** eliminates its **sole** majority-minority district; **Florida** moves to dismantle majority-minority districts — representation opportunities removed **for the 2026 elections** | `callais` |
-
-##### What the ordering establishes
-
-1. **The measurement apparatus was removed in stages** while the **computing apparatus improved** —
-   the defining shape of performed ignorance: not a sudden lie, but the patient production of a
-   condition in which a quantified harm cannot be officially recognized.
-2. **The receipts predate the unknowability.** The effect was computed (2015) and the target admitted
-   (2016) **before** the holding that the effect is beyond judicial reach (2019) — the conjunction that
-   makes the ignorance *performed*, not held.
-3. **The CONTROL dates the closing.** *Milligan* (2023) shows the forum **could** still recognize
-   dilution; *Callais* (2026) narrows that forum — so the CONTROL marks the last clear opening, and its
-   narrowing is part of the arc, not a refutation of it.
-
-##### What this timeline does NOT establish
-
-That any holding was decided with veriticidal intent (doctrinal intent open); that partisanship as
-such is wrongful (the 2025 row is a discriminator, not a verdict); or the specific internal data behind
-any single enacted map (the map-drawing working files are the upgrade, named in `05`). Dates are from
-the public record; pull the slip opinions and dockets to fix any exact day at capture.
+| Date | Event | Item |
+|---|---|---|
+| Aug 2016 | Federal court: 28 legislative districts are racial gerrymanders | `covington-orders` |
+| Nov 2016 | Earliest dated spreadsheet scoring a draft Senate map | `nc-court-findings` |
+| 5 Jun 2017 | The Supreme Court affirms | `covington-orders` |
+| 13 and 14 Jun 2017 | Spreadsheets count 28 of 50 Senate and 74 of 120 House seats above 53% Republican | `nc-court-findings` |
+| 24 Jun 2017 | Draft Senate map, 95.6% of people in final districts | `nc-court-findings` |
+| 27 Jun 2017 | Hofeller retained | `nc-court-findings` |
+| 28 Jun 2017 | Draft House map, 88.2% of people in final districts | `nc-court-findings` |
+| Late Jun 2017 | An aide to the leaders asks for the files of a set of demonstration maps | `nc-court-findings` |
+| 5 and 8 Jul 2017 | Hofeller's spreadsheets score those maps | `nc-court-findings` |
+| 6 Jul 2017 | The leaders ask the federal court for time until 15 November | `nc-statements-2017` |
+| Jul 2017 | Signed paper: Lewis does not know if Hofeller has drawn a map | `nc-leaders-answer` |
+| 26 Jul 2017 | Lewis to colleagues: "Not that I know of, sir" | `nc-statements-2017` |
+| 31 Jul 2017 | No special election. New maps due in September | `covington-orders` |
+| 4 Aug 2017 | Lewis: not aware of anyone working with the leadership who has drawn maps | `nc-statements-2017` |
+| 10 Aug 2017 | Rules for drawing the maps adopted. Lewis: no "goal of maintaining the current partisan advantage". Hofeller is told the rules the next day | `nc-court-findings`; `covington-2018` |
+| 19 and 20 Aug 2017 | Hofeller's Senate and House maps released | `covington-2018` |
+| 31 Aug 2017 | Maps become law | `nc-statements-2017` |
+| 7 Sep 2017 | Filing to the court lists alternatives, not Hofeller's drafts | `nc-statements-2017` |
+| 21 Jan 2018 | Federal court: four of the new districts are still racial gerrymanders. An outside expert redraws them | `covington-2018` |
+| 28 Jun 2018 | The Supreme Court affirms on those four | `nc-court-findings` |
+| 2018 | Hofeller dies. Election held on the maps as amended | `nc-court-findings` |
+| 13 Mar 2019 | The plaintiffs' lawyers receive Hofeller's drives under subpoena | order of 23 Sep 2019, read by eye |
+| 6 and 17 Jun 2019 | The accusation, and the leaders' answer | `nc-statements-2017`; `nc-leaders-answer` |
+| 3 Sep 2019 | State court strikes the maps and finds the drafts were largely done in June 2017 | `nc-court-findings` |
+| 28 Apr 2023 | State's highest court: partisan-map claims are not for courts | `nc-supreme-court-2023` |
 
 ## Case 7, Evidence: passages relied on
+
+#### [evidence/after-callais/transcript.md]
+
+#### New congressional maps in Tennessee, Louisiana and Alabama, 2026
+
+- Tennessee: "On May 7, 2026, the legislature repealed their prohibition on mid-decade gerrymandering (HB 7002), and sent new congressional maps (HB 7003) to the governor, which he signed the same day."
+- Louisiana: "that map was amended in the state House on May 28, 2026, adopted in the state Senate on May 29, 2026, and signed by the governor the same day."
+- Alabama: "the Supreme Court threw out a lower-court ruling that deemed the congressional map adopted by the state in 2023 to be racially discriminatory."
+
+##### BOUNDARY
+
+These maps are the subject of separate suits. Nothing held shows that their makers denied an effect they had measured. They are not charged.
 
 #### [evidence/alexander/transcript.md]
 
@@ -3322,6 +2991,8 @@ decided May 23, 2024; 6–3; opinion by Justice Alito.
 
 **Why it is here:** the burden-shift institutionalizes performed ignorance as a *standard* — the victim
 must out-compute the State to prove what the State's own optimizer already quantified.
+
+**Dated note, 2026-12-31.** Corrected: the last paragraph said that the challenger "must out-compute the State". The Court asked challengers for an alternative map that meets the State's political aims with a better racial balance, and said such a map is easy to produce. It is a heavy burden of proof. It is not a statement that an effect cannot be known.
 
 #### [evidence/callais/transcript.md]
 
@@ -3360,6 +3031,68 @@ promotion; this transcript records the reported holding and effect, graded accor
 **Why it is here:** the 2026 capstone of the arc — it narrows the very §2 path that *Allen v. Milligan*
 (see `milligan-control`) had kept open, closing the safe harbor again.
 
+**Dated note, 2026-12-31.** Read in full. The holding is now quoted from the opinion's syllabus: section 2 "imposes liability only when the evidence supports a strong inference that the State intentionally drew its districts to afford minority voters less opportunity because of their race." Challengers must now separate race from party in their proof. The word "eviscerated" is an advocate's and is not the Court's. The Court says it did not overrule *Allen v. Milligan*; the dissent sees the effect as far larger. **Withdrawn:** calling the new maps in Louisiana, Tennessee and Florida "realized subgraph erasure" done by people who denied a measured effect. Nothing held shows such a denial (`after-callais`).
+
+#### [evidence/census-question-ruling/transcript.md]
+
+#### Department of Commerce v. New York, 588 U.S. 752 (27 June 2019), and the later sanctions ruling
+
+The Commerce Secretary said a citizenship question was needed on the 2020 census to enforce the Voting Rights Act.
+
+- The Supreme Court: "the VRA enforcement rationale—the sole stated reason—seems to have been contrived."
+- And: "Altogether, the evidence tells a story that does not match the explanation the Secretary gave for his decision."
+- Its limit: "We do not hold that the agency decision here was substantively invalid."
+
+**After the Hofeller study surfaced**, the challengers asked the trial judge to punish the government for false testimony.
+
+- The judge declined to rule on the truth of it: "that conclusion is not based on a finding that Plaintiffs’ troubling allegations are wrong; the Court intimates no view on that question"
+- Where the judge left it: "that Secretary Ross’s decision to add a citizenship question to the 2020 decennial census questionnaire was not made for the reasons he gave"
+
+The judge did order the government to pay legal costs for failing to hand over about 900 documents.
+
+##### BOUNDARY
+
+The Supreme Court did not mention the Hofeller study. It ruled on other evidence. No court has found that the Secretary knew of the study or acted on it.
+
+#### [evidence/covington-2018/transcript.md]
+
+#### Covington v. North Carolina, memorandum opinion of 21 January 2018 (Doc. 242)
+
+The federal court reviewed the 2017 maps.
+
+- **On the aim, 10 August 2017:** "Representative Lewis represented that the Joint Committee’s Republican leadership did not “have a goal of maintaining the current partisan advantage in the House and the Senate.”"
+- On the mapmaker's method: "Nor did they offer any evidence as to how Dr. Hofeller weighted or ordered the criteria in drawing the proposed remedial maps, either in general or as to any particular district."
+- On four of the new districts: "therefore continue to constitute racial gerrymanders."
+- On the rule against using race: "even though the mapdrawers could not consider race in drawing the 2017 Plan, the mapdrawers’ use of partisan election results—which, Legislative Defendants concede, are correlated with race"
+
+The Supreme Court upheld the ruling on those four districts on 28 June 2018 (as the 2019 judgment records, finding 47). A special master redrew them before the 2018 election.
+
+##### BOUNDARY
+
+The court found that the districts carried an old racial map forward. It did not find that race data was used to draw them. The mapmaker's drafts had not surfaced when it ruled.
+
+#### [evidence/covington-orders/transcript.md]
+
+#### Covington v. North Carolina, orders of 31 July and 19 September 2017 (M.D.N.C. 1:15-cv-399)
+
+In August 2016 this court held 28 of the state's legislative districts to be racial gerrymanders. The Supreme Court affirmed on 5 June 2017. The question left was whether to hold a special election before 2018.
+
+**31 July 2017 (Doc. 180)**
+
+- The leaders' claim: "Plaintiffs’ proposed August 11, 2017, deadline will provide them with insufficient time to conduct public hearings and engage in the robust deliberations necessary to develop districting plans that fully remedy the constitutional violations in the 2011 districting plans."
+- Result: "we deny Plaintiffs’ request for a special election."
+- **What the court noticed was missing:** "nor have they offered any evidence that they have not begun to evaluate what the revised districts might look like."
+
+**19 September 2017 (Doc. 191), the reasons**
+
+- Scale: "Plaintiffs assert—and Legislative Defendants do not dispute— that the districting plans at issue thus represent the most extensive unconstitutional racial gerrymander ever encountered by a federal court."
+- Why no election: "ordering a special election would entail either unduly abbreviating the process for enacting and reviewing new legislative districting plans, or ignoring a number of state laws designed to protect voters and the integrity of elections, or accepting the compressed, overlapping schedule"
+- Its worry for voters: "would generate voter confusion and, likely, poor voter turnout."
+
+##### BOUNDARY
+
+The court gave several reasons, among them election law, voter confusion and turnout. Time to draw the maps was one. Nothing held shows that it would have ordered an election if it had known about the drafts.
+
 #### [evidence/hofeller-files/transcript.md]
 
 #### TRANSCRIPT — The Hofeller files (computed in private / disavowed in public)
@@ -3386,6 +3119,14 @@ population) "would be advantageous to Republicans and Non-Hispanic Whites."
 **Why it is here:** the effect was *computed* in private and the rationale *disavowed* in public — the
 defining conjunction of performed ignorance, with the receipts on the operator's own hard drives.
 
+**Dated note, 2026-12-31.** Checked against the study itself (nine pages, held) and the court rulings. Corrected:
+
+- **What the study was about.** It is not about a map, and not mainly about a census question. It asks what would happen if districts were made equal by counting **citizens of voting age** in place of **everyone**, tested on the Texas State House. The sentence reads: "A switch to the use of citizen voting age population as the redistricting population base for redistricting would be advantageous to Republicans and Non-Hispanic Whites." It says elsewhere that using that count is "functionally unworkable" without a citizenship question on the census.
+- **Who paid for it, and who disowned it.** This item said the effect was computed in private and "disavowed in public". The study was private work, by mutual agreement with a client. No one is shown to have computed it and then denied it. The Commerce Secretary gave a different reason for the census question, which the Supreme Court found "seems to have been contrived" (`census-question-ruling`). No court has found that the Secretary knew of the study.
+- **The Fourth Circuit** sent the case back so that the trial judge could consider the new evidence. It did not adopt the study's meaning. The question was dropped in July 2019, before any ruling.
+
+The Hofeller files that carry this case are different ones: the 2017 North Carolina drafts (`nc-court-findings`).
+
 #### [evidence/mapmaking-instrument/transcript.md]
 
 #### TRANSCRIPT — The redistricting optimization instrument
@@ -3406,6 +3147,8 @@ defining conjunction of performed ignorance, with the receipts on the operator's
 
 **Why it is here:** it establishes element (a) — the instrument — and, with it, that the legibility of
 the effect is at its strongest: the harm is not merely foreseeable, it is *calculated*.
+
+**Dated note, 2026-12-31.** This item was a general statement with no source of its own beyond the census study. It is replaced as evidence by the North Carolina court's findings on one mapmaker's actual spreadsheets (`nc-court-findings`, findings 57 to 70). The claim that a plan's effect is "calculated" is now made only for those maps.
 
 #### [evidence/milligan-control/transcript.md]
 
@@ -3429,6 +3172,127 @@ Chief Justice Roberts.
 **Why it is here:** it proves the mechanism is not metaphysical — when the apparatus is allowed to
 measure and act, it does. *Callais* (2026) then narrows this path, which is why *Milligan* dates the
 safe harbor's last clear opening rather than refuting the charged arc.
+
+**Dated note, 2026-12-31.** Still a useful comparison: the effect was measured, argued over in the open, and remedied. The remedy did not last. After *Callais* the Supreme Court let Alabama use its 2023 map for the 2026 elections, and in December 2026 it threw out the ruling that the map was discriminatory (`after-callais`).
+
+#### [evidence/nc-court-findings/transcript.md]
+
+#### Common Cause v. Lewis, 18 CVS 014001 (N.C. Super. Ct., Wake County, 3 September 2019)
+
+A unanimous three-judge state trial court, after a trial. Dr. Thomas Hofeller drew the maps for the legislature's leaders. Hofeller died in 2018. The files came from Hofeller's storage devices.
+
+**When the maps were drawn (findings 690 to 704)**
+
+- Finding 691, the Senate map as of 24 June 2017: "Dr. Hofeller had already finished assigning 97.6% of the State’s census blocks and 95.6% of the State’s population to their final Senate districts in this June 24, 2017, draft map."
+- Finding 696, the House map as of 28 June 2017: "had already finished assigning 90.9% of North Carolina’s census blocks and 88.2% of the State’s population into their final House districts in the June 28, 2017 draft plan."
+- Finding 700: "Notably, Dr. Chen’s analysis stands unrebutted."
+- Finding 703, on the leaders' claim that they did not know: "The Court finds this argument unpersuasive. Dr. Hofeller was retained by the General Assembly on June 27, 2017, for the purposes of drawing the 2017 House and Senate maps."
+- Finding 703, continued: "The Court finds it highly improbable that in the days leading up to his engagement, or in the nearly six weeks following, Dr. Hofeller never mentioned his draft maps to anyone connected with Legislative Defendants until after he received the Adopted Criteria on August 11, 2017"
+- Finding 704: "The Court is troubled by representations made by Legislative Defendants, or attorneys working on their behalf, in briefs and arguments to the Covington Court and to General Assembly colleagues at committee meetings that affirmatively stated that no draft"
+- Finding 704, its limit: "the Court finds it unnecessary to delve further into these concerns"
+
+**The effect was scored in private (findings 57 to 70)**
+
+- Finding 61: "contain numerous Microsoft Excel spreadsheets analyzing partisan considerations, using his partisanship formulas, for the draft House and Senate plans that he was developing and modifying from November 2016 through June 2017."
+- Finding 65: "Dr. Hofeller’s June 13, 2017, spreadsheet above estimated that 28 of 50 draft Senate districts had an expected Republican vote share above 53%, PX244 at 2, and Dr. Hofeller’s June 14, 2017 spreadsheet for a draft House map estimated that 74 of 120 districts in the draft House plan had an expected Republican vote share above 53%"
+- Finding 58, on the formula used: "These nine elections were different from the ten elections Representative Lewis claimed would be used."
+- Finding 26, 10 August 2017: "Senator Clark proposed an amendment that would prohibit the General Assembly from seeking to maintain or establish a partisan advantage for any party in redrawing the plans."
+- Finding 26, the answer: "Representative Lewis opposed the amendment, [...] stating he “would not advocate for [its] passage.”"
+- Finding 70, an aide in late June 2017: "an aide to Legislative Defendants asked the General Assembly’s legislative services office for copies of the “block assignments files” for the simulated maps created by the Campbell Law students."
+- Finding 70, Hofeller: "Within roughly a week, Dr. Hofeller had created Excel spreadsheets analyzing the partisanship of the Campbell Law students’ simulated districts."
+
+**Race (findings 681 to 689)**
+
+- Finding 681, what the federal court was told: "[d]ata regarding race was not used in the drawing of districts for the 2017 House and Senate redistricting plans."
+- Finding 685, a Senate leader, 24 August 2017: "I have not seen any racial data for these districts."
+- Finding 682, the leaders' later claim that racial data was checked at the "back end": "the Court finds the assertion not credible for multiple reasons."
+- Finding 688: "Legislative Defendants cracked African American voters in rural and semi-rural parts of the state where cracking Democratic voters would maximize Republican victories."
+
+**After the ruling.** WRAL reported that the Senate leader disagreed with it and said the legislature would not appeal.
+
+##### BOUNDARY
+
+The court found the drafts, their dates and the partisan aim as facts. It did not find that anyone lied to the federal court. It said it was "troubled", and stopped there. It made no finding that Hofeller used racial data. Its ruling that partisan maps break the state constitution was rejected by the state's highest court in 2023 (`nc-supreme-court-2023`).
+
+#### [evidence/nc-leaders-answer/transcript.md]
+
+#### The legislative leaders' answer, 17 June 2019
+
+**They had said they did not know**
+
+- Stipulation signed by both sides in the federal case, July 2017: "does not know if Dr. Hofeller has drawn such a map."
+- What that means: "Legislative Defendants’ position was that they did not know what, if anything, Dr. Hofeller had done."
+
+**No document shows a legislator knew**
+
+- On communications: "they fail to adduce any communication between Rep. Lewis and Dr. Hofeller during the relevant time period."
+
+**It was not the legislature at work**
+
+- The distinction: "There is a difference between a career map-drawer tinkering on a computer and a legislature deliberating over a redistricting plan with the intent of enacting one into law."
+
+**The overlap is exaggerated**
+
+- Their figures: "there is an average of about 82% overlap between the House districts on Dr. Hofeller’s computer and those eventually enacted and about 92% percent overlap between the Senate districts on Dr. Hofeller’s computer and those eventually enacted."
+- Why it would be high anyway: "the lines in nearly 60 North Carolina counties are dictated entirely by the county-grouping rules"
+
+**On racial data, two computers**
+
+- The state's computer: "The North Carolina legislature provided Dr. Hofeller with a state-owned computer and instructed him to use that computer to draw the 2017 plans."
+- What they claim: "as to what the Legislative Defendants could and did control, their statements were entirely correct."
+
+##### BOUNDARY
+
+This was written before the trial. At trial the court struck the leaders' expert evidence on overlap for serious errors, rejected the county-rule argument (findings 695 and 699), and found it "highly improbable" that nobody connected with the leaders knew (`nc-court-findings`). The two-computers answer was not ruled on.
+
+#### [evidence/nc-statements-2017/transcript.md]
+
+#### What North Carolina's legislative leaders told the federal court and their colleagues, July to September 2017
+
+**To the federal court, 6 July 2017 (Doc. 161)**
+
+- Page 2, the plan: "Proceeding on that timeline will allow the General Assembly to receive public input, engage in internal discussions about the design of remedial districts, prepare draft remedial plans, receive public responses to those draft remedial plans, and incorporate public feedback into the final plans."
+- Page 28: "There was no reason for the General Assembly to start the laborious process of redistricting earlier for several reasons."
+- Page 28, on January to June 2017: "without the significant distraction of drawing remedial legislative districts."
+- Page 30: "This will give the legislature time to receive input prior to draft plans being released"
+
+The filing does not mention that Hofeller had been drafting.
+
+**To colleagues (hearing transcripts, as quoted in counsel's letter of 5 June 2019)**
+
+- 26 July 2017, asked about unreleased maps drawn by Hofeller or anyone else, Rep. Lewis: "Not that I know of, sir."
+- 4 August 2017, Lewis: "I can assure this body that none has been drawn at my direction and that I have direct knowledge of."
+- 4 August 2017, Lewis again: "I have not yet drawn maps nor have I directed that maps be drawn, nor am I aware of any other entity operating in conjunction with the leadership that has drawn maps."
+
+**To the federal court, 7 September 2017 (Doc. 184)**
+
+- The mapmaker's contract: "Tim Moore approved a contract with Dr. Tom Hofeller as a mapdrawing consultant"
+
+It lists the alternative maps the committees considered. It does not list Hofeller's drafts.
+
+**On race (as quoted in the same letter)**
+
+- Doc. 192, 22 September 2017: "[D]ata regarding the race of voters was not used in the drawing of the districts, and, in fact, was not even loaded into the computer used by the map drawer to construct the districts"
+- Sen. Hise, 24 August 2017: "[W]e have not had and do not have racial data on any of these districts."
+
+**In the later state case (as quoted in the same letter)**
+
+- Answer under the state rules of discovery: "To the best recollection of [Legislative] Defendants, no drafts of the 2017 Plans existed prior to August 10, 2017."
+
+##### BOUNDARY
+
+The hearing transcripts, Doc. 192 and the discovery answer are held only as the opposing lawyers quote them. The leaders answered that letter and did not say it misquoted them (`nc-leaders-answer`). The letter dates one hearing "August 4, 2016"; the court's finding 704 shows it was 2017.
+
+#### [evidence/nc-supreme-court-2023/transcript.md]
+
+#### Harper v. Hall, 413PA21-2 (N.C. Supreme Court, 28 April 2023)
+
+- Holding: "political question that is nonjusticiable under the North Carolina Constitution."
+- On the 2019 trial court's ruling: "The Lewis order clearly represents a mistaken understanding of the North Carolina Constitution"
+
+##### BOUNDARY
+
+This removes the legal ruling of 2019, that partisan maps break the state constitution. It does not discuss or disturb the 2019 findings about when the maps were drawn or what the leaders had said.
 
 #### [evidence/rucho/transcript.md]
 
@@ -3459,6 +3323,8 @@ by Chief Justice Roberts. (Slip opinion to be pulled to PDF at capture.)
 **Why it is here:** this is the keystone of the produced unknowability — an effect computed and admitted
 is placed beyond the reach of the courts that would recognize it as harm.
 
+**Dated note, 2026-12-31.** Read in full. Corrected: the Court did **not** say that the effect of these maps is unknown or cannot be measured. It said they lead "to results that reasonably seem unjust", set out the 10-to-3 aim in plain terms, and held that federal courts have no standard for deciding how much is too much. It added: "Our conclusion does not condone excessive partisan gerrymandering." This item called the ruling "the keystone of the produced unknowability". That is withdrawn.
+
 #### [evidence/rucho-record/transcript.md]
 
 #### TRANSCRIPT — David Lewis "10 Republicans, 3 Democrats" admission
@@ -3479,6 +3345,8 @@ because I do not believe it's possible to draw a map with 11 Republicans and two
 
 **Why it is here:** it fixes intent at the operator level — actual, admitted, precise — so the
 ignorance that the doctrine later performs cannot be attributed to genuine uncertainty.
+
+**Dated note, 2026-12-31.** Corrected: this is an **open statement**. Lewis said it in a public committee meeting. It shows what was intended. It is the opposite of hiding an effect, and it cannot be evidence for a charge about hiding one. The Supreme Court quotes it on that footing, and quotes Lewis as adding: "So I drew this map to help foster what I think is better for the country." The words "to the decimal" are withdrawn; the statement gives a number of seats.
 
 #### [evidence/shelby/transcript.md]
 
@@ -3506,6 +3374,29 @@ opinion by Chief Justice Roberts.
 changes before they took effect is switched off, while the apparatus that *computes* the diluting effect
 keeps improving.
 
+**Dated note, 2026-12-31.** The exact words are "Nearly 50 years later, things have changed dramatically", and "the Act imposes current burdens and must be justified by current needs". The Court also wrote: "voting discrimination still exists; no one doubts that." The ruling ended a system of advance approval. It is background, and it is not charged.
+
+#### [evidence/texas-rulings/transcript.md]
+
+#### Abbott v. League of United Latin American Citizens: stay of 4 December 2025 and reversal of 27 April 2026
+
+**What the trial court had found (as described in the dissent)**
+
+- Finding: "Texas racially gerrymandered the 2025 Map."
+- The mapmaker's access: "It was uncontested that racial data came preloaded into the mapmaker’s [...] redistricting software, so he could look at it anytime he wanted."
+- Its view of the denial: "far more plausible that [the mapmaker] had both racial and partisan data turned on while drawing the 2025 Map"
+
+**What the Supreme Court did**
+
+- 4 December 2025: "Texas is likely to succeed on the merits of its claim that the District Court committed at least two serious errors."
+- The first error: "the District Court failed to honor the presumption of legislative good faith by construing ambiguous direct and circumstantial evidence against the legislature."
+- 27 April 2026: "For the reasons set forth in Abbott v. League of United Latin American Citizens, 607 U. S. ___ (2025), we reverse the District Court’s judgment."
+- Three justices, concurring: "the impetus for the adoption of the Texas [...] map (like the map subsequently adopted in California) was partisan advantage pure and simple."
+
+##### BOUNDARY
+
+The finding against Texas is reversed. It is recorded here as a claim that was made, believed by one court after a nine-day hearing, and lost. This packet does not rest on it.
+
 #### [evidence/tx-ca-2025/transcript.md]
 
 #### TRANSCRIPT — 2025 mid-decade redistricting war (Texas / California Prop 50)
@@ -3529,394 +3420,105 @@ partisan effect was *openly avowed* and not race-predominant — protected ordin
 and therefore **not** a performed-ignorance specimen. Carrying both is what keeps the charge structural
 rather than partisan.
 
+**Dated note, 2026-12-31.** **The finding against Texas has been reversed.** This item quoted the trial court's finding and nothing later. The Supreme Court stayed it on 4 December 2025, seven months before this packet was written, and reversed it on 27 April 2026, two months before (`texas-rulings`). This item put Texas on the wrong side of a line and California on the right side. Three justices described both maps as "partisan advantage pure and simple". The comparison is withdrawn.
+
 ## Case 7, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK: NORTH CAROLINA'S 2017 MAPS
 
-*Written against itself first. This case charges a structure that overlaps with ordinary politics and
-with the judiciary, so the computed-effect discriminator and the doctrinal-intent concession are where
-it must hold.*
+##### Defense 1: "We told them we did not know."
 
----
+**This is the best defense, and it is on paper.** In July 2017 both sides signed a statement that Lewis "does not know if Dr. Hofeller has drawn such a map." The people who later accused the leaders were clients of the same lawyers who signed it.
 
-##### Defense 1 — "This is just politics. Partisan gerrymandering is lawful, both parties do it, and the Supreme Court has said so. You're criminalizing normal redistricting."
+**What it does not answer.** The statement speaks for Lewis. The filing of 6 July speaks for all the leaders, and says nothing about not knowing. By then Hofeller was on contract. A party that tells a court it needs months to prepare drafts, and knows that it does not know whether drafts exist, has left out something the court needed. The court saw the gap itself.
 
-*The defining defense.*
+##### Defense 2: "The court was not misled. It said so."
 
-**Steel-man.** Drawing maps to partisan advantage is constitutionally permitted; the Court held
-exactly that in *Rucho*. Both parties do it (Texas and California in 2025 alike). Calling it
-"veriticide" is a partisan complaint dressed as a framework.
+**Partly right.** The July 2017 order says that the leaders had not offered "any evidence that they have not begun to evaluate what the revised districts might look like." So the court was doubtful. It still did not know, and it did not have the drafts. The state court that did have them said it was "troubled".
 
-**Why it fails — and the line.** The case does **not** charge partisanship; it charges **performed
-ignorance over a computed effect**. The discriminator is the **conjunction**:
+##### Defense 3: "A consultant tinkering on a computer is not the legislature."
 
-- Ordinary politics: a map is drawn to partisan advantage and the partisan effect is **openly
-  avowed** (California Prop 50 — "drawn overwhelmingly for partisan reasons," nothing disavowed). That
-  is shielded under *Rucho* and is **not this case** — there is no performed ignorance because nothing
-  was performed as unknown.
-- The charged thing: the effect is **computed in private** ("advantageous to Republicans and
-  Non-Hispanic Whites" — `hofeller-files`), the precise target **admitted** ("10 Republicans, 3
-  Democrats" — `rucho-record`), and then **reproduced as unknowable** when accountability arrives
-  (non-justiciable; presumption of good faith; "disentangle race and politics").
-- The honest **residue:** where a partisan map's effect is published and not racially targeted, **do
-  not bring it** — it is protected ordinary politics. This case is brought only where the
-  computed-and-admitted effect meets the produced unknowability.
+**A fair distinction, and the state court rejected it on these facts.** It held that Hofeller's work from early June was "attributable in full" to the leaders. The maps largely matched the ones the legislature then passed.
 
-##### Defense 2 — "You are accusing the Supreme Court of veriticide. That is an attack on the judiciary and assumes corrupt intent."
+##### Defense 4: "All lawful North Carolina maps look alike."
 
-**Steel-man.** Shelby/Rucho/Alexander/Callais are good-faith constitutional judgments about
-justiciability and federalism; treating them as laundering imputes bad faith to the Justices.
+**True for some counties.** The court looked at the counties where the mapmaker had a choice and found near-exact matches there too. It struck the leaders' expert evidence on this point after finding serious errors.
 
-**Why it fails — without asserting intent.** The case **concedes doctrinal intent is open** and does
-not charge it (`00`, element (d); `04` §D). It charges the documented **effect**: each holding removed
-a means by which vote-dilution could be officially recognized — preclearance measurement (Shelby), the
-partisan-effect forum (Rucho), the inference from racial result (Alexander), and §2 enforcement
-(Callais). Effect is read off public opinions; intent is left to a tribunal. The framework charges
-**acts and structure, not persons' interiors** — and "engineered ignorance is constructive knowledge"
-(II(3)(d)) is satisfied at the operator level (Hofeller/Lewis) independent of any judge's state of mind.
+##### Defense 5: "No harm. There would have been no special election anyway."
 
-##### Defense 3 — "Race and party really are entangled in the South. A map drawn for party will incidentally track race. That's correlation, not a racial act."
+**That may be so, and the packet does not claim otherwise.** The court gave several other reasons. The charge is that a court choosing a remedy, and legislators asking a direct question, did not get a fact that bore on it.
 
-*The hardest joint.*
+##### Defense 6: "The 2019 ruling was wrong. The state's highest court said so."
 
-**Steel-man.** Because Black voters vote heavily Democratic, any Republican gerrymander will reduce
-Black voting power as a byproduct. *Alexander* is right that plaintiffs must disentangle the two.
+**On the law, yes.** Courts in North Carolina may no longer strike down a map for being partisan. The 2023 opinion does not discuss when the maps were drawn, or what was said about it.
 
-**Why it fails — at the right altitude.** The entanglement is precisely **why the structure works**,
-not a defense to it. The case does not claim every partisan map is a racial act; it charges the
-**proxy construction**: where partisanship is **used as the actionable stand-in** for race (Tier-3
-proxy clause) and the doctrine then makes the partisan layer non-justiciable (*Rucho*) while presuming
-good faith and demanding plaintiffs out-compute the State (*Alexander*), the result is a **structural
-safe harbor for racial vote dilution disguised as partisanship**. The Hofeller files show the
-disguise is sometimes drawn deliberately — the citizenship study optimized for *Republicans and
-Non-Hispanic Whites* in the same breath. The entanglement is the camouflage, and the doctrine issues it.
+##### Defense 7: "You picked a Republican case."
 
-##### Defense 4 — "Maps are challengeable. *Milligan* won. The system works."
+**The respondents are Republicans because these are the facts held.** The rule applies to any party: say what you have already measured when a court or a colleague asks. A Democratic legislature that did the same would be charged the same way. The packet used to hold California up as the honest example and Texas as the dishonest one. Three Supreme Court justices called both maps "partisan advantage pure and simple", and the finding against Texas was reversed. The comparison is gone.
 
-**Steel-man.** *Allen v. Milligan* (2023) upheld §2 and forced a second majority-Black district; the
-courts still police dilution.
+##### The analyst's conflicts
 
-**Why it fails — and is the CONTROL.** *Milligan* is carried in this packet **as the CONTROL**
-(`milligan-control`): the case where the dilution **was** recognized — exactly the absence of
-performed ignorance. It proves the mechanism is not metaphysical: when the apparatus is allowed to
-measure and act, it does. But *Callais* (2026) then **narrowed the very §2 path Milligan ran on** — so
-*Milligan* dates the safe harbor's last clear opening, and its narrowing is part of the charged arc,
-not a refutation of it.
+The analyst is an AI made by Anthropic. "Nobody can know what the tool will do" is a sentence AI companies use about their own tools. That makes this pattern easy for the analyst to see, and perhaps to see where it is not. It saw it in four Supreme Court opinions that do not contain it.
 
-##### Defense 5 — "Your evidence is news reports and a Wikipedia link, not the slip opinions or the map files."
+##### Where the case is weakest
 
-**Steel-man.** The packet cites secondary summaries and has not pulled the opinions or the underlying
-map-drawing files.
-
-**Why it fails — and is marked.** The spine is **P1 public-record opinions** with stable citations
-(*Rucho* 588 U.S. 684; *Shelby* 570 U.S. 529; *Alexander* 602 U.S. 1; *Callais* No. 24-109; *Milligan*
-599 U.S. 1) and a **published leaked corpus** (the Hofeller files via Common Cause/NPR). The limitation
-was **custody form** — now closed: the store is **VERIFIED** as of 2026-06-29 (original-form
-captured/hashed; off-platform second custodian + archive.org attestation still pending), disclosed in
-`05`, not hidden. The strongest upgrade is the **map-drawing working files and the partisan/racial datasets
-themselves** (the optimizer inputs), whose preservation and disclosure is exactly the step-one demand
-this packet asserts (`07-demand.md`).
-
----
-
-##### Red-team pass (2026-06-29) — Defenses 6–8
-
-*Added in a deliberate adversarial review. Each was a live weakness; two are now answered by
-web-confirmed facts, one is conceded and bounded.*
-
-##### Defense 6 — "You've proven doctrine and computation, but not realized harm. Where is the population whose representation was actually reduced?"
-
-**Steel-man.** Tiers 3–4 require a population whose viability is reduced. The packet leans on the
-*apparatus* (it computes) and the *doctrine* (it forecloses); the realized dilution of a specific
-group's representation is asserted more than shown.
-
-**Why it now holds — with a dated anchor.** *Louisiana v. Callais* (2026) supplies the clean realized
-harm: the Court left in place the barring of Louisiana's map's **second majority-Black district**, and
-Louisiana then enacted a map **eliminating** a majority-Black district. The ruling **cascaded** —
-Tennessee eliminated its **sole** majority-minority district and Florida moved to dismantle
-majority-minority districts **for the 2026 elections** (`evidence/callais/`). That is Tier-3 subgraph
-erasure with dates and named jurisdictions: representation opportunities removed while the effect was
-performed as a question of "good faith" and §2 interpretation. *Honest residue:* attributing each
-removed district to *racial* (vs. permissible partisan) dilution is exactly what the doctrine now makes
-hard to prove — which is the charge, not a defect of it; the packet charges the **structure** and the
-realized removals, not a quantified racial-causation finding for each seat.
-
-##### Defense 7 — "This is a one-sided partisan brief. Every actor named is Republican."
-
-*The most important fairness check.*
-
-**Steel-man.** Hofeller, Lewis, Texas 2025, and the *Shelby/Rucho/Alexander/Callais* majority are all
-on one side. A framework that only fires against one party is a partisan instrument, not a structural one.
-
-**Why it fails — on the record.** The keystone is **bipartisan on its face**: *Rucho v. Common Cause*
-was decided together with ***Lamone v. Benisek***, and the Court left in place **both** North Carolina's
-**Republican** gerrymander **and** Maryland's **Democratic** gerrymander (`evidence/rucho/`). The
-non-justiciability shield protects *whoever* draws the map. The packet's discipline follows: the
-chargeable thing is **disavowal of a computed effect**, so where a party **avows** its partisan effect
-and publishes nothing to disavow — **California Prop 50, 2025** — it is **excluded as a non-specimen**
-(`evidence/tx-ca-2025/`), and the `07-demand.md` instrument is owed **symmetrically**. The standing
-invitation in `04` §F is genuine: a Democratic map whose **racial** effect was **computed and disavowed**
-is a specimen on identical terms — bring it.
-
-##### Defense 8 — "Distributed agency means nobody *performed* anything. This is an emergent property, and you can't charge an emergent property as an act."
-
-*The deepest conceptual attack.*
-
-**Steel-man.** Mapmakers, vendors, legislatures, and four different Courts across thirteen years each
-did a bounded, defensible thing. If no one authored the whole structure, the "ignorance" is emergent,
-not performed — and an emergent system effect is not a chargeable act.
-
-**Why it fails — at two altitudes, kept distinct.** The packet does **not** claim a single performer.
-(1) At the **operator level**, performance *is* provable and individual: Hofeller **computed** the
-racial/partisan effect and **concealed** the rationale; Lewis **computed** the target and **stated** it,
-then it was **shielded** — performed ignorance with an author and a date. (2) At the **systemic level**,
-the entry is titled **"Manufactured Unknowability,"** not "a conspiracy": it is charged **structurally**
-under Art. II(2)(d) with **doctrinal intent open**, precisely because the unknowability is produced as
-institutional output whether or not any one actor intended the whole. The distribution is named in `00`
-as the case's **structural feature, conceded openly** — it is what distinguishes performed ignorance
-from a single lie, not a hole the packet papers over.
-
----
-
-##### Residual soft spots that survive this pass (logged, not cured)
-
-1. **`mapmaking-instrument` is the softest item** — vendor/optimization specifics are graded
-   conservatively against the Hofeller P1 method demonstration pending precise sourcing (`02`, `05`).
-2. **"Computed to the decimal" is rhetorical shorthand** for "computed to the seat / to high precision"
-   — the analytic files (`00`, `01`) use the precise phrasing; the figure of speech in the README/ledger
-   should be read as the seat-level claim, which the Lewis admission and Hofeller study support.
-3. **The doctrinal layer is an enabling *condition*, not a charged respondent.** Read `00`'s "named
-   respondents (2)" through Defense 2 and Defense 8: the **base-offence** respondent is the
-   operator/mapmaker (II(3)(a)/(d)); the courts are charged **only** at the II(2)(d) discernment-defeat
-   layer, by documented effect, intent open. Losing that altitude distinction is the packet's main
-   over-reach risk.
-
----
-
-##### Net assessment
-
-The case is **strong on the computed effect, the admitted operator intent, the produced unknowability,
-and the dismantled measurement apparatus**, and **concedes its two hardest joints outright** — the
-race/party entanglement and doctrinal intent. Its discipline is two-fold: the **computed-effect
-discriminator** (a privately-computed-and-admitted effect meeting a publicly-produced unknowability —
-not partisanship as such) and the **doctrinal-intent concession** (charge the effect of the holdings,
-not the Justices' minds). Held to those, it is the cleanest instance in the repo of **Performed
-Ignorance** — the mature template where the not-knowing is manufactured over an effect the actor's own
-instrument prints. Lose the computed-effect discriminator and it becomes an attack on ordinary
-politics; lose the doctrinal-intent concession and it overclaims against the judiciary. Both lines are
-the case.
+1. No document shows that a leader knew.
+2. The hearing quotations come from the opposing side's letter. The leaders answered the letter without disputing the words.
+3. The leaders openly said that election data would be used. They denied the aim, and they did not hide the tool.
+4. It is nine years old, and no forum is open.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO: NORTH CAROLINA'S 2017 MAPS
 
-*The conditions under which this case is wrong, stated in advance.*
+##### What would defeat it
 
-> Re-run against every revision. The computed-effect discriminator and the doctrinal-intent concession
-> are as binding as the falsifiers.
+| Claim | Defeated by |
+|---|---|
+| The maps were largely drawn in June 2017 | A showing that the file dates or the comparison were wrong. The leaders tried at trial, and the evidence was struck |
+| The leaders let the court believe otherwise | A filing, or a statement at the hearing of 27 July 2017, telling the judges about the drafts or about the open question. The transcript of that hearing is not held. **This is the easiest way to weaken the case** |
+| Colleagues were told no | The hearing transcripts showing different words |
+| The aim was denied | The full exchange of 10 August 2017 showing that Lewis went on to admit a partisan aim. The rules adopted that day did allow "political considerations" and election data |
+| The leaders knew | Hofeller's messages, or sworn accounts, showing the drafts were kept from them |
 
----
+If the leaders did not know, what is left is smaller: they had a mapmaker on contract, knew the question was open, and did not ask or say.
 
-##### A. What would falsify the **computed effect** (the discriminator — load-bearing)
+##### What has already failed
 
-1. **No instrument.** A showing that the challenged maps were drawn without partisan/racial data or
-   effect-scoring — i.e., the diluting effect was **not** quantified by any tool in the mapmaker's
-   hands. If the effect was genuinely unmeasured, the ignorance is **real, not performed**, and the
-   charge collapses to ordinary uncertainty.
-2. **Effect openly avowed.** Where the partisan effect was **published and not racially targeted**
-   (the California Prop 50 posture), there is nothing disavowed — no performed ignorance. Such a map is
-   protected ordinary politics and **must not be brought** under this case.
+The first version of this memo set these tests.
 
-##### B. What would falsify the **admitted operator intent**
+- **"Holdings misdescribed."** They were. *Rucho*, *Alexander* and *Shelby* do not say that the effect of a map is unknown.
+- **"Hofeller misread."** The study was not connected to any adopted map.
+- **"Effect openly avowed."** The 10-to-3 statement was open. By the memo's own rule, it could not support the charge.
 
-1. **Hofeller misread.** The "advantageous to Republicans and Non-Hispanic Whites" study is shown to
-   be mischaracterized, not authored by the relevant mapmaker, or not connected to any adopted map's
-   rationale.
-2. **Lewis misquoted.** The "10 Republicans, 3 Democrats" statement is shown to be out of context or
-   not reflective of the enacted plan's design.
+The memo named the right tests. Nobody ran them against the opinions until today.
 
-##### C. What would falsify the **produced unknowability** (the recognition attack)
+##### What good conduct would look like
 
-1. **Holdings misdescribed.** *Rucho* is shown not to have made partisan claims non-justiciable;
-   *Alexander* not to have imposed the good-faith presumption / disentanglement burden; *Callais* not
-   to have narrowed §2; *Shelby* not to have struck the coverage formula. (The published opinions weigh
-   decisively against each of these.)
-2. **A live measurement forum remains.** A showing that an effective federal forum still measures and
-   remedies the diluting effect on comparable terms — in which case the apparatus was not dismantled
-   and the unknowability was not produced. (*Milligan* shows the forum **once** worked; *Callais* is the
-   counter-showing. If a later ruling restores it, this element weakens accordingly — log it.)
-
-##### D. The doctrinal-intent question (explicitly NOT a falsifier of the case)
-
-The case **does not assert that any judge acted with veriticidal intent.** Therefore "no proof of
-judicial intent" does **not** falsify it — the charge is the **structure** (computed effect + admitted
-operator intent + produced unknowability + dismantled measurement) plus operator-level constructive
-knowledge per II(3)(d). What *would* matter: documentation that a holding **expanded** rather than
-removed a recognition mechanism (which would be CONTROL evidence), or, conversely, record evidence that
-a specific map's racial effect was directed (which would *escalate* an operator-level charge beyond the
-current structural one).
-
-##### E. The CONTROL condition
-
-What a CONTROL looks like — the absence of performed ignorance:
-
-- **Effect computed *and published* and used under neutral, pre-committed criteria** — e.g., an
-  independent commission or a court-appointed special master who **discloses** the partisan/racial
-  metrics of the adopted plan and draws to constraints. The same software, run in the open, is not the
-  charged thing.
-- **Dilution recognized and remedied** — *Allen v. Milligan* (2023): §2 enforced, a second
-  majority-Black district ordered. The documented record (Rucho's non-justiciability over an admitted
-  target; Shelby/Callais removing measurement; Alexander's burden-shift) is the **absence** of that
-  CONTROL — and *Milligan*'s subsequent narrowing in *Callais* is the safe harbor closing again.
-
-##### F. The over-reach condition (the case turning into a partisan brief) — binding
-
-This packet charges a **structure**, not a party. If the packet — now or in any revision — drops the
-**California/openly-avowed CONTROL**, treats partisan map-drawing as *per se* veriticide, or asserts a
-judge's corrupt intent as fact, it has **over-reached** and the offending content must be struck. The
-chargeable thing is performed ignorance over a *computed* effect; both parties draw maps, and the
-discipline that keeps this from being a one-sided complaint is the substance of the charge applied to
-itself.
-
-##### G. The reflexivity condition
-
-The analyst is an AI system built by an AI lab; "redistricting optimization software" and the
-analyst's own category are **the same family of instrument** — tools that compute a socially
-consequential effect at scale and can be operated to disavow what they quantify. The performed-ignorance
-move ("the model just predicts tokens / we can't know its effect") is the analyst's own most available
-failure (cf. Pattern Registry Entry 4). Declared, not waved away: the discipline this case demands of
-mapmakers — preserve the working files, disclose the metrics, do not perform ignorance of a computed
-effect — is the discipline it owes about its own outputs.
-
----
-
-##### Standing instruction
-
-Re-verify on every use: **effect computed (instrument in the actor's hands) · operator intent admitted ·
-unknowability produced (holdings accurately described) · doctrinal intent NOT asserted · CONTROL held
-(openly-avowed partisan maps excluded; Milligan carried).** If the effect was genuinely unmeasured, it
-is real uncertainty, not this case. If the CONTROL is dropped, the packet has become a partisan brief.
-Both lines are the legitimacy.
+The leaders tell the court: we have retained a mapmaker who has worked on these districts before; we have asked what already exists; here it is. The public hearings then start from the real drafts.
 
 #### [07-demand.md]
 
-#### 07 — STEP-ONE DEMAND (preservation · disclosure · audit · restraint)
+#### MODEL PRESERVATION TEXT
 
-*The instrument the packet exists to support. Per Standing Protocol §7, a record built under this
-framework is "a basis to demand **preservation of evidence, disclosure of how a system is used,
-independent audit, and provisional restraint**." This is that demand, as a model an affected
-population or an organization accountable to one can adapt and serve. It asserts **step one** — not a
-verdict (`00`, `03`).*
+*Model text only. Nothing has been sent, and this packet does not propose sending it. It shows what a request on these facts would ask for.*
 
-> **Symmetry is the discipline, not a caveat.** This demand is owed by **any** mapmaker who computed a
-> map's partisan/racial effect, **regardless of party** — North Carolina (R) and Maryland (D) alike
-> (both shielded by *Rucho*; see `evidence/rucho/`). A jurisdiction that **already publishes** the
-> partisan/racial metrics of its enacted plan and drew to disclosed neutral criteria has, by that fact,
-> **already satisfied** the disclosure demand — compliance dissolves the charge (`04` §E). The target is
-> **performed ignorance over a computed effect**, never partisanship as such.
+It would ask the North Carolina General Assembly, and anyone who holds the records of its 2017 redistricting, to keep:
 
----
+1. The contract with the mapmaker approved on 27 June 2017, and every message about it.
+2. Every message between the mapmaker and any legislator, aide or lawyer from November 2016 to September 2017.
+3. The request made by an aide in late June 2017 for the files of the demonstration maps, and who received those files.
+4. The files on the state-owned computer given to the mapmaker, with their dates.
+5. The July 2017 signed statement about what Representative Lewis knew, and its drafts.
+6. The full transcript of the federal hearing of 27 July 2017.
 
-##### To (adapt per jurisdiction)
+Item 6 is the one most likely to help the leaders. If their lawyer told the judges that drafts might exist, the charge narrows.
 
-- **[Redistricting authority]** — the legislature, redistricting committee, or commission that adopted **[the enacted plan / Plan No. ___]**, and its presiding officers and staff;
-- **[Map vendor / consultant]** — any contracted mapmaker, firm, or expert who drew, scored, or advised on the plan (and any successor-custodian of a deceased consultant's files — *cf.* the Hofeller files, `evidence/hofeller-files/`);
-- **[Data/IT custodians]** — officials holding the relevant datasets, software installations, project files, version history, and communications.
+The same list would fit any legislature, of either party, that told a court or its own members that maps did not exist.
 
-##### Basis (why you are receiving this)
-
-A documented record (Veriticide Master Ledger, Pattern Registry Entry 17 — *Performed Ignorance*;
-`cases/election-redistricting/`) shows that redistricting plans are drawn with **precinct-level
-partisan and racial data** and **map-scoring software** that quantify a plan's seat-level effect to
-high precision, and that this computed effect has in documented instances been **disavowed** in public
-while the apparatus that would measure it was removed (`evidence/`: Shelby 2013 → Rucho 2019 →
-Alexander 2024 → Callais 2026; Hofeller 2015; Lewis 2016). This demand seeks to make the **computed
-effect of [the enacted plan]** preservable and discernible. It does **not** assert that any individual
-acted unlawfully; it asserts your **duty to preserve and disclose** what your own instruments produced.
-
----
-
-##### DEMAND 1 — PRESERVE (immediate litigation-hold)
-
-Effective on receipt, suspend any routine deletion, overwrite, or destruction and **preserve in native
-form** (with metadata and version history intact) all of the following relating to **[the enacted plan]**
-and every draft considered:
-
-1. **Map-drawing files** — every draft and enacted plan as **block-equivalency / block-assignment
-   files**, shapefiles, and the native project files of any districting software used (e.g. Maptitude
-   for Redistricting / Caliper, autoBound, Esri, DistrictBuilder, or equivalent), **including
-   auto-save, undo-history, and prior versions**.
-2. **The data layers loaded** — the precinct/block-level **partisan** indices (prior-election results,
-   composite partisan scores, incumbency) and **racial/ethnic** data (CVAP, race by block) attached to
-   the plan, and any modeled/imputed data (e.g. citizenship estimates) used.
-3. **The scores computed** — every **partisan and racial metric** generated for any draft or enacted
-   plan (e.g. seats/efficiency-gap/mean-median/partisan-bias figures; majority-minority counts;
-   district-by-district racial and partisan composition), and any **ensemble or optimization output**
-   (sets of candidate maps and their scores).
-4. **Software and logs** — installation/version details, configuration, and any application or system
-   logs evidencing what was computed and when.
-5. **Communications and instructions** — emails, memos, texts, and meeting materials among mapmakers,
-   officials, vendors, and consultants concerning the plan's partisan or racial effect or targets.
-6. **Successor custody** — where a relevant consultant has died or departed, preserve and do not
-   transfer or wipe their work files (the Hofeller precedent is the reason this clause exists).
-
-Destruction or alteration of these materials after receipt may constitute **spoliation**.
-
-##### DEMAND 2 — DISCLOSE (how the system was used)
-
-Within **[30 days / statutory public-records period]**, disclose:
-
-1. the **data inputs** (Demand 1.2) actually used to draw and evaluate the plan;
-2. the **partisan and racial metrics** (Demand 1.3) of the **enacted** plan and of the principal
-   **alternatives considered**, including any alternative that achieved the same stated lawful
-   objectives with a **smaller** racial/partisan effect;
-3. **who** drew and scored the plan, under **what instructions**, and against **what criteria**;
-4. whether partisan or racial data was **on screen** during drawing, and if disclaimed, the basis for
-   the disclaimer in light of items 1–3.
-
-*(In jurisdictions with public-records / FOIA-equivalent statutes, treat Demand 2 as a records request;
-in active litigation, as a preservation-and-production demand.)*
-
-##### DEMAND 3 — INDEPENDENT AUDIT
-
-Submit the enacted plan and the preserved materials to an **independent analysis** — or do not obstruct
-one — comparing the plan's partisan and racial effect against **neutral computer-generated ensembles**
-drawn to the jurisdiction's stated criteria, and **publish** the metrics. Where the enacted plan is a
-statistical outlier on partisan or racial effect relative to the ensemble, say so.
-
-##### DEMAND 4 — PROVISIONAL RESTRAINT (where applicable)
-
-Where a plan's computed effect was **disavowed** and remains unaudited, **do not lock it in for the next
-election** before Demands 2–3 are met; at minimum, **publish the metrics before** that election so the
-effect is discernible while intervention is still possible. (This tracks the realized, cascading harm in
-`evidence/callais/` and `evidence/tx-ca-2025/`: districts removed for 2026 before the effect was made
-publicly legible.)
-
----
-
-##### What compliance looks like (the CONTROL — and your exit)
-
-You satisfy this demand — and **negate** the performed-ignorance finding as to your plan — by
-**publishing** the partisan/racial metrics of the enacted plan and the alternatives, disclosing the data
-and criteria used, and permitting the audit. An independent commission or court-appointed special master
-who already does this (*cf. Allen v. Milligan*, `evidence/milligan-control/`) has nothing further to
-disclose. **Disclosure is the remedy.** The only thing this demand cannot abide is the continued
-production of unknowability around an effect your own instruments computed.
-
-##### What this demand does NOT do
-
-It does not allege a crime, does not assert any individual's intent, does not ask you to stop drawing
-partisan maps where the effect is **avowed and published**, and does not seek a verdict. It asks you to
-**preserve and reveal what was computed** — the minimum precondition for the public to discern an effect
-that is currently being performed as unknown.
-
----
-
-*v0.1. Cross-reference: `00-charge-theory.md` (the structure this demand operationalizes);
-`05-custody-manifest.md` (the decisive upgrade this demand targets — the map-drawing working files and
-datasets); Standing Protocol §7 (step one). Serve a copy on a second custodian and date your service.*
+*The earlier version was addressed to every mapmaker in the country and rested on the claim that map effects are "performed as unknown". Withdrawn on 31 December 2026.*
 
 **END OF CASE 7**
 
