@@ -2,8 +2,8 @@
   "generated": "2026-12-31",
   "item_count": 5,
   "custody_states": {
-    "VERIFIED": 1,
-    "HASHED-PENDING-BACKUP": 4
+    "VERIFIED": 4,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -18,14 +18,14 @@
       "path": "primary-rules-2026-12",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "rename-to-primary",
       "path": "rename-to-primary",
       "held": "this packet",
       "grade": "P1 for the release and the page; S1 for the rest",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "site-shell",
@@ -39,7 +39,7 @@
       "path": "verdicts-and-cases",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }
