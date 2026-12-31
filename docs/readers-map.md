@@ -19,7 +19,7 @@ files it points to. It adds no new claim.*
   `docs/custody-status-2026-07-02.md`; per-case counts are in the README's case tables.
 - **Bands and custody are separate axes.** A case's band grades what it rests on (mortality modeling
   and statute; documented structure; interpretation), not its custody. Two of the three Band-1 cases
-  (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds five and redistricting nine.
+  (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds seven and redistricting nine.
   **A `VERIFIED` item can still have been misread.** The mark covers the saved copy only.
 
 **Rechecked on 2026-12-31:** ten of the eleven older packets were corrected or rebuilt against their sources. CTF-1 now makes no charge, and the prediction-markets charge is withdrawn. Read each case's README for what changed.

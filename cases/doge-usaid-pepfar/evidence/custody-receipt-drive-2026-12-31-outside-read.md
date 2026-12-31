@@ -6,4 +6,4 @@
 - **Held in:** Google Drive, `the veriticide suite/docs-evidence/capture-2026-12-30-case-packets/`. File id `1DCAzjS_fPH4H6ykEIK--cBkWHZg7cOJe`.
 - **Read back:** yes. The downloaded copy matched the hash above.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Yes, upload the hearings and mark them verified"). The mark covers the saved copy. It does not say that the content is true.

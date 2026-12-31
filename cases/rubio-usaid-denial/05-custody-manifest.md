@@ -1,7 +1,7 @@
 # 05 — CUSTODY MANIFEST
 
-> **Custody update (2026-12-31).** Added `hearing-record-2025`: four printed hearing records and one published letter, hashed, state `HASHED-PENDING-BACKUP`. Two of the PDFs are too large
-> for one Drive upload. They are public at govinfo.gov and congress.gov. This update also corrects the table below: the "a lie" remark was made at the hearing of 21 May 2025, not in a later escalation.
+> **Custody update (2026-12-31).** Added `hearing-record-2025`: four printed hearing records and one published letter. Promoted to `VERIFIED` the same day by Endorphin's decision, after
+> every file was copied to Drive and read back. This update also corrects the table below: the "a lie" remark was made at the hearing of 21 May 2025, not in a later escalation.
 
 > **✅ Custody update (2026-07-02).** The two items were re-captured in open egress (previously
 > LOCATOR-VERIFIED). `rubio-acting-administrator` now holds a real **state.gov P1 WARC** (the .gov
@@ -28,7 +28,7 @@ and shares its tooling and runbook.*
 |---|---|
 | `LOCATOR-VERIFIED` | Canonical URL + verbatim text preserved as a hashed transcript; original-form bytes not yet held. |
 | `HASHED-PENDING-BACKUP` | Original-form artifact captured + hashed in-repo, but no off-platform second custodian / backup yet. |
-| `VERIFIED` | `HASHED-PENDING-BACKUP` plus an off-platform second custodian and confirmation the capture is real content. **0 items** so far. |
+| `VERIFIED` | `HASHED-PENDING-BACKUP` plus an off-platform second custodian and confirmation the capture is real content. **1 item:** `hearing-record-2025`. |
 
 ## This packet's items (new)
 
@@ -65,7 +65,7 @@ the runbook's allowlist. **Priority:** `wapo-factchecker-four-pinocchios` and th
 
 ## Custody status summary (as of 2026-06-24)
 
-- **VERIFIED:** 0.
+- **VERIFIED:** 1 (`hearing-record-2025`, 2026-12-31).
 - **LOCATOR-VERIFIED:** 2 new items here + 10 shared (in the DOGE index).
 - The deepest primaries remain reproduction-held: the Tamlyn cable and ProPublica memos are
   `S1 + embedded P1 (pending)` — FOIA/subpoena/source only. The Rubio *testimony* and the

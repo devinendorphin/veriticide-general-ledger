@@ -39,16 +39,17 @@ To Representative Amo, p. 69:
 
 Written answers to Representative Bera, printed with the hearing. The volume does not date them.
 
-- question 6, p. 132, asks for evidence that all lifesaving programs are back on. Answer: "The Department has previously provided information to the leadership of this committee on the status of ongoing foreign assistance programs" *[eye]*
+- question 6, p. 132, asks for evidence that all lifesaving programs are back on. Answer: "The Department has previously provided information to the leadership of this committee on the status of ongoing foreign assistance programs, including life-saving activities through PEPFAR programs. The President’s budget request includes $4 billion for disaster relief and other humanitarian assistance at the President’s discretion, as well as funding for PEPFAR for current beneficiaries." *[eye]*
 - question 15, p. 141, asks how the 85% was reached. Answer: "In my testimony, I referenced an estimated 85 percent of beneficiaries who could be receiving lifesaving HIV treatment and prevention of mother-to-child transmission services, based on the full operational capacity of all active awards as of March 24." *[eye]*
 - question 17, p. 143, asks for the second-quarter PEPFAR data. Answer: "Yes, I will share the Q2 data once it is received by headquarters and is finalized." *[eye]*
-- question 18, p. 144, asks for the correct percentage of patients receiving the medicine. Answer: "As I stated in my previous response, there is an estimated 85 percent of beneficiaries who could be receiving lifesaving HIV treatment" *[eye]*
+- question 18, p. 144, asks for the correct percentage of patients receiving the medicine. Answer: "As I stated in my previous response, there is an estimated 85 percent of beneficiaries who could be receiving lifesaving HIV treatment and prevention of mother-to-child transmission services, based on the full operational capacity of all active awards as of March 24." *[eye]*
 
 ## `house-appropriations-2025-05-21.pdf`
 
 - Rubio, p. 172: "85 percent of beneficiaries under PEPFAR are back on and have been."
 - Rubio, p. 176: "85 percent of recipients are now receiving PEPFAR services."
 - Representative Meng, p. 183: "Do you stand behind that testimony, and has there been any assessment conducted by the Department to this point of how"
+- Meng, finishing on p. 184: "many people have died?"
 - Rubio, p. 184: "I think that question about people dying around the world is unfair one. First of all, the United States is the largest humanitarian provider on the planet."
 
 The rest of that answer, p. 184, concerns China, the United Kingdom and Canada. It does not mention an assessment. Meng then says that time is short and moves on.

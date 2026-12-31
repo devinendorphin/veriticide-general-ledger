@@ -3,13 +3,14 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 3,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 3
+    "VERIFIED": 1,
+    "HASHED-PENDING-BACKUP": 2
   },
   "items": [
     {
       "item_id": "hearing-record-2025",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "D",
       "source_url": [
         "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/pdf/CHRG-119shrg60279.pdf",
@@ -18,7 +19,7 @@
         "https://www.congress.gov/119/chrg/CHRG-119hhrg63758/CHRG-119hhrg63758.pdf",
         "https://democrats-foreignaffairs.house.gov/2025/10/meeks-again-demands-answers-from-secretary-rubio-over-false-claim-that-his-foreign-aid-cuts-caused-no-deaths"
       ],
-      "sha256_transcript": "1feab07cf110eaffd7016533702a137f8e5be89d6266da5ae7a1b78bd2ccc3af"
+      "sha256_transcript": "3466628c4b24524370ebbf6d65fca64c60bc4d7e3c56860fab6d2c17bccc358c"
     },
     {
       "item_id": "rubio-acting-administrator",

@@ -2,8 +2,8 @@
   "generated": "2026-12-31",
   "item_count": 6,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 2,
-    "VERIFIED": 4
+    "HASHED-PENDING-BACKUP": 1,
+    "VERIFIED": 5
   },
   "items": [
     {
@@ -18,7 +18,7 @@
       "path": "acting-administrator",
       "held": "this packet",
       "grade": "S1 (the deposition is quoted, not held); P1 for the audit",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "does-v-musk",

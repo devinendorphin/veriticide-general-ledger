@@ -1,7 +1,7 @@
 # 05 — CUSTODY MANIFEST
 
-> **Custody update (2026-12-31).** Added `enrich-statement` and `gao-wall-of-receipts`, both `HASHED-PENDING-BACKUP`. Eight older transcripts had their analysis corrected after an outside read.
-> Their originals did not change, and each `capture.json` records the previous transcript hash. State: **5 VERIFIED · 11 HASHED-PENDING-BACKUP · 1 LOCATOR-VERIFIED**. The narrative below is historical, and
+> **Custody update (2026-12-31).** Added `enrich-statement` and `gao-wall-of-receipts`, both promoted to `VERIFIED` the same day by Endorphin's decision. Eight older transcripts had their analysis corrected after an outside read.
+> Their originals did not change, and each `capture.json` records the previous transcript hash. State: **7 VERIFIED · 9 HASHED-PENDING-BACKUP · 1 LOCATOR-VERIFIED**. The narrative below is historical, and
 > some of it repeats claims now corrected in the packet.
 
 > **✅ Custody update (2026-11-18, operator-authorized).** Re-captured with the hardened `capture.sh`; the originals are held

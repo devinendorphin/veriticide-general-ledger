@@ -7,13 +7,13 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 17 · **States:** HASHED-PENDING-BACKUP 11, LOCATOR-VERIFIED 1, VERIFIED 5
+**Generated:** 2026-12-31 · **Items:** 17 · **States:** HASHED-PENDING-BACKUP 9, LOCATOR-VERIFIED 1, VERIFIED 7
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
 | `doge-savings-subset` | P1 | HASHED-PENDING-BACKUP | A | `e7a29aa2b519…` |
-| `enrich-statement` | P2 (first-hand account) | HASHED-PENDING-BACKUP | C | `f9b25089acf5…` |
-| `gao-wall-of-receipts` | P1 | HASHED-PENDING-BACKUP | A | `4e10887b994e…` |
+| `enrich-statement` | P2 (first-hand account) | VERIFIED | C | `f9b25089acf5…` |
+| `gao-wall-of-receipts` | P1 | VERIFIED | A | `4e10887b994e…` |
 | `gawande-democracynow` | P2 (named expert, former USAID global health head) via S1 | VERIFIED | C / IV(4) | `667c45a25c2c…` |
 | `hfac-letter-jan24` | P1 (direct PDF locator) | HASHED-PENDING-BACKUP | C | `1d7e7e564b45…` |
 | `ig-firings-jan2025` | S1 (multiple reputable outlets) + reported P1 (Storch v. Hegseth ruling; USAID OIG report) — original ruling/report capture pending | HASHED-PENDING-BACKUP | D | `12217a626531…` |

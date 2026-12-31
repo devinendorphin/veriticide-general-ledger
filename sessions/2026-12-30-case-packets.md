@@ -43,6 +43,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - Pasted the outside reader's Round 1 answer, with their own two messages to it: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence. If the court evidentiary standard" and "Well I have it govern the previous reading too"
 - "Go check the older cases the same way"
 - "Mark the new evidence sets as verified" (the 66 sets added in the recheck of the eight older cases)
+- "Yes, upload the hearings and mark them verified" (the three House hearings, then the four Round 1 sets in Cases 1–3)
 
 ## What did not work
 

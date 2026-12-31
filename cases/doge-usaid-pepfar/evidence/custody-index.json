@@ -3,8 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 17,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 11,
-    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP": 9,
+    "VERIFIED": 7,
     "LOCATOR-VERIFIED": 1
   },
   "items": [
@@ -19,7 +19,7 @@
     {
       "item_id": "enrich-statement",
       "grade": "P2 (first-hand account)",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "C",
       "source_url": [
         "https://www.foreign.senate.gov/download/nick-enrich-testimony-at-sfrc-global-health-roundtable",
@@ -31,7 +31,7 @@
     {
       "item_id": "gao-wall-of-receipts",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "A",
       "source_url": [
         "https://files.gao.gov/reports/GAO-26-108615/index.html"

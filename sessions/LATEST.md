@@ -11,7 +11,7 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 
 - **Outside read of all 28 cases: Round 1 (Cases 1–4) is back, checked and applied (2026-12-31).** The reader is ChatGPT. Review: `docs/external-review-2026-12-31-all-cases-round-1.md`; disposition: the same name with `-disposition`. Cases 1 and 2 were rebuilt, 3 and 4 corrected. **Rounds 2–8 are awaited.** When one arrives: file it verbatim, check it against the sources, then apply (`RULES.md` R4). For Round 8 the reader needs the rebuilt files in `docs/handoffs/outside-read-all-cases-2026-12-31/`, since twelve cases have changed.
 - **Endorphin's standard on intent (2026-12-31), for every case:** "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each possible purpose is taken separately, with the strongest innocent reading beside it.
-- **Four new evidence items** are `HASHED-PENDING-BACKUP`: `enrich-statement` and `gao-wall-of-receipts` (Case 1), `hearing-record-2025` (Case 2), `acting-administrator` (Case 3).
+- **Four evidence items added with Round 1 are `VERIFIED`** (custody only, 2026-12-31): `enrich-statement` and `gao-wall-of-receipts` (Case 1), `hearing-record-2025` (Case 2), `acting-administrator` (Case 3).
 - **The eight older packets (5, 6, 7, 9, 11, 12, 13, 16) were rechecked and rewritten on 2026-12-31 (all v0.2).** A self-check by the same analyst, not an outside read. Where they stand:
   - **5, Rubio and the ICC:** holds, narrowed.
   - **6, Epstein victims' names:** holds on the names. The claim that powerful men were shielded is withdrawn.

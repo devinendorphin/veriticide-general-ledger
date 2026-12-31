@@ -7,11 +7,11 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 3 · **States:** HASHED-PENDING-BACKUP 3
+**Generated:** 2026-12-31 · **Items:** 3 · **States:** HASHED-PENDING-BACKUP 2, VERIFIED 1
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `hearing-record-2025` | P1 | HASHED-PENDING-BACKUP | D | `1feab07cf110…` |
+| `hearing-record-2025` | P1 | VERIFIED | D | `3466628c4b24…` |
 | `rubio-acting-administrator` | P1 (State Dept official) + S1 | HASHED-PENDING-BACKUP | B / II(3)(d) | `43347d81d0f5…` |
 | `wapo-factchecker-four-pinocchios` | S1 (independent fact-check) | HASHED-PENDING-BACKUP | D / II(2)(d) | `f0b4d52ffb81…` |
 

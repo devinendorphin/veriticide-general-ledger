@@ -3,12 +3,14 @@
   "title": "Who was DOGE's acting administrator: a later deposition and a federal audit",
   "grade": "S1 (the deposition is quoted, not held); P1 for the audit",
   "track": "B",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/159475.pdf",
     "https://files.gao.gov/reports/GAO-26-108403/index.html"
   ],
   "sha256_transcript": "1bc8d556c718727f94f6f067b85f3e769cd1ace02df34ca4dde6c6eda63364a5",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes, upload the hearings and mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-outside-read.md); (3) content: 4 quoted passage(s) matched by machine in the named file(s); one more, which runs across a page break, was matched by reading. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
