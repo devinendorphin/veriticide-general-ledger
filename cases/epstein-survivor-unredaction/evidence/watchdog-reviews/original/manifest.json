@@ -1,0 +1,21 @@
+{
+  "item": "watchdog-reviews",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doj-oig-2026-04-23.pdf": {
+      "source_url": "https://oig.justice.gov/sites/default/files/2026-04/4-23-2026.pdf",
+      "description": "DOJ OIG notice, 23 Apr 2026",
+      "http_status": 200,
+      "sha256": "d987d06e451ada266a961333fcc99ca76baa153a9c135f0722efc108ca0195e1",
+      "bytes": 93755
+    },
+    "senators-to-gao-2026-03-11.pdf": {
+      "source_url": "https://www.merkley.senate.gov/wp-content/uploads/GAO-Epstein-Files-Redactions-Review-Letter.pdf",
+      "description": "Four senators to GAO, 11 Mar 2026",
+      "http_status": 200,
+      "sha256": "84229e688f318e762fbb99c1d81c8ad761ddce300a8c053cfc73b83fc2c00485",
+      "bytes": 251707
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "item": "removals-press",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "npr-firing.html": {
+      "source_url": "https://www.npr.org/2025/01/25/g-s1-44771/trump-fires-inspectors-general",
+      "description": "NPR, 25 January 2025",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e0aecd7a88dfa133f9572a7b67316a3b94995cd04f446e6dc06e03049d0293c5",
+      "bytes": 157773
+    },
+    "cbs-martin.html": {
+      "source_url": "https://www.cbsnews.com/news/trump-fires-usaid-inspector-general/",
+      "description": "CBS News, 12 February 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "55f562aeacd63d115634a4bcf552b458f96805b8cf5a1adb50219f2a5e96ac41",
+      "bytes": 634984
+    },
+    "fnn-ruling.html": {
+      "source_url": "https://federalnewsnetwork.com/agency-oversight/2025/09/trump-unlawfully-fired-17-agency-igs-judge-finds-but-wont-reinstate-them/",
+      "description": "Federal News Network, 24 September 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "18c1a26d3c1997bdf6daf3ce175fadeb31862f80e10fdb876d865959cb3b0ff9",
+      "bytes": 129548
+    }
+  }
+}

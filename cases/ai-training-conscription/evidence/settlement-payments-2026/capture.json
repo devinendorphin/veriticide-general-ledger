@@ -1,0 +1,16 @@
+{
+  "item_id": "settlement-payments-2026",
+  "title": "Payments under the Anthropic settlement, November and December 2026",
+  "grade": "S1",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/",
+    "https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/"
+  ],
+  "sha256_transcript": "461afcabf849f78eca658c0764a8604bc284d75126747a78384d5625d4f27f83",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-5.md); (3) content: quoted passages found in the named files, by machine or by eye where two columns run together, and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

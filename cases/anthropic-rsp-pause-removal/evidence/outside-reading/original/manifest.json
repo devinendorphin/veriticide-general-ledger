@@ -1,0 +1,31 @@
+{
+  "item": "outside-reading",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "time.html": {
+      "source_url": "https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/",
+      "description": "TIME, 24 February 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "65cdec63db50efa92cb35b2ffbcb79f7183c8435ca1d10a52887710ea7a5652f",
+      "bytes": 323221
+    },
+    "governance-ai.html": {
+      "source_url": "https://governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+      "description": "GovAI analysis",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "389223a8612baea2b10258566449c3819ed1f155e1b750476af365dad2c49e78",
+      "bytes": 56991
+    },
+    "engadget-pentagon.html": {
+      "source_url": "https://www.engadget.com/ai/anthropic-weakens-its-safety-pledge-in-the-wake-of-the-pentagons-pressure-campaign-183436413.html",
+      "description": "Engadget",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "b9b04e4291c546dc93aa2ccc59532459ab213d927743d58d1e3a5421a4a7a21f",
+      "bytes": 65772
+    }
+  }
+}

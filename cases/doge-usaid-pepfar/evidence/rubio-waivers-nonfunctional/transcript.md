@@ -16,7 +16,9 @@ operated the mechanism that prevented the exempted funds from flowing.** That co
 rebuttal from "the waivers didn't work" into "the named respondent's own people made them not
 work."
 
-## The decisive fact (search-surfaced; confirm at original-form capture)
+## The payment account (search-surfaced; confirm at original-form capture)
+
+**Source, added 2026-12-31:** Matt Bai, *The Washington Post*, 24 February 2025. It is an opinion column containing reporting. *The Dispatch* repeats it. The payment records themselves are not held.
 
 > USAID managers repeatedly prepared PEPFAR payments "**and got the agency's interim leaders to
 > sign off on them with support from the White House**," but each time "**two DOGE employees who
@@ -65,3 +67,7 @@ sustaining transfer is manually blocked.
 Falls if the record shows the waivered PEPFAR funds did in fact flow at scale and on time, or
 that the "DOGE vetoing payments" account is misattributed. The box-by-box veto detail is the
 highest-value original-form capture target in this artifact.
+
+## Later support (2026-12-31)
+
+A first-hand account by the official who ran the waiver work is now held in `../enrich-statement/`. It says that DOGE turned off USAID's payment system and that no partner of the health bureau got its money. It does not describe the box-by-box vetoes, which still rest on the column.

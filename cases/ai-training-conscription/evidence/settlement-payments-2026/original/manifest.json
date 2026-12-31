@@ -1,0 +1,21 @@
+{
+  "item": "settlement-payments-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "authors-guild-what-authors-need-to-know.html": {
+      "source_url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/",
+      "description": "Authors Guild, page updated 10 December 2026",
+      "http_status": 200,
+      "sha256": "cd7add621727cc0206b9f4a8ee403653df94935001743094be5ef5b3e87b066b",
+      "bytes": 139440
+    },
+    "authors-guild-claims-update.html": {
+      "source_url": "https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/",
+      "description": "Authors Guild, update of 23 November 2026",
+      "http_status": 200,
+      "sha256": "abc024a328a0c662ac451e1db984fcbde5c929e256d488a3c72471a5aabb7971",
+      "bytes": 128495
+    }
+  }
+}

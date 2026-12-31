@@ -1,0 +1,17 @@
+{
+  "item_id": "death-bets-act",
+  "title": "The DEATH BETS Act, signed in the last days of December 2026",
+  "grade": "P1 (sponsor) + S1",
+  "track": "the packet's own test",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+    "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+  ],
+  "sha256_transcript": "3b21180adb2b73476e6e7f019d2e69da835f900abef0b6e31a6fe93fbd561009",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 4 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: a note that the text has now been read. The originals did not change. Previous transcript hash: 8e188c1c29b8a1b64ae30b4823d6f2809b8a2fff3d0ca05c36e3618d8900a215"
+}

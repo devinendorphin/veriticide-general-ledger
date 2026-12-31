@@ -18,19 +18,18 @@ egress policy (403).
 
 ## Verbatim content (search-surfaced)
 
-- "**No one has died because of USAID [cuts].**" — Rubio, HFAC, May 21, 2025.
-- At a subsequent hearing: "**No children are dying on my watch.**"
-- Of Boston University modeling cited by Sen. Merkley: "**false, that's fake.**"
+- "**No one has died because of USAID.**" — Rubio, HFAC, May 21, 2025.
+- Later in the same hearing: "**No children are dying on my watch.**"
+- Of the Boston University estimate cited by Sen. Merkley, in the **Senate** on **May 20**: "**That's false. That's fake.**" Rubio then gave a reason: the study "assumes a near total freeze".
 
 ## The record the denial was made against (assembled in `../../01-evidence-matrix.md`, Track C)
 
-- Named deaths reported before May 21: Babagana Bukar Mohammed (7, Nigeria, clinic shuttered by
-  stop-work order); Suza Kenyaba (5, DRC); and others raised at the hearing — Rep. Brad Sherman
-  cited **Pe Kha Lau** (Myanmar, denied oxygen) and **Evan Anzoo** (5, South Sudan, denied HIV
-  medication).
+- Deaths reported before May 21 and raised at the hearing by Rep. Brad Sherman: **Pe Kha Lau** (Reuters, February 7) and
+  **Evan Anzoo** (*New York Times*, March). Babagana Bukar Mohammed and Suza Kenyaba had also died by then, but their deaths
+  were first reported afterward.
 - The Tamlyn cable (Apr 21, 2025) — inside Rubio's own department, 30 days earlier.
 - The ProPublica internal USAID memos — warnings to the appointee tier.
-- Peer-reviewed modeling published Feb 27, 2025, during the dismantlement.
+- A modeling preprint, first posted March 3, 2025 (not February 27, and not then peer-reviewed).
 
 ## Independent adjudication found this pass (new corroboration)
 
@@ -40,9 +39,7 @@ egress policy (403).
 
 ## What it establishes
 
-- **Dismissal (Art. II(2)(d) / Art. IV(3)):** a bare-verdict denial ("no one has died")
-  deployed against a closed, multi-source documentary record — the systematic rendering of
-  testimony as non-existent. The denial is **Rubio's** act, not Musk's (see respondent scope in
+- A categorical denial, made after written warnings. It is not a bare verdict throughout: Rubio argued with the estimate the day before. The denial is **Rubio's** act, not Musk's (see respondent scope in
   `../../README.md`); included because Art. IV(3) treats it as a further act of the same
   veriticide.
 
@@ -50,3 +47,7 @@ egress policy (403).
 
 Falls if a contemporaneous Rubio correction/acknowledgment is produced (none on record;
 see `meeks-demands`), or if the named deaths are systematically shown causally unrelated.
+
+## Correction, 2026-12-31
+
+This item rested on search results. The printed hearing records are now held in `../../../rubio-usaid-denial/evidence/hearing-record-2025/` and govern every quotation.

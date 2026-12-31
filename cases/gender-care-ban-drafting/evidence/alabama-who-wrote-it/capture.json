@@ -1,0 +1,20 @@
+{
+  "item_id": "alabama-who-wrote-it",
+  "title": "Boe v. Marshall: the judge asks who wrote the Alabama ban, and the groups that drafted for it answer under oath",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.105.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.3.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.4.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.152.3.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.152.0.pdf"
+  ],
+  "sha256_transcript": "92a0b04ab6b89e1a75ae016b4f6dba5458548bbe2ea2e25f748998b15ca4daba",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 18 quoted passage(s) were matched in the named file. Declarations that are page images were read by eye and typed. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

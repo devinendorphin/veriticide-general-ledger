@@ -1,0 +1,20 @@
+{
+  "item_id": "preparedness-framework",
+  "title": "OpenAI's Preparedness Framework, beta (2023) and version 2 (2025)",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://cdn.openai.com/openai-preparedness-framework-beta.pdf",
+    "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "https://openai.com/index/updating-our-preparedness-framework/"
+  ],
+  "sha256_transcript": "c6d601483326efb8e8fdbcb97bdb98538bbca89e8e079ab74b6303ac9879dd0d",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 12 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: The framework's rules on who decides, and on changing it, were added. The originals did not change. Previous transcript hash: db05c792568424c66fca82b6ba18ae8ae70e2a9ab640bfb567d48777c935e785",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the promise to investigate noncompliance was added, because Case 27 now uses it. The originals did not change. Previous transcript hash: ecd496926390c7ba512fa59f9374e9d1274ce21c391072e1b362523d7f4f9893"
+}

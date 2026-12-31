@@ -1,0 +1,16 @@
+{
+  "item_id": "flock-statement-live-2026-12-31",
+  "title": "Flock's statement of 19 June 2025, still online on 31 December 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.flocksafety.com/blog/statement-network-sharing-use-cases-federal-cooperation"
+  ],
+  "sha256_transcript": "d8489b7ff2a264931be3d19f1a24b8fa7aae6dc1a9ecfac5c6834adddacb0461",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: 6fddf424bd9d26c6e20968c837f1ff1002838ae6a1b331082f6d0428c8e2ddf6",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 2 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

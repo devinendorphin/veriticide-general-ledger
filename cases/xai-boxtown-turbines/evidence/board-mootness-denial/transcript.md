@@ -14,3 +14,5 @@ The administrative path closed on mootness; it did NOT vindicate the turbines on
 litigation continued in federal court (see epa-action). "Mootness" is logged as a disposition, not as a
 merits finding either way; whether it functions as a proceduralism closure is an open question for the
 court, not asserted here.
+
+**Dated note, 2026-12-31.** The vote was six to one. The sentence above about "litigation continued in federal court" is withdrawn: that lawsuit is about the Mississippi plant. The board did not decide whether the turbines had needed a permit (`board-hearing-december-2025`).

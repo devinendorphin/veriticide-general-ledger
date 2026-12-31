@@ -1,0 +1,30 @@
+[
+  {
+    "file": "new-yorker.html",
+    "source_url": "https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted",
+    "sha256": "adb905ab87cb66c9fcee13926d66aa12f92a310f38ac852b8a725be7d43dd6ef",
+    "bytes": 1517643,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-safety-update-2024.html",
+    "source_url": "https://openai.com/index/openai-safety-update/",
+    "sha256": "4ed415a718c110d4c69e2807cf936ad1cac931aef4b93d37d4a7de12f0d8ecb6",
+    "bytes": 329917,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-impact-report-2026.pdf",
+    "source_url": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf",
+    "sha256": "3251a8dd4909e7fd54515ce91f52ba1867e9a824d0efbe1e7e4b2fc19b25dcea",
+    "bytes": 32566655,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-news-feed.xml",
+    "source_url": "https://openai.com/news/rss.xml",
+    "sha256": "737f7c24bedde9ba36aa812c49903e11e72cb87dc9870a80bc5ec08c2046c5d9",
+    "bytes": 918604,
+    "captured_at": "2026-12-30"
+  }
+]

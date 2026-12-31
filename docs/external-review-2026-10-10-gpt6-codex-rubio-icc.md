@@ -31,7 +31,7 @@ establish:
   not validation."
 
 Disposition of its findings is a separate record:
-`docs/external-review-2026-10-10-rubio-icc-disposition.md`. A blind human review is still owed.
+`docs/external-review-2026-10-10-rubio-icc-disposition.md`. A blind human review is still owed. *[Dated note, 2026-12-31: not owed. Endorphin ruled on 17 December 2026: "Human Reviews not required". See the standing notes in `sessions/LATEST.md`.]*
 
 ---
 

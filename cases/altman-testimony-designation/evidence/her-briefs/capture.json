@@ -1,0 +1,15 @@
+{
+  "item_id": "her-briefs",
+  "title": "Docs. 166 and 167, her brief for release and her response to the defense",
+  "grade": "P1 (her filings)",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.166.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.moed.217171/gov.uscourts.moed.217171.167.0.pdf"
+  ],
+  "sha256_transcript": "a91a21cfe166904776f916b285bf3762e3d08479eb8c300947aa50a80e4458d7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 3 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 11 quoted passages matched in the named files. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

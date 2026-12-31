@@ -1,0 +1,31 @@
+{
+  "item": "google-2026",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "google-2026-post.html": {
+      "source_url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/2026-environmental-report/",
+      "description": "Google, 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0745370f1462a966a48afe91e5a4e0cb40ac8b2c88358cb84a00981dca426b0b",
+      "bytes": 462680
+    },
+    "google-2026-landing.html": {
+      "source_url": "https://sustainability.google/google-2026-environmental-report/",
+      "description": "Google, 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "38f92ee8bdf4d09056e7423de505bc11c58ab15104ee0f8beb66ed251ec908b8",
+      "bytes": 47883
+    },
+    "trellis-google.html": {
+      "source_url": "https://trellis.net/article/googles-ai-expansion-weighs-heavily-on-climate-goals/",
+      "description": "Trellis, 30 June 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "43bc23d04b0b82fc9adcd46c61a5b1739ef82dd9735509e27737046c21956e87",
+      "bytes": 150186
+    }
+  }
+}

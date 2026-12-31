@@ -1,0 +1,19 @@
+{
+  "item_id": "microsoft-reports",
+  "title": "Microsoft's 2020 pledge and its 2024 and 2026 report posts",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/",
+    "https://blogs.microsoft.com/on-the-issues/2024/05/15/microsoft-environmental-sustainability-report-2024/",
+    "https://blogs.microsoft.com/on-the-issues/?p=67696"
+  ],
+  "sha256_transcript": "2ca9b3b1885e0737f9a46014e403743995ad57d6c84883a996fec55f6f03b035",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 3 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: Microsoft's statement that the pressure was expected, and where it is, added. The originals did not change. Previous transcript hash: c277720131b097ee021fe191d18033f02a1bc37a2f05bfbb129499b7be10b6ce"
+}

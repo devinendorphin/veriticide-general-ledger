@@ -1,0 +1,15 @@
+{
+  "item_id": "covington-2018",
+  "title": "Covington v. North Carolina, memorandum opinion of 21 January 2018 (Doc. 242)",
+  "grade": "P1",
+  "track": "what followed",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Memorandum-Opinion-and-Order_Amended_1.21.18.pdf"
+  ],
+  "sha256_transcript": "e8e6872e7a0b2b5f2b36ad76090d74cb43eb72b28b499ccca450515b1fce48e7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 4 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -1,0 +1,14 @@
+{
+  "item": "appeal-notice",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "oj-c-2026-2390.pdf": {
+      "source_url": "https://media.reclaimthenet.org/documents/2026/09/sM5dEyjhCQU2.pdf",
+      "description": "Official Journal, C/2026/2390, Case T-114/26. A copy hosted by a news site; the Journal's own site returned an empty page",
+      "http_status": 200,
+      "sha256": "6a2ab9086fed63fe87f16bf0c2aca713888906affa46d0afc5f105b415b56168",
+      "bytes": 462006
+    }
+  }
+}

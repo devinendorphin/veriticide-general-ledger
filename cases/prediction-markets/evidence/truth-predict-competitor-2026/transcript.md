@@ -1,5 +1,13 @@
 # Evidence item: Trump Media's "Truth Predict" — the family competitor enters the market (2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** **The date was wrong.** Trump Media announced Truth Predict in October 2025, not on 27 May 2026. It was announced with a partner, Crypto.com. As of autumn 2026 it was still being developed. See `family-stakes`.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (the competitor node of the vertical stack), `01-evidence-matrix.md` §C,
 `06-timeline.md`.

@@ -1,0 +1,16 @@
+{
+  "item_id": "microsoft-earlier-reports",
+  "title": "Microsoft's full 2024 and 2025 environmental reports",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2024-Environmental-Sustainability-Report.pdf",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report.pdf"
+  ],
+  "sha256_transcript": "ad5c48df6a028c6074e607be175879b029a6ef1166633083ca82f4dcb87cb931",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 6 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 8 quoted passage(s) matched in the named file. The chart description was read by eye. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

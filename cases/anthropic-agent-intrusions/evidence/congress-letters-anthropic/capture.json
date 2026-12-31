@@ -1,0 +1,19 @@
+{
+  "item_id": "congress-letters-anthropic",
+  "title": "Letters from members of Congress to Anthropic, August–September 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents.pdf",
+    "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/anthropic-follow-up-letter.pdf",
+    "https://casar.house.gov/media/press-releases/casar-responds-openai-anthropic-demands-greater-transparency-about-major",
+    "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/260806_Letter_Anthropic_Security_Incidents_Final.pdf",
+    "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/09/Letter-to-AI-Companies-on-Hacking-Incidents_final.pdf"
+  ],
+  "sha256_transcript": "bf928961c3ee448a80ebb5625d853cc6386dac8a327052af39441eb90170f454",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these four sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 10 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

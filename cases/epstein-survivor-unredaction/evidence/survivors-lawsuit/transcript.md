@@ -39,3 +39,5 @@ packet's no-reproduction discipline is the minimal local answer to that reflexiv
 Sources:
 - Courthouse News, "Epstein sexual assault survivors file class action to stop spread of personal information" — https://www.courthousenews.com/epstein-sexual-assault-survivors-file-class-action-to-stop-spread-of-personal-information/
 - NBC News, "Epstein survivors sue Trump administration and Google over release of private information" — https://www.nbcnews.com/politics/justice-department/epstein-survivors-sue-trump-administration-google-release-private-info-rcna265408
+
+**Dated note, 2026-12-31.** The federal suit was filed on 26 March 2026 in the Northern District of California (No. 26-cv-02624). The United States, Google and X.AI are defendants in one action, not in parallel ones. The California-law claims are against Google and X.AI; the only claim against the United States is under the Privacy Act. On 24 November 2026 the court refused to dismiss that claim (`privacy-act-ruling`). Section B called the harassment a recoding of victims as conspirators. The people who did that were strangers, and this packet no longer attributes it to the Department.

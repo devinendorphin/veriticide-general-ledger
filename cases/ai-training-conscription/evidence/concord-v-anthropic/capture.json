@@ -1,0 +1,18 @@
+{
+  "item_id": "concord-v-anthropic",
+  "title": "*Concord Music Group v. Anthropic, Amodei and Mann*, November–December 2026",
+  "grade": "P1 for what was filed and ordered. The complaint is allegation",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.147.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.141.0.pdf",
+    "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/159-Concord-Music-Group-Inc.-et-al-v.-Anthropic-PBC-et-al-Docket-No.-5_26-cv-00880-N.D.-Cal.-Jan-28-2026-Court-Docket.pdf"
+  ],
+  "sha256_transcript": "fb877519bc0a935cab97075b3e32bedd7c5c770d47fb42ecb19d5ab8ea89c1d4",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these six sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 7 quoted passage(s) matched in the named file. The page 24 quotes were read by eye from the page image. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: Mr. Mann's answer has been found and is held by itself. The originals did not change. Previous transcript hash: 13ab916018ca46a7884092c19acbdddaee06a020622dc7c521476d5e37bb07ab"
+}

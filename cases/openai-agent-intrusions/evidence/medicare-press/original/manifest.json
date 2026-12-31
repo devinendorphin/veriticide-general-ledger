@@ -1,0 +1,47 @@
+{
+  "item": "medicare-press",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "sbs.html": {
+      "source_url": "https://www.sbs.com.au/news/article/openai-agent-hacked-medicare-albanese-reveals/qas79d9ta",
+      "description": "SBS News, 24 September 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "bc88386490ab6484295a0953716d59f6ea972ef0cfc0ad788b99599bdd8abb2f",
+      "bytes": 534541
+    },
+    "itnews.html": {
+      "source_url": "https://www.itnews.com.au/news/australian-medicare-data-portal-infiltrated-by-openai-agent-629149",
+      "description": "iTnews, 24 September 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c354d5d28128ec464aac54fa26ffca1d5a0e4aed3b2defa43397903b36733ba4",
+      "bytes": 113122
+    },
+    "kuow-npr.html": {
+      "source_url": "https://www.kuow.org/npr-news/2026-09-23/openais-breach-of-australian-health-department-website-prompts-rebuke",
+      "description": "NPR/AP via KUOW",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "b9a1f7f62894f8faf259fa023acce3e608853be5d7587fc728f2590452208e36",
+      "bytes": 155923
+    },
+    "canberratimes-who-knew.html": {
+      "source_url": "https://www.canberratimes.com.au/story/9356609/who-knew-what-and-when-about-openais-medicare-hack/",
+      "description": "Canberra Times / AAP timeline",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c627c6fc636334d1775c78b8169e9972efbd7b11c5948304950a2c522104520b",
+      "bytes": 324597
+    },
+    "mediaweek.html": {
+      "source_url": "https://www.mediaweek.com.au/ai-2/medicare-portal-breached-by-openai-agent",
+      "description": "Mediaweek, 23 September 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d63d9349942ebb0ba785d759d40aec03e702d198382c0659932bd3516b1134f9",
+      "bytes": 191074
+    }
+  }
+}

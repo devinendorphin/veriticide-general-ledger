@@ -6,14 +6,16 @@
   "captured_at": "2026-06-30T20:15:36.452644Z",
   "bears_date": "2025-04-09",
   "grade": "P1 (dated correspondence to the regulator)",
-  "track": "foreseeability \u2014 SELC et al. to SCHD (2025-04-09)",
+  "track": "foreseeability — SELC et al. to SCHD (2025-04-09)",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "6646a4be5120f438c9f31581514693853f06117cb969982137ebe5906e5c0cff",
+  "sha256_transcript": "27281de802d6aee55569e56944e45ceed0ac08937cbcc0ec2c1941c61207f2db",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s); off-platform backup OPEN.",
   "notes": "Second dated notice to the regulator re: new turbines.",
   "promoted_at": "2026-06-30T20:15:36.452644Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 6646a4be5120f438c9f31581514693853f06117cb969982137ebe5906e5c0cff",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the lawyers' account of when the turbines first ran, and what the county told them in November 2024, added. The originals did not change. Previous transcript hash: d6ff85ce287ac08a5b1bed248d6d7d8728170ca555a73e7679175d033f762404"
 }

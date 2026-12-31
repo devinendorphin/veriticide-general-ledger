@@ -1,0 +1,100 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 13,
+  "custody_states": {
+    "VERIFIED": 13
+  },
+  "items": [
+    {
+      "item_id": "pacing-moment-incident-primaries-2026-12-29",
+      "path": "../../../docs/evidence/pacing-moment-incident-primaries-2026-12-29",
+      "held": "shared",
+      "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-comparison",
+      "path": "anthropic-comparison",
+      "held": "this packet",
+      "grade": "P1 for Anthropic's co-founder and its policies; P2 for a former employee",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "california-v-openai",
+      "path": "california-v-openai",
+      "held": "this packet",
+      "grade": "P1 for what was filed and agreed. The complaint is allegation. NBC is S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "critical-level-2026",
+      "path": "critical-level-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "critics-subpoenas",
+      "path": "critics-subpoenas",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "leaving-agreements",
+      "path": "leaving-agreements",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-on-law-2026",
+      "path": "openai-on-law-2026",
+      "held": "this packet",
+      "grade": "P1 for OpenAI; S1 for Transformer and Reuters",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "pledge-afterwards",
+      "path": "pledge-afterwards",
+      "held": "this packet",
+      "grade": "P1 for OpenAI's pages; S1 for the New Yorker",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-framework",
+      "path": "preparedness-framework",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-recruiting-2026",
+      "path": "preparedness-recruiting-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-team",
+      "path": "preparedness-team",
+      "held": "this packet",
+      "grade": "P1 for OpenAI; S1 for The Next Web, relaying the *Financial Times*",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "regulation-record",
+      "path": "regulation-record",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "superalignment-pledge",
+      "path": "superalignment-pledge",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

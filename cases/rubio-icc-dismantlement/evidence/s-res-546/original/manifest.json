@@ -1,0 +1,14 @@
+{
+  "item": "s-res-546",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "sres546.html": {
+      "source_url": "https://www.congress.gov/117/bills/sres546/BILLS-117sres546ats.htm",
+      "description": "S. Res. 546, agreed to in the Senate",
+      "http_status": 200,
+      "sha256": "7bc829d5ad3b830b1662972cd7f0795bbc96a9308bdf963916871be67a86369e",
+      "bytes": 10946
+    }
+  }
+}

@@ -8,10 +8,13 @@
   "grade": "S1 + embedded P1 (CFTC notice / Federal Register 2026-05105)",
   "track": "II(2)(d) — the apex act (permissive-posture foreclosure of the protective wall) + II(3)(d)",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "41092ce332abbb7db41565a611ee7866f7fcad28df72c7f4c4aedc1a37fa4f9c",
+  "sha256_transcript": "d05e062fa6bd7ecc3fd0e77510630046f8205441693fc4e0d1ac2238bbae50a2",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote. Capture the CFTC notice and Federal Register entry 2026-05105 directly as the underlying P1.",
-  "notes": "Selig (sole commissioner) withdrew the 2024 proposed ban on political/sports event contracts; Jun 10 2026 NPRM frames when gaming/war/terrorism/assassination/unlawful contracts are 'contrary to the public interest' under the CEA. Permissive posture maintained AFTER the Venezuela bet = the knowing-the-grave-risk artifact."
+  "notes": "Selig (sole commissioner) withdrew the 2024 proposed ban on political/sports event contracts; Jun 10 2026 NPRM frames when gaming/war/terrorism/assassination/unlawful contracts are 'contrary to the public interest' under the CEA. Permissive posture maintained AFTER the Venezuela bet = the knowing-the-grave-risk artifact.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 41092ce332abbb7db41565a611ee7866f7fcad28df72c7f4c4aedc1a37fa4f9c",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 8c404d8c350baf09220c6b5d4415ff1cd056e9f03367869ff11bcb51e6cc8aa0"
 }

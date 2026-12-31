@@ -1,0 +1,16 @@
+{
+  "item_id": "contract-record",
+  "title": "The contract: ICE's reason for not seeking other bidders, and the award record on 31 December 2026",
+  "grade": "P1",
+  "track": "the instrument",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://iptp-production.s3.amazonaws.com/media/documents/2025.04.17_ICE_Limited_Sources_Justification_for_70CTD022FR0000170.pdf",
+    "https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730/"
+  ],
+  "sha256_transcript": "615f61764be3461d62f090ea2088516dfa329011558aca6df6f98ffc4bcf7f2f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 1 quoted passage(s) matched by machine in the named file(s); the passages quoted from scanned pages were read again by eye from the page images for this promotion. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

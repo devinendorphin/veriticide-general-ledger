@@ -1,0 +1,17 @@
+{
+  "item_id": "nc-statements-2017",
+  "title": "What North Carolina's legislative leaders told the federal court and their colleagues, July to September 2017",
+  "grade": "P1",
+  "track": "the statements",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.brennancenter.org/sites/default/files/legal-work/Covington_LegislativeDefendantsPositionStatement.pdf",
+    "https://www.brennancenter.org/sites/default/files/legal-work/Covington_NoticeofFiling2017Plans.pdf",
+    "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-06-Plaintiffs-Motion-for-Direction.pdf"
+  ],
+  "sha256_transcript": "89aae5af3ae68fd5434aef9a945f8288992d6239208fe0a64c779a28d585b969",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 13 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

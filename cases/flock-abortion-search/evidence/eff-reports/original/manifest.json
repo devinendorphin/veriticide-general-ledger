@@ -1,0 +1,23 @@
+{
+  "item": "eff-reports",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "eff-2025-10.html": {
+      "source_url": "https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it",
+      "description": "EFF, 7 October 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "885ca5222c45a8b9c1dff410326cc4a14bfeca38dc50e887c68a3ff8434b76fc",
+      "bytes": 82162
+    },
+    "eff-05-30.html": {
+      "source_url": "https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down",
+      "description": "EFF, 30 May 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "78518daccedfc841bf7c2df43eeeb12039f035d250741e70192eea500418056c",
+      "bytes": 67246
+    }
+  }
+}

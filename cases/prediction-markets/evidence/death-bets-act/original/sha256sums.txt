@@ -1,0 +1,2 @@
+6b6ba591b68b6371bdc1260a9fbe55b78224ce69b1ca798bd3d6019be3fda1e1  schiff-release-signed.html
+08a2c517d9c4e6d43dc40dc744cb7cedb293c3ea378c28ad9d16f7f01f2c9e20  the-block-2026-12-30.html

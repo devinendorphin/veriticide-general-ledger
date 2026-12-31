@@ -1,0 +1,58 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 7,
+  "custody_states": {
+    "VERIFIED": 7
+  },
+  "items": [
+    {
+      "item_id": "appeal-and-counsel",
+      "path": "appeal-and-counsel",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "cited-cases",
+      "path": "cited-cases",
+      "held": "this packet",
+      "grade": "P1 (court opinions)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "court-orders",
+      "path": "court-orders",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "defense-filings",
+      "path": "defense-filings",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "her-briefs",
+      "path": "her-briefs",
+      "held": "this packet",
+      "grade": "P1 (her filings)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "her-motion",
+      "path": "her-motion",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "unfiled-discovery-rules",
+      "path": "unfiled-discovery-rules",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

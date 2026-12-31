@@ -1,0 +1,23 @@
+{
+  "item_id": "us-court-opinions",
+  "title": "The court opinions on E.O. 14203, 2025–2026",
+  "grade": "P1 (court records) + P1-pleaded for the judges' complaint",
+  "track": "D / F / counter",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640571/gov.uscourts.nysd.640571.70.0.pdf",
+    "https://www.courthousenews.com/wp-content/uploads/2026/09/latest-icc-sanctions-order.pdf",
+    "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0688-48",
+    "https://storage.courtlistener.com/pdf/2026/06/15/massimiliano_cali_v._donald_trump.pdf",
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177699.pdf",
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177700.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.668333/gov.uscourts.nysd.668333.59.0.pdf",
+    "https://www.justiceinitiative.org/uploads/dd9dcd20-b90f-43a8-8c22-cb612850f919/osji-prost-et-al-v-trump-opinion-and-order-20261123.pdf",
+    "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf"
+  ],
+  "sha256_transcript": "9577b4905bc507b8a3fe24e10e46f5242379fde67fe853d0f05983600fc8c60d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 21 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

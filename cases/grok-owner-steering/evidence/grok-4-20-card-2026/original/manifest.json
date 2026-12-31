@@ -1,0 +1,14 @@
+{
+  "item": "grok-4-20-card-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "grok-4-20-card.pdf": {
+      "source_url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf",
+      "description": "Grok 4.20 System Card, xAI, 7 April 2026",
+      "http_status": 200,
+      "sha256": "ea72c27a6b04949d07c828b1dc5971688a79a780e5727eeca1985434d3262760",
+      "bytes": 244687
+    }
+  }
+}

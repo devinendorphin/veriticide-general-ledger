@@ -1,0 +1,28 @@
+{
+  "item": "medicaid-orders",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "california-v-hhs-ecf-148.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.148.0.pdf",
+      "description": "Order of 29 December 2025",
+      "http_status": 200,
+      "sha256": "3e8610fa46dd99ad3dc4d15221ae07478c5d841a4d654cc5662c1a1424a088b5",
+      "bytes": 111977
+    },
+    "california-v-hhs-ecf-171.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.171.0.pdf",
+      "description": "Order on discovery, 27 May 2026",
+      "http_status": 200,
+      "sha256": "3af966ae4facfd3187da3f0bea6a84a53b9f8e0f7312576878dd700f3436fb87",
+      "bytes": 122288
+    },
+    "california-v-hhs-ecf-196.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.196.0.pdf",
+      "description": "Order of 8 September 2026",
+      "http_status": 200,
+      "sha256": "a5c5bf9d8b996738a8a808e3cd8c287fd7edeb0a2478dd0f448bff051b1d9a47",
+      "bytes": 149614
+    }
+  }
+}

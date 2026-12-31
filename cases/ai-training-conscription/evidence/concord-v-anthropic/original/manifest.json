@@ -1,0 +1,23 @@
+[
+  {
+    "file": "concord-147-third-amended-complaint.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.147.0.pdf",
+    "sha256": "09c9e640b3349e6c1aebab02e15cd3dcbb8297fbceea7aa1f175a0faf3e1233b",
+    "bytes": 1459634,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "concord-141-order.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.463362/gov.uscourts.cand.463362.141.0.pdf",
+    "sha256": "08790810032e996fb0f1bd4c9ab50ada181482beabdc4a0711b804a1a9516e2b",
+    "bytes": 161447,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "concord-159-opposition-to-sealing.pdf",
+    "source_url": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/159-Concord-Music-Group-Inc.-et-al-v.-Anthropic-PBC-et-al-Docket-No.-5_26-cv-00880-N.D.-Cal.-Jan-28-2026-Court-Docket.pdf",
+    "sha256": "b9c2176e97d94ed4a0f1a722a79f497510e4ad2f9dcc6ff0f911b5d4bfb11302",
+    "bytes": 213536,
+    "captured_at": "2026-12-30"
+  }
+]

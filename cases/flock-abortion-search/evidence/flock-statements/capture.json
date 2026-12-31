@@ -1,0 +1,18 @@
+{
+  "item_id": "flock-statements",
+  "title": "Flock Safety's statement of 19 June 2025 and its announced changes",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://haveibeenflocked.com/blog/the-platform/flock-blog-statement-network-sharing.pdf",
+    "https://www.flocksafety.com/blog/ensuring-local-compliance"
+  ],
+  "sha256_transcript": "4080a9532bcaec46b700a8b33dbe640b5407eb5915e57146c0c5ef30556aa2ae",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 3 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: what the Illinois check was, and when search terms began to be blocked, added. The originals did not change. Previous transcript hash: e36d649fb3070ccfc0890456d790211e6d235068d0da78c35ca47894702fcc60"
+}

@@ -1,0 +1,28 @@
+{
+  "item": "after-callais",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "lls-louisiana.html": {
+      "source_url": "https://redistricting.lls.edu/state/louisiana/",
+      "description": "Loyola Law School, All About Redistricting: Louisiana",
+      "http_status": 200,
+      "sha256": "0d54056b52dfe659b7eb6fc33534a5278ee87726cc3a7aaf6d7e441bb320b0be",
+      "bytes": 192611
+    },
+    "lls-tennessee.html": {
+      "source_url": "https://redistricting.lls.edu/state/tennessee/",
+      "description": "Loyola Law School, All About Redistricting: Tennessee",
+      "http_status": 200,
+      "sha256": "e092715fcbf9383f05e87e2a3a520818cbf22488c71dcbceb928b1ec2164c2b7",
+      "bytes": 157302
+    },
+    "scotusblog-2026-12-alabama.html": {
+      "source_url": "https://scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/",
+      "description": "SCOTUSblog on the Alabama order of December 2026",
+      "http_status": 200,
+      "sha256": "5f80beb28d22f8f27820fd049d57c8c40b59b787ad608197c2946406f904cb6e",
+      "bytes": 461046
+    }
+  }
+}

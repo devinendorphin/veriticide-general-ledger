@@ -1,0 +1,21 @@
+{
+  "item": "doj-letter-and-protocol-2026-01",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doj-review-protocol-2026-01-04.pdf": {
+      "source_url": "https://www.justice.gov/media/1426281/dl",
+      "description": "Memorandum, Office of the Deputy Attorney General: Attorney Review Protocol for Epstein Files, 9 pages",
+      "http_status": 200,
+      "sha256": "eff4797fa8485116c82948d7d73dea83fd5914451db275a9f05d75d340d3c2e4",
+      "bytes": 423826
+    },
+    "doj-letter-congress-2026-01-30.pdf": {
+      "source_url": "https://www.justice.gov/letter-to-congress.pdf",
+      "description": "Letter on production of Department materials, 6 pages. Signed by Todd Blanche; the name of Pamela Bondi is printed above and not signed",
+      "http_status": 200,
+      "sha256": "40e4fd583cd30e927da99ccf822abb1196408243e053034a314fdcbc08b05206",
+      "bytes": 272836
+    }
+  }
+}

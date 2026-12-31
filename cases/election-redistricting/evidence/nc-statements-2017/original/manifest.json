@@ -1,0 +1,28 @@
+{
+  "item": "nc-statements-2017",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "covington-ecf-161.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/Covington_LegislativeDefendantsPositionStatement.pdf",
+      "description": "Legislative defendants' position statement, 6 July 2017, Covington v. North Carolina, M.D.N.C. 1:15-cv-399, Doc. 161",
+      "http_status": 200,
+      "sha256": "2bf99d5a61faa3ba4ac4d7746d73f892671fdd345a382976cf0a897a101ef29e",
+      "bytes": 114700
+    },
+    "covington-ecf-184.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/Covington_NoticeofFiling2017Plans.pdf",
+      "description": "Legislative defendants' notice of filing, 7 September 2017, Doc. 184",
+      "http_status": 200,
+      "sha256": "f29fbcf1d757298b3660f015b26c33936ff3ab6f579d0073d84e95cb928c5868",
+      "bytes": 193745
+    },
+    "common-cause-motion-2019-06-06.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-06-Plaintiffs-Motion-for-Direction.pdf",
+      "description": "Plaintiffs' motion of 6 June 2019 with counsel's letter of 5 June, which quotes the 2017 hearings and Doc. 192",
+      "http_status": 200,
+      "sha256": "7124c79a4e0ac9b9a6fb5efebb119fd83b8aafa11ad08915777a116c55c3b11c",
+      "bytes": 6578326
+    }
+  }
+}

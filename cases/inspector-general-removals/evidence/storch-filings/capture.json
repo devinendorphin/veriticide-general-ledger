@@ -1,0 +1,22 @@
+{
+  "item_id": "storch-filings",
+  "title": "Storch v. Hegseth: complaint, press transcript and the 2026 filings",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://iptp-production.s3.amazonaws.com/media/documents/2025.02.12_Complaint_-_Storch_v._Hegseth.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.14.5.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.59.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.61.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.65.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.66.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.66.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.68.0.pdf"
+  ],
+  "sha256_transcript": "2535f87f5815fb978ff17b44f0d637144d7ccf9c8d55a6a765e6dda9360cc13f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"promote the evidence sets to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: every file in the read-back copy opens as the named document, and the 20 quoted passage(s) were matched in the named file. One file, storch-14-5-press-gaggle.pdf, is an image: its three passages were read by eye and typed. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

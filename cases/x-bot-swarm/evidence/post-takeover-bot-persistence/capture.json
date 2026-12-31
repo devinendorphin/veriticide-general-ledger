@@ -6,14 +6,17 @@
   "captured_at": "2026-06-28T00:00:00Z",
   "bears_date": "2023-01-01",
   "grade": "S1/S2 (reputable secondary + academic)",
-  "track": "legibility \u2014 no observable cessation",
+  "track": "legibility — no observable cessation",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "2c9bbc50a57ce353e99478478e8a63914e2d7230467ceec103279a5e7866f3c4",
+  "sha256_transcript": "dfc11811f42a1ae270d10518732f81a03b679ca9397667bc1e10ab0c888530b0",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 9 artifact(s) in original/ (manifest.json). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "Persistence corpus: CHEQ invalid-traffic 2023; ScienceDirect 'agree to disagree about Twitter's bot problem'; Cybernews. Corpus-level, not a single platform-wide metric. Approximate bears_date.",
   "promoted_at": "2026-06-28T23:55:15.203978Z",
-  "custody_reconciled": "2026-07-02: re-captured open-egress but held at HASHED-PENDING-BACKUP \u2014 cybernews returned an interstitial and sciencedirect a shell (only the Chromium PDF renders are real), and there is no Internet-Archive snapshot yet. Not tribunal-grade."
+  "custody_reconciled": "2026-07-02: re-captured open-egress but held at HASHED-PENDING-BACKUP — cybernews returned an interstitial and sciencedirect a shell (only the Chromium PDF renders are real), and there is no Internet-Archive snapshot yet. Not tribunal-grade.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 2c9bbc50a57ce353e99478478e8a63914e2d7230467ceec103279a5e7866f3c4",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 8915126cd7b9aaaffd15bacf3c3ce0a7d44e3e6bd254bc06983725a66b5c8cc4"
 }

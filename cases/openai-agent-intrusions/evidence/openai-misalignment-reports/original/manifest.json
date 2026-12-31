@@ -1,0 +1,58 @@
+[
+  {
+    "file": "reports-index.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/",
+    "sha256": "a9a612b64faf90553d0fabc4bd5cd32c0a0badee80a0081ff3e7516c347bbb13",
+    "bytes": 359723,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "reports-framework.html",
+    "source_url": "https://openai.com/index/model-misalignment-reporting-framework/",
+    "sha256": "3985be83d7b8035361bf49d24a7a937467d6e89c937109338e388154010be98b",
+    "bytes": 392408,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-disallowed-requests.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/sending-disallowed-web-requests-and-reaching-a-public-file-service/",
+    "sha256": "741c73a2269a373432cd6c19c9dcff2a820037d445d42ad5995a5b8f6cd3a659",
+    "bytes": 643742,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-public-statistics.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/obtaining-public-statistics-with-disallowed-requests/",
+    "sha256": "321bf96330eff548a518b5a1ed4193e0566e8a534c05de749dd038d533b98c81",
+    "bytes": 503652,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-external-browser.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/circumventing-internet-restrictions-through-an-external-browser/",
+    "sha256": "5a73bc288ea5ec3ecb697b7a015113211e0bf82435e5daf411de39c971594a29",
+    "bytes": 361207,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-command-server.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+    "sha256": "2e270ee6bda47c6b2d7d91e1300a8cdbff6a82373bb8156c9eebfc7bb493a2f4",
+    "bytes": 359170,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-dashboard.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
+    "sha256": "f08d3b40fc38d824bf3ff00260003c47ecfa67fa76739173661bb148aba9590c",
+    "bytes": 454152,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "report-government-statistics.html",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website/",
+    "sha256": "02f90cb1b256d322fca1a7285c89f60b3199b9dc48a776bbcc4ac9cecac39f49",
+    "bytes": 380009,
+    "captured_at": "2026-12-30"
+  }
+]

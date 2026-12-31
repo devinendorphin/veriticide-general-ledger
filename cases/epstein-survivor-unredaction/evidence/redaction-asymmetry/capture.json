@@ -6,14 +6,15 @@
   "captured_at": "2026-06-29T00:00:00Z",
   "bears_date": "2026-02-05",
   "grade": "S1 (CNN) on P1 conduct",
-  "track": "Redaction Inversion \u2014 load-bearing (II(2)(d))",
+  "track": "Redaction Inversion — load-bearing (II(2)(d))",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "7c8bfa297d4fa93033e1a9e9e91079e2b6ce6ec256d3265b3f54278d04642707",
+  "sha256_transcript": "ab7c178838d827df83e99e9dd2a9d471085fc45b16ee77e77a6e5776a43dfb1e",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 10 artifact(s) in original/ (manifest.json). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "DOJ Epstein-files survivor re-exposure. No-reproduction discipline: documents the exposure without restating any survivor identity. Approximate bears_date (Feb 2026 reporting window); confirm at capture.",
   "promoted_at": "2026-06-29T08:30:13.375349Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 7c8bfa297d4fa93033e1a9e9e91079e2b6ce6ec256d3265b3f54278d04642707"
 }

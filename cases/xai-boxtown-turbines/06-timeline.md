@@ -1,24 +1,32 @@
-# 06 — TIMELINE
+# TIMELINE
 
-*Chronology of the documented record, corrected against P1 originals captured 2026-06-30 (the appeal
-filing, the dated SCHD letters, the board ruling, the 2026 court action). Dates from P1/S1 sources in
-`02`/`evidence`. Where a date is approximate or single-sourced it is marked (~).*
-
-| Date | Event | Source grade |
+| Date | What happened | Item |
 |---|---|---|
-| **2024-06 (~)** | CTC Property LLC (xAI affiliate) begins installing/operating gas turbines in Southwest Memphis **without any air permit** (per the appeal filing) | P1 (`permit-appeal-p1`) |
-| **2024-08-26** | Letter to Shelby County Health Department: xAI **operating without permits** — earliest dated written notice to the regulator | P1 (`selc-letter-2024-08`) |
-| **2025-01 (~)** | xAI files minor-source air-permit application; **EPA confirms** large methane gas turbines like these **require construction/air permits** (reported) | S1 / P1-reported (`epa-action`) |
-| **2025-04-09** | SELC et al. letter to SCHD re: xAI's **new turbines** — second dated notice | P1 (`selc-letter-2025-04`) |
-| **2025-05** | Mayor Young: **12 of remaining 20** turbines removed, rest to follow ("timeline unclear") | P1/S1 (`turbine-survey`) |
-| **2025-06-10 (~)** | Groups **petition EPA** to act as Memphis ozone exceeds the national standard | S1 |
-| **peak (pre-permit)** | Instrument peaks at **35 turbines / >420 MW** — "larger than some TVA power plants"; potential **~1,000–2,508 tpy NOₓ** (1,000–2,100 per the filing; 2,508 per SELC) — **largest/among-largest NOₓ source in Memphis/Shelby County** | P1 (`permit-appeal-p1`) + ADV (`turbine-survey`) |
-| **2025-07-02** | SCHD issues **Air Permit No. 01156-01PC** to CTC Property LLC: **15** turbines, **300 MW**, "backup only," **110 hrs/yr** cap, 12-month rolling emission caps, monthly recordkeeping; site **3231 Paul R Lowry Road** | P1 (permit, via S1 coverage) |
-| **2025-07-15/16** | **NAACP + Young, Gifted & Green appeal** the permit + the unpermitted-turbine decisions to the Air Pollution Control Board; appeal acts as a **stay** | P1 (`permit-appeal-p1`) |
-| **2025-12-15 (~)** | After a **~7-hour hearing**, the Air Pollution Control Board **DENIES the appeal on "mootness"**; xAI presents data of "no high levels of pollution" near the communities | S1 (`board-mootness-denial`) |
-| **2026** | **NAACP asks a federal court for emergency action** to stop the pollution — recognition relocates from the administrative path to court | P1 (`epa-action`) |
-| **(open)** | EPA Region 4 CAA determination; independent ambient air-monitoring results; the SCHD permit PDF as a held P1 original | OPEN |
+| 20 Dec 2021 | The county orders a cotton gin in the same ZIP code to stop for lack of a permit | `permit-01156-01pc` |
+| Early Jun 2024 | Turbines begin to arrive. No permit | `permit-appeal-p1` |
+| Jun and Jul 2024 | Up to 18 are running, by the lawyers' account | `selc-letter-2025-04` |
+| 16 Aug 2024 | The county asks EPA for a statement on the 364-day rule | `county-epa-letters-2024` |
+| 26 Aug 2024 | SELC sends the county the exception, and counts at least 18 turbines | `selc-letter-2024-08` |
+| 30 Aug 2024 | The county passes SELC's letter to EPA | `county-epa-letters-2024` |
+| 1 Nov 2024 | EPA says that it will do a formal review, and needs facts. The county sends the letter to the lawyers | `county-epa-letters-2024`, `selc-letter-2025-04` |
+| 12 and 13 Nov 2024 | The county says that it will get the list from the company | `county-epa-letters-2024` |
+| 3 Jan 2025 | The county receives xAI's application for 15 turbines | `permit-01156-01pc` |
+| Jan to Mar 2025 | EPA staff and lawyers comment on a draft answer | `county-epa-letters-2024` |
+| 31 Mar 2025 | 35 turbines photographed from the air | `selc-letter-2025-04` |
+| Late Apr 2025 | A heat camera shows 33 hot | `turbine-counts-and-claims` |
+| May 2025 | The mayor says that turbines are being removed | `turbine-survey` |
+| 2 Jun 2025 | Date on the county's letter that leaves out the exception | `county-answers-2025-06` |
+| 9 Jun 2025 | The county tells EPA's enforcement staff that these are nonroad engines | `county-answers-2025-06` |
+| 13 and 16 Jun 2025 | The city tests the air at three places. Ozone is not tested | `air-studies-both-ways` |
+| 17 Jun 2025 | The NAACP gives xAI notice that it may sue, and explains why the exemption does not apply. No Memphis lawsuit was found | `permit-appeal-p1` |
+| 2 Jul 2025 | The permit is issued. SELC receives the county's letter | `permit-01156-01pc`, `permit-appeal-p1` |
+| 16 Jul 2025 | The appeal is filed | `permit-appeal-p1` |
+| 17 Jul 2025 | xAI says that the temporary turbines are shut down | `turbine-counts-and-claims` |
+| 8 Dec 2025 | The industry asks EPA to make portable turbines nonroad engines | `epa-rule-january-2026` |
+| 15 Dec 2025 | The board dismisses the appeal as moot, six to one | `board-hearing-december-2025` |
+| 15 Jan 2026 | EPA's final rule is published | `epa-rule-january-2026` |
+| 13 Jul 2026 | xAI quotes the county's sentence about EPA to a federal court in Mississippi | `southaven-separate-site` |
+| 15 Sep 2026 | The University of Memphis reports no significant worsening | `air-studies-both-ways` |
+| 2 Jan 2027 | The construction permit runs out | `permit-01156-01pc` |
 
-*Custody: P1 documents (`permit-appeal-p1`, `selc-letter-2024-08`, `selc-letter-2025-04`) captured
-original-form 2026-06-30; `evidence/custody-index.md` governs. The **SCHD permit PDF (01156-01PC)**
-itself was **not locatable at a public URL** and remains a step-one disclosure demand.*
+**The Mississippi plant has its own dates** in `southaven-separate-site`. They are not part of this timeline.

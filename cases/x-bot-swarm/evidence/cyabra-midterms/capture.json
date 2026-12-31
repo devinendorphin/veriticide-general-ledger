@@ -1,0 +1,15 @@
+{
+  "item_id": "cyabra-midterms",
+  "title": "Replies to candidates on X, autumn 2026",
+  "grade": "S2 (a company's own study)",
+  "track": "whether it goes on",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://cyabra.com/blog/inauthentic-accounts-crowd-midterm-candidates-replies/"
+  ],
+  "sha256_transcript": "cc0d2d1810e1b17a21730167edba22a4b9fb05214990e52ce856a40ac2463546",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

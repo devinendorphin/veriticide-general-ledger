@@ -8,10 +8,13 @@
   "grade": "P1 (DOJ charging release) + S1",
   "track": "II(2)(d) + II(3)(c) — the outcome channel made concrete; foreseeability anchor",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "951faf635dee10a9d6fdae15c25dffdb82181fc926a9df3e6b04282a9bf1e498",
+  "sha256_transcript": "69fc4a887e8652846a0e0e79d491a57ef95f3c2500677f8b292e111446be77f2",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment).",
-  "notes": "Gannon Ken Van Dyke, US Army SF master sergeant; ~$33K across ~13 Polymarket bets before Operation Absolute Resolve (Maduro capture); won ~$410K; tried to delete account. The source brainstorm's '$400K bet' corrected to a ~$410K win on ~$33K staked. Case does NOT allege the bet caused the operation."
+  "notes": "Gannon Ken Van Dyke, US Army SF master sergeant; ~$33K across ~13 Polymarket bets before Operation Absolute Resolve (Maduro capture); won ~$410K; tried to delete account. The source brainstorm's '$400K bet' corrected to a ~$410K win on ~$33K staked. Case does NOT allege the bet caused the operation.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 951faf635dee10a9d6fdae15c25dffdb82181fc926a9df3e6b04282a9bf1e498",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 71b2f02a558bdc994638fe933426918b418d5bb982fceb0453c6d2920bf04992"
 }

@@ -1,0 +1,31 @@
+{
+  "item": "microsoft-reports",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "msft-2020-pledge.html": {
+      "source_url": "https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/",
+      "description": "16 January 2020",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a9f4f3c812d5157fca6260c25782a9146fa2ce698dcab17fffc96f1810cbe8b9",
+      "bytes": 156300
+    },
+    "msft-2024-report-blog.html": {
+      "source_url": "https://blogs.microsoft.com/on-the-issues/2024/05/15/microsoft-environmental-sustainability-report-2024/",
+      "description": "May 2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "3852f38b81175556689d75b2a4a1db1ed5d86783d40448a42ac343b832646a20",
+      "bytes": 169665
+    },
+    "msft-2026-blog.html": {
+      "source_url": "https://blogs.microsoft.com/on-the-issues/?p=67696",
+      "description": "2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "d3cbcc6e491731e99fc40278b98248da796d0700514760cd94d5ee7015515884",
+      "bytes": 176102
+    }
+  }
+}

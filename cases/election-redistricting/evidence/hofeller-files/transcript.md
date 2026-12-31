@@ -21,3 +21,11 @@ population) "would be advantageous to Republicans and Non-Hispanic Whites."
 
 **Why it is here:** the effect was *computed* in private and the rationale *disavowed* in public — the
 defining conjunction of performed ignorance, with the receipts on the operator's own hard drives.
+
+**Dated note, 2026-12-31.** Checked against the study itself (nine pages, held) and the court rulings. Corrected:
+
+- **What the study was about.** It is not about a map, and not mainly about a census question. It asks what would happen if districts were made equal by counting **citizens of voting age** in place of **everyone**, tested on the Texas State House. The sentence reads: "A switch to the use of citizen voting age population as the redistricting population base for redistricting would be advantageous to Republicans and Non-Hispanic Whites." It says elsewhere that using that count is "functionally unworkable" without a citizenship question on the census.
+- **Who paid for it, and who disowned it.** This item said the effect was computed in private and "disavowed in public". The study was private work, by mutual agreement with a client. No one is shown to have computed it and then denied it. The Commerce Secretary gave a different reason for the census question, which the Supreme Court found "seems to have been contrived" (`census-question-ruling`). No court has found that the Secretary knew of the study.
+- **The Fourth Circuit** sent the case back so that the trial judge could consider the new evidence. It did not adopt the study's meaning. The question was dropped in July 2019, before any ruling.
+
+The Hofeller files that carry this case are different ones: the 2017 North Carolina drafts (`nc-court-findings`).

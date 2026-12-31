@@ -1,0 +1,42 @@
+{
+  "item": "hearing-record-2025",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "senate-appropriations-2025-05-20.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/pdf/CHRG-119shrg60279.pdf",
+      "description": "S. Hrg. 119-71, Senate Appropriations subcommittee, 20 May 2025",
+      "http_status": 200,
+      "sha256": "7c774f0ac9e2907b6c6e6aa290396223515fa5fedfa9d69eceabfbf9bb0854a3",
+      "bytes": 2589195
+    },
+    "house-foreign-affairs-2025-05-21.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61366/pdf/CHRG-119hhrg61366.pdf",
+      "description": "House Foreign Affairs, 21 May 2025, with written questions and answers",
+      "http_status": 200,
+      "sha256": "82970cf655aad856b38997d5f90524dab5605141b92def3f25dc6ff5c9660d02",
+      "bytes": 36720991
+    },
+    "house-appropriations-2025-05-21.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63272/pdf/CHRG-119hhrg63272.pdf",
+      "description": "House Appropriations subcommittee, 21 May 2025",
+      "http_status": 200,
+      "sha256": "fe34d7300225e692651551a127d51f5836c5dbdebfe3da4b082a7d3bc5449447",
+      "bytes": 17731452
+    },
+    "house-foreign-affairs-2025-07-15.pdf": {
+      "source_url": "https://www.congress.gov/119/chrg/CHRG-119hhrg63758/CHRG-119hhrg63758.pdf",
+      "description": "House Foreign Affairs, 15 July 2025, Deputy Secretary Rigas",
+      "http_status": 200,
+      "sha256": "51b037fc3e7b22ad150d022d606431d583ba77590ae488c9b727754d4d11aa12",
+      "bytes": 13629903
+    },
+    "meeks-october-2025.html": {
+      "source_url": "https://democrats-foreignaffairs.house.gov/2025/10/meeks-again-demands-answers-from-secretary-rubio-over-false-claim-that-his-foreign-aid-cuts-caused-no-deaths",
+      "description": "Letter of October 2025, as published",
+      "http_status": 200,
+      "sha256": "6abd0bf5137776c08c84c84426767a488259ac47e1b72c116b67d765d01fe1d7",
+      "bytes": 147535
+    }
+  }
+}

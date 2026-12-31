@@ -1,0 +1,16 @@
+{
+  "item_id": "hhs-review-2025",
+  "title": "HHS review, Treatment for Pediatric Gender Dysphoria",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://opa.hhs.gov/sites/default/files/2025-11/gender-dysphoria-report.pdf"
+  ],
+  "sha256_transcript": "711af0bb5888637ced10b80d4d1146d247c5e2f8f48e7f5b8f79550368ac41c1",
+  "note": "Held as counter-evidence.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

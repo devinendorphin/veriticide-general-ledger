@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "anthropic-rsp-pause-removal-originals-2026-12-30.zip",
+  "sha256": "bdd5f266798227c174ac0ebdfdc61c984d30e0ff98aad1a0506d65dee9132952",
+  "bytes": 193178,
+  "files_in_archive": 9,
+  "drive_file_id": "1nD39fAPkrmCKjJAzhIETdtlwtv6TdrD7",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

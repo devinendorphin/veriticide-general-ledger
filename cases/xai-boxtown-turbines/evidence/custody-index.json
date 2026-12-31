@@ -1,19 +1,46 @@
 {
-  "generated": "2026-07-02",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 11,
+  "item_count": 20,
   "custody_states": {
-    "VERIFIED": 9,
+    "VERIFIED": 18,
     "HASHED-PENDING-BACKUP": 2
   },
   "items": [
+    {
+      "item_id": "air-studies-both-ways",
+      "grade": "S1",
+      "custody_state": "VERIFIED",
+      "track": "harm not shown",
+      "source_url": [
+        "https://memphistn.gov/wp-content/uploads/2026/09/PZ-xAI-impacts-on-air-quality-in-Southwest-Memphis_Memphis-City-Council.pdf",
+        "https://www.space.com/astronomy/earth/air-quality-analysis-reveals-minimal-changes-after-xai-data-center-opens-in-pollution-burdened-memphis-neighborhood",
+        "https://time.com/7308925/elon-musk-memphis-ai-data-center/",
+        "https://mlk50.com/2025/07/03/flawed-air-quality-test-leaves-community-twisting-in-the-wind/",
+        "https://techcrunch.com/2025/06/25/air-quality-tests-around-xais-memphis-data-center-raise-questions/",
+        "https://mlk50.com/2026/06/09/southwest-memphis-air-monitors-reveal-no-relief-from-elevated-pollution-researchers-find/"
+      ],
+      "sha256_transcript": "7a1a96174971b19d4ab88549d1c61cca991c3c4d369e4a8bd20d3d7356fe752e"
+    },
     {
       "item_id": "appeal-challenge",
       "grade": "P1 (appeal filing) + S1 (coverage)",
       "custody_state": "VERIFIED",
       "track": "RECOGNITION-LIVE \u2014 stay-triggering appeal (the Tier-4 falsifier)",
       "source_url": "https://www.cnbc.com/2025/07/16/musks-xai-permits-challenged-by-naacp-environmental-groups-memphis.html",
-      "sha256_transcript": "d4c0545023162dbd57cadeacfd85be6e2bc1a09cb4f31eb9aca8159c216e6aeb"
+      "sha256_transcript": "39cdf16045e118e2fc839e0d593052d3eca93e07663e9d4e59bfc48513d3838a"
+    },
+    {
+      "item_id": "board-hearing-december-2025",
+      "grade": "S1",
+      "custody_state": "VERIFIED",
+      "track": "no ruling on the law",
+      "source_url": [
+        "https://tri-statedefender.com/xai-permit-upheld-after-intense-shelby-county-air-pollution-control-board-hearing/12/19/",
+        "https://www.memphisflyer.com/xai-permit-appeal-dismissed/",
+        "https://www.selc.org/news/inside-memphis-fight-against-xai/"
+      ],
+      "sha256_transcript": "f47ff67192015c9677ed5b2d25ad17f493605437ee1fc913266d71279be0fd4c"
     },
     {
       "item_id": "board-mootness-denial",
@@ -21,7 +48,7 @@
       "custody_state": "VERIFIED",
       "track": "disposition \u2014 board denied appeal on mootness (~2025-12-15)",
       "source_url": "https://www.actionnews5.com/2025/12/16/shelby-co-air-pollution-control-board-denies-appeal-over-xais-turbine-use-citing-mootness/",
-      "sha256_transcript": "3e3f1288dc06092bc215a12571ba5057d3570205fe3d678e7bdc860fa78413f3"
+      "sha256_transcript": "020d8870ec1f9ca3e9cca49854b9ceb481208b4705ede939c0ae8367c9440389"
     },
     {
       "item_id": "chamber-defense",
@@ -29,7 +56,32 @@
       "custody_state": "VERIFIED",
       "track": "COUNTER-REGISTER \u2014 benefit reframe (Move 6) + 'everyone runs backup' CONTROL",
       "source_url": "https://memphischamber.com/economic-development/xai/",
-      "sha256_transcript": "62bac7a167c44cc1ea08172645ecbc0734caf1b4ce93633887391777d130bc62"
+      "sha256_transcript": "2dd5202481cb13ec5a023ee029ffe798b797f81f0ea39d34c13ade82adfc1966"
+    },
+    {
+      "item_id": "county-answers-2025-06",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "what the officials said",
+      "source_url": [
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-response-to-selc-comments-2025-06-02.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-nonroad-2025-06-09.pdf"
+      ],
+      "sha256_transcript": "a95516ab185ab74ae1185d5de338027e7f68d9bb769ccecd9ec17e25b7ce5f9e"
+    },
+    {
+      "item_id": "county-epa-letters-2024",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "what the officials knew",
+      "source_url": [
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-16.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-2024-08-30-with-selc-letter.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.7.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-and-shelby-county-emails-generator-list-2024-11.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-draft-response-comment-notifications-2025-01-to-03.pdf"
+      ],
+      "sha256_transcript": "621284cb571b2cef857b8f494c58d1f75bc7af9b559f4f655b2feffe7be723a6"
     },
     {
       "item_id": "ej-harm",
@@ -37,7 +89,7 @@
       "custody_state": "VERIFIED",
       "track": "protected population + harm pathway \u2014 Boxtown, non-attainment, asthma/cancer",
       "source_url": "https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242",
-      "sha256_transcript": "5391caeb8cbe1f9b63f55edafb255ca6bb5a6ecf550206b8d187584750bf607c"
+      "sha256_transcript": "341ebc53070c9999292342aac2de1b94ab91a365932d3a6403e1456e5fece27a"
     },
     {
       "item_id": "epa-action",
@@ -45,7 +97,42 @@
       "custody_state": "VERIFIED",
       "track": "recognition continues in court (2026); EPA context",
       "source_url": "https://earthjustice.org/press/2026/naacp-asks-court-for-emergency-action-to-stop-illegal-air-pollution-from-xais-data-center-power-plant",
-      "sha256_transcript": "bbb8410273f855fd39b6dcf95888f15108f86e0296c95364d0b660e1dfeb0d3f"
+      "sha256_transcript": "5e887955716d211d679aea840e2f37f1389b9e447d3c7690c3101d6e504d8a99"
+    },
+    {
+      "item_id": "epa-rule-january-2026",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "what the rule was",
+      "source_url": [
+        "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00677.htm",
+        "https://rachelandthecity.com/the-xai-files/records/who-told-epa/comet-petition-epa-production-2026-epa-07703.pdf"
+      ],
+      "sha256_transcript": "ee0bc9b4cb9a3209cb09a86d459aa7a01c43e46f73b078956691fe7a9d8c2222"
+    },
+    {
+      "item_id": "federal-turbine-rules",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "F",
+      "source_url": [
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=KKKK",
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=A",
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=1068&subpart=A"
+      ],
+      "sha256_transcript": "4bc7d63d240feee72cbeb908bfab6c6d872eef1dd81e25438dcc696f3d518cf5"
+    },
+    {
+      "item_id": "permit-01156-01pc",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "the permit",
+      "source_url": [
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-air-permit-01156-01pc-2025-07-02.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-permit-evaluation-01156-01pc-2025-02.pdf",
+        "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-planters-gin-cease-order-2021-12-20.pdf"
+      ],
+      "sha256_transcript": "e263ad73938e51877bdbbeaf44f476ddec5d9e28d249c0b47047968fb159738b"
     },
     {
       "item_id": "permit-appeal-p1",
@@ -53,7 +140,7 @@
       "custody_state": "VERIFIED",
       "track": "authorization/recognition \u2014 the P1 appeal document",
       "source_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/NAACP-and-YGGs-xAI-Air-Permit-Appeal-7-15-2025.pdf",
-      "sha256_transcript": "d7a8cec0a895e3e235a57e9221213d90224196c4d341a5029d778e0abd523157"
+      "sha256_transcript": "c1224e8afe08f6a238d2d6e8dfbcc51c869358bf8d5ad65b7e2d6ad21e212018"
     },
     {
       "item_id": "permit-grant",
@@ -61,7 +148,7 @@
       "custody_state": "VERIFIED",
       "track": "authorization \u2014 SCHD permit, 15 turbines, 2025-07-02",
       "source_url": "https://www.cnbc.com/2025/07/03/musks-xai-gets-permit-for-turbines-to-power-supercomputer-in-memphis.html",
-      "sha256_transcript": "1a88239a8434f6769cf2f6ba8ef5c91f11378db886dd0b3d94fa2e6c8eb44161"
+      "sha256_transcript": "cbf8eb2749a108c988bf100e270d9f6e522f9dcee89d9e6402a8ddb812c13dfc"
     },
     {
       "item_id": "selc-letter-2024-08",
@@ -69,7 +156,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "foreseeability \u2014 early notice to SCHD (2024-08-26)",
       "source_url": "https://interactive.localmemphis.com/pdfs/2024-08-26-Letter-to-SCHD-re-xAI-operating-without-permits.pdf",
-      "sha256_transcript": "2fed26c719074d1e2e712fce5e625ea91694a2c89dd10bffb3e7e1140ed503bd"
+      "sha256_transcript": "4aed56c6e35a0ea64bc0e1394ddd8db950f456b7e6e0457618a096553adbe74c"
     },
     {
       "item_id": "selc-letter-2025-04",
@@ -77,7 +164,34 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "foreseeability \u2014 SELC et al. to SCHD (2025-04-09)",
       "source_url": "https://interactive.localmemphis.com/pdfs/2025-04-09_Letter_from_SELC_et_al._to_SCHD_re_xAI's_New_Turbines.pdf",
-      "sha256_transcript": "6646a4be5120f438c9f31581514693853f06117cb969982137ebe5906e5c0cff"
+      "sha256_transcript": "27281de802d6aee55569e56944e45ceed0ac08937cbcc0ec2c1941c61207f2db"
+    },
+    {
+      "item_id": "southaven-separate-site",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "kept apart from this case",
+      "source_url": [
+        "https://naacp.org/sites/default/files/documents/1%20-%20Complaint.pdf",
+        "https://www.selc.org/wp-content/uploads/2026/10/135-Opinion-and-Order.pdf",
+        "https://www.localmemphis.com/article/news/local/judge-denies-xais-motion-to-dismiss-naacps-lawsuit-against-use-of-temporary-gas-turbines-at-southaven-plant/522-ce936e55-ca33-4743-a725-b95c7ea27422",
+        "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.0.pdf"
+      ],
+      "sha256_transcript": "4f9fe26785f7c72036d3c947f15248fa9e1459ac7ba5a03b9df1d1bcfd58ebac"
+    },
+    {
+      "item_id": "turbine-counts-and-claims",
+      "grade": "S1",
+      "custody_state": "VERIFIED",
+      "track": "public statements",
+      "source_url": [
+        "https://www.eenews.net/articles/elon-musks-xai-in-memphis-35-gas-turbines-no-air-pollution-permits/",
+        "https://www.techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis/",
+        "https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging",
+        "https://www.memphisflyer.com/xai-responds-to-selcs-permit-appeal/",
+        "https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242"
+      ],
+      "sha256_transcript": "36a94a9d262ce118082162d599997560e0b14a1a163dbcc9da6459c70ea622f7"
     },
     {
       "item_id": "turbine-survey",
@@ -85,7 +199,7 @@
       "custody_state": "VERIFIED",
       "track": "instrument scale \u2014 'dozens'; count CONTESTED; May removals (CONTROL)",
       "source_url": "https://www.cnn.com/2025/05/19/climate/xai-musk-memphis-turbines-pollution",
-      "sha256_transcript": "5077718929aa6f3494930e88389e04219228734a385987df39f1065b2ed5c026"
+      "sha256_transcript": "501ce2e9b55363bd4fd63954d3b98f6cb3297f024fe6006cf70b5164362fa482"
     },
     {
       "item_id": "unpermitted-operation",
@@ -93,7 +207,7 @@
       "custody_state": "VERIFIED",
       "track": "predicate / instrument \u2014 unpermitted operation + 'nonroad' exemption frame",
       "source_url": "https://insideclimatenews.org/news/17072025/elon-musk-xai-data-center-gas-turbines-memphis/",
-      "sha256_transcript": "87372c314bf66722dfc9241e2092ac98e1d43b580d03d379cddbd6f9b301945c"
+      "sha256_transcript": "5c0e6ee35263bc19721c26a3e7931996c78ef206da051199894aacf01e2d684e"
     }
   ]
 }

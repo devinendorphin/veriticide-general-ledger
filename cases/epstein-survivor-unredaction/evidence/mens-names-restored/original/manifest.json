@@ -1,0 +1,21 @@
+{
+  "item": "mens-names-restored",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "cbs-six-men.html": {
+      "source_url": "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/",
+      "description": "CBS News, Feb 2026",
+      "http_status": 200,
+      "sha256": "205fe9e305d69d90c9e763009aa8f28e687364c888f0f97fc0049fc31bfbf07b",
+      "bytes": 651385
+    },
+    "cnn-2026-02-10.html": {
+      "source_url": "https://edition.cnn.com/2026/02/10/politics/epstein-files-unredacted-names",
+      "description": "CNN, 10 Feb 2026",
+      "http_status": 200,
+      "sha256": "c8d58bca079cb7e8488c81349b408e539c9051af76dbcc09e8dae37491d6bf94",
+      "bytes": 5089696
+    }
+  }
+}

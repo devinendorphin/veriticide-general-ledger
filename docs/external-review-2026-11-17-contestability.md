@@ -158,6 +158,8 @@ I reviewed the earliest surviving public ledger and README, the reachable `main`
 3. **xAI (Appendix B).** The Southaven order was added as a separate proceeding. The case file's
    2026 "NAACP asks a federal court for emergency action" row may conflate the two proceedings.
    That check is owed in `cases/xai-boxtown-turbines/06-timeline.md`.
+   **Done, 2026-12-31.** The review was right. The row, a figure of 2,508 tons and the line that the
+   dispute had "relocated to federal court" all belonged to Southaven. They are withdrawn.
 4. **S10731** was added to R-4 as a lead on the open question (insider speech moving into public
    authority), marked U until the text is captured.
 

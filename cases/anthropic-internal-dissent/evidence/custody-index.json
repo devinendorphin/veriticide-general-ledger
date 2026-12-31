@@ -1,0 +1,72 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 9,
+  "custody_states": {
+    "VERIFIED": 9
+  },
+  "items": [
+    {
+      "item_id": "sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "path": "../../../docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14",
+      "held": "shared",
+      "grade": "P1 as a filed artifact. Its factual content is sworn, named, on-record testimony; the declarant marks opinion and belief as such (para. 2, para. 10).",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-rsp-primaries-2026-12-17",
+      "path": "../../../docs/evidence/anthropic-rsp-primaries-2026-12-17",
+      "held": "shared",
+      "grade": "P1 (the subject's own published documents)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-response-2026-12",
+      "path": "../../../cases/anthropic-asl3-narrowing/evidence/anthropic-response-2026-12",
+      "held": "shared",
+      "grade": "S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "rsp-v3-announcement",
+      "path": "../../../cases/anthropic-rsp-pause-removal/evidence/rsp-v3-announcement",
+      "held": "shared",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-framework",
+      "path": "../../../cases/openai-safety-commitments/evidence/preparedness-framework",
+      "held": "shared",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "answers-on-record",
+      "path": "answers-on-record",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "press-2026",
+      "path": "press-2026",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "reporting-rules-2023-2026",
+      "path": "reporting-rules-2023-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "second-declaration-2026",
+      "path": "second-declaration-2026",
+      "held": "this packet",
+      "grade": "P1 as a court filing; the content is sworn first-hand testimony with opinion, P2",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

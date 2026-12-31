@@ -1,0 +1,16 @@
+{
+  "item_id": "ngo-icc-submissions",
+  "title": "What the three Palestinian organisations sent to the Court",
+  "grade": "P1 (the organisations' own releases); interested",
+  "track": "D",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.alhaq.org/advocacy/22138.html",
+    "https://reliefweb.int/report/occupied-palestinian-territory/palestinian-human-rights-organisations-submit-amicus-curiae-observations-international-criminal-court-oslo-accords-enar"
+  ],
+  "sha256_transcript": "1be493b2245c7850e61f374a89ec5237643d1938ace2442c93ee57222d5628fa",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

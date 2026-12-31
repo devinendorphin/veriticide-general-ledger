@@ -1,0 +1,14 @@
+{
+  "item": "fed-paper",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "feds-2026-010.pdf": {
+      "source_url": "https://www.federalreserve.gov/econres/feds/files/2026010pap.pdf",
+      "description": "Kalshi and the Rise of Macro Markets",
+      "http_status": 200,
+      "sha256": "a8534d16c9bad649ae90ab4de769526736b982102844020649d97918e7d7e96b",
+      "bytes": 2763166
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "item": "press-reports",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "404media.html": {
+      "source_url": "https://www.404media.co/a-texas-cop-searched-license-plate-cameras-nationwide-for-a-woman-who-got-an-abortion/",
+      "description": "404 Media",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b6421a486ca6bc87998ac6c6c388581490451efe8ca98af431914ac59c8a50c2",
+      "bytes": 53740
+    },
+    "404media-docs.html": {
+      "source_url": "https://www.404media.co/police-said-they-surveilled-woman-who-had-an-abortion-for-her-safety-court-records-show-they-considered-charging-her-with-a-crime/",
+      "description": "404 Media, on the affidavit (public part)",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e148befeaf6b112c1e90b021e3e849a0f1f627a5e78d4cdbb34ab19ffa895fb8",
+      "bytes": 53974
+    },
+    "fortune-2026-08-24.html": {
+      "source_url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+      "description": "Fortune, 24 August 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0e4a41d1e92c8b621f6e7d7102f4c37e34eb5635d3cec0076cf9f029e0db7cdf",
+      "bytes": 479751
+    }
+  }
+}

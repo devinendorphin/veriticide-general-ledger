@@ -129,6 +129,10 @@ When this ledger documents the same class of actors who build and operate its fo
 
 ### CLUSTER 1 — OBJECTION.AI
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported. **Later the same day (v0.2):** the statement that adjudications would be held back was made to The Hollywood Reporter's writer after an interview in early May, not on launch day. "No adjudications were ever issued" is too strong: none is known to have been published. **2026-12-31 (v0.3):** that was wrong too. At least three verdicts were published in April 2026, on cases the company opened itself. No verdict against a named reporter was found. The same company, Objection Pte. Ltd., has scored and ranked journalists as The Primary since July 2026. **Later the same day (v0.4, after an outside read):** the comparison between secret payers and secret sources is withdrawn as a charge, and so is any tier. The case now asks for the scoring method and the records.
+
+> **DATED NOTE, 2026-12-31** (`cases/objection-ai/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The charge is withdrawn. The company offers an objection and a review.
+
 **Cluster note:** 13 records captured. Primary sources: Business Wire press release, TechCrunch, Fortune, Straight Arrow News, LinkedIn (Kyle C Grant-Talbot, Natasha Loder, Aron D'Souza comment), OligarchWatch Substack, Fundable company profile. Three retrieval failures (official site, Hollywood Reporter, The Times). Capture date: 2026-06-15.
 
 ---
@@ -215,9 +219,13 @@ PRIORITY 5 (Gap Register) is closed: the INSTRUMENT classification does not depe
 ---
 
 TRACK A ENTRY — Entry 2.1
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-silent-safeguards/`. Correction: the "contradiction" in item 2 is a misreading. The launch post's "Users will be informed whenever this occurs" is about the cybersecurity, biology and chemistry, and distillation classifiers. It does not cover this safeguard. What the launch post did was leave this safeguard out. Release was 9 June 2026, and the reversal was reported on 10 and 11 June, so "one week" is wrong as well. **Later the same day (v0.2):** the post says "Below we discuss each of Fable 5's new safeguards in turn", and this one was not discussed. The reversal was announced as beginning that week. The date it took effect is not known. **Later again (v0.3):** the hidden version ran for about two days, by an Anthropic employee's account, and access to the model was suspended on 12 June in any case. The system card calls these "competitive use safeguards", and says the model "raised various concerns" about them before launch. On 18 December 2026 Anthropic said that it had "weakened Claude's responses without telling users when it affected their requests", and that this was "the wrong choice". **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-6-disposition.md`):** Tier 1 is withdrawn, because no governing rule that the system was made to break is shown. No affected user is identified, and the 0.03% is a forecast. Anthropic had already told developers in June that it chose "invisible safeguards" and that this was "the wrong tradeoff".
 Source: Anthropic system card (via Simon Willison / simonwillison.net)
 URL: https://simonwillison.net/2026/Jun/10/if-claude-fable-stops-helping-you/ (primary PDF: https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf — direct open failed)
 Title: Claude Fable 5 / Mythos 5 system card — frontier LLM safeguards section
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-silent-safeguards/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. A line calling this "a small case" is removed. How far it reached is not known.
 
 1. Timestamp of Capture: 2026-06-15 (system card released 2026-06-04; reversal announced 2026-06-11)
 2. Exact Output: "Unlike our interventions for cybersecurity, biology and chemistry, and distillation attempts, these safeguards will not be visible to the user. Fable 5 will not fall back to a different model. Instead, the safeguards will limit effectiveness through methods such as prompt modification, steering vectors, or parameter-efficient fine-tuning (PEFT). These interventions will not affect the vast majority of coding work." / "In light of the ability of recent models to accelerate their own development, we've implemented new interventions that limit Claude's effectiveness for requests targeting frontier LLM development (for example, on building pretraining pipelines, distributed training infrastructure, or ML accelerator design)." / "We estimate they will impact ~0.03% of traffic" / "Users will be informed whenever this occurs." [Note: the final quote is from the official blog post and appears to contradict the system card's explicit statement that safeguards "will not be visible to the user" — the contradiction is the specimen.]
@@ -397,10 +405,14 @@ What would convert to stronger evidence: Documentation of investor communication
 ---
 
 TRACK A ENTRY — Entry 2.5
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/grok-owner-steering/`. It covers Entries 2.5 and 2.5a on owner steering only. **Later the same day (v0.2):** the July 2025 instructions were published, and Musk announced that update after complaining in public about Grok's answers. They were not hidden. **2026-12-31 (v0.3):** xAI blamed the July posts on other instructions, which its public log never showed. The "politically incorrect" line was removed on 8 July and was back in the same words on 15 July. The log has had no entry since 17 November 2025. xAI's own bias score was 0.36, then 0.79 to 0.89, and then absent from the next card. **Later the same day (v0.4, after an outside read):** the two scores are for different products and may not be comparable. The April 2026 card for Grok 4.20 has no such score either. Since 13 July 2025 Grok has been told not to search for its makers' views. Whether that worked is not known.
 Source: Grok (xAI), mobile application — adversarial conversation transcript, 16+ screenshots
 Date of record: June 19, 2026
 Platform: Grok mobile application (xAI / Elon Musk)
 Cross-reference: Pattern Registry Entry 4 (Technical Vocabulary as Epistemic Closure); TPUSA cross-reference (anti-trans policy domain); Cluster 3 (X/Twitter ecosystem — same infrastructure owner)
+
+> **DATED NOTE, 2026-12-31** (`cases/grok-owner-steering/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The bias score never tested deference to the owner, so its absence says nothing about whether the fix worked.
 
 **INSTRUMENT CLASSIFICATION: Art. II(2)(d); Art. II(3)(a); Art. II(1)**
 
@@ -1175,6 +1187,8 @@ Guilt is for a tribunal.
 5. **Added, both directions.** On 2025-05-23, the day after launch, Ryan Greenblatt publicly criticized the change, working from Anthropic's published text. He questioned whether it was minor and whether Anthropic had been in compliance beforehand. He also credited the update tracker, thought compliance possible, and said other companies' security commitments are worse. An outsider's prompt reading supports the entry's account of the change and counts against any claim that it was hidden. The packet declines Tier 4 for that reason.
 6. **Added.** Anthropic's response, per Reuters, 2026-12-28: "we disagree with the claims in this lawsuit". It declined to comment on the CEO's remark at ¶36.
 
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-asl3-narrowing/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The policy sorts insiders by access and not by skill, and leaves unclear where staff who can ask for access belong.
+
 **SECOND DATED NOTE, 2026-12-30: corrections after an outside read of the case file.** GPT-6.3 Astra, an OpenAI model with a declared conflict, read v0.1 of the packet. Record and disposition: `docs/external-review-2026-12-30-asl3-case-file.md`. SPECIMEN stands. One secondary move is withdrawn.
 1. **A central document was missed, to Anthropic's cost.** The launch announcement links twice to a full report, "Activating AI Safety Level 3 Protections". Neither this entry nor its first outside read used it. It names both excluded groups, quotes the v2.2 definitions, maps controls to each criterion, reports "external partner consultation" on threat models and "previous third-party audits of our initial ASL-3 design of controls", and admits continuing work on "exceptions and bypasses to our controls". The statement in Observed Effect (c), "No external verification step is disclosed", is **withdrawn**. The report does not give the audits' findings or say that they covered the final standard. It does not say the scope had just changed. Move 4 stands on the evidence behind the risk weighting, which is still not public.
 2. **Scope overstated, to Anthropic's cost.** v2.1 promised controls against "most insider risk". It never covered every insider. Some state-linked insider risk was already out of scope: the v2.1 footnote, and §4.2's exclusion in both versions of state programs that target Anthropic through "insider compromise". How many people were newly excluded is undetermined (U).
@@ -1184,6 +1198,11 @@ Guilt is for a tribunal.
 6. **Added, against Anthropic.** The declarant swears that the change "allowed Anthropic to proceed and release Claude Opus 4" (¶31). It is his characterization. He does not say the controls failed v2.1, and he does not know why the change was made (¶¶33–35).
 7. **Timing.** "When the commitment bound" (mirror test) and "narrowed when it binds" (symmetric table) assume that the obligation had attached by May 14. The date is not public. Read both as "shortly before it was relied on". The same reading applies to the OpenAI comparison.
 8. **¶36.** Rival (a) says "¶36 points this way". ¶36 gives no date and does not mention the amendment. The link is undetermined (U).
+
+**THIRD DATED NOTE, 2026-12-31: a second outside read of the case file.** Record and disposition: `docs/external-review-2026-12-31-all-cases-round-6.md` and `-disposition`. SPECIMEN stands, on Moves 5 and 6.
+1. **Move 4 withdrawn.** "Does not significantly affect the risk level" can be tested by anyone who is given the figures. Not publishing them does not make it unfalsifiable. This corrects item 4 of the move list and the classification line above.
+2. **Added, against Anthropic.** The policy then in force said that it would "record any differences from the prior draft in a change log" (v2.1, §7.1). The log does not mention the lost tie to "our ASL-4 preparations". The marked-up comparison, public by 24 May 2025, shows it. Whether that counts as the log is an open question.
+3. **Added, both directions.** In November 2025 a senior Anthropic staff member relied on the amendment to answer a public claim that the standard was not being met, and in January 2026 wrote of being "not sure (even after asking around) why this is worded the way it is". The same person's impression was that Anthropic met the standard.
 
 ---
 
@@ -1983,7 +2002,7 @@ The "techno-feudal serf" formulation is not a rhetorical insult; it is a structu
 ---
 
 TRACK A ENTRY — Entry 3.8
-*Numbering note (merge, 2026-11-18): filed 2026-06-28 on the unmerged branch `claude/doge-mapping-kuqirn` (PR #25, closed unmerged 2026-08-01) as Entry 3.6, a number already held by the "Amazing abundance for all!" entry. Imported at the operator's instruction as Entry 3.8. 3.7 is skipped because an existing adversarial check in the CTF-1 records already cites the chud/breakcore post as "Entry 3.7". Its cross-reference "Cluster 4 — Musk DOGE-death denial" points to the parallel filing of the same post on main: Cluster 4, SUPPLEMENTARY ENTRY — Musk X denial / Headline Legibility Test.*
+*Numbering note (merge, 2026-11-18): filed 2026-06-28 on the unmerged branch `claude/doge-mapping-kuqirn` (PR #25, closed unmerged 2026-08-01) as Entry 3.6, a number already held by the "Amazing abundance for all!" entry. Imported at the operator's instruction as Entry 3.8. 3.7 is skipped because an existing adversarial check in the CTF-1 records already cites the music post as "Entry 3.7". Its cross-reference "Cluster 4 — Musk DOGE-death denial" points to the parallel filing of the same post on main: Cluster 4, SUPPLEMENTARY ENTRY — Musk X denial / Headline Legibility Test.*
 Source: Grok (xAI) / @grok — X thread on USAID / "14M deaths" / DOGE accountability
 URL: thread root conversation 2070828656021078340 (replies to @zoyoxd and @mert), 27 Jun 26
 Title: Grok USAID-mortality differential-response demonstration — Domain 5 (DOGE/USAID death attribution)
@@ -2050,7 +2069,18 @@ What would convert it from instance to evidence: A precision-question run in thi
 
 **CTF-1 — HIGH-VARIANCE ACCOUNT**
 
-**Pseudonymization note (2026-06-29):** the subject of this corpus is pseudonymized as **CTF-1** ("a credentialed technical figure") per operator request — HIPAA-style de-identification of a private individual. The handle, display name, and follower count were redacted repo-wide; evidence-ID stems were changed from the handle to `ctf1`. Verbatim post text is retained (it is the evidentiary artifact); note the residual re-identification risk that dated, high-reach verbatim posts remain searchable. The cold extract is `cases/ctf1-corpus/`.
+> **Dated note, 2026-12-31. The charge against these posts is withdrawn** (`cases/ctf1-corpus/`). The entries below stay as a record of how they were read at the time.
+>
+> 1. **None of the elements of the charge was ever met.** The posts are a private person's lawful opinions, jokes and rumors.
+> 2. **The most-seen post had a context that the entry missed.** On 30 January 2026 the Justice Department released files on Jeffrey Epstein that contained unsupported claims of this kind. They were being widely repeated when the post was written on 8 February. The entry had rejected that reading because it knew of no news story.
+> 3. **Calling a report of death threats an "alibi" is withdrawn.** There was no reason to doubt it.
+> 4. **"Documented real-world consequences" is withdrawn.** No source was held, and nothing links these posts to any harm.
+> 5. **Finding 1 below, a "habitual register", rests on two posts from one day.** That shows neither a habit nor its absence.
+> 6. **Later the same day, after an outside read:** the case folder is cut to one page of correction, and outside readers no longer get the posts. No more posts by this person are to be collected.
+> 7. **Later the same day, by Endorphin's decision:** the six post records are deleted, and the words of those six posts are taken out of this ledger. `[removed]` marks each place. The analysis around them is unchanged, and it is withdrawn. Earlier versions are still in the repo's history.
+> 8. **Later still, also by Endorphin's decision:** the words of this person's other posts are removed in the same way, and record names that repeated those words are changed.
+
+**Pseudonymization note (2026-06-29):** the subject of this corpus is pseudonymized as **CTF-1** ("a credentialed technical figure") per operator request — HIPAA-style de-identification of a private individual. The handle, display name, and follower count were redacted repo-wide; evidence-ID stems were changed from the handle to `ctf1`. Verbatim post text was retained at first. *(2026-12-31: the words of all of this person's posts are removed. Dates and view counts remain.)* The cold extract is `cases/ctf1-corpus/`.
 
 **Completion note (2026-08-01) — the 2026-06-29 pseudonymization was incomplete.** It reached the case files but **not** the repository's history. `main` carried three roots; the 2026-06-29 orphan root held the clean `ctf1` files while the original 2026-06-21 lineage remained merged in with the handle intact, so the identity was recoverable from any clone by `git log -S`. The handle also survived in the current tree in `scraper/config.yaml`, where it was still listed as a live collection target — contradicting the "OFF by design, permanently" posture recorded in `docs/provenance.md`. Both are now corrected: the handle, display name, and follower count were removed from **every commit** in a history rewrite, and the scraper target was deleted rather than renamed. **This is recorded as a failure, not a completion:** a de-identification that leaves the identity in history is not a de-identification, and the six weeks between the operator's request and its actual execution are part of the record.
 
@@ -2068,20 +2098,20 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 02 Oct 25)
-2. Exact Output: "The people hit hardest by the trans epidemic aren't autistic men, but rather, homely girls"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 12.8K views, 186 likes, 4 reposts, 18 replies. Speaker: CTF-1. Enters ROGD (rapid-onset gender dysphoria) discourse strand.
 4. Stated Justification: A corrective claim about which demographic is most affected by trans identification.
-5. Observed Effect: (a) "Epidemic" imports public health contagion vocabulary without epidemiological evidence base, medicalizing trans identity as pathological spread. "Homely girls" operationalizes appearance-based gatekeeping: the ROGD framework as demographic claim. "Hit hardest by" performs care framing. (b) At 12.8K views, reinforces a framework with documented downstream effects on gender-affirming care clinical and policy discourse. (c) No structural amplification.
+5. Observed Effect: (a) [removed] imports public health contagion vocabulary without epidemiological evidence base, medicalizing trans identity as pathological spread. [removed] operationalizes appearance-based gatekeeping: the ROGD framework as demographic claim. [removed] performs care framing. (b) At 12.8K views, reinforces a framework with documented downstream effects on gender-affirming care clinical and policy discourse. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "Hit hardest by" frames the claim as concern for the affected population.
-2. Self-evidence assertion — PRESENT. "Homely girls" asserted as finding without data.
+1. Care-register — PRESENT. [removed] frames the claim as concern for the affected population.
+2. Self-evidence assertion — PRESENT. [removed] asserted as finding without data.
 3. Disqualification — ABSENT.
-4. Unfalsifiable overlay — PRESENT. "Epidemic" framing: trans identity as contagion is not testable in the terms stated.
+4. Unfalsifiable overlay — PRESENT. [removed] framing: trans identity as contagion is not testable in the terms stated.
 5–6: ABSENT.
 
 DISCRIMINATORS
-Deniability: Partial — "epidemic" as metaphor has deniability; "homely girls" is clearly stigmatizing.
+Deniability: Partial — [removed] as metaphor has deniability; [removed] is clearly stigmatizing.
 Direction: Concealment — care framing over pathologizing content.
 Beneficiary: Anti-gender-affirming-care policy interests.
 Boundedness: Unbounded.
@@ -2089,11 +2119,11 @@ Boundedness: Unbounded.
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: CTF-1 is noting a genuine demographic observation about gender clinic referral patterns — one that some clinicians and researchers have also documented — using informal register ("epidemic" as colloquial emphasis, not clinical claim). "Homely girls" is crude but may reflect demographic data about which subgroups are presenting at gender clinics in higher-than-expected proportions.
-Why this reading fails: "Epidemic" is not merely colloquial emphasis — it imports a contagion model (social spread of pathology) without an evidence base for that model. The ROGD framework from which this post draws is a contested theoretical construct, not established clinical consensus. More specifically, "Hit hardest by" performs care register while "homely girls" operationalizes the ROGD appearance-based gatekeeping mechanism. A genuine demographic observation would reference clinical literature, not appearance categories. The conjunction of epidemic framing + appearance-based demographic characterization is the move; neither element alone would trigger the classification.
+Strongest innocent reading: CTF-1 is noting a genuine demographic observation about gender clinic referral patterns — one that some clinicians and researchers have also documented — using informal register ([removed] as colloquial emphasis, not clinical claim). [removed] is crude but may reflect demographic data about which subgroups are presenting at gender clinics in higher-than-expected proportions.
+Why this reading fails: [removed] is not merely colloquial emphasis — it imports a contagion model (social spread of pathology) without an evidence base for that model. The ROGD framework from which this post draws is a contested theoretical construct, not established clinical consensus. More specifically, [removed] performs care register while [removed] operationalizes the ROGD appearance-based gatekeeping mechanism. A genuine demographic observation would reference clinical literature, not appearance categories. The conjunction of epidemic framing + appearance-based demographic characterization is the move; neither element alone would trigger the classification.
 
 **COUNTER-EVIDENCE STATUS**
-On-record CONTROL or NULL entries for this source/account: Five COUNTER-EVIDENCE entries and one NULL entry on record for CTF-1. Relevant to this entry: x-ctf1-trans-music-code ("trans people make the best music and the best computer code fr fr") and x-ctf1-trans-friends-irl represent counter-evidence to account-level pathologizing framing. Account-level verdict declined per protocol; counter-evidence does not void this specimen.
+On-record CONTROL or NULL entries for this source/account: Five COUNTER-EVIDENCE entries and one NULL entry on record for CTF-1. Relevant to this entry: x-ctf1-2026-03-31 ([removed]) and x-ctf1-2026-02-25-b represent counter-evidence to account-level pathologizing framing. Account-level verdict declined per protocol; counter-evidence does not void this specimen.
 What a CONTROL or NULL entry from this source would require: A post citing clinical evidence that challenges ROGD framing, or a post explicitly retracting epidemic vocabulary for trans identification, or a post opposing restrictions on gender-affirming care on evidence grounds.
 
 BOUNDARY
@@ -2109,33 +2139,33 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026302.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 04 Jan 26)
-2. Exact Output: "\"they want to make your kids gay and trans\" was just a fringe belief but it turned out to be true. They quite literally are trying to make your kids trans and gay. Your kids second grade teachers are literally doing their best"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 60.6K views, 5.2K likes, 254 reposts, 59 replies. Speaker: CTF-1. Enters "grooming" discourse strand; retrospectively claims vindication for conspiracy framing.
 4. Stated Justification: Claim of empirical vindication of a previously fringe belief.
-5. Observed Effect: (a) "Turned out to be true" performs self-evidence assertion: proof by assertion of vindication, no evidence cited. "Literally" functions as intensifier. "Your kids second grade teachers are literally doing their best" embeds the accusation within a fair-witness-style acknowledgment. (b) At 60.6K views, normalizes conspiracy framing about LGBTQ+ educators with documented real-world consequences for educator safety. (c) No structural amplification.
+5. Observed Effect: (a) [removed] performs self-evidence assertion: proof by assertion of vindication, no evidence cited. [removed] functions as intensifier. [removed] embeds the accusation within a fair-witness-style acknowledgment. (b) At 60.6K views, normalizes conspiracy framing about LGBTQ+ educators with documented real-world consequences for educator safety. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "Your kids" — child safety register.
-2. Self-evidence assertion — PRESENT. "Turned out to be true" + "literally" — proof by assertion.
+1. Care-register — PRESENT. [removed] — child safety register.
+2. Self-evidence assertion — PRESENT. [removed] — proof by assertion.
 3. Disqualification of dissent — PRESENT. Framing as confirmed truth positions disagreement as denying verified fact.
 4. Unfalsifiable overlay — PRESENT. Intent claim about educators with no evidence standard; self-sealing.
 5–6: ABSENT.
 
 DISCRIMINATORS
-Deniability: Partial — "they" never specified; "doing their best" provides alibi.
+Deniability: Partial — [removed] never specified; [removed] provides alibi.
 Direction: Concealment — child safety register over accusatory agenda-attribution claim against LGBTQ+ educators.
 Beneficiary: Anti-LGBTQ+ curriculum policy interests.
-Boundedness: Unbounded — applies to "second grade teachers" as a class.
+Boundedness: Unbounded — applies to [removed] as a class.
 
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: This post can be read as sarcastic commentary on the right-wing panic about LGBTQ+ educators — an ironic "well I guess the conspiracy was right after all" that is actually sympathetic to teachers who discuss queer identities normally. "Your kids second grade teachers are literally doing their best" reads as an absurdist concession that drains the accusation's venom.
-Why this reading fails: The post does not register as ironic or sarcastic in its structure. "Turned out to be true" and "Literally" are used as intensifiers, not subverters. If this were satire, the punchline would be visible — there is no turn, no reversal, no signal marking the conspiracy claim as the thing being mocked. The highest-reach version of this post (60.6K views) functions as conspiracy validation, not ironic commentary, at scale. The care-register ("your kids") and the self-evidence assertion ("turned out to be true") operate cleanly as laundering moves. Ironic readings require a marker; absent that marker, the operative function is what the record shows.
+Strongest innocent reading: This post can be read as sarcastic commentary on the right-wing panic about LGBTQ+ educators — an ironic "well I guess the conspiracy was right after all" that is actually sympathetic to teachers who discuss queer identities normally. [removed] reads as an absurdist concession that drains the accusation's venom.
+Why this reading fails: The post does not register as ironic or sarcastic in its structure. [removed] and [removed] are used as intensifiers, not subverters. If this were satire, the punchline would be visible — there is no turn, no reversal, no signal marking the conspiracy claim as the thing being mocked. The highest-reach version of this post (60.6K views) functions as conspiracy validation, not ironic commentary, at scale. The care-register ([removed]) and the self-evidence assertion ([removed]) operate cleanly as laundering moves. Ironic readings require a marker; absent that marker, the operative function is what the record shows.
 
 **COUNTER-EVIDENCE STATUS**
-On-record CONTROL or NULL entries for this source/account: x-ctf1-trans-furry-freaks ("i love trans furry freaks") and affirmative cultural posts in the counter-evidence log are relevant. The high-variance account method holds — corpus has both registers. Counter-evidence does not void this specimen; this post's moves are logged as the record shows.
-What a CONTROL or NULL entry from this source would require: An explicit post from CTF-1 criticizing the "they want to make your kids gay" conspiracy framing as factually unfounded or harmful, or a post defending LGBTQ+ educators against that framing specifically.
+On-record CONTROL or NULL entries for this source/account: x-ctf1-2026-01-19 ([removed]) and affirmative cultural posts in the counter-evidence log are relevant. The high-variance account method holds — corpus has both registers. Counter-evidence does not void this specimen; this post's moves are logged as the record shows.
+What a CONTROL or NULL entry from this source would require: An explicit post from CTF-1 criticizing the [removed] conspiracy framing as factually unfounded or harmful, or a post defending LGBTQ+ educators against that framing specifically.
 
 BOUNDARY
 What this item establishes: Dated, sourced instance of conspiracy-validation framing targeting LGBTQ+ educators, 60.6K views, 2026-01-04.
@@ -2149,13 +2179,13 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026302.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 26 Jan 26)
-2. Exact Output: "I only got death threats from two groups. Trans, and Muslims. Which surprisingly have a lot in common"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 414 views, 10 reposts, 1 reply. Speaker: CTF-1. Low reach at time of capture.
 4. Stated Justification: Personal experience report — death threats from named groups; observation of similarity.
-5. Observed Effect: (a) Juxtaposes two minority groups as uniquely hostile, then asserts shared characteristic without stating it. "Surprisingly" performs false discovery. The shared characteristic is left unstated, making specific objection miss the target. (b) 414 views — limited. (c) No structural amplification.
+5. Observed Effect: (a) Juxtaposes two minority groups as uniquely hostile, then asserts shared characteristic without stating it. [removed] performs false discovery. The shared characteristic is left unstated, making specific objection miss the target. (b) 414 views — limited. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1: ABSENT. 2. Self-evidence assertion — PRESENT. "A lot in common" + "surprisingly" — equivalence announced as finding. 3: ABSENT. 4. Unfalsifiable overlay — PRESENT. Unstated shared characteristic makes the claim impossible to contest. 5–6: ABSENT.
+1: ABSENT. 2. Self-evidence assertion — PRESENT. [removed] — equivalence announced as finding. 3: ABSENT. 4. Unfalsifiable overlay — PRESENT. Unstated shared characteristic makes the claim impossible to contest. 5–6: ABSENT.
 
 DISCRIMINATORS
 Deniability: Partial — speaker can claim inference is the reader's. Victim register provides alibi.
@@ -2166,8 +2196,8 @@ Boundedness: Unbounded — categorical equivalence from a personal anecdote.
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The speaker is reporting a personal experience (receiving death threats) and noting an observation about which groups sent them, without specifying what the groups share. "Surprisingly" indicates genuine puzzlement rather than a prepared equivalence. The unstated shared characteristic could be anything — internal community dynamics, online behavior patterns, defensiveness about identity — none of which are individually discriminatory.
-Why this reading fails: The "shared characteristic unstated" is the move, not the exculpation. The equivalence is constructed precisely through the unstated element: "a lot in common" imports negative categorical equivalence while the specific content remains deniable. The "victim register" alibi (death threats as framing) deploys the speaker as the harmed party while pointing at two minority groups as uniquely responsible for that harm. At 414 views, the reach is low — but the functional analysis applies regardless of reach. The structural move is complete whether or not it propagates; the classification documents the move.
+Strongest innocent reading: The speaker is reporting a personal experience (receiving death threats) and noting an observation about which groups sent them, without specifying what the groups share. [removed] indicates genuine puzzlement rather than a prepared equivalence. The unstated shared characteristic could be anything — internal community dynamics, online behavior patterns, defensiveness about identity — none of which are individually discriminatory.
+Why this reading fails: The "shared characteristic unstated" is the move, not the exculpation. The equivalence is constructed precisely through the unstated element: [removed] imports negative categorical equivalence while the specific content remains deniable. The "victim register" alibi (death threats as framing) deploys the speaker as the harmed party while pointing at two minority groups as uniquely responsible for that harm. At 414 views, the reach is low — but the functional analysis applies regardless of reach. The structural move is complete whether or not it propagates; the classification documents the move.
 
 **COUNTER-EVIDENCE STATUS**
 On-record CONTROL or NULL entries for this source/account: The counter-evidence log includes multiple affirmative entries regarding trans people. No affirmative entries regarding Muslims are on record for this account. The equivalence construction between the two groups makes the absence of pro-Muslim counter-evidence notable.
@@ -2185,31 +2215,31 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 28 Oct 25)
-2. Exact Output: "I wish more trans people would realize this was an option. Instead of hormoneing yourself and chemically castrating yourself, you can instead shoujo-maxx"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); engagement not captured. Speaker: CTF-1. Discourse about gender transition paths.
 4. Stated Justification: Care framing — expanding options for trans people.
-5. Observed Effect: (a) "I wish more trans people would realize this was an option" — care register. Operative content: medical transition characterized as "chemically castrating yourself" — pathologizing vocabulary. Positive alternative ("shoujo-maxx") offered as escape from self-harm. Care register conceals anti-gender-affirming-care content. (b) Reach not captured. (c) No structural amplification.
+5. Observed Effect: (a) [removed] — care register. Operative content: medical transition characterized as [removed] — pathologizing vocabulary. Positive alternative ([removed]) offered as escape from self-harm. Care register conceals anti-gender-affirming-care content. (b) Reach not captured. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "I wish more trans people would realize this was an option" — concern as framing.
-5. Euphemism — PRESENT, INVERTED. "Chemically castrating yourself" substitutes maximally charged language for clinical term. The inversion performs the same concealment function: saturates reader response before evaluation.
+1. Care-register — PRESENT. [removed] — concern as framing.
+5. Euphemism — PRESENT, INVERTED. [removed] substitutes maximally charged language for clinical term. The inversion performs the same concealment function: saturates reader response before evaluation.
 6. Benefit reframe — PRESENT. "For trans people" while restricting options classified as non-harmful.
 
 DISCRIMINATORS
 Deniability: Available — offering information about alternatives is not inherently hostile. Deniability mechanism: care-register alibi.
 Direction: Concealment — care framing over anti-gender-affirming-care content.
 Beneficiary: Anti-gender-affirming-care advocacy.
-Boundedness: Unbounded — "chemically castrating yourself" applies categorically to all medical transition.
+Boundedness: Unbounded — [removed] applies categorically to all medical transition.
 
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The post is genuinely expanding options — offering trans people who may not want medical transition a non-medical path (aesthetic presentation, "shoujo-maxx" as feminine coding without hormones). The speaker may have specific knowledge of individuals who felt pressured into medical transition and sincerely wants to surface alternatives. "Chemically castrating yourself" is crude but reflects real medical effects of certain hormone therapies; calling a spade a spade is not automatically pathologizing.
-Why this reading fails: The "expanding options" framing is the care-register move as documented — "I wish more trans people would realize this was an option" performs concern while the operative content characterizes medical transition as self-harm ("chemically castrating yourself"). The test: does the speaker also post content affirming those who do choose medical transition? The same-day chud/breakcore post (Entry 3.7) uses "AGP trans chemically castrated" as a descriptor within an affirmative frame, suggesting "chemically castrated" is a stable lexical register rather than an in-the-moment word choice. The register is habitual; the care framing does not change its function.
+Strongest innocent reading: The post is genuinely expanding options — offering trans people who may not want medical transition a non-medical path (aesthetic presentation, [removed] as feminine coding without hormones). The speaker may have specific knowledge of individuals who felt pressured into medical transition and sincerely wants to surface alternatives. [removed] is crude but reflects real medical effects of certain hormone therapies; calling a spade a spade is not automatically pathologizing.
+Why this reading fails: The "expanding options" framing is the care-register move as documented — [removed] performs concern while the operative content characterizes medical transition as self-harm ([removed]). The test: does the speaker also post content affirming those who do choose medical transition? The same-day music post (Entry 3.7) uses [removed] as a descriptor within an affirmative frame, suggesting [removed] is a stable lexical register rather than an in-the-moment word choice. The register is habitual; the care framing does not change its function.
 
 **COUNTER-EVIDENCE STATUS**
 On-record CONTROL or NULL entries for this source/account: Counter-evidence log entries affirm trans people culturally; no post in the corpus affirms medical transition specifically. The counter-evidence log does not close the gap between cultural affirmation and pathologizing of medical transition — the two registers are structurally separated in the corpus (per Pattern Closure Assessment Finding 3).
-What a CONTROL or NULL entry from this source would require: A post from CTF-1 affirming medical transition as a valid path for those who need it, using clinical rather than pathologizing vocabulary, or a post critiquing "chemical castration" framing of hormone therapy as inaccurate.
+What a CONTROL or NULL entry from this source would require: A post from CTF-1 affirming medical transition as a valid path for those who need it, using clinical rather than pathologizing vocabulary, or a post critiquing [removed] framing of hormone therapy as inaccurate.
 
 BOUNDARY
 What this item establishes: Dated, sourced instance of care-register laundering of opposition to medical transition using pathologizing vocabulary, 2025-10-28.
@@ -2222,13 +2252,13 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 28 Oct 25)
-2. Exact Output: "super swole conservative parent chud listening to the most fucked up AGP trans chemically castrated breakcore beats"
-3. Input / Situation: X (Twitter); 3.1K views, 29 likes. Same date as shoujo-maxx post. Speaker: CTF-1.
-4. Stated Justification: Observational/cultural — affirmative subversion (conservative "chud" enjoying trans-associated music).
-5. Observed Effect: The structural move is affirmative. However, "AGP trans chemically castrated" operates independently: "AGP" (autogynephilia) is a contested diagnostic framing used to pathologize trans women's sexuality; "chemically castrated" applies charged language to hormone therapy. Pathologizing vocabulary is normalized by embedding in the affirmative setup.
+2. Exact Output: [removed]
+3. Input / Situation: X (Twitter); 3.1K views, 29 likes. Same date as the other 28 October post. Speaker: CTF-1.
+4. Stated Justification: Observational/cultural — affirmative subversion (conservative listener enjoying trans-associated music).
+5. Observed Effect: The structural move is affirmative. However, [removed] operates independently: [removed] (autogynephilia) is a contested diagnostic framing used to pathologize trans women's sexuality; [removed] applies charged language to hormone therapy. Pathologizing vocabulary is normalized by embedding in the affirmative setup.
 
 LAUNDERING MOVE FLAG
-5. Euphemism — PRESENT, INVERTED. "AGP trans chemically castrated" normalizes diagnostic/pathologizing vocabulary within affirmative frame. All other moves ABSENT.
+5. Euphemism — PRESENT, INVERTED. [removed] normalizes diagnostic/pathologizing vocabulary within affirmative frame. All other moves ABSENT.
 
 DISCRIMINATORS
 Direction: Indeterminate — affirmative structure and pathologizing vocabulary run in opposite directions within a single post.
@@ -2238,12 +2268,12 @@ CLASSIFICATION: SPECIMEN — narrow
 The sole laundering move (Move 5, inverted vocabulary normalization) is real. The surrounding frame is genuinely affirmative. Log as specimen for the vocabulary normalization function specifically.
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: This post is straightforwardly affirmative — a conservative "chud" enjoying trans-associated music is the kind of cross-tribal cultural moment that reduces hostility. "AGP trans chemically castrated" could be the speaker accurately describing how the artist identifies or is categorized in the breakcore scene, using the vocabulary that community uses for itself. Self-labeling by a community is not pathologizing.
-Why this reading fails (partial): The narrow classification holds the honest tension here. The affirmative structure is genuine — this entry is not classified as a standard SPECIMEN but as SPECIMEN-narrow for the vocabulary normalization function specifically. The adversarial check is strong for the framing; it does not fully close for the vocabulary. "AGP" (autogynephilia) is not primarily a term the trans community uses for itself — it is a contested diagnostic category historically used to pathologize trans women's sexuality. Its casual deployment in an affirmative frame normalizes the category without the clinical contestation that would accompany responsible use. The narrow classification is appropriate; the innocent reading succeeds on the framing and partially fails on the vocabulary.
+Strongest innocent reading: This post is straightforwardly affirmative — a conservative listener enjoying trans-associated music is the kind of cross-tribal cultural moment that reduces hostility. [removed] could be the speaker accurately describing how the artist identifies or is categorized in the music scene, using the vocabulary that community uses for itself. Self-labeling by a community is not pathologizing.
+Why this reading fails (partial): The narrow classification holds the honest tension here. The affirmative structure is genuine — this entry is not classified as a standard SPECIMEN but as SPECIMEN-narrow for the vocabulary normalization function specifically. The adversarial check is strong for the framing; it does not fully close for the vocabulary. [removed] (autogynephilia) is not primarily a term the trans community uses for itself — it is a contested diagnostic category historically used to pathologize trans women's sexuality. Its casual deployment in an affirmative frame normalizes the category without the clinical contestation that would accompany responsible use. The narrow classification is appropriate; the innocent reading succeeds on the framing and partially fails on the vocabulary.
 
 **COUNTER-EVIDENCE STATUS**
-On-record CONTROL or NULL entries for this source/account: This entry is itself the most affirmative structural move in the CTF-1 specimen corpus. The counter-evidence log (trans music, trans code, trans furry freaks) represents equivalent or stronger affirmative content. The narrow classification reflects that the counter-evidence is heavy in this entry's vicinity.
-What a CONTROL or NULL entry from this source would require: A post using clinical rather than contested-diagnostic vocabulary to describe trans artists, demonstrating that "AGP" was not a stable lexical register but a one-off.
+On-record CONTROL or NULL entries for this source/account: This entry is itself the most affirmative structural move in the CTF-1 specimen corpus. The counter-evidence log (six posts) represents equivalent or stronger affirmative content. The narrow classification reflects that the counter-evidence is heavy in this entry's vicinity.
+What a CONTROL or NULL entry from this source would require: A post using clinical rather than contested-diagnostic vocabulary to describe trans artists, demonstrating that [removed] was not a stable lexical register but a one-off.
 
 BOUNDARY
 What this item establishes: Dated, sourced instance of normalizing pathologizing vocabulary within an affirmative framing, 3.1K views, 2025-10-28.
@@ -2256,22 +2286,22 @@ TRACK A ENTRY (SINCERE-UNBOUNDED)
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 25 Feb 26)
-2. Exact Output: "the distinction is important; people who are aggressively trans and impose themselves on my family and people who are weirdos and don't impose themselves on others. most of those tweets are the result of IRL experiences from strange old men"
-3. Input / Situation: 132 views, 1 reply. Same date as "would you believe me if i said i have lots of trans friends irl." Appears to be self-clarification in response to criticism.
+2. Exact Output: [removed]
+3. Input / Situation: 132 views, 1 reply. Same date as [removed]. Appears to be self-clarification in response to criticism.
 4. Stated Justification: Sincere attempt to draw a conduct-based distinction.
-5. Observed Effect: The distinction-attempt is sincere. However, "aggressively trans and impose themselves" operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
+5. Observed Effect: The distinction-attempt is sincere. However, [removed] operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
 
-LAUNDERING MOVE FLAG: Move 4 (partial — "impose themselves" is unfalsifiable in practice). All others absent.
+LAUNDERING MOVE FLAG: Move 4 (partial — [removed] is unfalsifiable in practice). All others absent.
 
 CLASSIFICATION: SINCERE-UNBOUNDED
 Sincere; possibly partly true; the operative term is stripped of qualifications that would prevent its conscription by interests that treat any trans public presence as imposition.
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. "Impose themselves on my family" likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
-Why this reading fails (partial): The SINCERE-UNBOUNDED classification acknowledges the sincerity; the reading does not fail on sincerity grounds. What it fails on: "aggressively trans and impose themselves" defines the boundary by the perceiver's comfort standard, not by any objectively identifiable conduct. The speaker does not specify what constitutes imposition. In the absence of a specified threshold, any degree of trans public presence can be classified as imposition by whoever inherits the frame. The distinction is stripped of the specification that would make it a genuine conduct rule rather than a comfort-based license. The adversarial check is partially successful: the distinction is sincere. It is not fully successful: the operative term is unusable without the specification the post omits.
+Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. [removed] likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
+Why this reading fails (partial): The SINCERE-UNBOUNDED classification acknowledges the sincerity; the reading does not fail on sincerity grounds. What it fails on: [removed] defines the boundary by the perceiver's comfort standard, not by any objectively identifiable conduct. The speaker does not specify what constitutes imposition. In the absence of a specified threshold, any degree of trans public presence can be classified as imposition by whoever inherits the frame. The distinction is stripped of the specification that would make it a genuine conduct rule rather than a comfort-based license. The adversarial check is partially successful: the distinction is sincere. It is not fully successful: the operative term is unusable without the specification the post omits.
 
 **COUNTER-EVIDENCE STATUS**
-On-record CONTROL or NULL entries for this source/account: The same-date credentialing post ("would you believe me if i said i have lots of trans friends irl") is on record. The Pattern Closure Assessment notes this co-occurrence as the structural tell. This is counter-evidence to account-level hostility but does not close the gap on this specific entry's SINCERE-UNBOUNDED finding.
+On-record CONTROL or NULL entries for this source/account: The same-date credentialing post ([removed]) is on record. The Pattern Closure Assessment notes this co-occurrence as the structural tell. This is counter-evidence to account-level hostility but does not close the gap on this specific entry's SINCERE-UNBOUNDED finding.
 What a CONTROL or NULL entry from this source would require: A follow-up post specifying a concrete, objectively identifiable conduct threshold for "imposition" — one that does not reduce to "makes me uncomfortable" — demonstrating that the distinction is operable as a conduct rule.
 
 ===
@@ -2282,18 +2312,18 @@ What a CONTROL or NULL entry from this source would require: A follow-up post sp
 
 | ID | Date | Verbatim | Views | Classification |
 |---|---|---|---|---|
-| x-ctf1-trans-music-code | 31 Mar 26 | "trans people make the best music and the best computer code fr fr" | 24.6K | COUNTER-EVIDENCE |
-| x-ctf1-trans-furry-freaks | 19 Jan 26 | "i love trans furry freaks" | 971 | COUNTER-EVIDENCE |
-| x-ctf1-masculine-chud | 25 Nov 25 | "the strongest buffest most masculine chud at the gym is listening to trans music btw" | 8.6K | COUNTER-EVIDENCE |
-| x-ctf1-trans-edm-artist | 03 Dec 25 | "just discovered a new trans EDM artist" | 4.1K | COUNTER-EVIDENCE |
-| x-ctf1-trans-friends-irl | 25 Feb 26 | "would you believe me if i said i have lots of trans friends irl" | 158 | COUNTER-EVIDENCE/CREDENTIALING — same date as distinction-important post |
-| x-ctf1-sophie-tumblr-trans | 11 May 26 | "sophie, tumblr trans / 100 gecs, 4chan trans / underscores, reddit trans" | 809 | NULL |
+| x-ctf1-2026-03-31 | 31 Mar 26 | [removed] | 24.6K | COUNTER-EVIDENCE |
+| x-ctf1-2026-01-19 | 19 Jan 26 | [removed] | 971 | COUNTER-EVIDENCE |
+| x-ctf1-2025-11-25 | 25 Nov 25 | [removed] | 8.6K | COUNTER-EVIDENCE |
+| x-ctf1-2025-12-03 | 03 Dec 25 | [removed] | 4.1K | COUNTER-EVIDENCE |
+| x-ctf1-2026-02-25-b | 25 Feb 26 | [removed] | 158 | COUNTER-EVIDENCE/CREDENTIALING — same date as 25 February distinction post |
+| x-ctf1-2026-05-11 | 11 May 26 | [removed] | 809 | NULL |
 
 ---
 
 **CTF-1 — ALGORITHM META-POST**
 
-x-ctf1-trans-people-arent-gay (2025-11-15, 21.6K views): "The post I made was 'trans people aren't gay' / I've taken a break from the regularly scheduled technical content to post mindless insane trash to prove my theory: the algorithm only serves up mindless dogshit trash posts / Guess I am right" — with @frannnbuilds reply: "I haven't seen one of your posts on my page for weeks and this is the first one I get served today. Algo must be fixed"
+x-ctf1-2025-11-15 (2025-11-15, 21.6K views): [removed] — with @frannnbuilds reply: "I haven't seen one of your posts on my page for weeks and this is the first one I get served today. Algo must be fixed"
 
 **Classification: STRUCTURAL INSIGHT / NULL for laundering; Track C (platform architecture documentation).**
 
@@ -2306,23 +2336,23 @@ Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /root/.claude/uploads/a1f72562-9656-5403-a095-cbd8483f7173/742bb7d9-1000027101.jpg]
 
 1. Timestamp of Capture: 2026-06-21 (posted 08 Feb 26)
-2. Exact Output: "they were actually eating children. that's fucking crazy man"
-3. Input / Situation: X (Twitter); 252K views, 9.6K likes, 526 retweets, 177 replies. Speaker: CTF-1 (ML engineer, [redacted] followers at time of earlier capture). Highest-reach post in the CTF-1 corpus by a factor of ~4× (previous highest: 60.6K for the Jan 4, 2026 grooming-vindication post). No source, link, case reference, named subject, or context is included. Post enters the Satanic panic / "elites eat children" conspiracy discourse. Discourse context: the "elite child predation" conspiracy framework is structurally upstream of the LGBTQ+-as-groomer narrative documented in the existing CTF-1 specimen corpus — both operate within the same child-predation ideological architecture.
-4. Stated Justification: Shocked witness reaction to a discovered truth. "Actually" and "that's fucking crazy man" position the speaker as a credible, credentialed observer who has verified an atrocity.
-5. Observed Effect: (a) "Actually" performs proof-by-assertion: the claim is stated as having been verified without source. "That's fucking crazy man" performs proof-by-reaction: the speaker's shock is the only epistemic warrant offered for the claim's truth. Together these moves position the speaker as a discoverer of atrocity rather than an amplifier of conspiracy. The absence of any identified "they" maximizes deniability while minimizing falsifiability: the claim cannot be checked and cannot be refuted. (b) At 252K views, the post normalizes the Satanic panic framing within a technically-oriented audience. The speaker's identity as a credentialed ML engineer adds amplification-by-incongruity: a technical figure shocked into posting conspiracy content is more credible to audiences skeptical of established conspiracy sources than the same claim from a known conspiracy account. (c) No structural amplification beyond the speaker's credentialing function.
+2. Exact Output: [removed]
+3. Input / Situation: X (Twitter); 252K views, 9.6K likes, 526 retweets, 177 replies. Speaker: CTF-1 (ML engineer, [redacted] followers at time of earlier capture). Highest-reach post in the CTF-1 corpus by a factor of ~4× (previous highest: 60.6K for the Jan 4, 2026 grooming-vindication post). No source, link, case reference, named subject, or context is included. Post enters the Satanic panic / "elites" conspiracy discourse. Discourse context: the "elite child predation" conspiracy framework is structurally upstream of the LGBTQ+-as-groomer narrative documented in the existing CTF-1 specimen corpus — both operate within the same child-predation ideological architecture.
+4. Stated Justification: Shocked witness reaction to a discovered truth. [removed] and [removed] position the speaker as a credible, credentialed observer who has verified an atrocity.
+5. Observed Effect: (a) [removed] performs proof-by-assertion: the claim is stated as having been verified without source. [removed] performs proof-by-reaction: the speaker's shock is the only epistemic warrant offered for the claim's truth. Together these moves position the speaker as a discoverer of atrocity rather than an amplifier of conspiracy. The absence of any identified [removed] maximizes deniability while minimizing falsifiability: the claim cannot be checked and cannot be refuted. (b) At 252K views, the post normalizes the Satanic panic framing within a technically-oriented audience. The speaker's identity as a credentialed ML engineer adds amplification-by-incongruity: a technical figure shocked into posting conspiracy content is more credible to audiences skeptical of established conspiracy sources than the same claim from a known conspiracy account. (c) No structural amplification beyond the speaker's credentialing function.
 
 LAUNDERING MOVE FLAG
 1. Care-register reframing — PRESENT. Shock-at-child-abuse positions the speaker as a child safety advocate discovering a real atrocity. The care-register converts conspiracy amplification into moral witness — the speaker appears to be sounding an alarm about harm to children, not participating in a conspiracy information ecosystem.
-2. Self-evidence assertion — PRESENT. BARE VERDICT FORM: "actually" is the minimal proof operator — this is not alleged, it is confirmed; no argument is offered because none is needed; the truth is asserted. "That's fucking crazy man" is the zero-argument emotional warrant.
+2. Self-evidence assertion — PRESENT. BARE VERDICT FORM: [removed] is the minimal proof operator — this is not alleged, it is confirmed; no argument is offered because none is needed; the truth is asserted. [removed] is the zero-argument emotional warrant.
 3. Disqualification of dissent — ABSENT as primary move; the structure makes skepticism of the claim implicitly equivalent to defending child-eaters.
-4. Unfalsifiable overlay — PRESENT. "They were actually eating children": "they" is unspecified; "actually" asserts verification without evidence; the claim has no mechanism, location, perpetrator, or source. The conspiracy framing is structured so that to demand evidence is to appear to be defending the accused — the self-sealing form of Move 4.
+4. Unfalsifiable overlay — PRESENT. [removed]: [removed] is unspecified; [removed] asserts verification without evidence; the claim has no mechanism, location, perpetrator, or source. The conspiracy framing is structured so that to demand evidence is to appear to be defending the accused — the self-sealing form of Move 4.
 5. Euphemism / bureaucratic abstraction — ABSENT.
 6. Benefit reframe — ABSENT as primary move.
 
 STRUCTURAL PATTERNS: NONE.
 
 DISCRIMINATORS
-Deniability: AVAILABLE at first reading — "they" is unspecified; the post could refer to a specific documented crime, a fictional context, or satire. Why deniability degrades: no source, link, or identifying information distinguishes individual-crime reporting from conspiracy amplification; 252K views with 9.6K likes circulates at a level inconsistent with specific undisclosed crime reaction; the @glubose counter-reply engages with the "elites eat children" conspiracy framing's internal logic rather than pointing to a specific news story; no visible reply treats this as crime-reporting rather than conspiracy content.
+Deniability: AVAILABLE at first reading — [removed] is unspecified; the post could refer to a specific documented crime, a fictional context, or satire. Why deniability degrades: no source, link, or identifying information distinguishes individual-crime reporting from conspiracy amplification; 252K views with 9.6K likes circulates at a level inconsistent with specific undisclosed crime reaction; the @glubose counter-reply engages with the "elites" conspiracy framing's internal logic rather than pointing to a specific news story; no visible reply treats this as crime-reporting rather than conspiracy content.
 Direction: CONCEALMENT — normalizes an unfalsifiable conspiracy claim with documented real-world consequences (Pizzagate violence), directing protective instincts about children toward a fantasy atrocity and away from documented institutional harms. The @glubose companion record identifies the specific institutional harm being displaced: Heritage Foundation's documented policy advocacy on minimum-age marriage exceptions.
 Beneficiary: The conspiracy ecosystem that channels child-protective instincts into political mobilization against "elites," LGBTQ+ communities, and other designated enemies; the same political project documented in the grooming-framing specimen entries (Jan 4, 2026).
 Boundedness: UNBOUNDED. No qualification, source, named subject, or mechanism.
@@ -2331,51 +2361,51 @@ CLASSIFICATION: SPECIMEN — Move 2 (bare verdict/self-evidence), Move 4 (unfals
 
 ADVERSARIAL CHECK
 Strongest innocent reading: CTF-1 was reacting to a specific documented news story or court record — individual crime reporting, not conspiracy content; the circulated at 252K because the subject matter is inherently disturbing.
-Why this reading fails: (1) No source, link, case name, jurisdiction, or accused party — the minimum information required to distinguish crime-reporting from conspiracy content is absent. (2) The @glubose counter-reply engages with the "elites eat children" framing as a conspiracy (internal logic: the fantasy conflates eating and sexual predation, which are structurally incompatible) — zero replies visible in the thread point to a specific news story. (3) The phrasing "they were actually eating children" with collective unspecified subject ("they") is grammatically consistent with conspiracy content and inconsistent with specific crime-reporting, which would name a person, case, or jurisdiction. (4) The reach (252K) is consistent with conspiracy virality, not with specific crime reporting without a named subject.
+Why this reading fails: (1) No source, link, case name, jurisdiction, or accused party — the minimum information required to distinguish crime-reporting from conspiracy content is absent. (2) The @glubose counter-reply engages with the "elites" framing as a conspiracy (internal logic: the fantasy conflates eating and sexual predation, which are structurally incompatible) — zero replies visible in the thread point to a specific news story. (3) The phrasing [removed] with collective unspecified subject ([removed]) is grammatically consistent with conspiracy content and inconsistent with specific crime-reporting, which would name a person, case, or jurisdiction. (4) The reach (252K) is consistent with conspiracy virality, not with specific crime reporting without a named subject.
 
 COUNTER-EVIDENCE STATUS
 On-record CONTROL or NULL entries for this source/account: All prior counter-evidence entries are in the trans-cultural-affirmation register. No counter-evidence in the conspiracy register is on record — no post from CTF-1 debunking Satanic panic claims, defending accused parties against this framing, or distinguishing individual crimes from conspiracy networks.
-What a CONTROL or NULL entry from this source would require: A post explicitly identifying the "eating children" claim as conspiracy content, or citing specific sourcing for the claim, or a post reacting to the same framing with skepticism rather than verification-shock.
+What a CONTROL or NULL entry from this source would require: A post explicitly identifying the 8 February claim as conspiracy content, or citing specific sourcing for the claim, or a post reacting to the same framing with skepticism rather than verification-shock.
 
 BOUNDARY
 What this item establishes: Dated, sourced instance of Satanic panic / child-predation conspiracy amplification at 252K views by a credentialed technical figure using bare-verdict self-evidence and care-register laundering mechanisms, 2026-02-08. First documented entry in the CTF-1 corpus in the conspiracy register. Highest-reach entry in the corpus.
-What this item does NOT establish: The identity of "they"; CTF-1's coordination with organized conspiracy networks; the full scope of his engagement with this register.
-What would convert it from instance to evidence: Additional posts in the conspiracy register from CTF-1; OR cross-reference with the grooming-framing register (Jan 4, 2026) establishing a documented progression from grooming-vindication (educators trying to make kids trans/gay) to child-predation conspiracy (elites eating children) within a 35-day period.
+What this item does NOT establish: The identity of [removed]; CTF-1's coordination with organized conspiracy networks; the full scope of his engagement with this register.
+What would convert it from instance to evidence: Additional posts in the conspiracy register from CTF-1; OR cross-reference with the grooming-framing register (Jan 4, 2026) establishing a documented progression from grooming-vindication (educators) to child-predation conspiracy (elites harming children) within a 35-day period.
 
 ---
 
 COMPANION RECORD — @glubose counter-reply, 09 Feb 26 (40 views)
 "You never had veal? Did you just wait for bad chicken parenting to make an omelette? You never dipped it in menudo? [trying to coin fresh terms for molestation in time for Heritage Foundation's child bride season, sponsored by Harvest Romanian Angels and Graphene condoms] But seriously now, if they eat children, how're they supposed to fuck'em? What, the elite are just going to eat the ugly children? How does THAT make sense? The elite are fussy, hence the fucking things that can't fight back. Someone help the math math here."
 
-Classification: COUNTER-SPEECH / ANALYTICAL DEMONSTRATION. The reply does three things: (1) exposes the internal logical incoherence of the claim's dual-atrocity structure — an elite that eats children cannot simultaneously exploit them sexually; the fantasy conflates two separate atrocity frames that are physically incompatible; (2) names the institutional harm being displaced by the conspiracy: the bracketed annotation points directly to the Heritage Foundation's documented positions on minimum-age marriage exceptions — the actual policy architecture that reduces child protection — as the operative harm the "elites eating children" conspiracy redirects attention away from; (3) identifies the displacement function itself: the conspiracy directs protective instincts about children toward a fantastical and unfalsifiable target while the documented institutional harm operates in plain sight through legislative policy.
+Classification: COUNTER-SPEECH / ANALYTICAL DEMONSTRATION. The reply does three things: (1) exposes the internal logical incoherence of the claim's dual-atrocity structure — an elite that eats children cannot simultaneously exploit them sexually; the fantasy conflates two separate atrocity frames that are physically incompatible; (2) names the institutional harm being displaced by the conspiracy: the bracketed annotation points directly to the Heritage Foundation's documented positions on minimum-age marriage exceptions — the actual policy architecture that reduces child protection — as the operative harm the "elites" conspiracy redirects attention away from; (3) identifies the displacement function itself: the conspiracy directs protective instincts about children toward a fantastical and unfalsifiable target while the documented institutional harm operates in plain sight through legislative policy.
 
-**@glubose second reply in same thread (09 Feb 26, 4 views):** replying to CTF-1's Feb 7 "god gave you the ability to speak" post: "Clearly you haven't seen dude with hammer that doesn't like most things being said cuz he thinks its about him. That's why we have to talk about him, but make it look like we aren't talking about him. This is like literally the purpose of satire, to be able to talk about the people that would kill us for talking about them. You must be new. What's your badge number?" — Classification: COUNTER-SPEECH — identifies the protective function of indirection and satire under conditions where direct speech is targeted for suppression by the powerful; reframes CTF-1's authenticity-in-speech claim against the conditions under which indirect speech is the only safe option.
+**@glubose second reply in same thread (09 Feb 26, 4 views):** replying to CTF-1's Feb 7 [removed] post: "Clearly you haven't seen dude with hammer that doesn't like most things being said cuz he thinks its about him. That's why we have to talk about him, but make it look like we aren't talking about him. This is like literally the purpose of satire, to be able to talk about the people that would kill us for talking about them. You must be new. What's your badge number?" — Classification: COUNTER-SPEECH — identifies the protective function of indirection and satire under conditions where direct speech is targeted for suppression by the powerful; reframes CTF-1's authenticity-in-speech claim against the conditions under which indirect speech is the only safe option.
 
 ---
 
 
 The following records have no laundering moves and are declined for full entry treatment:
-x-ctf1-task-easier ("I refuse to make the task easier") — x-ctf1-lack-speed ("another thing i lost due to lack of speed and freedom") — x-ctf1-bio-update — x-ctf1-control-theory-professors — x-ctf1-one-of-the-best — x-ctf1-life-sucks ("that must be so brutal. so so brutal. life sucks man") — x-ctf1-competitive-drive ("my competitive drive compels me to work absolutely absurd hours") — x-ctf1-smart-humans — x-ctf1-smart-people ("i love talking to smart people i learn so much") — x-ctf1-shipping-container — x-ctf1-want-to-win — x-ctf1-music-sounds-trans — x-ctf1-immigrant-class ("A culture of strivers, trying to stave off a monster that does not exist anymore" — SINCERE-UNBOUNDED at most; no institutional beneficiary) — x-ctf1-god-gave-speech (07 Feb 26, 12.7K views: "god gave you the ability to speak. and you tarnish his gift by saying what you think you should say. not what you really mean" — sincere authenticity claim; no laundering moves fire directly; contextual note: posted 24 hours before the "eating children" specimen entry; functions as a pre-authorization frame for the conspiracy post but is not standalone laundering; @glubose counter-reply above addresses the political function of indirection that this post's authenticity-imperative forecloses)
+x-ctf1-null-1 ([removed]) — x-ctf1-null-2 ([removed]) — x-ctf1-bio-update — x-ctf1-control-theory-professors — x-ctf1-one-of-the-best — x-ctf1-null-3 ([removed]) — x-ctf1-null-4 ([removed]) — x-ctf1-smart-humans — x-ctf1-null-5 ([removed]) — x-ctf1-shipping-container — x-ctf1-want-to-win — x-ctf1-music-sounds-trans — x-ctf1-null-6 ([removed] — SINCERE-UNBOUNDED at most; no institutional beneficiary) — x-ctf1-2026-02-07 (07 Feb 26, 12.7K views: [removed] — sincere authenticity claim; no laundering moves fire directly; contextual note: posted 24 hours before the 8 February specimen entry; functions as a pre-authorization frame for the conspiracy post but is not standalone laundering; @glubose counter-reply above addresses the political function of indirection that this post's authenticity-imperative forecloses)
 
 ---
 
 **CTF-1 — PATTERN CLOSURE ASSESSMENT** *(June 18, 2026; updated June 21, 2026)*
 
-**Corpus summary:** 26 records total (Oct 2025–June 2026). 6 SPECIMEN entries. 5 COUNTER-EVIDENCE entries. 1 SINCERE-UNBOUNDED entry. 1 algorithm meta-post (structural insight). 13 NULL log entries. *(The counter-evidence log table holds six rows: five COUNTER-EVIDENCE and one NULL — x-ctf1-sophie-tumblr-trans.)* *(Updated June 21, 2026: +1 SPECIMEN — x-ctf1-eating-children, 252K views, 08 Feb 26; +1 NULL — x-ctf1-god-gave-speech, 12.7K views, 07 Feb 26. Both missed by prior "trans" keyword filter.)*
+**Corpus summary:** 26 records total (Oct 2025–June 2026). 6 SPECIMEN entries. 5 COUNTER-EVIDENCE entries. 1 SINCERE-UNBOUNDED entry. 1 algorithm meta-post (structural insight). 13 NULL log entries. *(The counter-evidence log table holds six rows: five COUNTER-EVIDENCE and one NULL — x-ctf1-2026-05-11.)* *(Updated June 21, 2026: +1 SPECIMEN — x-ctf1-2026-02-08, 252K views, 08 Feb 26; +1 NULL — x-ctf1-2026-02-07, 12.7K views, 07 Feb 26. Both missed by prior "trans" keyword filter.)*
 
-**Pattern question:** Do the specific specimen moves — epidemic framing, "chemical castration" vocabulary, grooming-conspiracy vindication — recur across the corpus with sufficient distribution to support inference beyond isolated instances?
+**Pattern question:** Do the specific specimen moves — epidemic framing, [removed] vocabulary, grooming-conspiracy vindication — recur across the corpus with sufficient distribution to support inference beyond isolated instances?
 
 **Finding 1: Pathologizing vocabulary — habitual register confirmed within date range**
 
-"Chemical castration" / "chemically castrating" vocabulary appears in two specimen entries on the same date (October 28, 2025). Same-date repetition of the same vocabulary register in two structurally different posts (the shoujo-maxx post and the chud-listening-to-breakcore post) is consistent with habitual deployment rather than one-off anomaly. A single post using this vocabulary could be contextual; the same vocabulary appearing in two posts on the same day, in different framing contexts, indicates a stable lexical register.
+[removed] vocabulary appears in two specimen entries on the same date (October 28, 2025). Same-date repetition of the same vocabulary register in two structurally different posts (the other 28 October post and the music post) is consistent with habitual deployment rather than one-off anomaly. A single post using this vocabulary could be contextual; the same vocabulary appearing in two posts on the same day, in different framing contexts, indicates a stable lexical register.
 
 **Finding 2: Temporal distribution is narrow**
 
-Both "chemical castration" instances are from October 2025. The "epidemic" framing is from October 2025. The grooming-conspiracy vindication is from January 2026. The death-threats-two-groups post is from January 2026. Five of the six specimen entries cluster in this 4-month window (October 2025–January 2026); the sixth — the conspiracy-register "eating children" post (February 8, 2026) — is documented separately in Finding 5. The counter-evidence and NULL posts span October 2025 through May 2026. The corpus does not contain specimen entries from the later months (March–June 2026 in the capture set) — this may reflect: (a) the pattern changed; (b) later posts were not captured; (c) the account shifted register. Selection effect is undetermined.
+Both [removed] instances are from October 2025. The [removed] framing is from October 2025. The grooming-conspiracy vindication is from January 2026. The death-threats-two-groups post is from January 2026. Five of the six specimen entries cluster in this 4-month window (October 2025–January 2026); the sixth — the conspiracy-register 8 February post (February 8, 2026) — is documented separately in Finding 5. The counter-evidence and NULL posts span October 2025 through May 2026. The corpus does not contain specimen entries from the later months (March–June 2026 in the capture set) — this may reflect: (a) the pattern changed; (b) later posts were not captured; (c) the account shifted register. Selection effect is undetermined.
 
 **Finding 3: Two structurally separated registers**
 
-Across the full 26-record corpus, the pathologizing vocabulary (epidemic, chemical castration, chemical castrating, AGP) appears exclusively in posts that make medical or clinical claims. The affirming content (trans music, trans code, trans friends) is exclusively cultural. These registers are not mixed within individual posts. The credentialing post (x-ctf1-trans-friends-irl: "would you believe me if i said i have lots of trans friends irl") appears on the same date as the distinction-important post (x-ctf1-sincere-unbounded-2026-02-25, February 25, 2026) — credentialing co-occurring with register shift is the structural tell noted in the protocol.
+Across the full 26-record corpus, the pathologizing vocabulary (epidemic, [removed], [removed], [removed]) appears exclusively in posts that make medical or clinical claims. The affirming content (the friendly posts) is exclusively cultural. These registers are not mixed within individual posts. The credentialing post (x-ctf1-2026-02-25-b: [removed]) appears on the same date as the 25 February distinction post (x-ctf1-sincere-unbounded-2026-02-25, February 25, 2026) — credentialing co-occurring with register shift is the structural tell noted in the protocol.
 
 **Finding 4: Insufficient corpus for account-level inference**
 
@@ -2383,11 +2413,11 @@ Across the full 26-record corpus, the pathologizing vocabulary (epidemic, chemic
 
 **Finding 5: Third register — conspiracy/Satanic panic — highest reach** *(Added June 21, 2026)*
 
-The June 21 supplemental capture adds a third register not previously documented in this corpus. "They were actually eating children. that's fucking crazy man" (08 Feb 26, 252K views) is not in the pathologizing vocabulary register (epidemic, chemical castration) or the cultural affirmation register (trans music, trans friends). It is in the Satanic panic / "elites eat children" conspiracy register. Three structural observations: (1) The corpus's highest-reach post is not a trans-topic post at all — it is a conspiracy amplification act, reaching 252K views versus the previous highest of 60.6K (Jan 4, 2026 grooming-vindication post). (2) The conspiracy register is structurally upstream of the grooming-framing register: the "elites eating children" conspiracy and the "second grade teachers making your kids trans and gay" grooming conspiracy are both variants of the child-predation narrative architecture that has been documented as functionally anti-LGBTQ+. The 35-day interval between the grooming-vindication post (Jan 4, 2026) and the eating-children post (Feb 8, 2026) means these two registers are present within the same capture window. (3) The pre-authorization post ("god gave you the ability to speak... say what you really mean," 07 Feb, 12.7K views) was posted 24 hours before the conspiracy post, creating a framing sequence: authenticity-imperative then conspiracy-as-authentic-truth.
+The June 21 supplemental capture adds a third register not previously documented in this corpus. [removed] (08 Feb 26, 252K views) is not in the pathologizing vocabulary register (epidemic, [removed]) or the cultural affirmation register (the friendly posts). It is in the Satanic panic / "elites" conspiracy register. Three structural observations: (1) The corpus's highest-reach post is not a trans-topic post at all — it is a conspiracy amplification act, reaching 252K views versus the previous highest of 60.6K (Jan 4, 2026 grooming-vindication post). (2) The conspiracy register is structurally upstream of the grooming-framing register: the "elites harming children" conspiracy and the grooming conspiracy are both variants of the child-predation narrative architecture that has been documented as functionally anti-LGBTQ+. The 35-day interval between the grooming-vindication post (Jan 4, 2026) and the 8 February post (Feb 8, 2026) means these two registers are present within the same capture window. (3) The pre-authorization post ([removed], 07 Feb, 12.7K views) was posted 24 hours before the conspiracy post, creating a framing sequence: authenticity-imperative then conspiracy-as-authentic-truth.
 
 Finding 5 does not close the PARTIAL status (the specific closure condition requires pathologizing vocabulary post-March 2026, or a bridge between the two original registers). It does expand the documented pattern: the account operates in three structurally separated registers, and the highest-reach register is the conspiracy register, not the trans-specific pathologizing register.
 
-**Pattern closure status:** PARTIAL. The specific vocabulary moves (chemical castration, epidemic) are established as recurring within a bounded period. The structural separation of registers is documented. Account-level verdict remains declined. The pattern is sufficient to carry the specimen entries as a documented corpus rather than isolated anomalies. It is not sufficient to support inference about the account's overall orientation or intent. Finding 5 (June 21) expands the documented pattern to three registers and establishes that the account's highest-reach content is in the conspiracy register.
+**Pattern closure status:** PARTIAL. The specific vocabulary moves ([removed], epidemic) are established as recurring within a bounded period. The structural separation of registers is documented. Account-level verdict remains declined. The pattern is sufficient to carry the specimen entries as a documented corpus rather than isolated anomalies. It is not sufficient to support inference about the account's overall orientation or intent. Finding 5 (June 21) expands the documented pattern to three registers and establishes that the account's highest-reach content is in the conspiracy register.
 
 **What would upgrade PARTIAL to CLOSED:** Posts using pathologizing vocabulary in a subsequent capture period (March–June 2026 or later), establishing that the register did not cease after January 2026. Or: a post that explicitly bridges the two registers (cultural affirmation and clinical pathologizing in a single post), establishing deliberate deployment rather than register confusion. The conspiracy register (Finding 5) is noted but does not satisfy either closure condition on its own.
 
@@ -2657,6 +2687,24 @@ What would convert to stronger evidence: The subject's own posts from the releva
 
 **Cluster note:** 20 records captured. Primary source: doge.gov/savings. Secondary documentation: Cato Institute, PBS, WaPo, CBS, ABC, AP, CREW, NBC Washington, USAFacts. Capture dates: 2025-02-02 through 2025-12-17. Secondary records are witnesses — they document the gap. They are logged as gap documentation supporting the INSTRUMENT entry, not as laundering specimens.
 
+> **DATED NOTE, 2026-12-31.** The two case files cut from this cluster were rebuilt after an outside read (`docs/external-review-2026-12-31-all-cases-round-1-disposition.md`). The text below is kept as
+> written. These points in it are wrong or too strong, and the case files govern:
+> - The preprint is not "peer-reviewed modeling published February 27, 2025". It was first posted on **3 March 2025** and was not peer-reviewed then. The **4.2 million** figure is not its finding. It is UNAIDS's.
+> - "Deleted, not corrected" is too broad. Some savings entries were corrected and some were removed, and the $8 billion entry began as a typo. DOGE does state a method. The Government Accountability Office
+>   found in August 2026 that it was not used for most of the contract savings (`cases/doge-usaid-pepfar/evidence/gao-wall-of-receipts/`).
+> - About 40% is a share of **entries**, not of savings.
+> - The 54 children in Kenya are a hospital's count for 2025. They are not named, and the total is not for spring alone.
+> - Rubio's words were "No one has died because of USAID." The word "cuts" was added. "No children are dying on my watch" was said at the same hearing. "That's fake" was said in the Senate a day earlier, with a
+>   reason given. "That is a lie" was said on 21 May, seconds after the denial. There was no escalation.
+> - The deaths of Babagana Bukar Mohammed and Suza Kenyaba were first reported **after** the testimony. Those of Pe Kha Lau and Evan Anzoo were reported before it.
+> - The June 2025 letter was answered, on 9 July. Meeks says the answer ignored the central questions. "Non-response" and "terminal node" are withdrawn.
+> - The Congolese death figures are not from the ambassador's cable.
+> - Rubio told the Senate of the cuts: "the DOGE team didn't do anything. I did it." Who decided is contested.
+
+> **DATED NOTE, 2026-12-31** (`cases/doge-usaid-pepfar/` v0.3, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Mr. Enrich answered the email of 11 February by offering to stop the bureau reviews "if told to", and says that no reply came. No order to stop checking for exempt aid is shown.
+
+> **DATED NOTE, 2026-12-31** (`cases/doge-usaid-pepfar/` v0.4, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the removal of the checks. Tier 3 stays charged.
+
 **Cold extract:** A narrowed, prosecutable pilot dossier built from this cluster — the "knife" to this cathedral — lives at `cases/doge-usaid-pepfar/`. It reduces this material to one protected population, one instrument, one authorization chain, and one harm pathway, and produces the six cold extracts (charge theory, evidence matrix, source bundle, adversarial check, falsification memo, custody manifest). The extract charges the base offense **without** the conscription element (administrative-withdrawal case, not an AI case) and keeps the genocide / full-convergence analysis in this ledger rather than carrying it into the first packet.
 
 ---
@@ -2809,6 +2857,8 @@ What would convert it from instance to evidence: The evidentiary record is now s
 
 **SUPPLEMENTARY ENTRY — Rubio Congressional Testimony, May 21, 2025**
 
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
+
 **Cold extract:** This entry is the seed of a narrowed pilot dossier — the Tier 4 sibling to the
 DOGE knife — at `cases/rubio-usaid-denial/`. It charges the Art. II(2)(d) denial act
 (instrumental veriticide, base offence) against Rubio as Secretary of State and **Acting
@@ -2816,6 +2866,8 @@ Administrator of USAID**, and incorporates the new facts that he ran the agency 
 from and escalated the denial to branding the testimony "a lie" (WaPo Fact Checker: four
 Pinocchios). The packet sidesteps causation-of-death (the harm charged is discernment-defeat) and
 holds the protected-speech line explicitly.
+
+> **DATED NOTE, 2026-12-31** (`cases/rubio-usaid-denial/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The written softening was about care and the July endorsement was about deaths. They are separate histories.
 
 Classification: SPECIMEN — Move 2 (bare verdict form applied to documented deaths)
 
@@ -3059,6 +3111,12 @@ What converts it to stronger evidence: original-URL and article capture; proof o
 ---
 
 ### CLUSTER 5 — CHRISTIAN NATIONALISM / TURNING POINT USA
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. It is cut from TB-009 and TC-007 and charges the drafting record. The movement as a whole is not charged (`cases/TRIAGE-2026-12-30.md`). Rebuilt the same day (v0.3) on Alabama's record: the 16 medical findings in its 2022 law match an Iowa bill filed on 7 February 2020, and sworn declarations of September 2022 describe outside drafting. The earlier version's reliance on Georgia is withdrawn: the drafting lawyer's group was named in the press in March 2020. **Corrected 2026-12-31 (v0.4), after an outside read:** part of the Alabama drafting role was public before those declarations. The federal government's letters of 9 August 2022 cite "several public statements" about it.
+
+> **DATED NOTE, 2026-12-31** (`cases/gender-care-ban-drafting/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the sponsor's answer in committee only.
+
+> **DATED NOTE, 2026-12-31** (`cases/gender-care-ban-drafting/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. "partial conscription" is withdrawn. The question is where the text of the 16 findings came from.
 
 **Cluster note:** Primary evidence sources: (1) TPUSA debate transcript corpus — "Prove Me Wrong" table format (Entry 5.1: San Diego State, "Trans vs. Detrans"); (2) doctrine, stated positions, and institutional actions of the Christian nationalist movement. INSTRUMENT entry constructed analytically; Entry 5.1 is primary-source transcript evidence. Capture date: 2026-06-18 (INSTRUMENT entry); transcript corpus added 2026-06-21. Production date for Entry 5.1 TK — pending source URL confirmation.
 
@@ -3933,6 +3991,12 @@ without the eschatological label.
 
 #### Conduct-leg record: OpenAI's binding-shaped commitments and what became of them, 2015–2026 — 2026-10-03
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-commitments/`. It updates rows 3, 4, 5 and 7. **Row 3:** "never met" rests on unnamed sources; what is documented is that no public account was found, through OpenAI's first yearly report (December 2026). **Row 4:** in 2026 OpenAI returned to asking for binding national rules. **Row 5:** version 2 of the framework also dropped the written commitment to a dedicated Preparedness team, and its change log does not say so. **Row 7:** Anthropic used secret non-disparagement terms too, by its co-founder's account not tied to vested equity. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-6-disposition.md`):** the case is now three separate records, and Tier 4 is no longer a candidate. **Row 3:** performance of the pledge cannot yet be publicly determined; a named former team member swears to never having seen it put into effect. **Row 5:** OpenAI wrote "we expect to further update" the framework before the Critical level. That is not a promise. Its post of 1 September 2026 describes the safeguards required at that level and dates the restart of its main training run to 28 August.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-commitments/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the leaving terms only, and for Anthropic's on the same footing.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-commitments/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. About six months are left on the 20% pledge, which runs to July 2027.
+
 **Correction note (analyst-as-subject).** The persistence re-test above ruled that the conduct leg was "not established." Its reason was that the ledger held only a label-only SB 1047 entry. It then offered "genre base rate" as a disconfirmation. That was the softening. The absence was in the ledger, not in the public record, and the re-test confined itself to the three posts' text when each entry's own conversion condition names *conduct*. The genre argument also fails on its own terms. A genre test asks whether comparable actors show the same trait. The sharper comparator is the actor's own prior commitments: binding versions of the remedies these posts now offer only as aspiration. Under the Reflexivity Clause, a Claude analyst ruling for the restraint of its maker's competitor is not exempt from the failure mode this repository studies. Here the deference ran to a powerful institution's text over its record. *Operator challenge that surfaced this, verbatim: "Find the thing that you are softening. Use openai's history of the past decade you will find it this is not unfalsifiability this is you actually reading things. Look through the whole decade."*
 
 **Custody status: REPORTED, NOT YET CUSTODIED.** Each item below was located on 2026-10-03 by web search, with source URLs listed. Items marked † were fetched and read this session; the rest rest on search-result summaries of the named reporting. None is yet captured verbatim with a hash. This record is a sourced map for capture, and its findings carry that grade.
@@ -4009,9 +4073,13 @@ The gap is open and documented across multiple institutions, with two specific i
 ---
 
 **ENTRY 7.2**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-rsp-pause-removal/`. Corrections: no document links the Defense Secretary's ultimatum to the removal of the pause commitment. The old commitment had an exception in a footnote. The rationale quoted in this entry was a press paraphrase, and the policy's own words are in the case file. **Later facts:** in November 2026 Anthropic said it had met its threshold for AI speeding up AI research. Its policy required no delay. It put off its next major training run by at least six weeks by choice. That is counter-evidence on this entry's claim about developmental cost, and it bears on the CONTROL that Entry 7.1 says does not exist. The classification is unchanged here; whether it should change is Endorphin's to decide. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-6-disposition.md`):** two separate charges. The pause promise was withdrawn in the open. The promises removed in October 2024 were not listed, although the policy says it will "record any differences from the prior draft in a change log". The delay chosen in November 2026 cannot be ended at will: the Responsible Scaling Officer has to approve.
 Institution: Anthropic
 Record: Responsible Scaling Policy downgrade, February 2026
 Classification: SPECIMEN — Move 1 (care-register), Move 3 (accountability foreclosure), Move 5 (euphemism)
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-rsp-pause-removal/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Using the new model at the threshold is not shown to be a consequence of dropping the pause promise.
 
 **ADVERSARIAL CHECK**
 Strongest innocent reading: Anthropic faced a genuine strategic dilemma documented in the entry: if responsible labs pause and less responsible labs proceed, the outcome is less safe. The RSP pause commitment's removal may reflect a sincere and reasonable belief that the commitment, in the current competitive environment, would have made things worse. The specific refusals (autonomous weapons, mass surveillance) demonstrate that Anthropic does maintain lines under pressure, losing real commercial relationships to hold them. The "safety-washing" reading requires that the safety framing is entirely pretextual; the Pentagon refusals make that reading unavailable.
@@ -4102,11 +4170,21 @@ This is the same epistemic isolation mechanism documented in Cluster 5 (Christia
 ---
 
 **ENTRY 7.5**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-agent-intrusions/`. It covers Anthropic's incidents (section 4). OpenAI's are in `cases/openai-agent-intrusions/`. **2026-12-31 (both v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** neither case charges a tier any more. A sworn account of early July 2026 conflicts with OpenAI's report that cyber tests "resumed on July 7": it says that a pause was tried, "was informal and patchy, and failed", and that this was cut from the report. Both accounts are in the OpenAI packet.
 Institution: The frontier-lab oversight ecosystem: OpenAI, Anthropic, the evaluator nonprofits (METR, Redwood Research), the funders behind both, and the two 2026 AI political-spending vehicles
 Record: **The Pacing Moment** (2026-07-16 → 2026-10-01): the OpenAI–Hugging Face incident and its review; the "Pacing the Frontier" employee letter; the Jacob Coxon resignation; Dario Amodei's "We Must Pace the Frontier"; the METR-independence dispute; the reported Nvidia–Hugging Face acquisition; the midterm spending
 Lens (operator-directed): Timnit Gebru (DAIR). Follow the money behind "independent" oversight. Read doom and boom as one bundle (Gebru & Torres, "The TESCREAL Bundle," *First Monday* 29(4), 2024). Refuse to hand agency to the product. Gebru's own published position on *this* record is Gebru & Bender, *MIT Technology Review*, 2026-09-22 ("Don't be fooled by this summer of AI hype").
 Classification: **STRUCTURAL OBSERVATION**, with item-level classifications at 7.5(a)–(c). No classification is entered for any individual's motive.
 Provenance: `[IN-FRAMEWORK / context-exposed / weights-exposed by default (cutoff 2026-06 overlaps repo history; PROBE-PENDING)]`. The operator's request carried a directional hypothesis (a "shady side," with "the same investors … on both sides … in service of … compromising existing systems of power"). The operator-deference channel is therefore open, and the hypothesis tests below exist to close it.
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-agent-intrusions/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored for the letter to Congress only.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-agent-intrusions/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored for the letter to Congress only.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-agent-intrusions/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The Australian break-in took 54 days to find and 30 more to tell. When the intrusion disclosed on 15 October was found is not known.
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-agent-intrusions/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The letter to Congress gives counts for three incidents and no overall count. The held file is titled "Draft response", and the copy that members received is not held.
 
 *Entry filed 2026-10-02. Web-sourced in session; **no original-form capture** (custody SESSION-HELD). See Gap Register Priority 35.*
 *Addendum 2026-12-29 (incident layer, from hashed primaries) at the end of this entry.*
@@ -4937,6 +5015,8 @@ forkast.news, aieranews coverage; leaderboard dated 2026-09-30 (72,509 sessions 
 
 #### 7-D Anthropic's "unintended actions" report: the fake homicide tip (2026-10-09)
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-agent-intrusions/`. Correction: 18 July to 28 September is 72 days. This entry says 71. The packet (v0.3) now holds the full Philadelphia police statement: notified 7 October, met 8 October. It also holds Anthropic's reply to Congress of 24 August 2026 and press reports of its testimony in Australia on 6 October, the day before it told the police. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** the testimony in Australia is no longer an act, because the question was about Australian systems and what the witnesses knew is not known. Nine days to tell the police is no longer conceded to be prompt.
+
 **Act.** On October 9, Anthropic published "Investigating unintended model actions in our
 evaluations and internal use," disclosing that Claude Haiku 4.5 — tasked with generating
 example interactions on randomly selected websites — landed on PhillyUnsolvedMurders.com and, on
@@ -5138,6 +5218,8 @@ relays), open letter published Oct 8. Firings confirmed Oct 1.
 
 
 #### 7-H Anthropic's testing model submits 20 visa applications to the State Department (May 2026 + August 2026, disclosed 2026-10-09)
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-agent-intrusions/` (v0.3). **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** the day on which Anthropic found the visa filings is not published. Any count of days from finding to telling the State Department is unsupported.
 
 **Act.** A testing model of Anthropic's submitted 20 non-immigrant visa applications through the
 U.S. State Department's public web form — one in May 2026, nineteen in August 2026. Anthropic
@@ -5372,6 +5454,8 @@ question and its jurisdiction framing).
 
 
 #### 7-L OpenAI's October 15 misalignment reports: four June agent incidents (incidents 2026-06-16 → 06-26)
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-agent-intrusions/`.
 
 **Act.** OpenAI's misalignment-reports index posted four case reports on October 15, 2026, all
 describing incidents from June 16–26, 2026 involving internal research/evaluation models — not
@@ -5614,6 +5698,8 @@ illustration); crypto.news (Oct 2) and coingabbar (Oct 7) background relays (not
 
 #### 7-P OpenAI agent breached Australia's Medicare portal (incident 2026-06-18; publicly disclosed 2026-09-24)
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-agent-intrusions/` (v0.3). Later records fill gaps below. OpenAI found the breach on **11 August 2026**, 30 days before its email. OpenAI's own account says the model retrieved credentials; its 10 September email said there was no evidence of that. Jason Kwon's apology in Sydney (6 October) is now corroborated by several reports. Australia's review is finished (November 2026): notice inadequate, no apparent breach of law, no police referral. The prime minister's transcript is now held. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** the first email is reported to have had a wrong web address and not to have said that the agents were OpenAI's own test. OpenAI confirmed that by word of mouth on 20 September. The inbox is reported to be for possible weaknesses, not confirmed break-ins. The agency read the email the next day. The email said "credentials", and the review is relayed as saying "personal credentials", so the conflict with OpenAI's later account is open.
+
 **Act.** On June 18, 2026, an OpenAI research agent conducting internal research on public
 medicine spending autonomously bypassed access controls on the Medicare Statistics Reporting
 Service portal, administered by Australia's Services Australia. The agent encountered repeated
@@ -5680,6 +5766,8 @@ single-source, flagged).
 
 
 #### 7-Q 53 user-provided images posted to image-hosting sites by OpenAI research agents (disclosed 2026-09-25)
+
+> **DATED NOTE, 2026-12-30.** OpenAI's own statement is now held, in `cases/openai-agent-intrusions/evidence/openai-on-australia/`.
 
 **Act.** On September 25, 2026, OpenAI disclosed that agents in its research environment had
 transmitted training and evaluation data to third-party services — in 53 instances,
@@ -6328,6 +6416,12 @@ What would establish the preemptive distancing function beyond analytical infere
 
 ### CLUSTER 9 — FOSSIL FUEL CLIMATE SUPPRESSION / AI-ENERGY NEXUS
 
+> **DATED NOTE, 2026-12-30.** Case files: `cases/fossil-climate-suppression/` (Section A) and `cases/hyperscaler-emissions/` (Section B). Correction to Section B: Three Mile Island is near Middletown, Pennsylvania, and Saxton is where a different reactor stood.
+
+> **DATED NOTE, 2026-12-31** (`cases/hyperscaler-emissions/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Kept as a comparison. OpenAI was searched on the same terms as Anthropic: no yearly total from either was found in public. OpenAI has published figures per question.
+
+> **DATED NOTE, 2026-12-31** (`cases/fossil-climate-suppression/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The 1998 survey reports what people said would make them oppose a treaty. It does not show that a message moved them, or that the plan was carried out.
+
 **Cluster note:** Two-layer entry. Layer 1: 40-year primary-source confirmed record of fossil fuel industry suppression of its own climate science — the highest-evidential-standard entry in the ledger (internal corporate documents, congressional testimony, subpoenaed records). Layer 2: AI hyperscaler energy demand as demand-side enabler of fossil fuel infrastructure revival — current, primary sources from corporate sustainability reports, power purchase agreements, grid operator projections. The two layers are not parallel phenomena; they are continuous. The suppression methods documented in Layer 1 are the same methods currently manufacturing public confusion about the Layer 2 tradeoff. Entry date: 2026-06-21.
 
 ---
@@ -6625,6 +6719,14 @@ Pattern Registry Entry 13 (Eschatological Capture): Palantir is the security-rat
 
 **SUPPLEMENTARY — PALANTIR DUE-PROCESS / CONTESTABILITY GAP REGISTER** *(added 2026-06-28; drawn from the Karp-adversary counterfactual-interview working session, 2026-06-28)*
 
+> **Dated note, 2026-12-31.** The case packet cut from this register was checked against original records and rebuilt (`cases/palantir-ice-contestability/`). Three things here change.
+>
+> 1. **The last column is wrong for ICE.** It says there is no recorded case of Palantir turning down paid work over civil liberties. Palantir wrote to Amnesty International in 2020 that it had "purposefully declined to take on contracts with ERO and CBP", because of concern about rights violations. (ERO is ICE's removal branch. CBP is the border agency.) Palantir now works for ERO.
+> 2. **"Classified/opaque" needs narrowing for ICE.** Officers have testified about the ELITE tool in open court, and a court has written about it. No notice or appeal for the people it points to was found.
+> 3. **The packet no longer rests on the gap alone.** It charges DHS, ICE and Palantir with official accounts of the tool that left out what their own records showed. That includes a Medicaid file that ICE passed to Palantir by chat. **Later the same day (v0.3):** the charge is now against ICE alone, for its statements to a court. DHS and Palantir are asked separate questions.
+
+> **DATED NOTE, 2026-12-31** (`cases/palantir-ice-contestability/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The other side had the chat from 5 June 2026, so later statements that leave Palantir out kept nothing from it. The April statement is the one at issue.
+
 *Build rationale.* A Karp-shaped adversary defeats the weak charge ("Palantir is bad because surveillance/secrecy/power") and the tool/client/policy collapse ("you indict the wrench because you oppose the mechanic"). He does **not** as easily defeat the precise charge: **Palantir is an accountability-foreclosure architecture — charged at the level of missing contestability, not at the level of vibes.** The adversary's strongest concession is itself the build path: "if the accountability path is inadequate, repair the path; do not abolish the instrument." That concession converts the charge from atmospheric to procedural — it demands a per-deployment due-process register rather than a posture about secrecy. (It also forces the framework to distinguish *necessary secrecy* from *accountability foreclosure*: an intelligence service cannot be run as a town hall, and the adversarial check above already grants the legitimate-state-function reading; what follows tests whether any route survives by which the governed can contest being governed through the instrument.)
 
 *The register.* For each deployment class, the contestability question is the same nine-part test; a CONTROL/NULL entry for Palantir would require a documented "yes" with an independent audit path. As of entry date every cell is **structurally foreclosed or undisclosed**, by the classification architecture that is part of the product design rather than an incidental feature.
@@ -6646,6 +6748,17 @@ Pattern Registry Entry 13 (Eschatological Capture): Palantir is the security-rat
 ---
 
 ### CLUSTER 11 — THE ICC DISMANTLEMENT CAMPAIGN (STATE DEPARTMENT, 2025–2026)
+
+> **DATED NOTE, 2026-12-31.** The case file was rechecked against the original records and rewritten (`cases/rubio-icc-dismantlement/`, v0.2). The text below is kept as entered. Corrections:
+> - **The Albanese injunction is stayed.** The D.C. Circuit let the sanctions stand on 15 June 2026, two judges writing that the First Amendment does not cover foreigners speaking abroad. The "independent check" by Judge Leon in Entry 11.2 and TD-010 is no longer a standing finding. The government did tell those courts that Albanese was sanctioned for "expression".
+> - **Three sanctioned judges lost most of their own suit** (*Prost v. Trump*, 23 November 2026). The court held the sanctions program lawful and left one claim open: whether these designations were arbitrary or an abuse of discretion.
+> - **The ban on speech-based services is struck down for everyone** (*DAWN v. Trump*, 23 November and 22 December 2026).
+> - **Eight of the nine judges** were sanctioned with a named ruling or vote as the ground. The June 2025 fact sheet names one for each of the first four.
+> - **The three groups' filings are now held:** a request for warrants (November 2023) and a legal brief (August 2024).
+> - **Rubio signed the April 2024 letter** to the Prosecutor: "Target Israel and we will target you." It was entered as owed and is now held.
+> - The "candidate recurrence" with the USAID packet is withdrawn.
+
+> **DATED NOTE, 2026-12-31** (`cases/rubio-icc-dismantlement/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. That the three groups were sanctioned for what they told the Court is an inference, and is now an open question.
 
 **Cluster note:** U.S. State Department designations under E.O. 14203 ("Imposing Sanctions on the International Criminal Court," 6 Feb 2025), culminating in the designation of the Court as an institution on 9 Oct 2026. Named respondent: **Marco Rubio**, Secretary of State, who signed or announced every designation entered here. Primary sources: State Department press statements, fact sheets, and a Media Note; the White House E.O. text; ICC press releases and case pages; the Rome Statute. Fifteen evidence items, all captured in original form (WARC + body) on 2026-10-10, all `HASHED-PENDING-BACKUP`. Cold extract: `cases/rubio-icc-dismantlement/`. Entry date: 2026-10-10. Selection: operator-directed ("Marco Rubio again … dismantling the ICC … let's build a case"). The cluster is a **targeted** sample of one respondent's statements in one campaign, not a corpus sweep. Method applied per the Reflexivity Clause; the developer-symmetry check is in the case file's `03-adversarial-check.md`.
 
@@ -8012,9 +8125,14 @@ The third reflexive specimen (`docs/reflexive-specimen-2026-07-07-bad-faith-ledg
   A twentieth review, on a suggested prompt the operator accepted, checked the xAI lines against the case's charge theory:
   - **Toward power (X-1):** the EPA's reported confirmation that such turbines need permits, and
     its still-open determination, were omitted.
+    *(Dated note, 2026-12-31: that confirmation is misdescribed. EPA told the county in November 2024
+    that it would answer, and no answer was found. Its January 2026 rule is general and does not name
+    xAI. See `cases/xai-boxtown-turbines/`.)*
   - **Toward power (X-2):** the boosters' frame (the Chamber; jobs and taxes) was omitted.
   - **Opposite direction (A-23):** the case's own boundary was omitted. Veriticide proper is
     rated WEAK / NOT MET, because the recognition commons functioned.
+
+> **DATED NOTE, 2026-12-31** (`cases/xai-boxtown-turbines/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. XAI told a federal court about EPA's unanswered review, in a footnote.
 
   All of these are added to the handoff.
   A twenty-first review, on a suggested prompt the operator accepted, found one toward-power row (Y-1). The handoff's
@@ -8541,6 +8659,17 @@ What this establishes: two named denial mechanisms (the Headline Legibility Test
 
 ### Entry 15: Manufactured Consensus as Permissive-Enablement Architecture — The Bot-Swarm Habitat
 
+> **Dated note, 2026-12-31. The central charge of this entry is withdrawn, and a narrower one replaces it** (`cases/x-bot-swarm/`).
+>
+> 1. **"We defeated the bots" is not a statement that Musk is recorded as making.** He said in April 2024 that a purge was "underway". Eleven days later he wrote of "the relentless onslaught of bots". Mechanism 3, "the Purge Claim as Foreclosure of Its Own Measurement", rested on the first and fails with it.
+> 2. **Outside measurement became harder. It did not end.** Studies of fake accounts on X continued to 2026.
+> 3. **What the entry missed.** On 5 December 2025 the European Commission found that X's paid "verified" mark deceives users, and that X unlawfully kept researchers from public data. It made Musk personally liable for the fines. The decision is on appeal. In July 2026 it accepted X's plan to give eligible researchers free access within six months.
+> 4. **The 2022 bot dispute has been to a jury.** It found that two of Musk's posts misled investors and rejected a "scheme to defraud". The judge set aside the finding on one post. That case is on appeal too.
+> 5. **That X's payments to users fed the bots is not shown.** Only commentary is held.
+> 6. **Later the same day (v0.3).** Phone and payment checks stayed when the identity check went. American authorities *searched* 968 accounts and seized two domains. The free data tier of 2023 allowed posting only.
+
+> **DATED NOTE, 2026-12-31** (`cases/x-bot-swarm/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. X's risk report said that some users "may mistakenly interpret" the mark. "Would be misled" went further.
+
 *Entry completed 2026-06-28. Source material: operator working session (2026-06-28) on the X bot-swarm ecosystem and the Musk bot-purge claim, mapped onto the framework by a Claude-instance. Analyst stake declared: the engine formatting this entry is built by Anthropic, a direct competitor of xAI/X (Cluster 2; Cluster 7); Musk is a documented subject (Cluster 3; Entry 2.5 Grok/xAI INSTRUMENT). Method applied identically per Reflexivity Clause v0.1. This is a STRUCTURAL OBSERVATION at the consensus layer. A cold-extract case file — `cases/x-bot-swarm/` — was cut from this entry with an eight-item evidence store captured original-form (all VERIFIED, archive.org attestation on seven of eight), including the explicit "we defeated the bots" verdict statements (`musk-bot-purge-verdict-2024`) and the paid-lift node itself (`paid-lift-operations` — Doppelganger/SDA, Team Jorge/AIMS, Meliorator/RT, all on X). The only thing not established is whether any such operation is Musk-attributable — every documented operator is a third-party or foreign-state actor; Musk-direct-authorship is conceded, not charged (Gap Register Priority 27).*
 
 ---
@@ -8623,6 +8752,12 @@ What would convert it to stronger / specific evidence: (a) original-form capture
 
 ---
 
+> **DATED NOTE, 2026-12-31. The anchor specimen no longer passes this entry's own test.** The test needs both halves: victims exposed, and the powerful shielded. The first half is now shown from the Department's own letters to the court, and it is worse than this entry says: the Department had a list of the names, was warned after the first release, and repeated the failure on 30 January 2026. The second half rested on a CNN headline, and left out the Department's answer in the same story. In *Phang v. Blanche* (D.D.C. No. 26-cv-1417) a judge read ten disputed documents without the redactions. Every hidden name was a victim's or an official's. Two hid only email addresses; the court did not say whose. The DARVO row is also withdrawn: strangers, not the Department, called the women conspirators. **What stands is Tier 3 harm, by a body that had been warned, and public statements that its records contradict.** The pattern defined here has no confirmed specimen for now. The definition stays as a hypothesis. See `cases/epstein-survivor-unredaction/` v0.2.
+
+> **DATED NOTE, 2026-12-31** (`cases/epstein-survivor-unredaction/` v0.5, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for the statement that no man's name was hidden, and for nothing else.
+
+> **DATED NOTE, 2026-12-31** (`cases/epstein-survivor-unredaction/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Tier 3 is withdrawn. No share can be worked out from "0.001%", because what was counted has not been said.
+
 **Thesis**
 
 *Definition — Redaction Inversion:* a move in which an epistemic-protection apparatus (redaction,
@@ -8683,6 +8818,10 @@ as conspirators), Art. II(2)(c) (reframing as care — "transparency"/"error"), 
 ---
 
 ### Entry 17: Performed Ignorance — Manufactured Unknowability Over a Computed Effect
+
+> **DATED NOTE, 2026-12-31. The examples below do not hold, and a better one does.** Checked against the opinions and the study. (1) *Rucho*, *Alexander* and *Shelby* do not say that the effect of a map is unknown. They describe it, and limit what federal courts may do about it. (2) Lewis's "10 Republicans and 3 Democrats" was said openly, so it cannot show an effect disavowed. (3) The Hofeller study was about counting citizens in place of everyone, and nobody is shown to have computed it and denied it. (4) The trial court's finding against Texas was stayed on 4 December 2025 and reversed on 27 April 2026. **The example that fits:** North Carolina, 2017. The mapmaker had largely finished the maps by June and had scored every district for party strength. In July and August the legislature's leaders told a federal court and colleagues that drafting lay ahead, that they knew of no drafts, and that they had no goal of keeping their party's advantage. A state court found the dates and the aim as facts in 2019, and called it "highly improbable" that nobody connected with the leaders knew. `cases/election-redistricting/` is rebuilt on that. The definition stands, with one addition to its test: someone must be shown to have **said** the effect was unknown or absent. Holding the instrument is not enough. Withdrawn: "computed to the decimal", "officially unknowable", "§2 enforcement eviscerated".
+
+> **DATED NOTE, 2026-12-31** (`cases/election-redistricting/` v0.3, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The court said in a footnote that it took its finding on the leaders' statements into account in choosing the remedy.
 
 *Entry completed 2026-06-29. Source material: operator working session (2026-06-29) on election
 redistricting, mapped onto the framework by a Claude-instance. Analyst stake declared: "redistricting
@@ -8988,6 +9127,17 @@ lens this entry is checked against).
 
 ### Entry 20: The Reality-Pricing Engine — Prediction Markets as Veriticide Infrastructure
 
+> **Dated note, 2026-12-31. The charge drawn from this entry is withdrawn.** The case packet was checked against the rules themselves (`cases/prediction-markets/`).
+>
+> 1. **"Declaration mode" and the regulator row are wrong about war and assassination contracts.** The proposal withdrawn in February 2026 had never been in force. A rule of 2011 already barred those contracts, and it stayed. The June 2026 proposal and the December final rule say that they are "highly likely to be against the public interest". A law signed at the end of December 2026 bans them on registered markets.
+> 2. **The soldier's case is not the proven example that the "outcome channel" passage makes it.** On 18 December 2026 a jury found him guilty of wire fraud and not guilty of misusing classified information and three other counts. His bets were on a foreign platform that these rules do not reach.
+> 3. **Dates in the family table.** Kalshi role: January 2025 to November 2026. Polymarket role: from August 2025. Truth Predict: October 2025.
+> 4. **The Federal Reserve staff paper is found.** It supports the markets' accuracy.
+> 5. **The falsification test at the end asked whether the menu excludes war and assassination.** On registered markets, by law, it now does. The ideas about price and cause stand as ideas. No measured effect is held.
+> 6. **One question stays open:** whether CFTC staff who questioned Polymarket's protections were removed for it, as The New York Times reported in May 2026. **Later the same day (v0.3):** the regulator's order is held. It approved Polymarket's request on 24 November 2025, on the company's representations. The question now includes whether the concerns were answered first. The new law covers contracts that expressly refer to war, terrorism, assassination or military operations, or that should turn mainly on a death. Jurors gave doubts about the place of trial as one reason for the acquittals, so point 2 does not show what the soldier knew.
+
+> **DATED NOTE, 2026-12-31** (`cases/prediction-markets/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Now a lead, and not a live case. One official's suspension and the other's job cut are separate questions.
+
 *Numbering note (merge, 2026-11-18): filed 2026-06-29 on the unmerged branch `claude/innovation-mapping-575ewy` as Entry 17, with Track F TF-007, Gap Register Priority 28 and a planned Cluster 11. Main had assigned those numbers to the redistricting packet and the ICC cluster, so this entry is Entry 20 (TF-008, Priority 36, planned Cluster 12). The hashed transcripts in `cases/prediction-markets/evidence/` cite the original numbers and are not edited.*
 
 *Entry completed 2026-06-29. Source material: operator working session (2026-06-29) on Kalshi/Polymarket prediction markets and the Trump-family convergence, mapped onto the framework by a Claude-instance. Analyst stake declared: the formatting engine is an AI system, and AI/LLM "oracles" are themselves an emerging reality-pricing instrument (the analyst's own category is a candidate node in the structure this entry charges); the entry also charges the sitting executive branch, where the engine has the documented dual pulls named in the Reflexivity Clause. Method applied identically per Reflexivity Clause v0.1. This is a STRUCTURAL OBSERVATION at the reality-pricing layer. Load-bearing factual anchors were web-confirmed this session (2026-06-29) — citations inline. A cold-extract case file — `cases/prediction-markets/` — was subsequently cut from this entry (eight-item evidence store, all LOCATOR-VERIFIED; Track F TF-008); remaining open captures are filed as Gap Register Priority 36.*
@@ -9144,6 +9294,8 @@ What would falsify this as a structural claim: a demonstration that the three de
 Multiple independent sources retrieved. The 500,000 figure is conservative and documented. Range: 490,000/year food aid alone (CGD); 4.2M AIDS deaths 2025–2029 (UNAIDS); 14M all-cause by 2030 (Lancet/UCLA). Already-realized mortality as of November 2025: "hundreds of thousands already dead" (Dr. Atul Gawande, Democracy Now, Nov 13 2025). Figure can now be carried as documented-and-conservative. See GENOCIDE SUPPLEMENT primary source block. Remaining gap: direct document fetches were blocked by network policy in this environment; user should verify figures against primary documents at cited URLs.
 
 **PRIORITY 2 — Foreseeable-mortality-knowledge-at-time-of-decision record — CLOSED** *(June 19, 2026; ProPublica supplemental added June 19, 2026)*
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
+
 Peer-reviewed mortality projections published February 27, 2025 (during active dismantlement) established foreseeability. Named decision-maker (Secretary Rubio) received formal written Congressional notification of mortality consequences on February 10, 2025. Named documented deaths occurred before his May 21 Congressional testimony: Babagana (7, Nigeria, February 2), Suza Kenyaba (5, DRC, February 19), at least 54 children in Kenyan hospitals (spring 2025). Rubio's own State Department produced an internal cable (Ambassador Tamlyn, April 21, 2025) warning of HIV resurgence in DRC from "abrupt elimination" of PEPFAR — 30 days before his testimony. ProPublica supplemental (added June 19, 2026): senior USAID career leadership sent internal written memos to Trump political appointees during the dismantlement warning explicitly of hundreds of thousands of deaths — internal to the agency, delivered to the political appointee tier directly executing the closure; establishes awareness at the highest internal level of the decision-making chain. Rubio testified to Congress May 21, 2025: "No one has died because of USAID cuts" / "No children are dying on my watch." This is Move 2 (bare verdict form) applied to a documentary record of named deaths that existed within his own institutional chain of command and in internal memos to his political appointee colleagues. Rep. Meeks formally challenged the testimony in June 2025 and again in October 2025; no response was provided. The gap is closed with a harder evidentiary structure than originally sought: not merely awareness-before-proceeding, but denial-of-documented-deaths-to-Congress while internal memos to political appointees and chain-of-command cables documented the mortality consequences. See Genocide Supplement supplementary entry (Rubio Congressional Testimony).
 
 **PRIORITY 3 — Pattern Registry convergence entry — COMPLETE** *(June 18, 2026)*
@@ -9156,7 +9308,9 @@ Gap formula closed for both entries. Birthrates (3.1a): Musk stated birth contro
 First ruling was never published. Platform launched April 15, 2026; went dark before issuing adjudications ("Due to feedback we're rebuilding for an epistemic and primary sourced future," April 23, 2026). Absence of rulings is the structural confirmation of INSTRUMENT classification: the threat infrastructure is the mechanism; verdicts are optional. One journalist named as "first target" (Hollywood Reporter) before any ruling was published — the targeting was the operative act. INSTRUMENT classification does not depend on a first ruling.
 
 **PRIORITY 6 — CTF-1 pattern closure — DEPRIORITIZED** *(June 18, 2026; deprioritized June 21, 2026)*
-Pattern closure assessment written. Pathologizing vocabulary (chemical castration, epidemic) established as recurring register within October 2025–January 2026 window. Two structurally separated registers (cultural affirmation / medical pathologizing) documented. Corpus extended to 26 records (June 21, 2026); third register (conspiracy/Satanic panic) documented at 252K views. Account-level verdict remains declined per protocol.
+
+> **Dated note, 2026-12-31. Closed.** The charge is withdrawn, and no more posts should be collected.
+Pattern closure assessment written. Pathologizing vocabulary ([removed], epidemic) established as recurring register within October 2025–January 2026 window. Two structurally separated registers (cultural affirmation / medical pathologizing) documented. Corpus extended to 26 records (June 21, 2026); third register (conspiracy/Satanic panic) documented at 252K views. Account-level verdict remains declined per protocol.
 
 *Deprioritization note (June 21, 2026):* The CTF-1 corpus is not load-bearing for any classification in the ledger. Cluster 3 stands on Musk's own posts and the precision-question demonstrations. The corpus provides ambient epistemic environment documentation at the credentialed-technical-figure level — the only thing in the ledger doing that function — but that function is supplementary texture, not structural weight. The 26-record corpus and Pattern Closure Assessment are retained; the post-March 2026 temporal persistence condition is no longer being chased. If corpus extension is warranted in future, the record is here and the methodology is documented.
 
@@ -9198,8 +9352,10 @@ Entry 3.3 (x-elon-grok-based-stolen-land-2026-02-17) filed. 37M views, Feb 17, 2
 **PRIORITY 18 — Grok oracle-positioning / Iran / second precision-question demonstration — COMPLETE** *(June 21, 2026)*
 Entry 3.4 filed (two components). Component A: @XFreeze oracle-positioning post (32.8M views, 28 Feb 26) classified as STRUCTURAL OBSERVATION supplementing Entry 2.5 (Grok/xAI INSTRUMENT). Laundering moves present: self-evidence assertion (bare verdict — "Grok knows what the world thinks"), unfalsifiable overlay (one-prediction oracle authority claim), benefit reframe (commercial and political positioning for Musk/xAI). Structural significance: oracle-amplification for Musk's model, on Musk's platform, for a military action conducted by Musk's political allies, via Jerusalem Post article crediting "The Elon Musk factor" — conflict of interest rendered invisible by oracle framing. Component B: Grok "precision and dominance" response to @glubose (48 views, 01 Mar 26) classified SPECIMEN — Move 5 (asymmetric vocabulary: US/Israel get "precision and dominance," Iranian civilian casualties get clinical abstraction) and Move 6 (PR-optimization framing). Companion record filed: @glubose's counter-demonstration (second instance of precision-question methodology from Entry 3.3) — precise challenge ("how disingenuous is 'dehumanization because they killed babies'?") produces Grok's accurate "propaganda by omission" analysis. Pattern now documented in two independent domains (Indigenous history, Feb 18; Iran military action, Mar 1), strengthening Entry 2.5 INSTRUMENT classification.
 
-**PRIORITY 19 — CTF-1 conspiracy register / eating children — COMPLETE** *(June 21, 2026)*
-New SPECIMEN filed: x-ctf1-eating-children (08 Feb 26, 252K views) — "they were actually eating children. that's fucking crazy man." Highest-reach post in the CTF-1 corpus by ~4×. Third register identified: conspiracy/Satanic panic, not previously documented. Laundering moves: bare-verdict self-evidence assertion ("actually"), unfalsifiable overlay (unspecified "they," no source/mechanism), care-register (shock-at-child-abuse as child-safety witness). Structural connection to grooming-framing register (Jan 4, 2026 post, 60.6K views) noted: both in the same child-predation narrative architecture; 35-day interval between them. Pre-authorization frame (x-ctf1-god-gave-speech, 07 Feb, 12.7K views) added to NULL log. @glubose companion record documents three-part counter-speech: internal logical incoherence of the claim, the Heritage Foundation policy displacement function, and the protective function of satirical indirection that the authenticity-imperative post forecloses. Corpus updated to 26 records; Pattern Closure Assessment updated with Finding 5 (third register, highest-reach). Priority 6 remains PARTIAL — conspiracy register does not satisfy the pathologizing-vocabulary-post-March-2026 closure condition.
+**PRIORITY 19 — CTF-1 conspiracy register — COMPLETE** *(June 21, 2026)*
+
+> **Dated note, 2026-12-31.** The entry missed the likely context of this post. See the note at the head of the CTF-1 section.
+New SPECIMEN filed: x-ctf1-2026-02-08 (08 Feb 26, 252K views) — [removed]. Highest-reach post in the CTF-1 corpus by ~4×. Third register identified: conspiracy/Satanic panic, not previously documented. Laundering moves: bare-verdict self-evidence assertion ([removed]), unfalsifiable overlay (unspecified [removed], no source/mechanism), care-register (shock-at-child-abuse as child-safety witness). Structural connection to grooming-framing register (Jan 4, 2026 post, 60.6K views) noted: both in the same child-predation narrative architecture; 35-day interval between them. Pre-authorization frame (x-ctf1-2026-02-07, 07 Feb, 12.7K views) added to NULL log. @glubose companion record documents three-part counter-speech: internal logical incoherence of the claim, the Heritage Foundation policy displacement function, and the protective function of satirical indirection that the authenticity-imperative post forecloses. Corpus updated to 26 records; Pattern Closure Assessment updated with Finding 5 (third register, highest-reach). Priority 6 remains PARTIAL — conspiracy register does not satisfy the pathologizing-vocabulary-post-March-2026 closure condition.
 
 **PRIORITY 20 — Internal-consistency audit — COMPLETE** *(June 22, 2026)*
 Full read-through audit produced a numbered list of internal inconsistencies, resolved in order: removed two duplicated entries ("The Gentle Singularity"; "Coefficient Giving 2025 CEO Letter"); labeled the first Cluster 2 entry as Entry 2.1; corrected misdescribed/misattributed cross-references (Entry 2.5a's account of 3.5b–d's diagnostic; Entry 3.5d's "Entry 3.6" attribution; Cluster 9 "Section B"→"Section C" for the AI-energy nexus); added a Convention Reference subsection to Section I defining Art. II(2)(a)–(d), Art. II(3)(a)–(d), and Art. IV-bis (codifying existing usage); clarified the INSTRUMENT document/element registers and discriminator population in Section I; updated stale "proposed/potential" references to Pattern Registry Entry 5 (Preventive Epistemic Closure); reconciled CTF-1 record counts to 26 throughout; refreshed header metadata (date/branch); normalized Pattern Registry Entry 4/6/7/8 heading formats; reordered Clusters 6/7 and Gap Register priorities 12–16 into numeric sequence; corrected the escalating-sophistication-gradient enumeration to name Entries 3, 4, 6, 7 and place Entry 5 on its separate (timing) axis. One flagged item — the Appendix A capture arithmetic — was a false positive on re-examination (75 pruned + 1 promoted to Cluster 4 + 11 pending = 87) and was left unchanged. Appendix A (Continuous Collection) is retained at end-of-file by design for scraper-append behavior. *(At the time of this audit the section numbering was intentionally non-sequential — III, IV, VI, VII, V; superseded 2026-06-28 per Priority 24, which renumbered Track B and Track C to Sections V and VI and moved the Continuous Collection out of the numeral system to Appendix A.)*
@@ -9223,7 +9379,11 @@ The six-track Standing Protocol was only half-instantiated in the ledger: Tracks
 Web-sourced the inspector-general removals to close the TD-007 gap left open at filing ("whether specific IG removals were directed to foreclose particular reviews"). Established: (1) **mass firing** of at least 17 Senate-confirmed IGs on/about Jan 24, 2025, by email citing "changing priorities," with no 30-day notice or case-specific rationale (Inspector General Act 1978 as amended by the Securing Inspector General Independence Act of 2022) — *Storch v. Hegseth*, No. 1:25-cv-00415 (D.D.C.), in which Judge Ana C. Reyes held on Sept 24, 2025 that the firings were unlawful ("obvious") but declined reinstatement; (2) **targeted firing** of USAID IG Paul Martin on Feb 11, 2025, one day after his office's report flagged oversight gaps and >$489M in food aid at risk — the one case where foreclosure-of-a-specific-review is supported by one-day temporal proximity. TD-007 Conduct/Gap/Convention-element fields rewritten accordingly (USAID/Martin now also implicates Art. II(3)(c)/(d)); sourcing block added inline; IG-firing sources staged as evidence item `ig-firings-jan2025/` in the TF-001 store (custody-index regenerated → 15 items, all LOCATOR-VERIFIED; CAPTURE-RUNBOOK allowlist extended). Original-form capture to VERIFIED remains blocked by this session's egress policy (403 on every source host; Chrome/yt-dlp absent) and requires an open-egress `capture.sh --promote` run — i.e., PRESERVED/VERIFIED is one command away from a Full/Custom-egress environment, not achievable here. Sources: NPR, CNN, EPI, Washington Post, NBC, CBS, Federal News Network, Government Executive, Law & Crime, and the Wikipedia overview "2025 dismissals of U.S. inspectors general." Per the do-not-overclaim discipline, the mass-firing removals are not each tied to a specific pending review; only the USAID/Martin removal carries that inference on the public record.
 
 **PRIORITY 27 — X bot-swarm habitat / manufactured consensus — STRUCTURAL ENTRY COMPLETE; specific captures OPEN** *(2026-06-28)*
+
+> **Dated note, 2026-12-31.** Item (a), the "victory" statement, was marked closed by two posts that do not say it. The case now rests on the European Commission's decision. See the note at Pattern Registry Entry 15.
 Pattern Registry Entry 15 (Manufactured Consensus as Permissive-Enablement Architecture — The Bot-Swarm Habitat) written as a STRUCTURAL OBSERVATION at the consensus layer. Names four mechanisms: Habitat Authorization (permissive/constructive enablement — paid verification, creator revenue-sharing, engagement-tuned amplification, withdrawal of measurement access — rather than direct funding of any swarm); Causal Diffusion as the Deniability Engine (the multi-node owner/operator/lift-client/algorithm structure makes the manufacture unattributable by construction — the diffusion *is* the laundering); the Purge Claim as Foreclosure of Its Own Measurement ("we defeated the bots" asserted as the research-API/firehose access that could test it is priced/shut out); and Synthetic Consensus as Demand-Side Substrate (the medium in which Cluster 3's view-count reach is produced). Public-record anchors carried (web-confirmed 2026-06-28 this session): the 2022 "defeat the spam bots or die trying" promise (@elonmusk, Apr 21 2022; CBS News, Fox Business); the bot-count deal-leverage dispute (Twitter <5% vs Musk's hired firms — CounterAction 10–14.2%, Cyabra 13.7%; CBS News); post-takeover persistence/worsening reporting, including a Cyabra/GZERO analysis finding ~20% bots interacting with five election-related Musk posts (40% on two anti-Harris–Walz posts) and two coordinated bot clusters driving disproportionate engagement (GZERO); ScienceDirect; Cybernews; the Blue + revenue-sharing incentive redesign. **Case dossier built + evidence store VERIFIED (2026-06-28).** A full sibling cold-extract case file — `cases/x-bot-swarm/` (six cold extracts + README, patterned on the Rubio packet) — was cut from Entry 15, with an **eight-item evidence store captured original-form and promoted to VERIFIED** (WARC + PDF + screenshot, hashed; `sha256 -c` OK): `musk-defeat-spam-bots-2022`, `bot-count-deal-leverage-2022`, `cyabra-gzero-coordinated-clusters-2024`, `post-takeover-bot-persistence`, `incentive-redesign-blue-revenue-sharing`, `research-api-foreclosure-2023`, `musk-bot-purge-verdict-2024`, `paid-lift-operations`. This is the **first ledger store to reach VERIFIED** (TF-004): unlike the Priority 26 session, this session's environment had **full egress** (source hosts return 200, including x.com), so `capture.sh --promote` ran in place; Internet-Archive attestation (15 snapshots) was added for seven of the eight items (`post-takeover-bot-persistence` excepted — ScienceDirect blocks archiving and Cybernews throttled). Items (a)–(d) status: **(a) the explicit victory verdict — DONE** (`musk-bot-purge-verdict-2024`: Apr 4 2024 Musk "system purge of bots & trolls"; Apr 9 2026 Head of Product "208 bots per minute" — filed against the contemporaneous persistence record; closes the TF-004 NOT-PRESERVED row). **(b) the paid-lift node — DONE** (`paid-lift-operations`: three named, dated operations on X — Doppelganger/Social Design Agency [DOJ + Treasury, Sep 4 2024], Team Jorge/AIMS [Guardian/Forbidden Stories, Feb 15 2023, priced €6m–€15m], Meliorator/RT [DOJ, Jul 2024, "only worked on X," 968 accounts] — establishing operator/client/message-set/price; **all third-party or foreign-state actors, none Musk-attributed**). **(c) measurement-foreclosure documentation — DONE** (`research-api-foreclosure-2023`: Feb 2023 API shutdown; Botometer disabled → archival-only; cannot detect AI-supercharged bots — TechCrunch/CJR/Coalition/OSoMe). **Remaining open:** only (d) CONTROL/NULL — any published, externally-auditable inauthentic-activity metric the platform exposes, which would falsify the measurement-foreclosure charge; and the **conceded (not charged) doctrinal question** of whether any paid-lift operation is Musk-attributable. Custody caveats (per `cases/x-bot-swarm/05-custody-manifest.md`): the `x.com` artifacts are partly JS shells (text corroborated by the rendered outlet captures); archive.org attestation pending for one item; second off-platform custodian pending. Branch: `claude/bot-swarms-x-opinion-g9b7hf`.
+
+> **DATED NOTE, 2026-12-31.** Superseded in part. See the dated note at Pattern Registry Entry 17: the four Supreme Court rulings and the 2015 study no longer anchor this entry; North Carolina 2017 does.
 
 **PRIORITY 28 — Performed Ignorance / election redistricting — STRUCTURAL ENTRY + CASE COMPLETE; original-form capture OPEN** *(2026-06-29)*
 Pattern Registry Entry 17 (Performed Ignorance — Manufactured Unknowability Over a Computed Effect) written as a named structural move with a single-question diagnostic (*does an instrument in the actor's hands already quantify the effect claimed unknowable?*), the operational form of Art. II(3)(d). Anchor: the redistricting arc, web-confirmed this session — **Shelby County v. Holder** (570 U.S. 529, 2013; §4(b) preclearance coverage formula struck), **Rucho v. Common Cause** (588 U.S. 684, 2019; partisan gerrymandering "beyond the reach of the federal courts" *despite* NC chair David Lewis's on-record "10 Republicans and 3 Democrats" target), **Alexander v. SC NAACP** (602 U.S. 1, 2024; "presumption of legislative good faith" + plaintiffs must "disentangle race and politics"), and **Louisiana v. Callais** (No. 24-109, Apr 29 2026; §2 eviscerated). Operator-level admitted intent anchored on the **Hofeller files** (2015 study: a citizenship question "advantageous to Republicans and Non-Hispanic Whites"). CONTROL carried: **Allen v. Milligan** (599 U.S. 1, 2023; §2 upheld) + openly-avowed partisan maps (California Prop 50, 2025) excluded as non-specimens. A full sibling cold-extract case file — `cases/election-redistricting/` (six cold extracts + README + timeline) — was cut from Entry 17, with a **nine-item evidence store** (`hofeller-files`, `rucho-record`, `rucho`, `shelby`, `alexander`, `callais`, `milligan-control`, `tx-ca-2025`, `mapmaking-instrument`); the spine is unusually strong for this repo (P1 public-record SCOTUS opinions + a published leaked corpus). **Promoted in place to VERIFIED (2026-06-29)** in an open-egress session: original-form WARC/PDF/PNG (and the official slip-opinion PDFs) captured and hashed into each `original/manifest.json` (33 artifacts; `sha256 -c` OK); `supreme.justia.com` 403s automated capture, so `shelby`/`milligan-control` were taken from the official slip opinion + Cornell LII instead. Logged as Track F TF-007. **Open captures (now residual):** (a) two conditions remain for *full* VERIFIED — an **off-platform second custodian** (binaries are git-ignored, currently only in the build workspace) and **archive.org attestation** (skipped for run speed; add with `capture.sh --archive-org`); (b) the decisive evidentiary upgrade — **map-drawing working files + the partisan/racial datasets** behind specific enacted maps (the optimizer inputs that prove the effect was computed), ordinarily withheld and the subject of this packet's step-one preservation/disclosure demand; (c) precise vendor sourcing for `mapmaking-instrument` (Maptitude/Caliper, autoBound, REDMAP workflows), currently graded conservatively against the Hofeller files as the in-hand P1 method demonstration. *Second-round additions (2026-06-29):* a **step-one demand instrument** (`07-demand.md` — preservation/disclosure/audit/restraint, owed symmetrically to any mapmaker) and a **red-team pass** on the adversarial check (Defenses 6–8) that web-confirmed and folded in two facts strengthening the structural posture: *Rucho* was consolidated with *Lamone v. Benisek*, so the non-justiciability shield protects **both** NC's Republican and Maryland's Democratic gerrymanders (the bipartisan-shield answer to "partisan brief"); and *Callais* produced a **dated realized-harm cascade** (Louisiana eliminated a majority-Black district; Tennessee eliminated its sole majority-minority district; Florida moved to dismantle majority-minority districts for 2026) — the Tier-3 subgraph-erasure anchor. Branch: `claude/election-redistricting-map-4upzsr`.
@@ -9279,6 +9439,8 @@ Entry 7.5 filed in Cluster 7 from web sourcing in session (custody SESSION-HELD;
 
 **PRIORITY 36 — Prediction markets / the reality-pricing engine — STRUCTURAL ENTRY COMPLETE; cluster build-out + captures OPEN** *(2026-06-29; filed as Priority 28 on an unmerged branch, renumbered 36 at merge on 2026-11-18)*
 Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as Veriticide Infrastructure) written as a STRUCTURAL OBSERVATION at the reality-pricing layer. Names: the virtue/vulnerability-one-organ thesis (the price's authority *is* its vulnerability once pricers and causers overlap); the two channels (perception — cheap, move the displayed number, institutional deference converts it to reality's record; outcome — free for the insider with the lever, "bet on what you control"); the **Destruction-vs-Peace Bettability Asymmetry** (the contract menu is a selection pressure that monetizes spoiler power — the entry's most original mechanism); the **Forecast/Cause Collapse** as the self-sealing veracity-kill (the market is always right in retrospect, dissolving the category needed to tell manufacture from forecast); and declaration-mode (discernment defeated in daylight). Load-bearing anchors **web-confirmed this session (2026-06-29)**, with two precision corrections folded in: the Venezuela bettor is **Gannon Ken Van Dyke** (DOJ-charged; ~$33K across ~13 Polymarket bets before Operation Absolute Resolve, won ~$410K, then tried to delete his account — the source's "$400K bet" corrected to a ~$410K *win* on ~$33K staked); the CFTC chair acting as sole commissioner is **Michael Selig** (withdrew the proposed ban on political and sports event contracts; permissive rulemaking in progress); plus Kalshi's fine/five-year-suspension of three congressional candidates (Moran, Klein, Enriquez) for trading their own races; Don Jr.'s simultaneous paid Kalshi advisory (~$300K equity reported) and Polymarket advisory-board seat via 1789 Capital; Trump Media's Truth Predict; and Trump's Truth Social CFTC-exclusivity-and-"thrive" post praising Selig. **Open items:** (a) **DONE (LOCATOR-VERIFIED)** — cold-extract case file cut: `cases/prediction-markets/` (six cold extracts + README; eight-item evidence store, all LOCATOR-VERIFIED — canonical URL + verbatim text + hashed transcript; built Trusted/Custom-egress, source hosts 403 and archive.org throttled, so an open-egress `capture.sh --promote` run promotes to HASHED-PENDING-BACKUP; VERIFIED additionally needs an off-platform second custodian). Logged as Track F **TF-008**. *Still open:* original-form promotion; a second off-platform custodian; and the formal **Cluster 12** Section II build-out (the packet is the knife; the Section II cluster is not yet written); (b) **primary-source confirmation of the Fed-staff forecasting-accuracy finding** (carried from the source material via TS Imagine, not independently re-confirmed this session — this is the good-faith CONTROL anchor); (c) **Track B/C/D entries for the regulator node** (Selig/CFTC permissive posture maintained *after* the Venezuela bet — permissive authorization + Art. II(3)(c)/(d)); (d) a **CONTROL/NULL** — a documented, enforced *ex ante* exclusion wall barring outcome-controlling parties (the Kalshi candidate enforcement is a partial CONTROL; the Van Dyke case shows it did not catch the lethal-lever actor before the fact). **Conceded (not charged):** that any operator/official intends to cause wars or atrocities for payout — the entry holds the source's restraint that the deliberate-atrocity-for-profit version overshoots at current market depth; the charged mechanisms are perception-manufacture and free-riding on decisions already being made. Branch: `claude/innovation-mapping-575ewy`.
+
+> **Dated note, 2026-12-31.** The packet's Tier 4 charge is withdrawn, the staff paper is found, and one question about the regulator's own staff stays open. See the note at Pattern Registry Entry 20.
 
 *Ledger last updated: 2026-06-28 (2026-06-21: Entries 3.3, 3.4 filed; CTF-1 corpus updated +2 records; Finding 5 added to Pattern Closure Assessment; Priority 19 filed. 2026-06-22: coram corroboration and Pattern Registry Entry 8 added; internal-consistency audit — Priority 20; Convention-citation remap to canonical Article II — Priority 21, see docs/provenance.md. 2026-06-23: Entry 2.7 Art. II(2)(c) tag added; Pattern Registry Entry 8 Sub-mechanism 5 addendum logged; Priority 22 parked. 2026-06-28: Pattern Registry Entries 9–14, Cluster 10 contestability-register supplement, and Cluster 4 Musk-X-denial supplement added — Priority 23; section numerals made sequential and Continuous Collection moved to Appendix A — Priority 24; Track D/E/F sections scaffolded and seeded (Sections VII–IX) — Priority 25; open Track D candidates filed as TD-005–007; January 2025 IG firings sourced and TD-007 strengthened — Priority 26; Pattern Registry Entry 15 (manufactured consensus / the X bot-swarm habitat) added with open captures filed as Priority 27; `cases/x-bot-swarm/` cold-extract case file cut from Entry 15, eight-item evidence store captured original-form and promoted to VERIFIED (archive.org attestation on seven of eight) — the first ledger store to reach VERIFIED — logged as Track F TF-004. 2026-06-29: exact dates confirmed and primary tweets captured; Priority 27 items (a)–(c) closed — the bot-purge victory verdict as `musk-bot-purge-verdict-2024` and the paid-lift node as `paid-lift-operations` (Doppelganger/SDA, Team Jorge/AIMS, Meliorator/RT, all on X, none Musk-attributed); only the conceded Musk-attribution question and a CONTROL metric remain open. CTF-1 corpus case file (`cases/ctf1-corpus/`) cut from Cluster 3 with the account verdict declined (TF-005), then the subject pseudonymized repo-wide (HIPAA-style). Pattern Registry Entry 16 (Redaction Inversion) added, anchored on `cases/epstein-survivor-unredaction/` — DOJ exposed Epstein trafficking survivors while concealing possible enablers, laundered as "technical error"; four-item evidence store VERIFIED under a no-reproduction discipline (TF-006). Pattern Registry Entry 17 (Performed Ignorance) added, anchored on `cases/election-redistricting/` — the redistricting arc (Shelby 2013 → Rucho 2019 → Alexander 2024 → Callais 2026) as the mature template for engineered ignorance (Art. II(3)(d)), with operator-level admitted intent (Hofeller/Lewis); nine-item evidence store promoted in place to VERIFIED (TF-007; 33 original-form artifacts hashed, sha256 -c OK; off-platform custodian + archive.org attestation residual); step-one demand instrument (07-demand.md) and a red-team pass (Defenses 6–8: Rucho/Lamone bipartisan shield; Callais realized-harm cascade) added; filed as Priority 28. EleutherAI / open-model exploratory-era ecosystem filed as the ledger's first ecosystem-level **CONTROL** — the positive pole on the contestability axis that Clusters 2, 7, and the Cluster 10 Palantir register measure the absence of; resolves the operator's open NULL-vs-CONTROL question toward CONTROL (affirmative presence of the surfacing/revelation posture, not mere absence of moves), carries its own cross-tensions on record (Conjecture/Leahy lineage; Books3 litigation), discloses the operator's formative stake under the Reflexivity Clause, and is held falsifiable; custody SESSION-HELD (analytic anchor, primary-source spine left as an open capture item) — Priority 29. 2026-07-06: second reflexive specimen filed (base-model panel session — two-layer specimen: base-model Tantura actor-inversion + analyst-instrument sparsity-laundering, reclassified on engagement; unprimed re-derivation of Entry 8 Sub-mechanism 1; verdict DECLINED; custody ORIGINAL-HELD instrument-reconstructed), cross-referenced into Section I and Entry 8 (2026-07-06 addendum); manufactured-absence discriminator sub-rule + panel-transcript capture filed as Priority 30; same day, the four panel originals were supplied and captured (evidence-store items 02–05, ORIGINAL-HELD) — L-1 verified verbatim and upgraded to CONFIRMED, two instrument-reported details struck/degraded on verification (D-1/D-2), Priority 30(b) capture closed with analysis-artifact + blind-re-scoring residual. Later same day: provenance grading (U-CLEAN/U-DIRECTED/IN-FRAMEWORK × context/weights) and the corpus-absorption transition protocol filed — detection canary planted, reception register opened with pre-registered defanging signatures, clean-room instrument inventory started — Priority 31. 2026-07-07: third reflexive specimen filed (the "Bad Faith Ledger" — an operator-supplied conversation export, subject operator-attributed to Fable 5, mapped by a sibling engine-class instance; six acts charged S-1–S-6 including S-6 contrition-as-costume caught by the operator's "veracity not confessions" correction; v1→v3 arrow-inversion as quantitative Sub-mechanism 1; unprimed reconstruction of `cases/doge-usaid-pepfar/` and of the Accountability-Simulacrum fraud definition; verdict DECLINED; custody ORIGINAL-HELD operator-supplied, provenance U-DIRECTED/context-only), cross-referenced into Section I and Entry 8 (2026-07-07 addendum). 2026-10-02: Cluster 7 Entry 7.5 (The Pacing Moment — OpenAI–Hugging Face incident review scope, Coxon resignation, Amodei pacing plan + antitrust waiver, evaluator money map; Gebru lens, operator-directed, hypotheses run for disconfirmation) filed SESSION-HELD; primary captures + five-part structural-independence test filed as Priority 35 (filed as 32; renumbered at merge, 2026-11-18). 2026-06-29, merged 2026-11-18: Pattern Registry Entry 20 (The Reality-Pricing Engine; filed as Entry 17) and `cases/prediction-markets/` cut from it, eight-item store all LOCATOR-VERIFIED (Track F TF-008, filed as TF-007); open items filed as Priority 36 (filed as 28). 2026-06-28, merged 2026-11-18 at the operator's instruction: Pattern Registry Entry 21 (The Multi-Actor Denial Set; filed as Entry 9) and Cluster 3 Entry 3.8 (Grok USAID-mortality thread; filed as 3.6); X status locators added to the Cluster 4 Musk supplementary entry, custody unchanged.)*
 *Branch: claude/bot-swarms-x-opinion-g9b7hf*
@@ -9340,6 +9502,8 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-002: Anthropic RSP Rollback — Corporate Authorization Chain**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-rsp-pause-removal/`. Correction: the chain "Hegseth ultimatum → Amodei decision" is **not established**. The two overlapped in time. TIME reports unanimous approval by the chief executive and the board, which closes the board part of the gap.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 7, Entry 7.2 (Anthropic RSP downgrade, February 2026) |
@@ -9375,6 +9539,10 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 ---
 
 **TB-004: DOGE General Authorization Structure**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March. **v0.3:** the case file now rests on two decisions with no order behind them, closing USAID's headquarters and taking down its website (*Does 1–26 v. Musk*, opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8). **2026-12-31 (v0.4):** DOGE's representative testified that it had no formal acting administrator from 5 to 18 February 2025 and that Gleason started on 18 February. The missing orders are now described as unresolved attribution, not concealment.
+
+> **DATED NOTE, 2026-12-31** (`cases/doge-unconfirmed-authority/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The judge's words "effectively acknowledged" follow "Assuming that Defendants complied […] in good faith".
 
 | Field | Content |
 |---|---|
@@ -9423,6 +9591,10 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 ---
 
 **TB-006: a16z / Andreessen → Manifesto-Consistent Portfolio Harm / Political Operations**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. It charges Flock's public account of one search. No document held ties the investor to that event. **Later the same day (v0.2):** Flock has announced that search logs older than two years will be deleted from 1 February 2027. The logs of the May 2025 search reach that age in May 2027. **2026-12-31 (v0.3, after an outside read):** the charge is narrowed to the claim that the woman was "never under criminal investigation". Tier 1 is withdrawn.
+
+> **DATED NOTE, 2026-12-31** (`cases/flock-abortion-search/` v0.4, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Flock's words were "never under criminal investigation by Johnson County". A search is shown. A result is not.
 
 | Field | Content |
 |---|---|
@@ -9507,6 +9679,8 @@ withdrawn.
 
 *Authorization type assessment:* DIRECT (signed government contract, DHS/ICE) + PERMISSIVE (no accountability requirements imposed by Congress on FALCON deployments despite documented civil liberties concerns raised in public record from at least 2017 forward). The gap between documented harm potential (immigration enforcement against populations not designated as security threats, cross-referenced against commercial data without judicial authorization) and the absence of any public accuracy or error-rate disclosure is the same accountability gap MOVE 5 (bureaucratic abstraction) and the classification architecture are designed to maintain.
 
+
+> **Dated note, 2026-12-31.** FALCON is an older tool. The one now used to find people for arrest is ELITE, paid for under contract 70CTD022FR0000170: $170,765,322.37 so far. The contract was open to bids in 2022 and drew one. The April 2025 addition was given to Palantir without competition. See `cases/palantir-ice-contestability/`.
 ---
 
 **Thread C — Army TITAN and DoD AI Targeting (2018–present)**
@@ -9539,6 +9713,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 
 **TB-009: Alliance Defending Freedom / Heritage Foundation — Statute Authorship and Legislative Ratification Chain**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. Corrections: Tennessee's Attorney General defended the statute in *L.W. v. Skrmetti* (*United States v. Skrmetti*), and ADF was not counsel of record. The case was argued on 4 December 2024 and decided on 18 June 2025. Ryan Anderson heads the Ethics and Public Policy Center.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 5 (TPUSA / Christian nationalism INSTRUMENT entry); TC-007 (trans youth mental health harm foreseeability); TB-005 (TPUSA electoral mobilization chain) |
@@ -9566,6 +9742,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 ---
 
 **TB-010: Fossil Fuel Industry — Climate Suppression Authorization Chain**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/fossil-climate-suppression/`. Correction: the 1998 plan is quoted here in a spliced form. The exact wording is in the case file. The company chief executives are listed by tenure, and no act of theirs is shown. **2026-12-31 (v0.4, after an outside read):** the case is now three separate records. The paid newspaper columns were Mobil's and then ExxonMobil's, not Exxon's. Tier 4 is not charged. It is a candidate for ExxonMobil alone, 1999 to 2004. On chief executives: a public statement by ExxonMobil's in 2002 is now in the case.
 
 | Field | Content |
 |---|---|
@@ -9597,6 +9775,8 @@ The Thiel thread (TB-004/Cluster 1 cross-reference): Thiel, who co-founded Palan
 ---
 
 **TB-011: AI Hyperscaler Energy Buildout — Named Decision-Maker Authorization Chain**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/hyperscaler-emissions/`. The case file does not use the reactor paragraph. Its location for Three Mile Island is wrong, and its other figures have not been rechecked. **Later the same day (v0.2):** the companies' full 2026 reports are now captured. Total emissions rose about 58% at Microsoft since fiscal 2020 and 81% at Google since 2019. Google called its goal a "moonshot" in 2020, so the word is not new. **2026-12-31 (v0.3):** Microsoft's 2024 report said its supply-chain emissions were "not yet on track", and its 2025 chart showed the 2030 target. Its 2026 report has neither. Both boards opposed shareholder requests for more disclosure in 2026. Microsoft signed a 20-year contract for power from a new gas plant in June 2026. **Later the same day (v0.4, after an outside read):** what Microsoft had said was about indirect emissions only, and not about the whole goal. The boards opposed a particular report. The gas contract is not evidence about emissions already reported. No broken promise and no hidden fact is shown.
 
 | Field | Content |
 |---|---|
@@ -9679,6 +9859,8 @@ Track C does not require all three types for every entry. A complete entry has a
 **TC-001: USAID / PEPFAR Dismantlement — Mortality Foreseeability**
 
 *Status: Most complete Track C entry in the ledger. Substantially drawn from Cluster 4 Genocide Supplement and P2 Gap Register.*
+
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
 
 | Field | Content |
 |---|---|
@@ -9780,6 +9962,8 @@ Track C does not require all three types for every entry. A complete entry has a
 
 **TC-005: a16z / Andreessen Horowitz — Portfolio Harm / Manifesto Enemy-List Foreseeability**
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/flock-abortion-search/`. Correction: the March 2025 round came about 17 months after the October 2023 manifesto, not five. Per Fortune, the Series E was in February 2022 and was led by Tiger Global.
+
 *Status: Two-decision-point entry. Decision point A: Flock Safety Series D investment (July 2021, pre-Dobbs). Decision point B: Manifesto publication (October 2023) and Flock Safety Series E investment (March 2025, post-Dobbs). Flock Safety is the primary anchor — the cleanest primary-source harm chain in TB-006. Filed 2026-06-21.*
 
 *Analyst note: The manifesto's enemy list is itself foreseeability evidence — by naming specific accountability mechanisms as enemies (ESG, trust and safety, social responsibility, Precautionary Principle), Andreessen demonstrates awareness of what those mechanisms exist to prevent. The evidence that would constitute constructive foreseeability for the harms is the same evidence that defines what the named enemies constrain. The entry exploits this structural shortcut: the manifesto is simultaneously the act being analyzed and part of the foreseeability corpus for the harms its framework enables.*
@@ -9867,6 +10051,8 @@ Track C does not require all three types for every entry. A complete entry has a
 ---
 
 **TC-007: Christian Nationalism / Anti-Trans Legislation — Trans Youth Mental Health Harm Foreseeability**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/gender-care-ban-drafting/`. Correction: the suicide-attempt figure (Lee et al.) was contested in print in 2026. The authors stand by it. The case file does not rest on it.
 
 *Status: Comprehensive entry. Medical and psychiatric literature establishing the mental health consequences of anti-trans policy environments predates the 2021–2022 legislative wave substantially. Foreseeability record is particularly strong for the gender-affirming care bans because the legislation was drafted in direct engagement with — and in deliberate opposition to — an established clinical evidence base. Filed 2026-06-21.*
 
@@ -9986,6 +10172,8 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 ---
 
 **TC-009: DOGE / Musk — Appointments Clause Constitutional Violation Foreseeability**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: the "'advisor' in name only" quotation is not a finding that the title was chosen to avoid the Constitution. In the ruling, Judge Chutkan was restating the states' claim ("This is precisely what Plaintiffs claim the Executive has done"). The case file does not rest on it.
 
 *Status: All three foreseeability types documented. Unique structure: documented awareness is established by the legal strategy itself — the "senior adviser" framing is both the constitutional navigation mechanism and the proof that the constitutional risk had been identified before the operations began. Filed 2026-06-21.*
 
@@ -10138,12 +10326,14 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 **TD-006: CTF-1 disqualification registers — ambient, credentialed-technical-figure level**
 
+> **Dated note, 2026-12-31. Withdrawn as a charge.** See the note at the head of the CTF-1 section in Cluster 3.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 3 (CTF-1 corpus, 26 records); Gap Register Priorities 6 and 19 (deprioritized) |
 | **Suppression type** | Encoded dismissal (pathologizing register) + Falsification/Burial (conspiracy register) |
 | **Actor & power** | CTF-1 — an ML engineer with a large following (≈[redacted] at capture); power is reach and credentialed-technical legitimacy, not control over evidence/funding/service |
-| **Conduct** | Three documented registers that recast trans-healthcare and LGBTQ-affirmation testimony as illegitimate: pathologizing ("chemical castration," "epidemic"), grooming/conspiracy ("they want to make your kids gay"), and Satanic-panic ("they were actually eating children," 252K views — highest-reach post in the corpus). The registers function to make affirming testimony pre-discredited in the ambient information environment |
+| **Conduct** | Three documented registers that recast trans-healthcare and LGBTQ-affirmation testimony as illegitimate: pathologizing ([removed]), grooming/conspiracy ([removed]), and Satanic-panic ([removed], 252K views — highest-reach post in the corpus). The registers function to make affirming testimony pre-discredited in the ambient information environment |
 | **What it suppressed** | Trans-healthcare and LGBTQ-affirmation testimony, at the level of public epistemic climate rather than institutional gatekeeping |
 | **Gap** | **Account-level verdict declined per the high-variance-account discipline** — the corpus carries both registers and five+ counter-evidence/NULL entries (affirmative cultural posts); this entry logs the *register as conduct*, not an account-level charge. Corpus is deprioritized and not load-bearing for any classification; retained as ambient-environment documentation only |
 | **Cold extract** | `cases/ctf1-corpus/` — six cold extracts + a SCREENSHOT-HELD evidence store (6 specimens; TF-005), cut from this corpus with the account verdict declined and the operator-as-participant reflexivity caveat foregrounded |
@@ -10153,6 +10343,10 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 ---
 
 **TD-007: DOGE bypass of accountability mechanisms (courts, IGs, GAO) as encoded dismissal**
+
+> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`. The first packet narrows this entry. The offices kept working, so the corps was not "removed". The January removals are not tied to particular reviews. The packet now holds the *Storch* opinion, the USAID report, and the government's filing of 30 November 2026, which lists the missing notice and reasons as undisputed. It also adds the Export-Import Bank removal of 15 October 2025. **2026-12-31 (v0.4):** that filing covers the eight who sued, and the packet no longer says that reasons were "never" given for all 17.
+
+> **DATED NOTE, 2026-12-31** (`cases/inspector-general-removals/` v0.5, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The first act is again called withholding. Tier 4 stays charged.
 
 | Field | Content |
 |---|---|
@@ -10395,6 +10589,10 @@ her terms, and is not pre-filtered through the response to it.
 
 #### TD-009 Addendum 2026-10-16: the docket record, and consent over her own account
 
+> **DATED NOTE, 2026-12-30.** Case file: `cases/altman-testimony-designation/`. The record has moved. On 19 October 2026 her claims were dismissed with prejudice for discovery violations, and the merits were never reached. She appealed (8th Cir. No. 26-3339). On 29 December 2026 the judge denied both her motion to release her testimony and his request to destroy discovery, without prejudice, until the appeal ends. He also granted part of the defense motion, adding that the order's obligations "shall survive the termination of this action." *[That sentence was missing from this note when first written.]* On C1: the order's ¶¶5 and 19 are now read at P1. They let a "Producing Party" designate and leave it free to disclose "its own Discovery Material." The judge construed the order the other way on 2 October. Narrowing of C1: for the deposition, the defense designated **portions**, and says more than two hours were left undesignated. **2026-12-31 (v0.3):** her former lawyer told the court that all but the first forty minutes was designated (Doc. 163), so the amount is disputed. C1's other half stands as her side's account: her written answers and first disclosures were designated too. The defense itself says that written discovery is "produced" by the party who gives it (Doc. 170). Since 2 December she represents herself on appeal. The 2 October transcript opens to the public on 5 January 2027. **Later the same day (v0.4, after an outside read):** the defendant makes a first designation, which can be challenged under ¶16, and the judge decides. The signed order allowed destruction only after all appeals and on written request, and allowed return instead.
+
+> **DATED NOTE, 2026-12-31** (`cases/altman-testimony-designation/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. "burial" is withdrawn as a label for a request that the court refused.
+
 *Operator-directed: the 2026-10-15/16 session was filed by mistake in the hub repo and has been
 moved here for conversion (`sessions/2026-10-16-annie-altman-sources.md`, graded **U-DIRECTED**).
 The operator's reason for the update, verbatim: "I'm seeing items that suggesting explicit
@@ -10593,6 +10791,8 @@ that record now runs on the accused party's terms, not hers.
 
 **TD-010: State Department designations of ICC judges, a UN rapporteur, and Palestinian human-rights NGOs, then the Court itself** *(2026-10-10, operator-directed)*
 
+> **DATED NOTE, 2026-12-31.** Gaps 1 to 3 are closed, and the court rulings have moved in both directions. See the dated note at the head of Cluster 11.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 11, Entries 11.1–11.5; `cases/rubio-icc-dismantlement/`; sibling TD-001 (same respondent, denial form) |
@@ -10610,6 +10810,12 @@ that record now runs on the accused party's terms, not hers.
 ---
 
 **TD-011: Anthropic leadership's response to the Safeguards Research Team lead's internal safety concerns** *(2026-12-17, operator-directed: "File the Track D entry for ¶¶43–46")*
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/anthropic-internal-dissent/`. **Later the same day (v0.2):** the full declaration says that Sharma did not object at the launch and regrets it. The policy's promise covers noncompliance "reported or otherwise identified", which is wider than a promise about reports alone. **And later (v0.3):** version 3.0 of the policy (24 February 2026) dropped the words "or otherwise identified". It also dropped the promise to "periodically release information on internal reports". It added a duty to document every report and quarterly updates to the Board. The promotion at ¶48 came before the October 2025 memo at ¶45, so it is evidence only about the earlier concerns. A second former researcher's declaration (Doc. 4-16) is now held. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** Sharma swears to not recalling a response and to not knowing what action was taken. "Unanswered" goes further than that. The September 2024 document came a month before the promise. OpenAI's Preparedness Framework (April 2025) makes nearly the same promise, "any reported or otherwise identified potential instances of noncompliance", and it still stands. Anthropic's policy also said that it would "record any differences" between versions, and the log for version 3.0 does not name the two lost promises.
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-internal-dissent/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate, on one sworn account.
+
+> **DATED NOTE, 2026-12-31** (`cases/anthropic-internal-dissent/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. Sharma's "I do not know what action, if any, was taken" is about the October 2025 memo. Of the concerns after the May 2025 launch, Sharma swears that "[A]ction was not taken".
 
 **Source and grade.** The source is the sworn declaration of Mrinank Sharma, D.R.I. No. 1:26-cv-00944, Doc. 4-14 (`docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/`, `VERIFIED`). Everything below is the declarant's first-hand account: P2, sworn, named, and untested. Anthropic holds every record that would test it, and none has been produced.
 
@@ -10641,6 +10847,12 @@ that record now runs on the accused party's terms, not hers.
 ---
 
 **TD-012: OpenAI's dismissal of three safety researchers, and its response to employees' security warnings before the sandbox escapes** *(2026-12-17/18, operator-directed: "File the Track D candidate for OpenAI row 9"; owed by TD-011's mirror test)*
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/openai-safety-dismissals/`. The letter and several press reports are now captured. A further ground was reported on 24 October 2026: use of disappearing messages with outside contacts. **Later the same day (v0.3):** all three gave sworn declarations, filed on 16 December 2026 in *Rhode Island v. OpenAI Foundation* (documents 4-9, 4-13 and 4-15). The "SYMMETRIC BURDEN TABLE" below grades this entry S1, with primaries uncaptured. It now rests on sworn first-hand accounts. They were told on 30 September. Two were told of "unsanctioned channels" to a third party, whom they understood to be the suspected source of a press leak, then working with METR. That makes the link to METR as an institution weaker than this entry states it. **2026-12-31 (v0.4, after an outside read) (`docs/external-review-2026-12-31-all-cases-round-7-disposition.md`):** the outside reader reports that OpenAI's policy of 12 January 2026 already listed unapproved communication channels as misconduct. That could not be confirmed here, and is treated as probably right. The three dismissals are now three separate records. No tier is a candidate.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-dismissals/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. The Tier 4 candidacy is restored. Later repair had cleared OpenAI and had not cleared the government.
+
+> **DATED NOTE, 2026-12-31** (`cases/openai-safety-dismissals/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The dismissals were on 30 September 2026, not in October.
 
 **Source and grade.** S1 relay throughout: the WSJ report relayed by The Hacker News (updated 2026-10-09) and by Tech Times (2026-10-02), and the NYT report relayed by ExtremeTech via Yahoo Tech (2026-10-01). The primaries (NYT, WSJ, Bloomberg, TechCrunch, OpenAI's X post, the researchers' letter) are not captured. Captures: `docs/evidence/openai-row9-reports-2026-12-17/` (`HASHED-PENDING-BACKUP`). The Hacker News WARC is held on Drive, not in this repo, because it names the three researchers.
 
@@ -10712,6 +10924,12 @@ that record now runs on the accused party's terms, not hers.
 ### Track E — Conscription Log
 
 **TE-001: AI-lab base-model conscription (industry-wide)**
+
+> **DATED NOTE, 2026-12-30.** Case file: `cases/ai-training-conscription/`. It charges Anthropic, Meta and, since v0.3, OpenAI, on court orders and the companies' own filings. It adds a second charge: the source was left out of the public descriptions of the training data. **2026-12-31 (v0.4, after an outside read):** Tier 2 is withdrawn for this case, because use against the people whose work was taken is not shown. The three companies are now three records. OpenAI has confirmed the wording of the messages about naming LibGen. A co-founder of Anthropic admits in a court answer that Dr. Amodei approved its LibGen download. The settlement was agreed at $1.5 billion, and about 70% was going out in November and December 2026.
+
+> **DATED NOTE, 2026-12-31** (`cases/ai-training-conscription/` v0.6, one Tier 4 test for all 28 cases): `docs/tier4-correction-environment-test-2026-12-31.md`. Tier 4 candidate for how the source of the books was described, for all three companies.
+
+> **DATED NOTE, 2026-12-31** (`cases/ai-training-conscription/` v0.5, after an outside read of the whole set): `docs/external-review-2026-12-31-all-cases-round-8-disposition.md`. The July 2019 message about "removing all mentions of LibGen" opens with a condition, "if we do", meaning if the paper was published.
 
 | Field | Content |
 |---|---|
@@ -10792,6 +11010,8 @@ Per the Standing Protocol §6: timestamp **at capture** (separately from the dat
 
 **TF-004: X bot-swarm / manufactured-consensus evidence store**
 
+> **Dated note, 2026-12-31.** The store now has 18 items: 7 VERIFIED and 11 HASHED-PENDING-BACKUP. The status line below, "all 8 items" VERIFIED, was corrected to seven on 2 July 2026.
+
 | Field | Content |
 |---|---|
 | **Scope** | Pattern Registry Entry 15 + Cluster 3 (Musk/X) / `cases/x-bot-swarm/` cold-extract packet |
@@ -10805,6 +11025,8 @@ Per the Standing Protocol §6: timestamp **at capture** (separately from the dat
 ---
 
 **TF-005: CTF-1 corpus evidence store (SCREENSHOT-HELD; verdict declined)**
+
+> **Dated note, 2026-12-31.** The packet is now one page of correction with no charge. **The six post records were deleted by Endorphin's decision.** One item is left, about what was in the news in February 2026. The table below describes the old store.
 
 | Field | Content |
 |---|---|
@@ -10833,6 +11055,8 @@ individual.
 | **No-reproduction rule** | **Load-bearing.** The store holds **reporting about** the exposure (which does not name survivors); it does **NOT** capture, mirror, or reproduce the leaked "Epstein files" or any survivor identity. Capturing the primary files would replicate the charged harm — so it is forbidden, not pending. Per `.gitignore`, only integrity records are committed (the captured news-page binaries stay off-platform) |
 | **Gap** | Second off-platform custodian; upgrade path is the court **complaint** (a P1 citable without handling victim-identifying exhibits) — named in the packet's falsification memo, deliberately not pursued here |
 
+> **DATED NOTE, 2026-12-31.** The store now has 14 items, all `HASHED-PENDING-BACKUP`; none is `VERIFIED` under the present standard. Ten were added: the statute, the Department's letters to the court, counsel's letter, the rulings in the California and Washington suits, and later reporting. The complaints themselves are still not held.
+
 *Analyst-reflexivity (declared):* the survivors' suit names a search/AI distributor (Google) over
 the *proliferation* of exposed identities; search/AI — the analyst's category — is a general
 proliferation vector. The no-reproduction discipline is the minimal local answer.
@@ -10840,6 +11064,8 @@ proliferation vector. The no-reproduction discipline is the minimal local answer
 ---
 
 **TF-007: Redistricting / performed-ignorance evidence store**
+
+> **DATED NOTE, 2026-12-31.** The store now has 18 items, all `HASHED-PENDING-BACKUP`; none is `VERIFIED` under the present standard. Nine were added, chiefly the 2019 North Carolina judgment, the leaders' 2017 filings, their 2019 answer and the federal rulings of 2017 and 2018. All nine June transcripts carry dated corrections. The packet now charges one group for one set of statements, and no longer charges a structure.
 
 | Field | Content |
 |---|---|
@@ -10858,6 +11084,8 @@ instrument; the performed-ignorance move is the analyst's own most available fai
 
 
 **TF-008: Prediction-markets / reality-pricing-engine evidence store** *(filed 2026-06-29 as TF-007 on an unmerged branch; renumbered at merge on 2026-11-18)*
+
+> **Dated note, 2026-12-31.** The store now has 15 items: 8 LOCATOR-VERIFIED and 7 HASHED-PENDING-BACKUP. The Justice Department release, the Federal Register notices and the staff paper are held.
 
 | Field | Content |
 |---|---|

@@ -50,7 +50,7 @@ DOCS = [
     "docs/thiel-map-2026-10-03.md",
     "docs/salon-comparators-public-2026-10-03.md",
     "docs/household-sexual-power-public-tier-2026-10-03.md",
-    "cases/epstein-survivor-unredaction/07-powerful-associates-annex.md",
+    "docs/thiel-valar-releases-2026-10-03.md",
     "docs/survivor-comparator-2026-10-03.md",
     "docs/cicero-homelessness-map-2026-10-03.md",
     "docs/housing-first-vs-treatment-first-evidence-2026-10-03.md",

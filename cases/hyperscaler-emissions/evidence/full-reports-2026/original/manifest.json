@@ -1,0 +1,23 @@
+[
+  {
+    "file": "google-2026-full.pdf",
+    "source_url": "https://sustainability.google/files/google-2026-environmental-report.pdf",
+    "sha256": "1ed48de75e39955734a50c63599ca6c5f5a9bdf21465425b3ea85fde7f54320c",
+    "bytes": 18041620,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "msft-2026-full.pdf",
+    "source_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+    "sha256": "20918e9fc4a02241f55d12f1f5b6228a832b706499f9963a1a3f91e3d3e693ba",
+    "bytes": 14225069,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "msft-2026-factsheet.pdf",
+    "source_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf",
+    "sha256": "0fd180837df00b3427c3eae484a492224b8f18c381e82a2aed98b04553a197f6",
+    "bytes": 3912081,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "item_id": "turbine-counts-and-claims",
+  "title": "How many were running, and what the public was told",
+  "grade": "S1",
+  "track": "public statements",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.eenews.net/articles/elon-musks-xai-in-memphis-35-gas-turbines-no-air-pollution-permits/",
+    "https://www.techpolicy.press/inside-selcs-clean-air-case-against-xai-in-memphis/",
+    "https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging",
+    "https://www.memphisflyer.com/xai-responds-to-selcs-permit-appeal/",
+    "https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242"
+  ],
+  "sha256_transcript": "36a94a9d262ce118082162d599997560e0b14a1a163dbcc9da6459c70ea622f7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 12 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the Chamber's own word for its claim added. The originals did not change. Previous transcript hash: f9c1d8fbfc2827376a622f1f43e77a383b9c0b54e71025c12e2872068597bdf4"
+}

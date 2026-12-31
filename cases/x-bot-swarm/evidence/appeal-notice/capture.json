@@ -1,0 +1,16 @@
+{
+  "item_id": "appeal-notice",
+  "title": "The European Union's official notice of X's appeal, published 4 May 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://media.reclaimthenet.org/documents/2026/09/sM5dEyjhCQU2.pdf"
+  ],
+  "sha256_transcript": "7b3a1065a2c3e561bfec3ba88106f50d991ba40c27c2b6159bfcb6604e06ad7e",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: 97334e6e680aa1e73fdc67cfadb7730ba53b245b63d2892f7c2eb3de675ae96f",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

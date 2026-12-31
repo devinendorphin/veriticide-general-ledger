@@ -53,3 +53,17 @@ demographic.
 One retracted case does not collapse the set; a *systematic* unravelling would. Each row is
 independently sourced; capture each outlet's original form so no single link-rot or retraction
 silently weakens the spine.
+
+## When each death was first reported (added 2026-12-31)
+
+A death that had happened is not the same as a death that had been reported. For what an official could have known from the press before 21 May 2025:
+
+| Death | First reported |
+|---|---|
+| Pe Kha Lau | Reuters, 7 February 2025, per *The Washington Post's* fact-check |
+| Evan Anzoo | *The New York Times*, March 2025, per the same fact-check |
+| Babagana Bukar Mohammed | NPR, 28 May 2025: after the testimony |
+| Suza Kenyaba | *The Washington Post's* Congo investigation, later in 2025: after the testimony |
+| Peter Lokoyen | Died in July 2025: after the testimony |
+
+ProPublica's figure of 54 is a hospital's own count of children who died there of complications of malnutrition "in 2025 alone, including a surge in the spring". The children are not named, and the count does not say how many of the deaths the cuts caused.

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "altman-testimony-designation-originals-2026-12-30.zip",
+  "sha256": "44dbdab433cd15cb0db9869ce214540b0bed755174da330203114e2e33fe9b32",
+  "bytes": 1236320,
+  "files_in_archive": 13,
+  "drive_file_id": "1TB38bmWTy6o1zQwAkDWqE8DBD_Wl3YFO",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

@@ -1,0 +1,16 @@
+{
+  "item_id": "exxon-1982-primer",
+  "title": "Exxon CO2 \"Greenhouse\" Effect primer, 12 November 1982",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://insideclimatenews.org/wp-content/uploads/2015/09/1982-Exxon-Primer-on-CO2-Greenhouse-Effect.pdf"
+  ],
+  "sha256_transcript": "50ae3e2a998c72c798b4f7493e03797621f0802d20fcafd9a9192c0babf66e90",
+  "note": "The scan's text layer is badly garbled. Two passages were checked against it by eye.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: 2 quoted passages were read by eye from page images at capture (the scan has no reliable text layer) and were not re-read for this promotion. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: who the letter says had already received the material added. The originals did not change. Previous transcript hash: 67d558db09a4ebcb1a88a5c85f9c3f6a75a2007c3b27d3e894694bca30c1b785"
+}

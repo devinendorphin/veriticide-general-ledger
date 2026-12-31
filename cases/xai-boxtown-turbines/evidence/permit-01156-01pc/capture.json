@@ -1,0 +1,17 @@
+{
+  "item_id": "permit-01156-01pc",
+  "title": "The permit itself, the review behind it, and an earlier order by the same office",
+  "grade": "P1",
+  "track": "the permit",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-air-permit-01156-01pc-2025-07-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-permit-evaluation-01156-01pc-2025-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-planters-gin-cease-order-2021-12-20.pdf"
+  ],
+  "sha256_transcript": "e263ad73938e51877bdbbeaf44f476ddec5d9e28d249c0b47047968fb159738b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: the passages quoted from scanned pages were read again by eye from the page images for this promotion. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

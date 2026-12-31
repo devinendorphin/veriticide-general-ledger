@@ -1,0 +1,23 @@
+[
+  {
+    "file": "internal-review-excerpts.pdf",
+    "source_url": "https://www.anthropic.com/document/aug-2026-risk-report-review",
+    "sha256": "80b90be4cad1cf4e8664068b3f5bcd7da2c93048dfc74b4cdcd8f98edb93597a",
+    "bytes": 238716,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "metr-review-2025-10.pdf",
+    "source_url": "https://metr.org/assets/2025_pilot_risk_report_metr_review.pdf",
+    "sha256": "f8e61ecb1a57d7d5e04d45bdb03649198cc8c1cae7773ea6e9bad4c2af715cd1",
+    "bytes": 415281,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "aiwi-2025-12.html",
+    "source_url": "https://aiwi.org/anthropic-publishes-their-partial-whistleblowing-policy-first-thoughts-and-context/",
+    "sha256": "b70e280e21921413ba1ba296c289c6506fb8917239291fb1e4932428bd8e8b74",
+    "bytes": 189069,
+    "captured_at": "2026-12-30"
+  }
+]

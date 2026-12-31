@@ -1,175 +1,72 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: DOGE / USAID AND PEPFAR
 
-*One page. The whole case in a single breath, then the elements walk.*
+## The charge
 
----
+**Harm can be stopped when someone is able to see it coming, check it and pay to prevent it. At USAID in early 2025 all three were cut back.** Staff were removed, beginning on 25 January, before the written warnings of February. The payment system was turned off, and stayed off after written warnings. The waiver check left the cancellation lists. It went after the bureau that was catching lifesaving awards had been told not to run its own reviews before acting. In public, Musk said that Ebola and HIV prevention funding had been turned on.
 
-## The charge, in one sentence
+## The four steps, each with its own proof
 
-**Elon Musk and DOGE deployed an administrative-justificatory instrument — the
-"waste and fraud" framing and the doge.gov/savings apparatus — that rendered the
-withdrawal of life-sustaining PEPFAR and USAID support undiscernable as harm, while the
-foreseeable result of that withdrawal was the death, at scale and disproportionately of
-children, of a population with no political standing in the system performing the
-calculation.**
+An outside reader pointed out that v0.1 moved between these as if one proved the next. They are separate.
 
-This is **instrumental veriticide by administrative withdrawal**: not the telling of a
-lie, but the organized defeat of the shared capacity to recognize population-level harm
-as harm while intervention remained possible.
-
-## The spine (the prosecutor's order of proof)
-
-> Prove the population · prove the reduction · prove the instrument · prove the pattern ·
-> prove the authorization · prove the warnings · prove the dismissal · preserve the chain.
-
-Each clause maps to a track in `01-evidence-matrix.md`. The case is not any single item;
-the case is the direction all the items point together.
-
-## The affected population (operationalized, not sloganized)
-
-*Register note (per adversarial review): the main evidentiary claim uses **affected /
-dependent population without exit** — a concrete, demonstrable category. "Protected
-population" is the Convention's internal doctrinal term (Art. II(1)); it is reserved for the
-legal-theory layer below and not leaned on in the evidentiary claim, because the
-"conduct-delineated group" construction can read as circular to a hostile audience if it
-carries the evidentiary weight.*
-
-Not "the permanent underclass" as slogan. The affected population is a **dependent population
-without exit** — and, in the framework's doctrinal layer, a **produced, conduct-delineated
-protected group** — defined by relation to the conduct and read off its effects (Tier 3 test):
-
-1. **Exposure to disruption** — dependency on a sustaining system (ART supply, RUTF food).
-2. **Lack of exit** — no private means to replace withdrawn ART or therapeutic food.
-3. **No political standing** — no vote, lobby, or legal recourse in the U.S. system doing
-   the cost-benefit calculation.
-4. **Recurring appearance as cost-bearing object** — the population that consistently
-   bears the reduction across the output corpus.
-
-Sharpest edge: **the pediatric ART and acute-malnutrition subset** — Babagana (7), Suza
-Kenyaba (5), Peter Lokoyen (4), and at least 54 named children in Turkana, Kenya. The
-group did not have to be named by the perpetrator to be the group; it is whoever the
-instrument demonstrably laundered harm against.
-
-## The instrument (Art. II(3)(a))
-
-DOGE as a bureaucratic-justificatory apparatus, deployed over USAID operations from
-January–February 2025:
-- the **"waste and fraud"** frame (the reframing-as-care act, Art. II(2)(c) reverse
-  variant: humanitarian function recoded as the *evidence of* waste);
-- the **doge.gov/savings "wall of receipts"** — self-labeled a "subset," methodology-free,
-  with contested entries deleted rather than corrected: **unauditable by design**;
-- **amplification on X**, the deployer's own platform, with documented preferential reach.
-
-The instrument satisfies Art. II(3)(a) not because it is an AI, but because it produced
-**locally defensible justifications** (each canceled "contract" looks like ordinary
-budgeting) at an **institutional scale and speed** that defeated contemporaneous
-recognition of the aggregate direction.
-
-## The acts (Art. II(2))
-
-- **(a) Denial/withdrawal of conditions of existence** by administrative means — the
-  stop-work orders and funding freeze stranding ART and therapeutic food. ✔
-- **(c) Reframing** that withdrawal as taxpayer protection / efficiency / rooting out
-  fraud. ✔ *(firm core)*
-- **(d) Rendering testimony inadmissible** — "No one has died"; removal of the evaluators. ✔
-
-## The elements (Art. II(3))
-
-| Element | Status in this packet |
-|---|---|
-| (a) **Instrument** — locally-defensible justification at scale | **Met.** The savings apparatus + frame; unauditable by design (ABC: "impossible to verify"). |
-| (b) **Conscription** — fluency built from strip-mined expression | **Not applicable to the base offence.** Under Convention v0.2.1, (b) is the *aggravating* element (AI/conscriptive form), not a base requirement. This pilot charges the **base offence**; (b) is correctly absent, not a missing element (see register note below). |
-| (c) **Legibility** — trajectory perceptible at time of deployment | **Met.** Peer-reviewed mortality modeling published Feb 27, 2025 *during* the dismantlement; internal cables and memos in the actors' own chain; named deaths reported Feb 2025. |
-| (d) **Mental element** — knowledge, incl. engineered ignorance | **Substantially supported.** "Knowledge-before-continuation" record (Track C). Engineered deniability — methodology-free "subset," deletion of contested entries, removal of evaluators — is itself the imputed mental element, not a defense against it. |
-
-## Tier placement (Stack Taxonomy)
-
-- **Tier 3 — Subgraph Erasure**: a conduct-delineated population reduced while the
-  reduction is rendered as that population's benefit ("for the taxpayers").
-- **Tier 4 — Veriticide proper**: the discernment commons attacked — "no one has died"
-  deployed against a closed documentary record; the evaluators removed.
-
-Tiers 5–6 (mundicide / worldcide) and the AI-conscription layer are **left in the
-cathedral**. This packet does not reach for them. The convergence is the map; this is one
-road segment.
-
-## Charging register note — this pilot charges the base offence
-
-**Doctrinal status (resolved in Convention v0.2.1).** The Convention now defines a **base
-offence — instrumental veriticide** (elements (a) instrument, (c) legibility, (d) mental
-element) and an **aggravated form** that adds (b) conscription for the AI/conscriptive case.
-This pilot charges the **base offence**. Conscription (Track E) is therefore **not a missing
-required element** — it is the *aggravating* element, inapplicable to a bureaucratic
-instrument that is not a model strip-mined from uncompensated expression.
-
-This closes the prior vulnerability an adversary could have raised ("your own Convention lists
-conscription as required, and your pilot does not charge it"): under v0.2.1 the base offence
-does not require it, and charging conscription here would force a training-data discovery
-fight irrelevant to how these particular people died. **Track E is marked N/A — not absent,
-just not the instrument-type at issue.** The aggravated (AI-conscription) layer remains in the
-cathedral and is deliberately not carried into this first packet.
-
-## Respondent-by-act attribution grid
-
-*The case is multi-actor; this grid keeps the evidence from appearing to prove one actor's act
-while charging another's. Each act is assigned to the actor who performed it. This pilot's
-named respondents are **Musk / DOGE**; the other rows are the authorization context and the
-separable sibling (Rubio-denial) packet.*
-
-| Act | Actor | This pilot's role |
+| Step | What is held | What is missing |
 |---|---|---|
-| Instrument: savings apparatus, "waste/fraud" frame, X amplification | **Musk / DOGE** | **Charged (Track A/B)** |
-| Operational disabling: USAID workforce removed; evaluators/security chiefs ousted; **DOGE staff personally vetoing PEPFAR payments box-by-box** | **DOGE (at the USAID/State interface)** | **Charged (Track A/B/D)** |
-| Direct authorization / admission ("fed USAID into the wood chipper") | **Musk** | **Charged (Track B)** |
-| Humanitarian waiver issuance, then non-function | **State / Rubio** | Context (Defense 6); waiver *operated against* by DOGE |
-| Denial to Congress ("no one has died") | **State / Rubio** | **Separable sibling packet** (Track D here, not the spine) |
-| Foreign-aid freeze; legal authority | **President / OMB / State** | Authorization context |
+| 1. People were harmed | Reported deaths after services stopped. Estimates of far more | How many deaths the cuts caused |
+| 2. The people responsible were warned | Enrich's emails of 6 and 8 February; two letters to Rubio; memos | Proof that Musk received any of them |
+| 3. Something misleading was said | Musk on 11 February, against Enrich's email of 12 February, **which is about Ebola only**. The savings figures and the 2026 audit are a separate matter | What Musk had been told, and what was true of HIV prevention that day |
+| 4. It made the harm harder to see or stop | The waiver check left the later lists. Before that, bureaus were told not to run their own reviews first | Whether Congress or anyone else held back because of the public statements |
 
-The grid makes explicit what the adversarial check (Defense 4) argues: Musk/DOGE are charged
-for the **instrument and its operation**, which the evidence proves; the denial is Rubio's and
-is carried as a *further act of the same veriticide* (Art. IV(3)), not as Musk's statement.
+## The acts
 
-## What this charge theory does NOT establish
+| # | Act | Who, on the evidence held | Source |
+|---|---|---|---|
+| 1 | Turning off USAID's payment system, so that approved lifesaving work could not be paid for | DOGE | Enrich, p. 10 [P2] |
+| 2 | Vetoing approved PEPFAR payments by hand | Two DOGE employees | *Washington Post* opinion column, 24 February 2025 [S1] |
+| 3 | Telling health bureaus not to run their own reviews before cancelling awards. Enrich answered that they would stop "if told to", and had no reply | Jeremy Lewin, whom Enrich calls a DOGE staff member | Enrich, p. 13, quoting the email [P2] |
+| 4 | Dropping the waiver check from later cancellation lists | State and DOGE leadership, by Enrich's account | Enrich, p. 13 [P2] |
+| 5 | Saying in public that Ebola and HIV prevention funding was back on | Musk | Transcript, 11 February 2025 [P1]; Enrich, p. 19 [P2] |
+| 6 | Publishing savings that mostly do not follow the stated method, with no USAID contract identified, and not answering the auditor | DOGE | GAO-26-108615 [P1] |
 
-- Criminal **intent** in the specific-intent sense (not required — and deliberately not
-  claimed; the mental element is knowledge / engineered ignorance, Art. II(3)(d)).
-- **Exclusive causal attribution** of any individual death to Musk's or DOGE's specific
-  acts as opposed to the administration's aggregate decisions. The case is built on
-  **pattern and foreseeable distribution** (Art. IV), not single-instance but-for causation.
-- That the genocide characterization in the ledger's Genocide Supplement is the *first*
-  thing to charge. It is the historical truth; it is archived in the cathedral; it is not
-  the prosecutable wedge. Charge the **function** first.
+Musk's post, "We spent the weekend feeding USAID into the wood chipper", shows involvement and aim. It does not show who ordered any of these acts.
 
+## Who decided is contested
 
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
+Rubio told the Senate on 20 May 2025: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions." If that is right, acts 3 and 4 carried out Rubio's decisions. The email in act 3 does say the cancellations were Rubio's and Marocco's. It is still an email from DOGE's staff telling health bureaus not to run their own reviews first. The logs would settle who did what.
 
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
+## How intent is read here
 
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation/spoliation demand** to DOGE/OMB/USAID for the `doge.gov/savings` edit history, the
-  "wall of receipts" underlying data, and the contract-termination determinations — urgent, since the
-  record already shows ~40% of claimed savings erased or altered (an active spoliation risk).
-- **FOIA** to State/USAID/OMB for the savings methodology, the PEPFAR waiver records, and the USAID
-  OIG impact findings.
-- **GAO audit / oversight request** into the DOGE savings claims and the impoundment of appropriated
-  funds — routed to **GAO and Congress** precisely because the natural IG vehicle is compromised (the
-  packet's own `ig-firings-jan2025` item documents the removal of the inspectors general).
-- **Congressional oversight** — the Meeks/Schatz/HFAC record already on file (`evidence/`).
-- **Journalism-with-custody** — the HASHED-PENDING-BACKUP evidence set with its hash chain.
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** Courts work the same way. Circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and "the specific sequence of events" before a decision can shed light on its purpose (*Arlington Heights*, 1977). *Holland* also says that such evidence can sometimes point to a wrong result, as testimony can. That is why the innocent reading is set out below. Each possible purpose is taken separately:
 
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **APA / Impoundment Control Act challenge** to the terminations and the withholding of appropriated
-  PEPFAR/USAID funds. *Preconditions to flip:* a plaintiff with standing (a terminated grantee or a
-  beneficiary organization — not the record-holder), final agency action, unexpired limitations. *Register
-  shift:* from "demand the record" to "assert unlawful impoundment/termination." *Not hypothetical:*
-  courts have already halted related dismantlements (e.g. CFPB), so this vehicle is partly live in others' hands.
-- **Tier-4 / tribunal path (the Genocide Supplement) — OFF, and expected to stay OFF.** Consistent with
-  the packet's "charge the function first" line. *Precondition:* a forum in being **and** a Tier-4 showing
-  this packet deliberately does not make here.
+| Purpose or knowledge | What the conduct supports |
+|---|---|
+| To take USAID apart | **Very strong.** Musk said so, in public, more than once |
+| To stop its payments and operations | **Strong.** The system was turned off and stayed off for weeks after its effect was reported |
+| Knowing that lifesaving work was being stopped | **Strong for the agency's leaders,** who were told in writing. For DOGE's staff, substantial: Enrich answered the 11 February email by saying that the reviews were catching approved lifesaving awards. For Musk, **not shown** |
+| To stop the checks that were catching it | **Substantial.** The email objects to them, and the later lists left the waiver check out. Enrich's offer to stop went unanswered, so no final order to stop is shown |
+| Knowing that deaths would follow | **Substantial for the leaders.** The emails say it. For Musk, inferred only |
+| Avoiding knowledge of the result | **A credible question.** The law asks for a belief that the fact is probably true and deliberate steps not to learn it (*Global-Tech v. SEB*, 2011) |
+| To keep the public from seeing the harm | **Credible, from circumstance.** Assurances continued after the one about Ebola was contradicted inside the agency |
+| To cause deaths | **Not shown, and not charged** |
 
----
+**The strongest innocent reading:** a fast, chaotic, ideological restructuring by people who did not know the systems they were changing. That explains a great deal. USAID's own chief of staff wrote that DOGE was "turning people off … without mission critical analysis. Then we come in and do the repairs." Musk said: "we will make mistakes, but we will also fix the mistakes very quickly." It explains less with each week after a specific warning, with the fix requested, in which the system stayed off and the check was removed.
 
-*Cross-reference: `ledger/ledger.md` Cluster 4 (DOGE INSTRUMENT entry + Genocide
-Supplement + Rubio Supplementary Entry). This page is the cold extract; the ledger is the
-source of record.*
+## The people affected
+
+People who depended on this aid and had nothing to replace it with: patients on HIV medicine, and children being treated for severe hunger. They had no vote and no say in the decision.
+
+## Elements (Art. II(3))
+
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes, for the payment and approval system. For the savings site, contested | It decided what could be paid, and it was run by few people whom the health staff could not identify |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | Written warnings before and during |
+| (d) Mental element | See the table above | As cited |
+
+**Respondents:** DOGE, for acts 1 to 3 and 6. Elon Musk, for act 5 and for what Musk directed, which is to be established.
+
+## Forum now
+
+- **DONE:** the audit that v0.1 asked for. GAO reported in August 2026. Its questions to DOGE were not answered. The audit is about savings figures, and it says nothing about payments to health partners.
+- **ACTIVE:** Congress. The new House sits from 3 January 2027 and can ask for the payment logs and the cancellation lists.
+- **ACTIVE:** *Does 1–26 v. Musk* and the Supreme Court case on DOGE's records. See `cases/doge-unconfirmed-authority/`.
+- **NOT ASSERTED:** any criminal or tribunal route.

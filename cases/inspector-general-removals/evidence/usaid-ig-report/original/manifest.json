@@ -1,0 +1,16 @@
+[
+  {
+    "file": "usaid-oig-2025-02-10.pdf",
+    "source_url": "https://oig.usaid.gov/sites/default/files/2025-02/USAID%20OIG%20-%20Oversight%20of%20USAID-Funded%20Humanitarian%20Assistance%20Programming%20021025.pdf",
+    "sha256": "996c91b8b90ebad493715fe209a5f342de9170226bb5e8324900f0fb00bf53a3",
+    "bytes": 864864,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "senate-letter-2025-02-13.pdf",
+    "source_url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.02.13.GP_.JS.Letter-re-USAID-IG_FINAL-002.pdf",
+    "sha256": "8cf78b05f69128047bf75814590cb15998318ed7ad2a01ae6fd1dc90e67ccb2f",
+    "bytes": 353530,
+    "captured_at": "2026-12-30"
+  }
+]

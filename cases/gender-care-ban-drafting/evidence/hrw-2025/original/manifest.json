@@ -1,0 +1,15 @@
+{
+  "item": "hrw-2025",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "hrw-2025.html": {
+      "source_url": "https://www.hrw.org/report/2025/06/03/theyre-ruining-peoples-lives/bans-on-gender-affirming-care-for-transgender-youth",
+      "description": "Report",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "81096c0ac0c3d0b3737ce8304b3da0db49226c8748623f7685cdea9fd4244d03",
+      "bytes": 440515
+    }
+  }
+}

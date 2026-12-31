@@ -26,10 +26,10 @@ WebFetch/curl to `x.com` denied by org egress policy (403).
 
 ## What it establishes
 
-- **Direct authorization (Track B):** the named director of the deploying entity (DOGE)
+- **Public claim of ownership (Track B; corrected 2026-12-31, it was called "direct authorization"):** the named director of the deploying entity (DOGE)
   publicly takes ownership of the USAID destruction in the first person ("*We* spent the
-  weekend feeding USAID into the wood chipper"). This converts the authorization track from
-  inference to the actor's own admission — the highest-leverage item in the packet.
+  weekend feeding USAID into the wood chipper"). It is strong evidence of involvement
+  and of the aim. It does not show who signed or ordered any decision: Rubio told the Senate "the DOGE team didn't do anything. I did it."
 - **Mental element (Art. II(3)(d)):** the celebratory register ("Could gone to some great
   parties. Did that instead.") evidences knowledge of, and indifference to, the agency's
   function — consistent with the Stack Taxonomy's "casualness as evidence of unaccountability,

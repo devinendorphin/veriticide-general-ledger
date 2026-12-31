@@ -1,0 +1,18 @@
+{
+  "item_id": "eff-reports",
+  "title": "Electronic Frontier Foundation reports, from public records and Flock logs",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.eff.org/deeplinks/2025/10/flock-safety-and-texas-sheriff-claimed-license-plate-search-was-missing-person-it",
+    "https://www.eff.org/deeplinks/2025/05/she-got-abortion-so-texas-cop-used-83000-cameras-track-her-down"
+  ],
+  "sha256_transcript": "fc3a60e8c397de126f6f64e0fa8c1d3dc1e62a9d26767d43fae0a4eecd6ca452",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 4 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the sergeant's words put back in their place. The originals did not change. Previous transcript hash: ad81d5da5a334c83cd4acb8f64aa238e9b69b1162c685fb4c84fa9346cc41393"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "openai-7-august.html",
+    "source_url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+    "sha256": "90ec238aacbef730834fe43fbbb1e2bc2a8e4815625948c580bec02363f44a69",
+    "bytes": 356929,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-18-august.html",
+    "source_url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+    "sha256": "1ce4d50c3d9401065428d379168fb029ed9334b007a17c3d823bffd3bb35bbf0",
+    "bytes": 384216,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-path-to-astra.html",
+    "source_url": "https://openai.com/index/path-to-astra/",
+    "sha256": "21781d0a405e8c4a54b636405829b16618f1dd46bd6c31c2b58c7efd10d31730",
+    "bytes": 425245,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "astra-system-card.html",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-astra",
+    "sha256": "3afe92ac74a63fcc6028913e79a274f1db3aaec2021b62bf2cad7116628d2bfe",
+    "bytes": 1750781,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-governance-framework.pdf",
+    "source_url": "https://cdn.openai.com/pdf/e37d949b-8c9f-4d76-b99e-4272f4631a7e/openai-frontier-governance-framework.pdf",
+    "sha256": "33e4e118b24d56786c2292df6ed4d9ec635f8887b22986f98ce3c09896fcfffc",
+    "bytes": 6136955,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "openai-governance-framework-post.html",
+    "source_url": "https://openai.com/index/openai-frontier-governance-framework/",
+    "sha256": "17e630314d5e3e98002401e123c17cc259906bcf97a4a83201eac86a678bbb9c",
+    "bytes": 335109,
+    "captured_at": "2026-12-30"
+  }
+]

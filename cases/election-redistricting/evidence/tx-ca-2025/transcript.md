@@ -18,3 +18,5 @@ Texas's map is alleged to *disguise* a racial effect as partisanship (performed 
 partisan effect was *openly avowed* and not race-predominant — protected ordinary politics under *Rucho*,
 and therefore **not** a performed-ignorance specimen. Carrying both is what keeps the charge structural
 rather than partisan.
+
+**Dated note, 2026-12-31.** **The finding against Texas has been reversed.** This item quoted the trial court's finding and nothing later. The Supreme Court stayed it on 4 December 2025, seven months before this packet was written, and reversed it on 27 April 2026, two months before (`texas-rulings`). This item put Texas on the wrong side of a line and California on the right side. Three justices described both maps as "partisan advantage pure and simple". The comparison is withdrawn.

@@ -1,0 +1,19 @@
+{
+  "item_id": "ofac-licences-2026-10-09",
+  "title": "The Treasury notice and the four general licences, 9 October 2026",
+  "grade": "P1 (U.S. Treasury)",
+  "track": "A / counter",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://ofac.treasury.gov/recent-actions/20261009",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl13.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl14.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl15.pdf",
+    "https://ofac.treasury.gov/system/files/2026-10/icc_gl16.pdf"
+  ],
+  "sha256_transcript": "528be580271990f761202259eb33097c825f78bf9f87d194863134ebfb300224",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 5 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

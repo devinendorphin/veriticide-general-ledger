@@ -1,0 +1,14 @@
+{
+  "item": "congress-letter",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "goldman-wyden-velazquez-2026-04-14.pdf": {
+      "source_url": "https://goldman.house.gov/sites/evo-subsites/goldman.house.gov/files/evo-media-document/final-april-2026-letter-to-dhs-ice-re-oversight-of-palantir-data-surveillance-contracts.pdf",
+      "description": "Letter",
+      "http_status": 200,
+      "sha256": "391f2a32c4f9a880c406e51ce640eb98fb881d9c2f2165091aa4b94584444965",
+      "bytes": 786616
+    }
+  }
+}

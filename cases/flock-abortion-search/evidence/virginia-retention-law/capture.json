@@ -1,0 +1,16 @@
+{
+  "item_id": "virginia-retention-law",
+  "title": "Virginia Code § 2.2-5517: how long camera search logs may be kept",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://law.lis.virginia.gov/vacode/title2.2/chapter55.3/section2.2-5517/"
+  ],
+  "sha256_transcript": "508d5f6bc1794216052383ca34d30fc79a91d0bccec72ced86d70395509de42d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: 738dfbd1a5ef93d23cbe9b0b191ac820b7d17297d14362b3b800f20af6b2e643",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

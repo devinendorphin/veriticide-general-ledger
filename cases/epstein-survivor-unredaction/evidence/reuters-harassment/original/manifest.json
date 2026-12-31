@@ -1,0 +1,14 @@
+{
+  "item": "reuters-harassment",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "reuters-via-kuwait-times.html": {
+      "source_url": "https://kuwaittimes.com/article/44648/world/america/epstein-victims-say-public-exposure-renewed-trauma/",
+      "description": "Reuters, reprinted by Kuwait Times",
+      "http_status": 200,
+      "sha256": "fbe3fa759bfa43e647695fd9677fbbb63efc672df19f47f5a58d5a8306f9ff15",
+      "bytes": 255938
+    }
+  }
+}

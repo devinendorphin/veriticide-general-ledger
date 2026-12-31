@@ -1,0 +1,42 @@
+{
+  "item": "earlier-sources",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "gzero-2024-10-31.html": {
+      "source_url": "https://www.gzeromedia.com/news/analysis/musk-promised-to-rid-x-of-bots-but-they-love-his-tweets",
+      "description": "GZERO, 31 October 2024",
+      "http_status": 200,
+      "sha256": "fddd79e5dc1fd57723434daf02cb77f1fd13aab8ad4a27759a91c70efea4050f",
+      "bytes": 341343
+    },
+    "cbs-ap-2022.html": {
+      "source_url": "https://www.cbsnews.com/news/elon-musk-twitter-bots-new-owner-2022/",
+      "description": "CBS News and the Associated Press, 2022",
+      "http_status": 200,
+      "sha256": "da8a485717dc37fc07730fbd438ada9e44676073f53c08f8d99b53acf89df8a7",
+      "bytes": 651836
+    },
+    "rest-of-world-2024.html": {
+      "source_url": "https://restofworld.org/2024/twitter-x-bots-elon-musk-elections/",
+      "description": "Rest of World, 2024",
+      "http_status": 200,
+      "sha256": "77e4edac956f2a8443f2a39bc0f9881ae39e365bdef6d183c57a3c1d9976f0ee",
+      "bytes": 64074
+    },
+    "osome-botometer-x-2024-02-21.html": {
+      "source_url": "https://osome.iu.edu/research/blog/introducing-botometer-x",
+      "description": "Indiana University, 21 February 2024",
+      "http_status": 200,
+      "sha256": "927fec6172cb71948b50810a16b61013b838befc6600a51b16ec15bed2e03dca",
+      "bytes": 38999
+    },
+    "coalition-letter-2023.html": {
+      "source_url": "https://independenttechresearch.org/letter-twitters-new-api-plans-will-devastate-public-interest-research/",
+      "description": "Coalition for Independent Technology Research, 2023",
+      "http_status": 200,
+      "sha256": "1aeb372c4bf26c488f4a210163baaddc87d4f3bd1e87de9bea8a354e328fe6c9",
+      "bytes": 57218
+    }
+  }
+}

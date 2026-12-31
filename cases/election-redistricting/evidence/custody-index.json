@@ -1,42 +1,87 @@
 {
-  "generated": "2026-07-02",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 9,
+  "item_count": 18,
   "custody_states": {
+    "VERIFIED": 9,
     "HASHED-PENDING-BACKUP": 9
   },
   "items": [
     {
+      "item_id": "after-callais",
+      "grade": "S1",
+      "custody_state": "VERIFIED",
+      "track": "background",
+      "source_url": [
+        "https://redistricting.lls.edu/state/louisiana/",
+        "https://redistricting.lls.edu/state/tennessee/",
+        "https://scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/"
+      ],
+      "sha256_transcript": "aedc2b30b6ee02a0b94e1c6e6d4450702c9cb955097777a9dcada60390165a03"
+    },
+    {
       "item_id": "alexander",
       "grade": "P1 (Supreme Court opinion)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(2)(d) \u2014 good-faith presumption + disentanglement burden",
+      "track": "II(2)(d) \u2014 good-faith presumption + disentanglement burden [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-807_3e04.pdf",
-      "sha256_transcript": "acb0605b8b2de18cc111919f2991ec126f36f3de70d2aa73315955132899af3f"
+      "sha256_transcript": "cbdd6ac03033dedec3320d7423f38888fa346f40a27070957088d920cbd74b03"
     },
     {
       "item_id": "callais",
       "grade": "P1 (Supreme Court opinion)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(2)(d) \u2014 \u00a72 racial-vote-dilution enforcement narrowed/eviscerated",
+      "track": "II(2)(d) \u2014 \u00a72 racial-vote-dilution enforcement narrowed/eviscerated [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf",
-      "sha256_transcript": "a663661b19663460ebc93236e2d677e3498da802061c31f55ad8e2cb6fb0e7d4"
+      "sha256_transcript": "7b3e0ee71712b95f675004b82682ffb9abceb16c5a47ab78fd6a02d6f9ddf6fc"
+    },
+    {
+      "item_id": "census-question-ruling",
+      "grade": "P1; S1 for the sanctions ruling",
+      "custody_state": "VERIFIED",
+      "track": "the parallel case",
+      "source_url": [
+        "https://www.supremecourt.gov/opinions/18pdf/18-966_bq7c.pdf",
+        "https://talkingpointsmemo.com/?p=1310237"
+      ],
+      "sha256_transcript": "462fcac2896a9b1d84b40619d357c96a3ff0d4ff369a5dc39308f35baf20e1d4"
+    },
+    {
+      "item_id": "covington-2018",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "what followed",
+      "source_url": [
+        "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Memorandum-Opinion-and-Order_Amended_1.21.18.pdf"
+      ],
+      "sha256_transcript": "e8e6872e7a0b2b5f2b36ad76090d74cb43eb72b28b499ccca450515b1fce48e7"
+    },
+    {
+      "item_id": "covington-orders",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "what the court did",
+      "source_url": [
+        "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Order_07.31.17.pdf",
+        "https://www.brennancenter.org/sites/default/files/legal-work/Covington_MemorandumOpinion_09.19.17.pdf"
+      ],
+      "sha256_transcript": "b736a6161d39d9230afac2f366c5db82745308ad8994f2b6114ebc5d0b08caea"
     },
     {
       "item_id": "hofeller-files",
       "grade": "S1 on P1 (the files)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(3)(d) \u2014 effect computed in private / disavowed (operator intent)",
+      "track": "II(3)(d) \u2014 effect computed in private / disavowed (operator intent) [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.commoncause.org/resources/the-hofeller-files/",
-      "sha256_transcript": "0f30d236dcae177f3d62be1c1d04543cc0a372df67777721b1300ffa44ef0866"
+      "sha256_transcript": "50bf77b953868aa4e689da22ac9a82f048cdeaac878dd86496d3fffc3dab8e76"
     },
     {
       "item_id": "mapmaking-instrument",
       "grade": "S1 + P1 (Hofeller files exemplify the method)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(3)(a) \u2014 the instrument that computes the effect at scale",
+      "track": "II(3)(a) \u2014 the instrument that computes the effect at scale [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.commoncause.org/resources/the-hofeller-files/",
-      "sha256_transcript": "937e281ebfd9d756d718d20aa8f286b8adde2d92069885119371feb8becfd074"
+      "sha256_transcript": "499c1b3c6022c95b20d6d933bb46c3179e5c921145ede8c4757539dfdab502f5"
     },
     {
       "item_id": "milligan-control",
@@ -44,39 +89,94 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "CONTROL \u2014 dilution recognized and remedied (direction opposite)",
       "source_url": "https://supreme.justia.com/cases/federal/us/599/",
-      "sha256_transcript": "d0ba67d10e17eddf0df1b656e6793e685dcab02e5c2b7158f56740b9af1d5461"
+      "sha256_transcript": "261080dd165d0bd0b64217b5c54ca55714eefeeb7752512511d93c8688f7f57a"
+    },
+    {
+      "item_id": "nc-court-findings",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "the finding",
+      "source_url": [
+        "https://www.brennancenter.org/sites/default/files/legal-work/2019-09-03-Judgment.pdf",
+        "https://www.wral.com/judges-order-another-nc-redraw-say-districts-too-partisan/18609222/"
+      ],
+      "sha256_transcript": "cd5f8617e34920bbf25b266aa4a6cfb83acab2346d293549ec746be2cb54be37"
+    },
+    {
+      "item_id": "nc-leaders-answer",
+      "grade": "P1 (a party's own filing)",
+      "custody_state": "VERIFIED",
+      "track": "the defense",
+      "source_url": [
+        "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-17-Response%20to%20Motion%20for%20Direction.pdf",
+        "https://www.wral.com/gop-lawmakers-we-didn-t-lie-about-election-maps/18457541/"
+      ],
+      "sha256_transcript": "c2d4f367224dcddd6435e47cf6d401ea4daa559fab39297b5499ec0a4f0c6731"
+    },
+    {
+      "item_id": "nc-statements-2017",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "the statements",
+      "source_url": [
+        "https://www.brennancenter.org/sites/default/files/legal-work/Covington_LegislativeDefendantsPositionStatement.pdf",
+        "https://www.brennancenter.org/sites/default/files/legal-work/Covington_NoticeofFiling2017Plans.pdf",
+        "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-06-Plaintiffs-Motion-for-Direction.pdf"
+      ],
+      "sha256_transcript": "89aae5af3ae68fd5434aef9a945f8288992d6239208fe0a64c779a28d585b969"
+    },
+    {
+      "item_id": "nc-supreme-court-2023",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "the law now",
+      "source_url": [
+        "https://www.lwv.org/sites/default/files/2023-05/413PA21-2.pdf"
+      ],
+      "sha256_transcript": "4e7baf8fad1f839a1198e51176e320b90dcf99299f79293a23c4b4d85751913c"
     },
     {
       "item_id": "rucho-record",
       "grade": "P2 (named on-record statement) in P1 (legislative record)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(3)(d) \u2014 admitted precise intended effect (operator)",
+      "track": "II(3)(d) \u2014 admitted precise intended effect (operator) [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.commoncause.org/articles/background-on-common-cause-v-rucho/",
-      "sha256_transcript": "39b90e583b2339d2e1d0267f07eb8ca0c6a322d450f204f6da84e0d906415cf7"
+      "sha256_transcript": "bd8acb925de2a9fcdf53478e96bdf306b9acb90397403363bc25c58ebdf18bdd"
     },
     {
       "item_id": "rucho",
       "grade": "P1 (Supreme Court opinion)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(2)(d) \u2014 partisan effect rendered non-justiciable",
+      "track": "II(2)(d) \u2014 partisan effect rendered non-justiciable [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause",
-      "sha256_transcript": "dc568c49eea217692bbc2925b27deaa9417c25ed1303f84db382eb66a8315142"
+      "sha256_transcript": "5cc297f32fd3507781eb635fac3fdae07ef7aaf0c11a2d0e11b15b4d996d552e"
     },
     {
       "item_id": "shelby",
       "grade": "P1 (Supreme Court opinion)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "II(2)(d) \u2014 measurement apparatus (preclearance) dismantled",
+      "track": "II(2)(d) \u2014 measurement apparatus (preclearance) dismantled [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://supreme.justia.com/cases/federal/us/570/529/",
-      "sha256_transcript": "567efc80b3fca854c982a852a487b648b89785064aa12718efd42d1c7a710413"
+      "sha256_transcript": "260b9ccbabe2b6fa93159c345c1510e540392ddb95f7d6c2bccd94eb817b7a2d"
+    },
+    {
+      "item_id": "texas-rulings",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "a claim that failed in court",
+      "source_url": [
+        "https://www.supremecourt.gov/opinions/25pdf/25a608_7khn.pdf",
+        "https://redistricting.lls.edu/wp-content/uploads/TX-lulac-20260427-reverse.pdf"
+      ],
+      "sha256_transcript": "d945e237476a7f70b75a616512d7beca57e47b78db4a62977fde37a6a00bc104"
     },
     {
       "item_id": "tx-ca-2025",
       "grade": "S1 on P1 (rulings / ballot measure)",
       "custody_state": "HASHED-PENDING-BACKUP",
-      "track": "Tier 3 realized harm + the race/party discriminator",
+      "track": "Tier 3 realized harm + the race/party discriminator [charge withdrawn 2026-12-31; background only]",
       "source_url": "https://www.cbsnews.com/news/texas-redistricting-court-ruling-california-prop-50/",
-      "sha256_transcript": "b264b5db36f5d75155c905f6e943b7b85b5f12cd746cbdc7ae90697ed53a55c4"
+      "sha256_transcript": "0028e5d36f10a52b857934715b61b09a9facfc1dfa8f5fa11e3575009bba1672"
     }
   ]
 }

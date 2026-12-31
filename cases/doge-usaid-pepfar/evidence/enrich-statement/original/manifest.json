@@ -1,0 +1,28 @@
+{
+  "item": "enrich-statement",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "enrich-statement.pdf": {
+      "source_url": "https://www.foreign.senate.gov/download/nick-enrich-testimony-at-sfrc-global-health-roundtable",
+      "description": "Written statement, 1 April 2025, 27 pages",
+      "http_status": 200,
+      "sha256": "e3cf29e2aaa05d00e59cacfa112f2e8e56239015b47ceb3de7f9397edacbc370",
+      "bytes": 444672
+    },
+    "roundtable-transcript.pdf": {
+      "source_url": "https://www.foreign.senate.gov/download/sfrc-global-health-roundtable-transcript",
+      "description": "Transcript of the committee roundtable",
+      "http_status": 200,
+      "sha256": "c0b8c6c58095f60b3b4ceb3cd148a3871925371ebad16319bf508de7ac1a886d",
+      "bytes": 342984
+    },
+    "oval-office-2025-02-11.html": {
+      "source_url": "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-implementing-the-presidents-department-government",
+      "description": "Transcript of remarks in the Oval Office, 11 February 2025",
+      "http_status": 200,
+      "sha256": "9f1f57530c0c5f3fc63eb5f6022e6cab1762b9931efb52813b2aa4b9c66d3047",
+      "bytes": 64570
+    }
+  }
+}

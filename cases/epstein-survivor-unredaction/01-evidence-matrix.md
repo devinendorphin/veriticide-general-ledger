@@ -1,56 +1,48 @@
-# 01 — EVIDENCE MATRIX
+# EVIDENCE MATRIX: DOJ AND THE NAMES OF EPSTEIN'S VICTIMS
 
-*The redaction-inversion case, organized by what each element requires. All items in `evidence/`.*
+*Grades: P1 = original record. P2 = a named person's own statement. S1 = reputable reporting. No item names a victim.*
 
-> ⚠️ Custody authoritative in `evidence/custody-index.md`. **No-reproduction discipline:** items
-> document the exposure; none reproduces a survivor's identity. Grade legend: P1 primary artifact ·
-> P2 named on-record statement · S1 reputable secondary.
+## Evidence for the charge
 
----
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| 1 | The law allowed victims' details to be blacked out, and required published reasons for every redaction | `transparency-act` | P1 |
+| 2 | Before the releases, lawyers from six firms had identified "hundreds of individuals" at the Department's request | `doj-court-letters` | P1 |
+| 3 | A victims' lawyer dates the full list to 4 December 2025. The Department's instructions of 4 January 2026 attach a list | `victims-counsel-letter`; `doj-letter-and-protocol-2026-01` | P1 filing, counsel's account; P1 |
+| 3a | The same instructions say that the highlighting can miss a misspelled name and does not work on images or Excel files | `doj-letter-and-protocol-2026-01` | P1 |
+| 3b | On 30 January the Department told Congress that "inconsistencies will likely exist in how reviewers applied redactions" | same | P1 |
+| 4 | A lawsuit puts the list at 350 names, 180 of them exposed at least once | `sdny-class-action` | S1 on an unproved complaint |
+| 5 | The lawyer reported hundreds of failures on 20 December 2025, and thousands within two days of 30 January 2026 | `victims-counsel-letter` | P1 filing, counsel's account |
+| 6 | The Department took down "several thousands of documents and media" | `doj-court-letters` | P1 |
+| 7 | It admitted human errors, technical errors, and quality checks that were "hampered" | `doj-court-letters` | P1 |
+| 8 | Names, contact details and images were published, some of women never before linked to the case | `victim-info-exposed` | S1 |
+| 9 | Some women were named again in March 2026 and later | `reuters-harassment`; `sdny-class-action` | S1 |
+| 10 | "We did not redact any names of men" (5 February); men's names restored (9 February). The instructions of 4 January had said that men were on the list of names to hide | `doj-public-statements`; `mens-names-restored`; `doj-letter-and-protocol-2026-01` | P2 via CNN; S1; P1 |
+| 11 | "0.001%", to the Senate, 19 May 2026 | `doj-public-statements` | P2, minority-staff transcript |
+| 12 | The Federal Register notice came on 27 August 2026 | `transparency-act`; `phang-v-blanche` | P1 |
+| 13 | A court finds a willful Privacy Act violation plausibly pleaded | `privacy-act-ruling` | P1 |
+| 14 | Women named in the files were threatened and watched at home | `reuters-harassment` | S1 |
 
-## A — The exposure (predicate, Art. II(2)(d))
+## Counter-evidence
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Survivor names/contact/images appeared unredacted across DOJ releases, despite assurances; some women never previously named | `victim-info-exposed` | S1 on P1 |
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| C1 | In the ten documents a judge tested, every hidden name was a victim's or an official's. Two hid only email addresses; whose, the court did not say, and whether that is lawful is still open | `phang-v-blanche` | P1 |
+| C2 | About 7,000 of 9,500 flagged documents turned on names not supplied before, or on first names, nicknames and initials | `doj-court-letters` | P1, the Department's account |
+| C3 | One flagged file had 80 pages properly redacted and one first name missed | `doj-court-letters` | P1, the Department's account |
+| C4 | More than 500 people worked on the review | `doj-public-statements` | P1 |
+| C5 | On 6 February 2026 the judge in the Maxwell case thanked the Department and required nothing more | `doj-court-letters` | P1 |
+| C6 | Men's names were restored within hours, and Wexner and bin Sulayem appear many times elsewhere in the files | `mens-names-restored` | S1 |
+| C7 | Four of the six men named in Congress were from a photo lineup and had nothing to do with Epstein, the Department says. Unmasking can hurt innocent people | `mens-names-restored` | P2 via CBS |
+| C8 | Some threats began before the files came out | `reuters-harassment` | S1 |
+| C9 | Before the release, files under a New York court order were searched for known victims' names, and Florida's files for "sensitive victim information" | `doj-letter-and-protocol-2026-01` | P1, the Department's account |
+| C10 | "Virtually all" of the reviewers' time went to protecting victims' information | same | P1, the Department's account |
 
-## B — The asymmetry (the inversion — load-bearing)
+## Unknown
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Victim info revealed while **possible enablers** concealed — redaction's direction inverted (shield powerful, expose vulnerable) | `redaction-asymmetry` | S1 (CNN) on P1 |
-| *Counter-instance (added 2026-10-03):* a powerful associate's records (Thiel's 2014 solicitation of Epstein for Valar; Epstein's $40M LP stake) were **released, not concealed**. This lowers the weight of the row above without defeating it. See `07-powerful-associates-annex.md` | annex 07 | S1 on P1 |
-
-## C — The euphemism (Move 5)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Exposure recoded as "technical or human error"; thousands of documents "fixed"/taken down — scale + repetition strain the accident framing | `technical-error-framing` | S1 on P2 |
-
-## D — Realized harm + the victim→conspirator inversion (Tier 3 + Move 3 / DARVO)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Survivors' class action; harassment, threats; survivors "accused of conspiring with Epstein when they are… Epstein's victims" | `survivors-lawsuit` | S1 on P1 (complaint) |
-
-## E — Conscription — N/A
-
-Base offence; institutional disclosure apparatus, not an AI model.
-
-## F — Custody
-
-Governed by `evidence/custody-index.md`. Built full-egress; reporting captured original-form
-(WARC/PDF/PNG). The packet captures **reporting about** the exposure, never the exposed files.
-
----
-
-## What this matrix establishes, and does not
-
-**Establishes:** that a state disclosure apparatus exposed a vulnerable protected population while
-concealing the powerful, laundered it as error, and that the exposure produced realized harm and the
-recoding of victims as conspirators — the Redaction-Inversion structure with constructive
-foreseeability (II(3)(c)) by a system-scale instrument (II(3)(a)).
-
-**Does not establish:** that the exposure was intentional (intent open — the hardest joint); the
-specific officials responsible; or any survivor identity (deliberately never reproduced). Custody is
-LOCATOR→VERIFIED on the *reporting*, not on the underlying files (which the packet refuses to mirror).
+- Which files were not searched for the listed names before 30 January 2026, and what the searches returned.
+- When officials learned of each failure, and who approved going on.
+- How many victims were exposed. The figures in circulation are nearly 100 (counsel, February), and 180 (complaint, December).
+- What Blanche counted.
+- Whose the two email addresses are.
+- What the other redactions hide. Ten documents out of millions have been tested by a court.

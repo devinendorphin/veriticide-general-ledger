@@ -1,18 +1,114 @@
 {
-  "generated": "2026-07-02",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 4,
+  "item_count": 15,
   "custody_states": {
+    "VERIFIED": 11,
     "HASHED-PENDING-BACKUP": 4
   },
   "items": [
+    {
+      "item_id": "doj-court-letters",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "A / C",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.848.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.851.0.pdf"
+      ],
+      "sha256_transcript": "5e85009a432cedb631783e4b0c02e6a22aa167ab646680c71ca3f1ab3ee01f24"
+    },
+    {
+      "item_id": "doj-letter-and-protocol-2026-01",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "F",
+      "source_url": [
+        "https://www.justice.gov/media/1426281/dl",
+        "https://www.justice.gov/letter-to-congress.pdf"
+      ],
+      "sha256_transcript": "95dc1a954228e886008d8dd9bfb745f4a092086b1afc52bc391aef1e77a8cf46"
+    },
+    {
+      "item_id": "doj-public-statements",
+      "grade": "P1 / P2",
+      "custody_state": "VERIFIED",
+      "track": "B / C",
+      "source_url": [
+        "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf",
+        "https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files",
+        "https://www.appropriations.senate.gov/news/minority/at-hearing-with-acting-ag-blanche-senator-murray-blasts-outrageous-creation-of-1-8-billion-maga-slush-fund-presses-for-apology-to-epstein-victims/"
+      ],
+      "sha256_transcript": "3486d2600dfb32209efff415da5773a54d8d6910bb13b0ca979d6e736d1f7039"
+    },
+    {
+      "item_id": "mens-names-restored",
+      "grade": "S1 on P1",
+      "custody_state": "VERIFIED",
+      "track": "B",
+      "source_url": [
+        "https://www.cbsnews.com/news/massie-khanna-epstein-files-6-men/",
+        "https://edition.cnn.com/2026/02/10/politics/epstein-files-unredacted-names"
+      ],
+      "sha256_transcript": "2306b4663a73b120297543a4500e21543008d2820008699e7e5537dc23ff5044"
+    },
+    {
+      "item_id": "phang-v-blanche",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "B",
+      "source_url": [
+        "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2026cv01417/291779/16/0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.43.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.57.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.64.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf",
+        "https://abcnews.com/Politics/doj-declines-turn-additional-epstein-files-redactions/story?id=134430675"
+      ],
+      "sha256_transcript": "50141c6c56e88e4fa94e57c1803177acece6b748ef9ff9b67b6dc2728b0d7257"
+    },
+    {
+      "item_id": "privacy-act-ruling",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "A / D",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.cand.466558/gov.uscourts.cand.466558.81.0.pdf"
+      ],
+      "sha256_transcript": "a94568f4ca080f7e6543e3209d6979dc14a27f98cba393c72d8254d108385563"
+    },
     {
       "item_id": "redaction-asymmetry",
       "grade": "S1 (CNN) on P1 conduct",
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "Redaction Inversion \u2014 load-bearing (II(2)(d))",
       "source_url": "https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files",
-      "sha256_transcript": "7c8bfa297d4fa93033e1a9e9e91079e2b6ce6ec256d3265b3f54278d04642707"
+      "sha256_transcript": "ab7c178838d827df83e99e9dd2a9d471085fc45b16ee77e77a6e5776a43dfb1e"
+    },
+    {
+      "item_id": "reuters-harassment",
+      "grade": "S1",
+      "custody_state": "VERIFIED",
+      "track": "D",
+      "source_url": [
+        "https://kuwaittimes.com/article/44648/world/america/epstein-victims-say-public-exposure-renewed-trauma/"
+      ],
+      "sha256_transcript": "9336bd6606a7f94cbe14de966662c49ffaaef77eb25f752c5dc00116965a5d1e"
+    },
+    {
+      "item_id": "sdny-class-action",
+      "grade": "S1 on P1 (complaint not held)",
+      "custody_state": "VERIFIED",
+      "track": "A",
+      "source_url": [
+        "https://gsmglobalnews.com/article/d20261217-epsteinclass1.html",
+        "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+        "https://www.yahoo.com/news/politics/articles/every-epstein-files-lawsuit-against-143938057.html",
+        "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+      ],
+      "sha256_transcript": "e58fe2b5b7c5fd2d09b625491509df71e72c08742ff69c797c08493414b9f4fb"
     },
     {
       "item_id": "survivors-lawsuit",
@@ -20,7 +116,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "realized harm (Tier 3) + inversion (Move 3 / DARVO)",
       "source_url": "https://www.courthousenews.com/epstein-sexual-assault-survivors-file-class-action-to-stop-spread-of-personal-information/",
-      "sha256_transcript": "b64436df7c116612f9f2062d59e331f729eb870057287c893e7d4833754221f3"
+      "sha256_transcript": "8f457cddf131b0ef2538a5671a5c84fa0763a24f973927a31b67615279667d17"
     },
     {
       "item_id": "technical-error-framing",
@@ -28,7 +124,18 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "Move 5 \u2014 euphemism",
       "source_url": "https://www.pbs.org/newshour/politics/government-says-its-fixing-thousands-of-documents-in-epstein-related-files-that-may-have-had-victim-information",
-      "sha256_transcript": "b95936362e9cb2310401d15348935b6ba47cbbea41b3d87d15fdba55bb46546a"
+      "sha256_transcript": "4af1274cc8ad04cb69b07fe8f17b0777cb269edbdf008d5f70a6ad88996cb1f6"
+    },
+    {
+      "item_id": "transparency-act",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "the rule",
+      "source_url": [
+        "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm",
+        "https://www.govinfo.gov/content/pkg/FR-2026-08-27/pdf/2026-17533.pdf"
+      ],
+      "sha256_transcript": "a5c5a55f8d149ca99d0f199085ba92b15162d4baddeec7c0a41ac3034480e63a"
     },
     {
       "item_id": "victim-info-exposed",
@@ -36,7 +143,28 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "II(2)(d) \u2014 predicate exposure",
       "source_url": "https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057",
-      "sha256_transcript": "3469d38cc44b1a545b6af988141c87398b889ade0dfdeea459887452900b9350"
+      "sha256_transcript": "5fc0815fe6144b6e02b7b3f7825b3048ffb763833825e3996183edba1707fcda"
+    },
+    {
+      "item_id": "victims-counsel-letter",
+      "grade": "P1 (court filing); counsel's account",
+      "custody_state": "VERIFIED",
+      "track": "A",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.849.0.pdf"
+      ],
+      "sha256_transcript": "b4ce7a2dcc02b7e1e49fd61ee1a4163b167ff755edd4145d6eabbd4575cda397"
+    },
+    {
+      "item_id": "watchdog-reviews",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "C",
+      "source_url": [
+        "https://oig.justice.gov/sites/default/files/2026-04/4-23-2026.pdf",
+        "https://www.merkley.senate.gov/wp-content/uploads/GAO-Epstein-Files-Redactions-Review-Letter.pdf"
+      ],
+      "sha256_transcript": "c88e02f5f1c299df7a0fb7ccc1111a3dc581e02bfc7cef83d2996959e498ce35"
     }
   ]
 }

@@ -44,8 +44,8 @@ denied by org egress policy (403).
   resurgence, drug resistance, named casualty estimates) generated **inside the State
   Department's own diplomatic channel**, dated 30 days before Secretary Rubio's May 21
   congressional denial.
-- **Statistical erasure (Art. IV(4)):** the Lualaba differential is cognizable distributional
-  harm — a measured rise in deaths coincident with the withdrawal.
+- **The Lualaba figures are not in the cable.** They are preliminary data from Congolese health officials, given to the
+  *Post*, and cover January to June 2025. The cable is dated April 21 and warned of what was coming.
 
 ## Falsification hooks (per `../../04-falsification-memo.md` §C)
 

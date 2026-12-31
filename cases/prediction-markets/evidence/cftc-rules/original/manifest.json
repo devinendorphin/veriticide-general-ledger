@@ -1,0 +1,35 @@
+{
+  "item": "cftc-rules",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "final-rule-2026-12-09.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf",
+      "description": "Final rule, 9 December 2026, effective 8 February 2027",
+      "http_status": 200,
+      "sha256": "e7b0b01311824a3451095e3e9a46a45de7e70704646ee0d71caa2ac5543fc3a4",
+      "bytes": 966042
+    },
+    "proposed-rule-2026-06-12.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-12/pdf/2026-11854.pdf",
+      "description": "Proposed rule, 12 June 2026",
+      "http_status": 200,
+      "sha256": "66c84925dbd48b2df26583677541f4ffa70b4cb9d5803153c175e39adae1eefe",
+      "bytes": 594854
+    },
+    "withdrawal-2026-02-06.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02454.pdf",
+      "description": "Withdrawal of the 2024 proposal, 6 February 2026",
+      "http_status": 200,
+      "sha256": "e168f268f9d3016daee503922fc05327bcbe09490d87dfe6980520870023de27",
+      "bytes": 238083
+    },
+    "proposed-rule-2024-06-10.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2024-06-10/pdf/2024-12125.pdf",
+      "description": "The 2024 proposal",
+      "http_status": 200,
+      "sha256": "d594f9715c062cbbfadece4e08a47f2a85c289e069f7e2bcfb15d3a056486708",
+      "bytes": 630316
+    }
+  }
+}

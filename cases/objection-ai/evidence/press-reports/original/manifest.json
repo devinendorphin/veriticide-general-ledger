@@ -1,0 +1,39 @@
+{
+  "item": "press-reports",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "techcrunch.html": {
+      "source_url": "https://techcrunch.com/2026/04/15/can-ai-judge-journalism-a-thiel-backed-startup-says-yes-even-if-it-risks-chilling-whistleblowers/",
+      "description": "TechCrunch, April 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "ed26c93b994dd90be7d1ae2bfb92d713684dbdb4dcb0941e8d224f2d0e350862",
+      "bytes": 249167
+    },
+    "salon.html": {
+      "source_url": "https://www.salon.com/2026/04/23/thiel-backed-ai-project-to-block-bad-press-looks-like-a-bust/",
+      "description": "Salon, 23 April 2026",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "fef53ce23edee4de44aee010e7f6902d4032a4e98ff394287a7f0b5eedf68a5c",
+      "bytes": 62649
+    },
+    "thr.html": {
+      "source_url": "https://hollywoodreporter.com/business/business-news/peter-thiel-tribunal-journalists-trial-1236617579",
+      "description": "The Hollywood Reporter",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1f47e6558622962b59ce4cff047036ef3fb51637c50a174fffd3e8b9cf799a0a",
+      "bytes": 601243
+    },
+    "intercept.html": {
+      "source_url": "https://theintercept.com/2026/06/29/objection-ai-judges-journalism-dsouza/",
+      "description": "The Intercept",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "aa68fb6a8edcca4ea0a99b4ac980e9fa5162dcb145fb2f5c9378e306cd27d0fd",
+      "bytes": 181024
+    }
+  }
+}

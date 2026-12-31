@@ -1,0 +1,28 @@
+{
+  "item": "dhs-ai-list",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "dhs-ai-inventory-ice-2026-12-31.html": {
+      "source_url": "https://www.dhs.gov/ai/use-case-inventory/ice",
+      "description": "DHS page as served on 31 December 2026",
+      "http_status": 200,
+      "sha256": "c1fabc736acfa36d0aa99d3bc0816859d1cded60912acc45a017c6ea3ce7b24f",
+      "bytes": 309904
+    },
+    "omb-m-25-21.pdf": {
+      "source_url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "description": "White House budget office memo M-25-21",
+      "http_status": 200,
+      "sha256": "0aab0aa4eaeac969ed93894d3940c5dc9d0b7377048171b164a439e8b9e49813",
+      "bytes": 2629748
+    },
+    "fedscoop-dhs-inventory-2026-01.html": {
+      "source_url": "https://fedscoop.com/dhs-ai-inventory-mobile-fortify-palantir/",
+      "description": "FedScoop on the list as first posted in January 2026",
+      "http_status": 200,
+      "sha256": "5715d784a05958e0094fb7bfe4dcd1bc08542461189a87f14749ce52c9419314",
+      "bytes": 134060
+    }
+  }
+}

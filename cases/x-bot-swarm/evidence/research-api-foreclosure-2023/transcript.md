@@ -1,5 +1,11 @@
 # Evidence item: Foreclosure of independent bot measurement — the 2023 research-API shutdown
 
+**Dated note, 2026-12-31.** **"Unfalsifiable by design" is withdrawn.** Outside studies of fake accounts on X went on after 2023 (`inauthentic-study`, `cyabra-midterms`). It became much harder and more expensive. Musk gave a reason at the time: that free access was "being abused badly right now by bot scammers & opinion manipulators". In December 2025 the European Commission found that X unlawfully kept researchers from public data (`eu-decision`). In July 2026 it accepted X's plan to give eligible researchers free access (`eu-action-plan`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Pattern Registry Entry 15 (Mechanism 3 — the Purge Claim as Foreclosure of Its Own
 Measurement); this case's `00-charge-theory.md`, `01-evidence-matrix.md` §B/§C,
 `04-falsification-memo.md` (the measurement test), `06-timeline.md`.
@@ -16,7 +22,7 @@ from sanctioned web-search and the cited outlets; confirm at original-form captu
 
 - In **February 2023**, after the ownership/rebrand changes, **free API access essentially ended**.
   New pricing introduced a Basic tier at **$100/month** (later raised to **$200**), an undisclosed
-  Enterprise rate, and a **crippled free tier** (on the order of **1,500 tweet reads/month**).
+  Enterprise rate, and a **free tier for posting only** (1,500 posts a month). *(Corrected 2026-12-31. This said "1,500 tweet reads/month". Reading was not included at all, so the error understated the cut.)*
 - The change **broke the best-known independent bot detectors.** Botometer's makers at **Indiana
   University's Observatory on Social Media (OSoMe)** **disabled the original tool** after X
   suspended free data access, then revived a limited successor, **Botometer X (February 2024)**.

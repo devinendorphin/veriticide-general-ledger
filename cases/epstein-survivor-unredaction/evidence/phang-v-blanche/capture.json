@@ -1,0 +1,21 @@
+{
+  "item_id": "phang-v-blanche",
+  "title": "Phang v. Blanche, No. 26-cv-1417 (D.D.C.): the court looks behind the redactions",
+  "grade": "P1",
+  "track": "B",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2026cv01417/291779/16/0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.43.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.57.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.64.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf",
+    "https://abcnews.com/Politics/doj-declines-turn-additional-epstein-files-redactions/story?id=134430675"
+  ],
+  "sha256_transcript": "50141c6c56e88e4fa94e57c1803177acece6b748ef9ff9b67b6dc2728b0d7257",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 15 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

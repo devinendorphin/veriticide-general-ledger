@@ -1,0 +1,22 @@
+{
+  "item_id": "alabama-papers-withheld",
+  "title": "Boe v. Marshall: how the drafting papers stayed closed, and how the other side's were opened",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.191.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.192.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.263.0.pdf",
+    "http://files.eqcf.org/wp-content/uploads/2024/05/413-P-Corrected-Oppn-to-Eagle-Forum-Mtn-to-Quash.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.413.1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.469.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.186.2.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.470.0.pdf"
+  ],
+  "sha256_transcript": "e7a912b06f665fcd90d278ed752670df45cca75397ef2e1a0d9aa8754be28607",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 17 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

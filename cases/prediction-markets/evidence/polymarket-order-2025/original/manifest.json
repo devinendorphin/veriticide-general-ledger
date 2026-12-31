@@ -1,0 +1,28 @@
+{
+  "item": "polymarket-order-2025",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "cftc-amended-order-2025-11-24.pdf": {
+      "source_url": "https://www.cftc.gov/media/12806/download",
+      "description": "Amended Order of Designation, QCX LLC d/b/a Polymarket US, 24 November 2025, 3 pages. The last page is an image",
+      "http_status": 200,
+      "sha256": "f2b13de914b78eb80ffe4c8c4cb6f2fecede9c5b01ef195d13d8adfd889bbacd",
+      "bytes": 138843
+    },
+    "cftc-order-2025-07-09.pdf": {
+      "source_url": "https://www.cftc.gov/filings/documents/2025/orgdcmqcexorderofd250709.pdf",
+      "description": "Order of Designation, QCX LLC, 9 July 2025",
+      "http_status": 200,
+      "sha256": "8b380e17aed389b338f525ba8f310dc953d5483a426aa96bc5ef7cf1ffa71620",
+      "bytes": 117249
+    },
+    "cryptoslate-2025-08-26.html": {
+      "source_url": "https://finance.yahoo.com/news/donald-trump-jr-joins-polymarket-175527312.html",
+      "description": "CryptoSlate on the announcement of 26 August 2025",
+      "http_status": 200,
+      "sha256": "a2f089b40fc084225d735f35f0a9e6efb0e65d22bb6be9532c4ff8149c40c419",
+      "bytes": 869947
+    }
+  }
+}

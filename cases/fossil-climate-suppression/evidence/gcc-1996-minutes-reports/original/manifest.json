@@ -1,0 +1,31 @@
+{
+  "item": "gcc-1996-minutes-reports",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "epi-2022.pdf": {
+      "source_url": "https://www.energyandpolicy.org/wp-content/uploads/2022/06/Southern-Company-Knew-Report-2022.pdf",
+      "description": "Energy and Policy Institute, Southern Company Knew, 2022",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "b5bdc75f2688121445d3a780d81d34e56104ac0bb19f9e105bc3f81edb45faba",
+      "bytes": 3017837
+    },
+    "cic-gcc.pdf": {
+      "source_url": "https://climateinvestigations.org/wp-content/uploads/2019/04/The-Global-Climate-Coalition-Denial-and-Delay.pdf",
+      "description": "Climate Investigations Center, The Global Climate Coalition, March 2019",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "df4f81a88318c4d61c174886bdea87edbdc3befaf4e915c5ab50250de58ab015",
+      "bytes": 1175338
+    },
+    "cf-2539.html": {
+      "source_url": "https://www.climatefiles.com/?p=2539",
+      "description": "Climate Files (a Climate Investigations Center archive), page for the January and February 1996 materials",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "465063cc696097a83a509a91672b9245387f60a3cf88d655d560fdc32b636d0a",
+      "bytes": 94024
+    }
+  }
+}

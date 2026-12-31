@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "inspector-general-removals-originals-2026-12-30.zip",
+  "sha256": "1ef6a209c6f949550d300ea998dd8926123b7e36ab445c00ed81fe2688d852bf",
+  "bytes": 760620,
+  "files_in_archive": 17,
+  "drive_file_id": "1pZuTT1Bvk7fLHCMD8sjXboIU786nuu3c",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

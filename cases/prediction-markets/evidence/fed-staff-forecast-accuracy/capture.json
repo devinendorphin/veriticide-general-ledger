@@ -8,10 +8,13 @@
   "grade": "S1 (single secondary; PENDING-PRIMARY)",
   "track": "CONTROL / good-faith anchor (Art. V protected-activity reference)",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "c4c364ade1de077ebb371bec413b8378a057220d93e6b434839d8b017c2b9a3e",
+  "sha256_transcript": "c799a69a778874d2a1cc65bf1a7abfde83eeb11000f9e6b54eec342d6227f15d",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING-PRIMARY: locate and capture the underlying Federal Reserve staff finding/working paper. Until then this item is the granted-but-unverified good-faith anchor, not a load-bearing fact. Gap Register Priority 36(b).",
-  "notes": "The good-faith case the charge theory grants first: prediction markets aggregate dispersed knowledge and on some questions match/beat survey + Bloomberg consensus. The ONLY packet item not web-confirmed this session; deliberately graded low."
+  "notes": "The good-faith case the charge theory grants first: prediction markets aggregate dispersed knowledge and on some questions match/beat survey + Bloomberg consensus. The ONLY packet item not web-confirmed this session; deliberately graded low.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: c4c364ade1de077ebb371bec413b8378a057220d93e6b434839d8b017c2b9a3e",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 7ce7d23617e72a3954c6c0158da069669392e898213a47ecf49d5abeec0bc6ad"
 }

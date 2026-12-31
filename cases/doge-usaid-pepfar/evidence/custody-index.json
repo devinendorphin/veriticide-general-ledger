@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-18",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 15,
+  "item_count": 17,
   "custody_states": {
     "HASHED-PENDING-BACKUP": 9,
-    "VERIFIED": 5,
+    "VERIFIED": 7,
     "LOCATOR-VERIFIED": 1
   },
   "items": [
@@ -14,7 +14,29 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "A",
       "source_url": "https://doge.gov/savings",
-      "sha256_transcript": "1350f92b26d8fe6b30292b151ee7cc8990a88e4852621744e83a650675fd46b4"
+      "sha256_transcript": "e7a29aa2b5190cd6d9a03282178f4848d8b5b84a6ea485d183a204cf843e2dec"
+    },
+    {
+      "item_id": "enrich-statement",
+      "grade": "P2 (first-hand account)",
+      "custody_state": "VERIFIED",
+      "track": "C",
+      "source_url": [
+        "https://www.foreign.senate.gov/download/nick-enrich-testimony-at-sfrc-global-health-roundtable",
+        "https://www.foreign.senate.gov/download/sfrc-global-health-roundtable-transcript",
+        "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-implementing-the-presidents-department-government"
+      ],
+      "sha256_transcript": "0602974a4fbac76627d5560b252c1f9c32e555a7851bf5a733fbb0e42c67a8ec"
+    },
+    {
+      "item_id": "gao-wall-of-receipts",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "A",
+      "source_url": [
+        "https://files.gao.gov/reports/GAO-26-108615/index.html"
+      ],
+      "sha256_transcript": "4e10887b994e0245e0d38016eaa825b56a00f7f327477fd7043267bf17dabd8f"
     },
     {
       "item_id": "gawande-democracynow",
@@ -38,7 +60,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "D",
       "source_url": "https://www.washingtonpost.com/politics/2025/02/11/trump-fires-usaid-inspector-general/",
-      "sha256_transcript": "4ef72010cfe0329567df48f9d5bf7ca93a8ed6bea2b3be87cde4c74626fe8b20"
+      "sha256_transcript": "12217a62653175c39682061a6cfab20876aee90c15a53bbd1c65b8c419185427"
     },
     {
       "item_id": "meeks-demands",
@@ -46,7 +68,7 @@
       "custody_state": "VERIFIED",
       "track": "D",
       "source_url": "https://democrats-foreignaffairs.house.gov/2025/10/meeks-again-demands-answers-from-secretary-rubio-over-false-claim-that-his-foreign-aid-cuts-caused-no-deaths",
-      "sha256_transcript": "6492894c88c2465630bfc49b5ffc67edf7fde30205d92c4d187027bf478a7390"
+      "sha256_transcript": "6255f848fba14938e74001445bb3d1e9b8ed1726d6f6974bd018434d89917dc0"
     },
     {
       "item_id": "musk-woodchipper-posts",
@@ -54,7 +76,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "B / II(3)(d)",
       "source_url": "https://x.com/elonmusk/status/1886307316804263979",
-      "sha256_transcript": "d8cb4cdfca1bb2d3a8e4484d2b6623cfb519d23a2fce895b11c0531491ee9f4a"
+      "sha256_transcript": "9b999c8234f04285a3716410a61ff8c7ecae7fc9a5d2173b13bf70b80713f50d"
     },
     {
       "item_id": "named-deaths",
@@ -62,7 +84,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "C / IV(4)",
       "source_url": "multiple (see transcript table)",
-      "sha256_transcript": "f9bdc495b352febee8c7fe0eba6870a0ab1d4fee60d7b39970e5e93f98c76b5d"
+      "sha256_transcript": "d176fffdf45845d62fb627b964947243e763349c8af7f9190fe380adae4ff52a"
     },
     {
       "item_id": "propublica-internal-memos",
@@ -78,7 +100,7 @@
       "custody_state": "VERIFIED",
       "track": "D",
       "source_url": "https://www.npr.org/sections/goats-and-soda/2025/05/28/g-s1-69186/marco-rubio-usaid-death-sickle-cell-nigeria",
-      "sha256_transcript": "e372a2dd69b4249aa19c67efc0e7a8acb18a4e68e151b5da93de388ad4feb61e"
+      "sha256_transcript": "43f3a51c74ff69e497385c0881525f3459e430106371bd20a923e259b7f80d16"
     },
     {
       "item_id": "rubio-waivers-nonfunctional",
@@ -86,7 +108,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "Defense-6 rebuttal / A / B / II(2)(c)",
       "source_url": "https://theintercept.com/2025/02/06/marco-rubio-usaid-humanitarian-waiver/ (+ HRW, CGD, Dispatch, ProPublica, KFF)",
-      "sha256_transcript": "c0c99fcadfcbcf77bcbd90c39a7ba1750e21e336bbe6e6258eaf9d19b654f33d"
+      "sha256_transcript": "79ccf487659d9d53befd35d89a078fc383fcc717026491de140fb8e1bb05fe6f"
     },
     {
       "item_id": "schatz-record",
@@ -118,7 +140,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "C / IV(4)",
       "source_url": "multiple (see transcript table)",
-      "sha256_transcript": "6caba69a75f3cb3c8aa714639038f29ef378f5710064bde1653cf86d14e362af"
+      "sha256_transcript": "5774a429cff2dbf645e63705ed2e068cab1bf005fafa7d3c891879af05ea75f8"
     },
     {
       "item_id": "tamlyn-cable",
@@ -126,7 +148,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "C",
       "source_url": "https://www.washingtonpost.com/investigations/interactive/2025/usaid-trump-malaria-hiv-drugs-death/",
-      "sha256_transcript": "3a5efa7c6872c9204cf64235d56cb9d38a7c2e86317d6df2ad708c8871216108"
+      "sha256_transcript": "8d5afa3508b826ef2ed90ce2204cd20fbf42dfef3949c4dd96645eb55dc12f1e"
     }
   ]
 }

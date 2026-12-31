@@ -24,3 +24,5 @@ by Chief Justice Roberts. (Slip opinion to be pulled to PDF at capture.)
 
 **Why it is here:** this is the keystone of the produced unknowability — an effect computed and admitted
 is placed beyond the reach of the courts that would recognize it as harm.
+
+**Dated note, 2026-12-31.** Read in full. Corrected: the Court did **not** say that the effect of these maps is unknown or cannot be measured. It said they lead "to results that reasonably seem unjust", set out the 10-to-3 aim in plain terms, and held that federal courts have no standard for deciding how much is too much. It added: "Our conclusion does not condone excessive partisan gerrymandering." This item called the ruling "the keystone of the produced unknowability". That is withdrawn.

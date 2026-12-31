@@ -37,6 +37,8 @@ Read the apex not as "the biggest possible accusation" but as **the widest prote
 
 **Nearest existing vehicle:** utility rate cases, Clean-Air-Act permitting (the Boxtown appeal is one, live in SELC's hands), FERC dockets (which do say no), and the ecocide-as-crime movement. **Not declaratory — permitted, litigated, legislatively proposed.**
 
+> **Dated note, 2026-12-31.** The Boxtown case no longer claims any tier. "Tier 1–3" is withdrawn, because the first two tiers are about AI systems and the third needs a shown loss to a population. The case now rests on missing permits and an incomplete account of the law. The appeal ended on 15 December 2025, so it is no longer live. Read every mention of Boxtown on this page with that in mind.
+
 ---
 
 ## Tier 6 — Worldcide · the assembled body (new, 2026-07-02)

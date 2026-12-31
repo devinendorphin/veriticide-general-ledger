@@ -7,7 +7,7 @@
   "bears_date": "2025-02-03",
   "grade": "P1",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "d8cb4cdfca1bb2d3a8e4484d2b6623cfb519d23a2fce895b11c0531491ee9f4a",
+  "sha256_transcript": "9b999c8234f04285a3716410a61ff8c7ecae7fc9a5d2173b13bf70b80713f50d",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
@@ -15,5 +15,6 @@
   "notes": "Verbatim quoted text in transcript.md is reproduced from sanctioned-search results and marked; figures synthesized from search must be confirmed against the source during original-form capture.",
   "track": "B / II(3)(d)",
   "promoted_at": "2026-06-28T21:03:52.125169Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected after an outside read, checked against the official records. The originals did not change. Previous transcript hash: d8cb4cdfca1bb2d3a8e4484d2b6623cfb519d23a2fce895b11c0531491ee9f4a"
 }

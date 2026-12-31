@@ -1,0 +1,30 @@
+[
+  {
+    "file": "wired-06-10.html",
+    "source_url": "https://www.wired.com/story/anthropic-responds-to-backlash-on-claudes-secret-sabotage-on-ai-research/",
+    "sha256": "ca6ef412dc858061d07b89fac701d46341ca28b6b59d6f3635ad1e27ab617fdf",
+    "bytes": 1272520,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "launch-post-fable-5-2.html",
+    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "sha256": "fdac552de55e277ef10a394779182696d832e24de3f90846b5b446464f4d6df1",
+    "bytes": 499138,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "officechai-11-28.html",
+    "source_url": "https://officechai.com/ai/anthropic-admits-it-had-applied-non-visible-safeguards-to-hamper-llm-research-in-june-but-had-removed-them-days-later-following-code-sabotage-allegations/",
+    "sha256": "3b13ee33d27b1bed03197d1849818929845f0ad4508711aa67cd7885951bad2e",
+    "bytes": 274405,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "anthropic-12-18.html",
+    "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "sha256": "482e16ce6f25a8292db52ebd0a7068169c34ff6d9e55ce8e828fd86da628b1e1",
+    "bytes": 170283,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "item": "phang-v-blanche",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "phang-ecf-16-2026-06-25.pdf": {
+      "source_url": "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2026cv01417/291779/16/0.pdf",
+      "description": "Opinion, 25 Jun 2026",
+      "http_status": 200,
+      "sha256": "bb51bee9ef807ca6074f9f07c9afd914b5717eba18db5a009cafb8414249c538",
+      "bytes": 272810
+    },
+    "phang-ecf-43-2026-09-16.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.43.0.pdf",
+      "description": "Opinion and order, 16 Sep 2026",
+      "http_status": 200,
+      "sha256": "6640dae93e6c45b0dedd622a67f5c83820899fd0c436fd5d4eee9e3c7ce690a4",
+      "bytes": 246456
+    },
+    "phang-ecf-57-2026-10-09.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.57.0.pdf",
+      "description": "Order, 9 Oct 2026",
+      "http_status": 200,
+      "sha256": "2f3b3a891a659d449d9bb2266fc8cf93c240850591b61c31db9a4bdee0954d63",
+      "bytes": 109852
+    },
+    "phang-ecf-64-2026-11-09.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.64.0.pdf",
+      "description": "Order, 9 Nov 2026",
+      "http_status": 200,
+      "sha256": "3c84b619a431c09b6839a4a00f54bba8bbd7d50a1431b2b69bc4eb7e634ed1c2",
+      "bytes": 97495
+    },
+    "phang-ecf-66-2026-11-09.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.66.0.pdf",
+      "description": "Order on foreign-language records, 9 Nov 2026",
+      "http_status": 200,
+      "sha256": "d753ec8816f03bcf57f9f4c7dc097ba6d33fcff0104185f7893fed36fbb2e11f",
+      "bytes": 134355
+    },
+    "phang-ecf-73-2026-12-10.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.291779/gov.uscourts.dcd.291779.73.0.pdf",
+      "description": "DOJ status report, 10 Dec 2026",
+      "http_status": 200,
+      "sha256": "7a4aa64ea1ce7fcf3c3d2670f846604b66fb3377efd8df897dadcdd814d2f451",
+      "bytes": 138405
+    },
+    "abc-2026-07-02.html": {
+      "source_url": "https://abcnews.com/Politics/doj-declines-turn-additional-epstein-files-redactions/story?id=134430675",
+      "description": "ABC News, 2 Jul 2026",
+      "http_status": 200,
+      "sha256": "525356227fa271493f49309fefb25036436251d98301d8938e5e26a6c8a8360c",
+      "bytes": 240980
+    }
+  }
+}

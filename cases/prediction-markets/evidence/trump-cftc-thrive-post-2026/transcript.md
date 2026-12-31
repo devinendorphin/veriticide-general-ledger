@@ -1,5 +1,13 @@
 # Evidence item: Trump's Truth Social post backing CFTC exclusivity and that prediction markets "thrive" (May 2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** The quotes are confirmed by NBC News. The President posted them on 26 May 2026, two days after The New York Times reported on the regulator's treatment of its own staff (`regulator-staff`). At the end of December 2026 the President signed the ban on war and assassination contracts (`death-bets-act`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (executive-endorsement / authorization node), `01-evidence-matrix.md` §C,
 `06-timeline.md`.

@@ -1,0 +1,15 @@
+{
+  "item_id": "assembly-resolution-2026-12",
+  "title": "The member states' resolution, 7 December 2026",
+  "grade": "S1 (Reuters, carried by SRN News)",
+  "track": "C",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://srnnews.com/icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-us-sanctions/"
+  ],
+  "sha256_transcript": "2bb2b30bd334cc0480e917184b8d3d81719cc9ee06e99c5f8fec4cf0c555b1f1",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

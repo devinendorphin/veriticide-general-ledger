@@ -1,0 +1,22 @@
+{
+  "item_id": "drafting-said-openly",
+  "title": "What the groups said in public about their role (evidence for the defense)",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.breitbart.com/politics/2020/03/07/georgia-bill-would-make-child-transgender-surgeries-drugs-illegal/",
+    "https://www.ncregister.com/news/georgia-bill-would-make-transgender-treatment-for-minors-a-felony",
+    "https://www.alreporter.com/2020/03/09/senate-passes-bill-banning-treatments-surgeries-for-transgender-youth/",
+    "https://1819news.com/news/item/lawmakers-doctors-and-advocates-push-transgender-age-restriction-04-01-2022",
+    "https://www.alreporter.com/2022/09/08/eagle-forum-fighting-doj-subpoena-over-bill-targeting-trans-medical-treatment-ban/",
+    "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/committees/cmte_h_families_aging_1/meetings/cmte_h_families_aging_1_2022-05-19-0900_1395/testimony/14125/hb454.dr.andre.van.mol.proponent.pdf",
+    "https://dakotafreepress.com/2020/01/22/out-of-state-interests-persuade-gop-majority-to-advance-hb-1057/",
+    "https://womensliberationfront.org/news/south-dakotas-vulnerable-child-protection-act-passes-committee"
+  ],
+  "sha256_transcript": "4fdb11f796ed8bd9f63e6f053989cfcb1a9062df6bad9adf5488cadf663990fe",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 11 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

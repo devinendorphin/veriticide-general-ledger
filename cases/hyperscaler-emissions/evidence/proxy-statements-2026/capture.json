@@ -1,0 +1,17 @@
+{
+  "item_id": "proxy-statements-2026",
+  "title": "What shareholders asked for and what both boards answered, 2026 proxy statements",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/2026_ProxyStatement.docx",
+    "https://s206.q4cdn.com/479360582/files/doc_downloads/2026/GOOG_PXY_2026_WO27_WKV_WR-IR.pdf",
+    "https://www.microsoft.com/en-us/investor/corporate-governance/votingresults"
+  ],
+  "sha256_transcript": "6cff6bb04855ced336cd3674d34af3ff3624f54feb4cb584ab4524ca5310c4a5",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-5.md); (3) content: quoted passages found in the named files, by machine or by eye where two columns run together, and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

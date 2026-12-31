@@ -104,3 +104,5 @@ own words. For two judges, the stated ground is a specific ruling.
 
 **Does not establish alone:** whether any ruling was legally correct, whether the Court has
 jurisdiction over the persons concerned, or what effect any designation had.
+
+**Dated note, 2026-12-31.** The fact sheet of 5 June 2025, now held as `state-june-2025-fact-sheet`, names a ruling for each of the first four judges as well. That makes eight of nine judges designated with a named ruling or vote as the ground, not two or four. The two judges who dissented from the ruling of 15 December 2025 (Ibáñez Carranza and Bossa) had already been designated in June, so nothing follows from their absence from the December list.

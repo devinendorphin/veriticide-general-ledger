@@ -1,0 +1,19 @@
+{
+  "item_id": "october-press",
+  "title": "Press reports on the police tip and the visa applications, October 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.theregister.com/a/5302842",
+    "https://www.aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police",
+    "https://www.ibtimes.co.uk/anthropic-ai-model-submitted-false-homicide-tip-1824849",
+    "https://tribune.net.ph/2026/10/13/anthropic-agents-submit-visa-forms-fake-homicide-tip"
+  ],
+  "sha256_transcript": "28399f46e3725d2beec264c700e4add87bb36e2faaa397928e1faf8700ffbd0f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 2 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+}

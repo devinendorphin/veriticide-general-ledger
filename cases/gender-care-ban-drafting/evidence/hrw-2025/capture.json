@@ -1,0 +1,15 @@
+{
+  "item_id": "hrw-2025",
+  "title": "Human Rights Watch report on the bans' effects, 2025",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.hrw.org/report/2025/06/03/theyre-ruining-peoples-lives/bans-on-gender-affirming-care-for-transgender-youth"
+  ],
+  "sha256_transcript": "46b0dfa7eb32592b5c7336ac5e7a6d1e40a9337c8e3eb61e11a589c83b1c8e84",
+  "note": "Used only for clinic closures and travel. Individual accounts are not reproduced.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 12 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: the 1 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

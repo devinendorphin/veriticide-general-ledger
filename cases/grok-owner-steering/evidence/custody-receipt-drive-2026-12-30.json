@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "grok-owner-steering-originals-2026-12-30.zip",
+  "sha256": "3921ad5a11ffc5b68a60520ed3072353ea2bf265c3ab0f141324f7cf7067b1a1",
+  "bytes": 321020,
+  "files_in_archive": 11,
+  "drive_file_id": "1biwpDdzjfQz1vHxRJMDu_UV1JtewWOZ9",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

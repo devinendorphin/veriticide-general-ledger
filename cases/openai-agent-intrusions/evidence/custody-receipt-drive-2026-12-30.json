@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-30",
+  "archive": "openai-agent-intrusions-originals-2026-12-30.zip",
+  "sha256": "ec7d6b6389b6f2cd9c5ddfcdaaef6f634535aa6d18f9466f0e7f5d7660223d8a",
+  "bytes": 2568220,
+  "files_in_archive": 19,
+  "drive_file_id": "164wRMECYO23BlCoo0qDz-N5iVWlo8x29",
+  "drive_folder_id": "1YKy6eUV0lpEx5EZBTeqQ579c3-oqdmtM",
+  "readback_sha256_match": true,
+  "per_file_hashes": "evidence/<item>/original/sha256sums.txt"
+}

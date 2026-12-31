@@ -1,5 +1,13 @@
 # Evidence item: Post-takeover bot persistence / worsening (2023–)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** A stronger source now exists: a peer-reviewed study that found "no decrease, and a potential increase" in inauthentic activity to June 2023 (`inauthentic-study`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Pattern Registry Entry 15 (no observable cessation after the purge claim); this
 case's `00-charge-theory.md`, `01-evidence-matrix.md` §A, `06-timeline.md`.
 **Custody:** see `evidence/custody-index.md` (the index governs). Verbatim/summary text reproduced

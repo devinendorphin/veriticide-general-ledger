@@ -1,0 +1,15 @@
+{
+  "item_id": "california-ag-suit",
+  "title": "California Attorney General, announcement of suit against oil companies, 2023",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-lawsuit-against-oil-and-gas-companies"
+  ],
+  "sha256_transcript": "bce502f514ea1f3d25f3a4b02711d1403bd27f60164205cbe274be28167522de",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: no passage is quoted from it. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

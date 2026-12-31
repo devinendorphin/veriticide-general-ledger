@@ -1,0 +1,15 @@
+{
+  "item_id": "state-ending-sanctions-2021",
+  "title": "State Department, 2 April 2021: sanctions on the Court ended, objection to its jurisdiction kept",
+  "grade": "P1",
+  "track": "B",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/"
+  ],
+  "sha256_transcript": "b7fce38eff11d381f7fd896558058c7cf9aac8eb5043f8fc2213ba5228efc720",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those three new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching archive and per-file hashes (../custody-receipt-drive-2026-12-31-outside-read-2.md); (3) content: 5 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

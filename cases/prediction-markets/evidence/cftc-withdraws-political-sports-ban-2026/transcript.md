@@ -1,5 +1,17 @@
 # Evidence item: CFTC withdraws the proposed ban on political/sports event contracts; permissive rulemaking (2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** Checked against the Federal Register (`cftc-rules`). **The reading in section B is withdrawn.**
+
+- The 2024 proposal was never in force, so nothing in force was "stood down". The rule of 2011 already barred contracts on war, terrorism and assassination, and it stayed.
+- The June 2026 proposal said that contracts on terrorism, assassination and war "are highly likely to be against the public interest". This item called the proposal "permissive" over those categories and did not report that sentence.
+- The final rule of 9 December 2026 says the same. A law signed at the end of December bans such contracts on registered markets (`death-bets-act`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (the apex act — the permissive-posture foreclosure), `01-evidence-matrix.md`
 §B/§D, `04-falsification-memo.md` §A, `06-timeline.md`.

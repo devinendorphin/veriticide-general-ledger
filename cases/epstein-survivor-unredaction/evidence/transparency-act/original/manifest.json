@@ -1,0 +1,21 @@
+{
+  "item": "transparency-act",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "PLAW-119publ38.html": {
+      "source_url": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm",
+      "description": "Public Law 119-38, text",
+      "http_status": 200,
+      "sha256": "5a706af3db510f49ed0219c3ad22fca0d647fdf8ea298cafc8644d2b1bb3e49e",
+      "bytes": 7064
+    },
+    "FR-2026-08-27-2026-17533.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-27/pdf/2026-17533.pdf",
+      "description": "91 Fed. Reg. 55356, Report Under Public Law 119-38",
+      "http_status": 200,
+      "sha256": "14664cf5df54e222bcde5c00908db42e7fa1734cee07c8c923646de140472815",
+      "bytes": 561498
+    }
+  }
+}

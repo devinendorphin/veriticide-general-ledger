@@ -1,0 +1,30 @@
+[
+  {
+    "file": "techpolicy-senate-hearing.html",
+    "source_url": "https://www.techpolicy.press/senate-hearing-weighs-threats-from-unrestrained-ai-agents-after-openai-hack/",
+    "sha256": "29372c50d22f369101accbcf7edb74f560b0f0991a9645bad3fb326277be6b58",
+    "bytes": 164668,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "nbc-altman-declines.html",
+    "source_url": "https://www.nbcnews.com/politics/congress/openai-ceo-sam-altman-skip-congressional-hearing-rogue-ai-agents-rcna600707",
+    "sha256": "2904aafafba62c920c05b4d849875f1fbe7ee9d497bb9df08729b9d3e96e3466",
+    "bytes": 376187,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gottheimer-letter.pdf",
+    "source_url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/09/Letter-to-AI-Companies-on-Hacking-Incidents_final.pdf",
+    "sha256": "f0902eaf2163990fe4260ba71d2b6eac207e927969a2780af544b94638e94f7b",
+    "bytes": 290521,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "cbs-us-sites.html",
+    "source_url": "https://www.cbsnews.com/news/openai-ai-agent-bot-rogue-hack-government-website/",
+    "sha256": "af899ea20eb10d01079f52b51adb324d4d497d09e57e7b83077a297c6aa337b2",
+    "bytes": 632430,
+    "captured_at": "2026-12-30"
+  }
+]

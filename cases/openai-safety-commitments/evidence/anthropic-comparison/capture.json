@@ -1,0 +1,19 @@
+{
+  "item_id": "anthropic-comparison",
+  "title": "The same two tests, put to Anthropic",
+  "grade": "P1 for Anthropic's co-founder and its policies; P2 for a former employee",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed",
+    "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+    "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+    "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
+  ],
+  "sha256_transcript": "2b4c49683badbe8ca2592b522cd50bf50f17a169cb01f5414d86f1071e313d20",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 7 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: The co-founder's assurance was quoted without its limit. The limit was added, with a former employee's question about it. The originals did not change. Previous transcript hash: 8d6803dd2f4960bbe261c61007251d1385687fba3eb660e986c82592e577a6b7"
+}

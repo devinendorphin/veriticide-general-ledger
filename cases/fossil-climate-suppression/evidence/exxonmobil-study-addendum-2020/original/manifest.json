@@ -1,0 +1,21 @@
+{
+  "item": "exxonmobil-study-addendum-2020",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "addendum-2020.html": {
+      "source_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5",
+      "description": "Supran and Oreskes, Environmental Research Letters 15, 119401 (2020), open access, web page",
+      "http_status": 200,
+      "sha256": "dcaa8387d6d004cf5c1a24d7b69e8f67440e6e664e2261bee0b51bb2afdbd6f0",
+      "bytes": 249413
+    },
+    "addendum-2020.pdf": {
+      "source_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5/pdf",
+      "description": "The same, PDF",
+      "http_status": 200,
+      "sha256": "7cf022f2c1a4435f88135343b4a60a1a4de9e5e39d3cd843d918b714cb5705c2",
+      "bytes": 988617
+    }
+  }
+}

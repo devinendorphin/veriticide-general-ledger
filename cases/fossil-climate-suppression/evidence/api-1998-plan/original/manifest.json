@@ -1,0 +1,15 @@
+{
+  "item": "api-1998-plan",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "house-hearing-api.pdf": {
+      "source_url": "https://insideclimatenews.org/wp-content/uploads/2015/12/Global-Climate-Science-Communications-Plan-1998.pdf",
+      "description": "Nine-page scan of the plan",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "b2a88a2a900b4a445028a323b538030cff4149a635e34dd12db3272966f82c6f",
+      "bytes": 744116
+    }
+  }
+}

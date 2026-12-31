@@ -1,0 +1,21 @@
+{
+  "item": "oregon-ruling",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "oregon-opinion-2026-02-27.pdf": {
+      "source_url": "https://innovationlawlab.org/sites/default/files/2026-02/MJMA%20Dkt%2088%20Opinion%20on%20PI.pdf",
+      "description": "Opinion and order on the preliminary injunction, Doc. 88",
+      "http_status": 200,
+      "sha256": "da579a62988f9466512a9e8e3920ec1cd2b2210f5bb6b51e8161745c487b701b",
+      "bytes": 387968
+    },
+    "oregon-order-2026-11-02.pdf": {
+      "source_url": "https://www.courthousenews.com/wp-content/uploads/2026/11/mjma-wamsley-order-nov-2.pdf",
+      "description": "Opinion and order on the motion to enforce, Doc. 170",
+      "http_status": 200,
+      "sha256": "eaa7c549341477359081a9648f08304fe751c4e4857b0b60aac33c5c2917df60",
+      "bytes": 386062
+    }
+  }
+}

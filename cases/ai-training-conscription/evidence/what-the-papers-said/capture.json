@@ -1,0 +1,20 @@
+{
+  "item_id": "what-the-papers-said",
+  "title": "How each company described its book data in public, 2020–2024",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://arxiv.org/pdf/2005.14165",
+    "https://arxiv.org/pdf/2001.08361",
+    "https://arxiv.org/pdf/2112.00861",
+    "https://arxiv.org/pdf/2302.13971",
+    "https://raw.githubusercontent.com/meta-llama/llama3/main/MODEL_CARD.md"
+  ],
+  "sha256_transcript": "2f0b887beb540de41de0a1c207e43ac8a90e5079a485de73bcb3d6969da46afb",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these six sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 5 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: who wrote the 2021 paper, and how its data was used, added. The originals did not change. Previous transcript hash: c883a94a00c21451fdc7fa9f019f93c88c6a60d0a83d37f102e7f4bdafec5e7d"
+}

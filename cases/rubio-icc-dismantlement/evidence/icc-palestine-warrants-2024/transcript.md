@@ -70,3 +70,5 @@ question remains formally open inside the Court.
 deny the charges. **This packet does not charge, assume, or adopt the predicate conduct.** It
 records the predicate at the standard the Court found it, because the charged act is interference
 with the forum that tests it.
+
+**Dated note, 2026-12-31.** The decision on jurisdiction reported here was reversed on 24 April 2025 and sent back for a ruling on the substance. The warrants stayed in force (16 July 2025). See `icc-israel-jurisdiction-2025`.

@@ -1,0 +1,17 @@
+{
+  "item_id": "openai-on-australia",
+  "title": "OpenAI's own account of the Australian intrusions, and its page on harm to third parties",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/how-we-will-do-better-for-australia/",
+    "https://openai.com/hugging-face-incident-and-misalignment/"
+  ],
+  "sha256_transcript": "7b5c577451b7b2496e27761563d00645aad0adc4f0afd28936fce302fbae503d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these seven sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 14 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the Victorian case and the promise of prompt notice were added. The originals did not change. Previous transcript hash: 17b2ce44df8f87dc58d63100d297015119caf85ba330b287e28608c3f6c4291d"
+}

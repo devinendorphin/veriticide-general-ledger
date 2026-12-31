@@ -1,0 +1,14 @@
+{
+  "item": "share-sale-filing-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "anthropic-424b4-2026-11-19.html": {
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/fc74bbe5-3795-4e9a-84b0-c1a6da5e9e0a.html",
+      "description": "Final prospectus, SEC Form 424B4, received 19 November 2026",
+      "http_status": 200,
+      "sha256": "b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55",
+      "bytes": 14437311
+    }
+  }
+}

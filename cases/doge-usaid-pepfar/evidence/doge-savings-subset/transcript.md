@@ -55,3 +55,9 @@ archive.org denied by org egress policy (403).
 Falls if a published, auditable, contemporaneous methodology and provenance surface, or if the
 contested entries are shown to have been **corrected with a logged error history** rather than
 silently deleted.
+
+## Correction, 2026-12-31
+
+- A method **is** stated on the site. The Government Accountability Office quotes it: savings are "the difference between the contract's total value … and the amount currently obligated on the contract". The same audit found that DOGE did not use that method for most of the contract savings it reported (`../gao-wall-of-receipts/`).
+- "Deleted rather than corrected" is too broad. CBS reports that the $8 billion entry was an "apparent typo in the original document" and was changed to $8 million, and that other entries were revised, one to $0.35. Other entries were removed.
+- "Unauditable by design" states a purpose that nothing held proves. What is shown is that the government's auditor could not reconstruct most of the figures and that DOGE did not answer its questions.

@@ -1,0 +1,17 @@
+{
+  "item_id": "earlier-statements",
+  "title": "Google's 2020 and 2022 statements of its goals, and Microsoft's 2025 report post",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://blog.google/company-news/outreach-and-initiatives/sustainability/our-third-decade-climate-action-realizing-carbon-free-future/",
+    "https://blog.google/company-news/outreach-and-initiatives/sustainability/cop27-google-climate-action/",
+    "https://blogs.microsoft.com/on-the-issues/2025/05/29/environmental-sustainability-report/"
+  ],
+  "sha256_transcript": "e052fe22e94962a848b4efd2c1478a7495fc48358b2306b47a27a55a268c104c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 6 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-earlier-statements.md); (3) content: 6 quoted passage(s) matched in the named file. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

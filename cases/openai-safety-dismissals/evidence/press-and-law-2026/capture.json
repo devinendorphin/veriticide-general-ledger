@@ -1,0 +1,21 @@
+{
+  "item_id": "press-and-law-2026",
+  "title": "Later press, OpenAI's replies, and the law on staff disclosures",
+  "grade": "S1; the California page is P1; Captain Compliance is S2",
+  "track": "D",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.thestar.com.my/tech/tech-news/2026/12/29/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+    "(withheld: the address contains the name of a person this packet does not name; it is kept with the private original)",
+    "https://www.wypr.org/2026-10-23/fired-openai-researchers-say-independent-safety-audits-arent-going-well",
+    "https://fortune.com/2026/10/09/openai-fired-researchers-questions-stattements-hugging-face/",
+    "https://fortune.com/2026/10/05/openai-safety-firings-raise-awkward-questions/",
+    "https://www.oag.ca.gov/sb53",
+    "https://captaincompliance.com/news/former-ai-researchers-state-ag-frontier-ai-lawsuit-safety/"
+  ],
+  "sha256_transcript": "dc9fe1f37cfb2c80458a746ffff06bbae02c8633bfdc782a44206b65fd40e5ce",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 14 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

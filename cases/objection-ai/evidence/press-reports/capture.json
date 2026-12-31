@@ -1,0 +1,20 @@
+{
+  "item_id": "press-reports",
+  "title": "Press reports on Objection, April–June 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://techcrunch.com/2026/04/15/can-ai-judge-journalism-a-thiel-backed-startup-says-yes-even-if-it-risks-chilling-whistleblowers/",
+    "https://www.salon.com/2026/04/23/thiel-backed-ai-project-to-block-bad-press-looks-like-a-bust/",
+    "https://hollywoodreporter.com/business/business-news/peter-thiel-tribunal-journalists-trial-1236617579",
+    "https://theintercept.com/2026/06/29/objection-ai-judges-journalism-dsouza/"
+  ],
+  "sha256_transcript": "72229ddd6f39f6b76e1a2703fd82576097eb187f2c04190643248d705010d70d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 9 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: two entries marked for what they are, and one quotation of the founder added. The originals did not change. Previous transcript hash: c632313b703e7b537239518d6c817e44aeecc3cac12df9a51da39e3aca1ff230"
+}

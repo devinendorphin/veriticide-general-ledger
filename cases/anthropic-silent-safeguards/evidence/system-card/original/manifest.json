@@ -1,0 +1,15 @@
+{
+  "item": "system-card",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "fable5-system-card.pdf": {
+      "source_url": "https://www-cdn.anthropic.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf",
+      "description": "System card",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a",
+      "bytes": 27001265
+    }
+  }
+}

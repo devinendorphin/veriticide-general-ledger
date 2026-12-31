@@ -1,0 +1,42 @@
+{
+  "item": "ofac-licences-2026-10-09",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "ofac-notice.html": {
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261009",
+      "description": "OFAC recent actions, 9 Oct 2026",
+      "http_status": 200,
+      "sha256": "92f632c3089c0d2e25b8ebc87010c1445fa83629d28888d6460deb8a4f80140c",
+      "bytes": 28469
+    },
+    "gl13.pdf": {
+      "source_url": "https://ofac.treasury.gov/system/files/2026-10/icc_gl13.pdf",
+      "description": "General License No. 13",
+      "http_status": 200,
+      "sha256": "22697ffc09a1cc874a7116f72987417cc062404ef360cca5bc3300c7a65b0c7d",
+      "bytes": 210037
+    },
+    "gl14.pdf": {
+      "source_url": "https://ofac.treasury.gov/system/files/2026-10/icc_gl14.pdf",
+      "description": "General License No. 14",
+      "http_status": 200,
+      "sha256": "ec0514bcb1e8e27604a4dfff902b87b12f6bfa3ccf118d1a26b528c06626a842",
+      "bytes": 234797
+    },
+    "gl15.pdf": {
+      "source_url": "https://ofac.treasury.gov/system/files/2026-10/icc_gl15.pdf",
+      "description": "General License No. 15",
+      "http_status": 200,
+      "sha256": "bfe55ba38411d0906521ffcc34791bd8fff9a912d0fe55ecc18e6c8534f1c206",
+      "bytes": 206941
+    },
+    "gl16.pdf": {
+      "source_url": "https://ofac.treasury.gov/system/files/2026-10/icc_gl16.pdf",
+      "description": "General License No. 16",
+      "http_status": 200,
+      "sha256": "878d64488d53ea9750c50c83afff9a18c631c6463c4786503f2bc73649424e94",
+      "bytes": 251489
+    }
+  }
+}

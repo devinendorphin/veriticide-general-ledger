@@ -1,0 +1,19 @@
+{
+  "item_id": "cftc-rules",
+  "title": "What the regulator proposed and adopted, 2024 to 2026",
+  "grade": "P1",
+  "track": "the central claim, tested",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-12/pdf/2026-11854.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02454.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-10/pdf/2024-12125.pdf"
+  ],
+  "sha256_transcript": "e73829a30669284a802997fbc51151eb46cc68cda58ff2f2393e7122aa284319",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 10 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: how contracts reach the market added. The originals did not change. Previous transcript hash: 2dec48c98c46c14048f41f47663a7aaa4208b8ec084b5610e7d654cfff8444c2"
+}

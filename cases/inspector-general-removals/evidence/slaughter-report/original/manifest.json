@@ -1,0 +1,15 @@
+{
+  "item": "slaughter-report",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "npr-slaughter.html": {
+      "source_url": "https://www.npr.org/2026/06/29/nx-s1-5816232/supreme-court-ftc-independent-agencies-humphreys-executor",
+      "description": "NPR",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "112dbd6fea91f3f71df4649700b02457dc40364ae22852eea18fadf861fe2a18",
+      "bytes": 193630
+    }
+  }
+}

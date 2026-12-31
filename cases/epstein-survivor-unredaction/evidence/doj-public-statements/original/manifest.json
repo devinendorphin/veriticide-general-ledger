@@ -1,0 +1,35 @@
+{
+  "item": "doj-public-statements",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "doj-press-release-2026-01-30.html": {
+      "source_url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files",
+      "description": "DOJ press release, 30 Jan 2026",
+      "http_status": 200,
+      "sha256": "15bf2c7f3481556c9bd0181d8e07c7d83f16090a5b4db63ba161c9660e493a50",
+      "bytes": 92119
+    },
+    "efta-section-3-report-2026-02-14.pdf": {
+      "source_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf",
+      "description": "DOJ report to Congress, 14 Feb 2026",
+      "http_status": 200,
+      "sha256": "d910084a8ea774ade02d4d2f211a5bd2bb10f2100e9fce090a9349c25222934f",
+      "bytes": 4537739
+    },
+    "cnn-2026-02-05.html": {
+      "source_url": "https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files",
+      "description": "CNN, 5 Feb 2026",
+      "http_status": 200,
+      "sha256": "b46c281eb2c41d76153253f851a5fd3e03d82160321fb660ee080d18aabf312c",
+      "bytes": 5127819
+    },
+    "senate-appropriations-2026-05-19.html": {
+      "source_url": "https://www.appropriations.senate.gov/news/minority/at-hearing-with-acting-ag-blanche-senator-murray-blasts-outrageous-creation-of-1-8-billion-maga-slush-fund-presses-for-apology-to-epstein-victims/",
+      "description": "Senate Appropriations (minority), transcript of an exchange, 19 May 2026",
+      "http_status": 200,
+      "sha256": "6df8f83cc831771a25e0f8d2f9181d8e2fc4667297639494bd78f9ded8fac3a8",
+      "bytes": 107059
+    }
+  }
+}

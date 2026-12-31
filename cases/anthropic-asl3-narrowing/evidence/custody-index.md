@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 5 · **States:** VERIFIED 5
+**Generated:** 2026-12-31 · **Items:** 6 · **States:** VERIFIED 6
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
@@ -12,5 +12,6 @@
 | [`anthropic-launch-documents-2025-05`](anthropic-launch-documents-2025-05/) | this packet | P1 (the respondent's own published documents) | VERIFIED |
 | [`anthropic-response-2026-12`](anthropic-response-2026-12/) | this packet | S1 (Reuters, syndicated; the company statement is quoted there) + trade secondary for docket dates | VERIFIED |
 | [`greenblatt-contemporaneous-2025-05`](greenblatt-contemporaneous-2025-05/) | this packet | P1 as a dated public post; its content is outside expert opinion (S2) | VERIFIED |
+| [`later-reading-2025-11`](later-reading-2025-11/) | this packet | P2 | VERIFIED |
 
 `VERIFIED` is a custody state. It says the bytes are preserved, hashed and held by a second custodian. It does not say the content is true.

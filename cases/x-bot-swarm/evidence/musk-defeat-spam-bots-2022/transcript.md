@@ -1,5 +1,13 @@
 # Evidence item: Musk's "defeat the spam bots or die trying" promise (April 21, 2022)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** The promise is accurately quoted. No later "self-declared victory" by Musk was found (`musk-own-words`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 15 (Manufactured Consensus / the Bot-Swarm Habitat);
 this case's `00-charge-theory.md` (the purge-claim's origin), `01-evidence-matrix.md` §B,
 `06-timeline.md`.

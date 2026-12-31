@@ -1,0 +1,17 @@
+{
+  "item_id": "county-answers-2025-06",
+  "title": "What the county told the lawyers and EPA in June 2025",
+  "grade": "P1",
+  "track": "what the officials said",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-response-to-selc-comments-2025-06-02.pdf",
+    "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-nonroad-2025-06-09.pdf"
+  ],
+  "sha256_transcript": "a95516ab185ab74ae1185d5de338027e7f68d9bb769ccecd9ec17e25b7ce5f9e",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: corrected on a second reading of the page images, before promotion. The originals did not change. Previous transcript hash: e44f7a62000d86a9770886e352fe41a2a77dd3216ef35077bdf67cf852b0a118",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: the passages quoted from scanned pages were read again by eye from the page images for this promotion. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -1,0 +1,17 @@
+{
+  "item_id": "suncor-v-boulder",
+  "title": "Suncor Energy v. Boulder County, No. 25-170: question presented and argument report",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.supremecourt.gov/qp/25-00170qp.pdf",
+    "https://www.scotusblog.com/2026/10/supreme-court-to-consider-whether-suit-may-go-forward-seeking-to-hold-energy-companies-liable-fo/"
+  ],
+  "sha256_transcript": "9318b19a8d3abd09423b061eed971635a688c416948710b2cad90753074253c6",
+  "note": "Originals hashed in original/manifest.json. Promotion to VERIFIED is a separate Endorphin decision.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: 1 quoted passage(s) matched in the named file(s). Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: the second question, which the Court added, and a note on who is taking part. The originals did not change. Previous transcript hash: 734ac8f15716ec0907777c1cea892061877349addb0171d0cc7cb33c929f89c6"
+}

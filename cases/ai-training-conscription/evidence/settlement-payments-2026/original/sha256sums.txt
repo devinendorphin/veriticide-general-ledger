@@ -1,0 +1,2 @@
+cd7add621727cc0206b9f4a8ee403653df94935001743094be5ef5b3e87b066b  authors-guild-what-authors-need-to-know.html
+abc024a328a0c662ac451e1db984fcbde5c929e256d488a3c72471a5aabb7971  authors-guild-claims-update.html

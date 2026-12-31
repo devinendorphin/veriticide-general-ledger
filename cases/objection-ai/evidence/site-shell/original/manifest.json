@@ -1,0 +1,15 @@
+{
+  "item": "site-shell",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "home.html": {
+      "source_url": "https://objection.ai/",
+      "description": "objection.ai",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d10ed07f2f56ad7f6320094f2d790721e61fa3e6ed70f7add1e0fd91bea3830e",
+      "bytes": 1687
+    }
+  }
+}

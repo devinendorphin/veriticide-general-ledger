@@ -1,0 +1,15 @@
+{
+  "item": "anthropic-october-report",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "anthropic-oct9.html": {
+      "source_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "description": "Report, read 30 December 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9e314226a4083a1def19537cb081e5d20145b702b5fb7a9f645536e374f9e49b",
+      "bytes": 191508
+    }
+  }
+}

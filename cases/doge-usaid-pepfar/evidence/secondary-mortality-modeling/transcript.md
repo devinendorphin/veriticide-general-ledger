@@ -15,7 +15,7 @@ org egress policy (403).
 | Source | Projection / finding | URL |
 |---|---|---|
 | **UNAIDS Global AIDS Update 2025** | 4.2M additional AIDS deaths + 6.6M new HIV infections 2025–2029; 300,000 additional pediatric deaths by 2029; 20.6M on PEPFAR treatment at disruption | `https://www.unaids.org/en/impact-US-funding-cuts/About` |
-| **medRxiv preprint (Feb 27, 2025)** | International HIV funding-crisis modeling — **published during active dismantlement** (foreseeability anchor) | `https://www.medrxiv.org/content/10.1101/2025.02.27.25323033` |
+| **medRxiv preprint (first posted Mar 3, 2025)** | International HIV funding-crisis modeling in 26 countries, extrapolated in later versions to all low- and middle-income countries: 0.77–2.93 million additional HIV deaths, 2025–2030, if PEPFAR support ended | `https://www.medrxiv.org/content/10.1101/2025.02.27.25323033` |
 | **PMC12230335 (peer-reviewed)** | PEPFAR funding-freeze HIV deaths/infections — 7-country sub-Saharan modeling | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12230335/` |
 | **PMC12447089 (peer-reviewed)** | Reductions in US foreign assistance → HIV/TB/family-planning/maternal-child-health, multi-sector | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12447089/` |
 | **UCLA / Lancet (PMC12274115)** | 14M+ additional deaths by 2030 (all USAID programs); 4.5M children under 5; ~700,000 child deaths/yr | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12274115/` · `https://newsroom.ucla.edu/stories/USAID-cuts-global-impact-14-million-deaths` |
@@ -28,7 +28,7 @@ org egress policy (403).
 
 - **Scale (Art. IV(4) statistical erasure):** convergent independent estimates from UN bodies,
   peer-reviewed journals, and humanitarian agencies — a distributional reduction in viability.
-- **Foreseeability (Art. II(3)(c)):** the Feb 27 medRxiv study and others entered the public
+- **Foreseeability (Art. II(3)(c)):** the medRxiv preprint (March 3) and others entered the public
   domain *while the dismantlement was underway*, establishing the trajectory was legible at the
   decision point for continuation.
 
@@ -39,3 +39,7 @@ attestations in `../gawande-democracynow/` and `../named-deaths/`). Per the sour
 discipline, projections carry **foreseeability and distribution**, not body-count; do not let
 them borrow the realized-harm register's authority. Confirm each DOI/figure at original-form
 capture.
+
+## Correction, 2026-12-31
+
+The number `2025.02.27` in the preprint's address is a submission number. medRxiv's own record gives the first posting as **3 March 2025** (`https://api.medrxiv.org/details/medrxiv/10.1101/2025.02.27.25323033`). It was not peer-reviewed at the time. The **4.2 million** figure is not from this study. It is UNAIDS's, for permanent discontinuation of PEPFAR. Some files in this repo joined the two. The outside reader quotes the first version as 0.40–1.71 million deaths across 26 countries; the figures in the table are from the latest version's abstract.

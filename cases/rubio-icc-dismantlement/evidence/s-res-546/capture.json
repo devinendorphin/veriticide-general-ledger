@@ -1,0 +1,15 @@
+{
+  "item_id": "s-res-546",
+  "title": "Senate Resolution 546, 15 March 2022",
+  "grade": "P1 (U.S. Senate)",
+  "track": "B",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.congress.gov/117/bills/sres546/BILLS-117sres546ats.htm"
+  ],
+  "sha256_transcript": "f9b3d86d0c6b6929aad6467077b245f5fe5235cd8b4091ce09164867b5165687",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

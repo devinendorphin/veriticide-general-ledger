@@ -1,0 +1,17 @@
+{
+  "item_id": "verdict-jurors",
+  "title": "Why the soldier's jury acquitted on some counts",
+  "grade": "S2; S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.newsbreak.com/the-national-law-review-329296004/5090218490533-the-van-dyke-verdict-a-conviction-but-no-clarity-on-swaps",
+    "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm"
+  ],
+  "sha256_transcript": "26eaea664b974f50171b8e0a21762a20bd722b2a3670e480038fd2a6c84a0323",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: fcb9223956b20c0a4fe2f1756b51af7d2be4c484a22b56df0ea88d11a496c53f",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -16,3 +16,5 @@
 
 **Why it is here:** it establishes element (a) — the instrument — and, with it, that the legibility of
 the effect is at its strongest: the harm is not merely foreseeable, it is *calculated*.
+
+**Dated note, 2026-12-31.** This item was a general statement with no source of its own beyond the census study. It is replaced as evidence by the North Carolina court's findings on one mapmaker's actual spreadsheets (`nc-court-findings`, findings 57 to 70). The claim that a plan's effect is "calculated" is now made only for those maps.

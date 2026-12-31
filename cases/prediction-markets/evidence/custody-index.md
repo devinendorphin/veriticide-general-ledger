@@ -7,18 +7,30 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-11-18 · **Items:** 8 · **States:** LOCATOR-VERIFIED 8
+**Generated:** 2026-12-31 · **Items:** 20 · **States:** LOCATOR-VERIFIED 8, VERIFIED 12
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `cftc-withdraws-political-sports-ban-2026` | S1 + embedded P1 (CFTC notice / Federal Register 2026-05105) | LOCATOR-VERIFIED | II(2)(d) — the apex act (permissive-posture foreclosure of the protective wall) + II(3)(d) | `41092ce332ab…` |
-| `fed-staff-forecast-accuracy` | S1 (single secondary; PENDING-PRIMARY) | LOCATOR-VERIFIED | CONTROL / good-faith anchor (Art. V protected-activity reference) | `c4c364ade1de…` |
-| `kalshi-candidate-enforcement-2026` | P2 (named enforcement actions) + S1 | LOCATOR-VERIFIED | II(3)(c) foreseeability + partial CONTROL (the exclusion wall, applied) | `b40ffc815ac4…` |
-| `prediction-market-conflict-coverage-2026` | S1 (multiple independent outlets) | LOCATOR-VERIFIED | II(2)(c) corroboration — declaration-mode + convergence (context) | `6337a8a5c23b…` |
-| `trump-cftc-thrive-post-2026` | P2 (Presidential statement) + S1 | LOCATOR-VERIFIED | Track B constructive authorization (executive endorsement) + Move 6 benefit reframe | `7482ee2beb64…` |
-| `trumpjr-dual-platform-roles-2026` | S1 (multiple independent outlets) | LOCATOR-VERIFIED | II(2)(c) — the operator node of the vertical stack | `bd9a1da029bd…` |
-| `truth-predict-competitor-2026` | S1 | LOCATOR-VERIFIED | II(2)(c) — the competitor node of the vertical stack | `87fed61cbcb6…` |
-| `vandyke-venezuela-insider-bet-2026` | P1 (DOJ charging release) + S1 | LOCATOR-VERIFIED | II(2)(d) + II(3)(c) — the outcome channel made concrete; foreseeability anchor | `951faf635dee…` |
+| `cftc-rules` | P1 | VERIFIED | the central claim, tested | `e73829a30669…` |
+| `cftc-withdraws-political-sports-ban-2026` | S1 + embedded P1 (CFTC notice / Federal Register 2026-05105) | LOCATOR-VERIFIED | II(2)(d) — the apex act (permissive-posture foreclosure of the protective wall) + II(3)(d) | `d05e062fa6bd…` |
+| `death-bets-act` | P1 (sponsor) + S1 | VERIFIED | the packet's own test | `3b21180adb2b…` |
+| `death-bets-law-text` | P1 | VERIFIED | F | `f6e2d3c0f120…` |
+| `family-stakes` | S1 | VERIFIED | correction | `a0bc8471ee3b…` |
+| `fed-paper` | P1 | VERIFIED | the good-faith case | `087a99b3dfb2…` |
+| `fed-staff-forecast-accuracy` | S1 (single secondary; PENDING-PRIMARY) | LOCATOR-VERIFIED | CONTROL / good-faith anchor (Art. V protected-activity reference) | `c799a69a7788…` |
+| `hearing-2026-04-16` | P1 | VERIFIED | F | `f862d8b67d11…` |
+| `kalshi-candidate-enforcement-2026` | P2 (named enforcement actions) + S1 | LOCATOR-VERIFIED | II(3)(c) foreseeability + partial CONTROL (the exclusion wall, applied) | `bd297333e4d8…` |
+| `offshore-market` | S1 + P1 | VERIFIED | correction | `2e3eeda57f49…` |
+| `polymarket-order-2025` | P1; S1 | VERIFIED | F | `412ba5d8a3b8…` |
+| `polymarket-probe-2026` | S1 | VERIFIED | F | `a425f0223148…` |
+| `prediction-market-conflict-coverage-2026` | S1 (multiple independent outlets) | LOCATOR-VERIFIED | II(2)(c) corroboration — declaration-mode + convergence (context) | `47a122233288…` |
+| `regulator-staff` | S1 (one newspaper's investigation, as reported by others) + P1 letter | VERIFIED | the open question | `176a49681188…` |
+| `trump-cftc-thrive-post-2026` | P2 (Presidential statement) + S1 | LOCATOR-VERIFIED | Track B constructive authorization (executive endorsement) + Move 6 benefit reframe | `8736878886da…` |
+| `trumpjr-dual-platform-roles-2026` | S1 (multiple independent outlets) | LOCATOR-VERIFIED | II(2)(c) — the operator node of the vertical stack | `3d8dd59301c4…` |
+| `truth-predict-competitor-2026` | S1 | LOCATOR-VERIFIED | II(2)(c) — the competitor node of the vertical stack | `a0667933ad92…` |
+| `vandyke-venezuela-insider-bet-2026` | P1 (DOJ charging release) + S1 | LOCATOR-VERIFIED | II(2)(d) + II(3)(c) — the outcome channel made concrete; foreseeability anchor | `69fc4a887e86…` |
+| `vandyke-verdict` | S1 + P1 | VERIFIED | correction | `c292240aeea8…` |
+| `verdict-jurors` | S2; S1 | VERIFIED | F | `26eaea664b97…` |
 
 ## Custody states
 

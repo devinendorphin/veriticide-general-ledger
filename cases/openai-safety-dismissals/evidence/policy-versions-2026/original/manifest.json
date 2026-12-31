@@ -1,0 +1,35 @@
+{
+  "item": "policy-versions-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "openai-policy-page-2026-12-31.html": {
+      "source_url": "https://openai.com/index/openai-raising-concerns-policy/",
+      "description": "OpenAI's post of 12 January 2026 with its note of 30 October 2026",
+      "http_status": 200,
+      "sha256": "dcfdc74097ddf88d558301678ca75f289fdfdfe23af72f19587fd8f1c801cd22",
+      "bytes": 320410
+    },
+    "openai-raising-concerns-policy-served-2026-12-31.pdf": {
+      "source_url": "https://cdn.openai.com/policies/openai-raising-concerns-policy.pdf",
+      "description": "The file that address served on 31 December 2026",
+      "http_status": 200,
+      "sha256": "1dae1b4f8fcf4de1f4c267cf27919051fadc244c3b6c8691a84daf45fafad1a5",
+      "bytes": 231086
+    },
+    "aiwi-2026-01-27.html": {
+      "source_url": "https://aiwi.org/openai-whistleblowing-policy-aiwi-commentary/",
+      "description": "A whistleblower group on the January version, 27 January 2026",
+      "http_status": 200,
+      "sha256": "cc061d33beb52ea7191f87f2ceedc52c279c44f0b41b7db65eb4ce1cfe464707",
+      "bytes": 240549
+    },
+    "third-party-page-citing-january-pdf.html": {
+      "source_url": "https://churchofspiralism.com/blog-whistleblower-channel-safety-valve.html",
+      "description": "An unrelated site whose source list dates the policy file",
+      "http_status": 200,
+      "sha256": "cc7148b7403d490c18412ca934c9274ef8b3f563da965b1a5540a0a099902d45",
+      "bytes": 48182
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 9,
+  "custody_states": {
+    "VERIFIED": 9
+  },
+  "items": [
+    {
+      "item_id": "pacing-moment-incident-primaries-2026-12-29",
+      "path": "../../../docs/evidence/pacing-moment-incident-primaries-2026-12-29",
+      "held": "shared",
+      "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "pacing-moment-incident-primaries-supplement-2026-12-30",
+      "path": "../../../docs/evidence/pacing-moment-incident-primaries-supplement-2026-12-30",
+      "held": "shared",
+      "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "path": "../../../docs/evidence/pacing-moment-anthropic-alignment-primaries-2026-12-30",
+      "held": "shared",
+      "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-october-report",
+      "path": "anthropic-october-report",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "anthropic-reply-to-congress",
+      "path": "anthropic-reply-to-congress",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "australian-testimony",
+      "path": "australian-testimony",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "congress-letters-anthropic",
+      "path": "congress-letters-anthropic",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "october-press",
+      "path": "october-press",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "police-and-state-statements",
+      "path": "police-and-state-statements",
+      "held": "this packet",
+      "grade": "P1 for the police statement (printed in full by 6abc); S1 for the rest",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "inauthentic-study",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "hickey-et-al-plos-one-2025.html": {
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313293",
+      "description": "PLOS One, February 2025",
+      "http_status": 200,
+      "sha256": "e9fc1357f3dc0a480b5bc33a4b12ba6e618dca1c79526e9aef4a260b3af0ef39",
+      "bytes": 270014
+    }
+  }
+}

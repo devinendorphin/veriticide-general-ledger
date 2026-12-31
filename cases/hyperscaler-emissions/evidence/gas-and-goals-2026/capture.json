@@ -1,0 +1,22 @@
+{
+  "item_id": "gas-and-goals-2026",
+  "title": "New gas power, and Microsoft's hourly goal and carbon removal, 2026",
+  "grade": "S1; S2 for the mgrid page; P1 for the rule",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.rigzone.com/news/chevron_wins_20year_contract_to_power_microsoft_data_center-23-jun-2026-183971-article/",
+    "https://mgrid.org/2026/12/17/texas-grants-air-permits-for-chevrons-2-67-gw-microsoft-gas-plant-a-month-before-a-new-governor-takes-office/",
+    "https://www.yahoo.com/news/us/articles/texas-lawmakers-push-pause-permits-114501029.html",
+    "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-55-211",
+    "https://cleanview.co/reports/google-power-strategy",
+    "https://heatmap.news/climate/microsoft-hourly-matching",
+    "https://heatmap.news/carbon-removal/microsoft-carbon-removal-pause",
+    "https://trellis.net/article/the-math-behind-microsofts-plan-to-pause-carbon-removal-purchases/"
+  ],
+  "sha256_transcript": "2705936c303345a8ab6f49f24665a7b919cb85220bcfb0cc9216b8f95fe0a7aa",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 6 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 24 quoted passage(s) matched in the named file. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

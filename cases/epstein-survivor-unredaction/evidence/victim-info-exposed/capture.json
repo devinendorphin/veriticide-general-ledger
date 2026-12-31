@@ -6,14 +6,15 @@
   "captured_at": "2026-06-29T00:00:00Z",
   "bears_date": "2026-02-04",
   "grade": "S1 (multiple outlets) on P1 (DOJ releases)",
-  "track": "II(2)(d) \u2014 predicate exposure",
+  "track": "II(2)(d) — predicate exposure",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "3469d38cc44b1a545b6af988141c87398b889ade0dfdeea459887452900b9350",
+  "sha256_transcript": "5fc0815fe6144b6e02b7b3f7825b3048ffb763833825e3996183edba1707fcda",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 14 artifact(s) in original/ (manifest.json). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "DOJ Epstein-files survivor re-exposure. No-reproduction discipline: documents the exposure without restating any survivor identity. Approximate bears_date (Feb 2026 reporting window); confirm at capture.",
   "promoted_at": "2026-06-29T08:41:56.484518Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 3469d38cc44b1a545b6af988141c87398b889ade0dfdeea459887452900b9350"
 }

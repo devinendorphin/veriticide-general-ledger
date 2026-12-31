@@ -1,0 +1,15 @@
+{
+  "item": "storch-ruling",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "storch-54.pdf": {
+      "source_url": "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1:2025cv00415/277385/54/0.pdf",
+      "description": "Opinion, Judge Reyes",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "570fcd588f495b03ca3e5a0db4d0a9f7beb6d54071b00d351fe7f6ea64e685ba",
+      "bytes": 406265
+    }
+  }
+}

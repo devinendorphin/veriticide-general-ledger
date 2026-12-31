@@ -8,10 +8,13 @@
   "grade": "S1",
   "track": "II(2)(c) — the competitor node of the vertical stack",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "87fed61cbcb6286d7603fa0be12002517d4ab48a23758958699ce2b3db44c82d",
+  "sha256_transcript": "a0667933ad927bc4b9ac9e09f5e614e3d0c7629aef32965b4fb266f0686845e7",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment).",
-  "notes": "Trump Media announced Truth Predict (event contracts for Truth Social users; Truth gems -> CRO). Own-exchange-vs-licensing ambiguity preserved, not resolved. The competitor node on a Nasdaq-listed vehicle (declaration-mode)."
+  "notes": "Trump Media announced Truth Predict (event contracts for Truth Social users; Truth gems -> CRO). Own-exchange-vs-licensing ambiguity preserved, not resolved. The competitor node on a Nasdaq-listed vehicle (declaration-mode).",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 87fed61cbcb6286d7603fa0be12002517d4ab48a23758958699ce2b3db44c82d",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: f0f331292c7602b4d48a2d354c912388d4a0327e4c8a70eb528ef679ccb882d9"
 }

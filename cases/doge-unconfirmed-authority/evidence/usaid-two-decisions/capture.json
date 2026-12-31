@@ -1,0 +1,19 @@
+{
+  "item_id": "usaid-two-decisions",
+  "title": "Does 1–26 v. Musk: who ordered the headquarters closed and the website taken down",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.mdd.576293/gov.uscourts.mdd.576293.73.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.mdd.576293/gov.uscourts.mdd.576293.200.0.pdf",
+    "https://www.ca4.uscourts.gov/opinions/261160R1.U.pdf",
+    "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/ro01qoKrxIO0/v0",
+    "https://storage.courtlistener.com/recap/gov.uscourts.mdd.576293/gov.uscourts.mdd.576293.28.2_1.pdf"
+  ],
+  "sha256_transcript": "b28e03fdcd3fcfd9522149e83eaa82dc21f5768761ad499e1119a28255401e5e",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: 21 quoted passage(s) matched in the named file(s). Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "grok-4-card.pdf",
+    "source_url": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf",
+    "sha256": "54068c0d9570d94dfc63c08247707b8c48045a79b5bbe865af709af95ee14415",
+    "bytes": 252686,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "grok-4-fast-card.pdf",
+    "source_url": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf",
+    "sha256": "0b9080d64e74ac882c0deb3d0d9dd13140367d52b14b5f252cce8bfb4868751d",
+    "bytes": 250855,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "grok-4-1-card.pdf",
+    "source_url": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf",
+    "sha256": "635f30c2ea83cd2b4a1ef46bb7626e8330b635e826c53a6e77f07b279780ad6d",
+    "bytes": 205866,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "grok-4-5-card.pdf",
+    "source_url": "https://media.x.ai/v1/website/4p5-5184fdf9.pdf",
+    "sha256": "068d432a70abc12787453c7424cd54452d38fcaebb498fa1c7f6d4b41658659f",
+    "bytes": 475702,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "item": "federal-turbine-rules",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "40-cfr-60-subpart-kkkk.html": {
+      "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=KKKK",
+      "description": "40 CFR part 60, subpart KKKK",
+      "http_status": 200,
+      "sha256": "16d3dbdd8626b3f592e801b547002610cebb08ec5e3fbd4a1830549807050f0f",
+      "bytes": 113269
+    },
+    "40-cfr-60-subpart-a.html": {
+      "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=A",
+      "description": "40 CFR part 60, subpart A (general rules)",
+      "http_status": 200,
+      "sha256": "d7ccb2546c0d3358bc44bf2c83b4dfb6743527b0479e36359882f0fe2b1d1fce",
+      "bytes": 837733
+    },
+    "40-cfr-1068-subpart-a.html": {
+      "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=1068&subpart=A",
+      "description": "40 CFR part 1068, subpart A (definitions)",
+      "http_status": 200,
+      "sha256": "6b4559748c959082c8c95201d8b2c596fc5b32fd1612bb500db458a55632c0b0",
+      "bytes": 159713
+    }
+  }
+}

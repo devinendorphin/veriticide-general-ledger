@@ -46,7 +46,7 @@ The court ruling on this designation (Judge Leon, D.D.C., 13 May 2026) is held i
 ## Analyst note (A1, separate from the record)
 
 - The conduct cited as the ground is **recommendations and letters**: recommending warrants and
-  "writing … letters" that make "accusations." Both are testimony. The statement identifies no act
+  "writing threatening letters" that make "accusations." Both are testimony. The statement identifies no act
   by Albanese other than speech.
 - Characterizations used in place of engagement: "biased and malicious," "unfit," "spewed unabashed
   antisemitism," "expressed support for terrorism," "extreme and unfounded accusations." **The
@@ -68,3 +68,5 @@ nor adopts them. It records that the designation substitutes them for engagement
 establish her current sanctions status: reports conflict on whether the designation was lifted
 after the 13 May 2026 injunction and then reinstated pending appeal. That is U, pending docket
 capture.
+
+**Dated note, 2026-12-31.** This note first quoted the ground as "writing … letters". The word cut out was "threatening". The cut favored the case, and it is restored. "Expressed support for terrorism" is likewise a stated reason and is quoted in full above. What the letters said is not held here. On status: the injunction of 13 May 2026 was stayed in part by the D.C. Circuit on 15 June 2026, so the designation is in force while the appeal runs. The government told those courts that the designation rested on expression ("the expression for which [Albanese] was sanctioned occurred abroad"). See `us-court-opinions`.

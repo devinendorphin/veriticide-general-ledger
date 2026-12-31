@@ -1,0 +1,14 @@
+{
+  "item": "verification-survey",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "xiao-et-al-2023-account-verification.pdf": {
+      "source_url": "https://arxiv.org/pdf/2304.14939",
+      "description": "Princeton researchers; published at the USENIX Security Symposium, 2023",
+      "http_status": 200,
+      "sha256": "4310757cb5945ea207d70d735785bafe94f901ddb654c0f3acae24216293ae40",
+      "bytes": 3532918
+    }
+  }
+}

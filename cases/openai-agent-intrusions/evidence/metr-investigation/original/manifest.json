@@ -1,0 +1,15 @@
+{
+  "item": "metr-investigation",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "metr-hf.html": {
+      "source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "description": "METR",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "799ec51e3386ca55e5c62a0670e523af96cc0f6f13832a4e6c7fb4e2a06ef3cd",
+      "bytes": 444655
+    }
+  }
+}

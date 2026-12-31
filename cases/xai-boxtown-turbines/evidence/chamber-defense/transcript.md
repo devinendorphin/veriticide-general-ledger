@@ -16,3 +16,5 @@ Bears date: 2025 · Grade: P1 (party statement, adverse interest)
 ## What this item establishes
 The COUNTER-REGISTER, preserved beside the charge per protocol: the benefit reframe (Move 6) and the
 "everyone runs backup" CONTROL (conceded in 00/03). Logged so the case is not one-sided.
+
+**Dated note, 2026-12-31.** A second flight in late April 2025 found 33 of the 35 giving off heat (`turbine-counts-and-claims`). The Chamber's mailer of June 2025 claimed oversight by agencies that said they had none. Bobby White told reporters that the word "regulatory" had been used "loosely".

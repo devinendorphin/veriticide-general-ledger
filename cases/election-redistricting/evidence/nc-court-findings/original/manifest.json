@@ -1,0 +1,21 @@
+{
+  "item": "nc-court-findings",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "common-cause-v-lewis-judgment-2019-09-03.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/2019-09-03-Judgment.pdf",
+      "description": "Judgment of the three-judge panel",
+      "http_status": 200,
+      "sha256": "accdecfd99d7bbf7b566c0bd1905fe21795a8ffcfcaf7d52d9bcfc547d2fe88d",
+      "bytes": 14404849
+    },
+    "wral-2019-09-03.html": {
+      "source_url": "https://www.wral.com/judges-order-another-nc-redraw-say-districts-too-partisan/18609222/",
+      "description": "WRAL on the ruling and the Senate leader's response",
+      "http_status": 200,
+      "sha256": "8096ed40623634879b043d3da8bca64e4054448b850e13a0efdcd99429f0320f",
+      "bytes": 69893
+    }
+  }
+}

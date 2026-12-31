@@ -1,72 +1,36 @@
-# 01 — EVIDENCE MATRIX
+# EVIDENCE MATRIX: RUBIO / "NO ONE HAS DIED"
 
-*The Article II(2)(d) discernment-defeat case, organized by what each element requires. Shared
-items live in the DOGE packet at `../doge-usaid-pepfar/evidence/<id>/`; new items are in this
-packet's `evidence/`.*
+Grades are defined in `02-source-bundle.md`. "Hearing record" is `evidence/hearing-record-2025/`. Items marked † are in the USAID packet's store, `../doge-usaid-pepfar/evidence/`.
 
-> ⚠️ **Custody** is authoritative in the canonical indexes — `evidence/custody-index.md` (this
-> packet's two new items) and `../doge-usaid-pepfar/evidence/custody-index.md` (shared items).
-> As of 2026-06-24 every item is `LOCATOR-VERIFIED`; none is `VERIFIED`. The index governs.
-
----
-
-## A — The closed documentary record (legibility, Art. II(3)(c))
-
-*What was knowable, on the record, before/around the denial — the record the denial was made against.*
-
-| Proposition | Item | Grade | Where |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| Named children were already dead, publicly reported, before May 21 | `named-deaths` (Babagana Feb 2; Suza Feb 19; Evan Anzoo; Pe Kha Lau) | S1/T1 | shared |
-| Rubio's own ambassador warned of HIV resurgence from "abrupt elimination" | `tamlyn-cable` (Apr 21) | S1 + embedded P1 | shared |
-| Rubio's own agency's leadership warned of "hundreds of thousands of deaths" | `propublica-internal-memos` | S1 + embedded P1 | shared |
-| Mortality modeling was in the public domain during the dismantlement | `secondary-mortality-modeling` (medRxiv Feb 27, etc.) | S2 | shared |
-| Congress formally notified him twice (Jan 24; Feb 10) | `hfac-letter-jan24` | P1 | shared |
+| 1 | Rubio became acting head of USAID on 3 February 2025 | State Department notice | P1 |
+| 2 | Rubio told the Senate "the DOGE team didn't do anything. I did it", after going through contracts "line by line" | Hearing record, 20 May 2025, p. 19 | P1 |
+| 3 | Rubio said 85% of PEPFAR recipients "are receiving their care right now" | Same, p. 20 | P1 |
+| 4 | Rubio said much the same in both House hearings the next day | Hearing record, pp. 35, 65 and 66; pp. 172 and 176 | P1 |
+| 5 | In writing, the 85% was those who "could be receiving" treatment at "full operational capacity of all active awards as of March 24" | Hearing record, 21 May 2025, p. 141 | P1 |
+| 6 | Asked for the share actually receiving the medicine, the answer repeated the capacity figure | Same, p. 144 | P1 |
+| 7 | The second-quarter data had not been "received by headquarters" and finalized when that was written | Same, p. 143 | P1 |
+| 8 | "No one has died because of USAID." "No children are dying on my watch." | Same, pp. 20, 69 | P1 |
+| 9 | Asked whether the department had assessed how many had died, Rubio did not mention any assessment | Hearing record, House Appropriations, pp. 183–184 | P1 |
+| 10 | On 15 July 2025 the deputy secretary stood by the statement on deaths | Hearing record, p. 16 | P1 |
+| 11 | The department replied to Meeks on 9 July 2025. Meeks says it ignored the central questions | Letter of October 2025 | P1 for the letter; the reply is not held |
+| 12 | Two deaths raised with Rubio on 21 May had already been reported: Pe Kha Lau (Reuters, 7 February) and Evan Anzoo (*New York Times*, March) | *Washington Post* fact-check, as reprinted | S1 |
+| 13 | Rubio was warned in writing of deaths on 24 January and 10 February 2025 | `hfac-letter-jan24` † | P1 |
+| 14 | USAID's senior health staff warned appointees of mass deaths | `propublica-internal-memos` †; `enrich-statement` † | S1; P2 |
+| 15 | An ambassador's cable of 21 April warned of an HIV resurgence and stranded supplies | `tamlyn-cable` † | S1, quoting the cable |
+| 16 | The official running the waiver work says that no lifesaving health activity was approved after 14 February 2025 and that no partner got its money | `enrich-statement` †, pp. 7, 20 | P2 |
+| 17 | The *Post's* fact-checker gave the denial its worst rating | `wapo-factchecker-four-pinocchios` | S1 |
 
-## B — The denial (the act, Art. II(2)(d))
+## Counter-evidence, kept in view
 
-| Proposition | Item | Grade | Where |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| "No one has died because of USAID cuts" / "No children are dying on my watch" | `rubio-hfac-testimony` (May 21) | P2 | shared |
-| Foreseeability evidence branded "false, that's fake" (BU modeling) | `rubio-hfac-testimony` | P2 | shared |
-| **Escalation: branded the truthful testimony itself "a lie"** | `wapo-factchecker-four-pinocchios` | S1 | **this packet** |
-| Independent maximum falsity finding — **four Pinocchios** | `wapo-factchecker-four-pinocchios` | S1 | **this packet** |
-
-## C — The instrument & the role (Art. II(3)(a) + the mental element, II(3)(d))
-
-| Proposition | Item | Grade | Where |
-|---|---|---|---|
-| The denial issued from the authoritative State Dept platform (sworn congressional testimony) | `rubio-hfac-testimony` | P2 | shared |
-| **Rubio was Acting Administrator of USAID (Feb 3 – Aug 2025)** — head of the agency he denied deaths from | `rubio-acting-administrator` | P1 + S1 | **this packet** |
-| The warnings were therefore his own agency's (cable from his ambassador; memos from his leadership) | `rubio-acting-administrator` + `tamlyn-cable` + `propublica-internal-memos` | mixed | both |
-
-## D — Non-response to challenge (terminal node, Art. II(2)(d) / Art. IV(3))
-
-| Proposition | Item | Grade | Where |
-|---|---|---|---|
-| Formal congressional demand to correct the record (Jun 2025) | `meeks-demands` | P1 | shared |
-| Renewed demand (Oct 2025) — establishes non-response to June; deadline Oct 31 | `meeks-demands` | P1 | shared |
-| Realized mortality continued to be attested (Gawande, Nov 2025) — the denial outlasted the proof | `gawande-democracynow` | P2 | shared |
-
-## E — Conscription — **N/A**
-
-Base offence; administrative/institutional instrument, not AI. Not charged (Convention v0.2.1).
-
-## F — Custody
-
-Governed by the two canonical indexes (see banner). This packet's new items
-(`rubio-acting-administrator`, `wapo-factchecker-four-pinocchios`) are `LOCATOR-VERIFIED` with
-integrity hashes; shared items carry their state from the DOGE index.
-
----
-
-## What this matrix establishes, and does not
-
-**Establishes:** that the actor with the greatest power over the evidentiary field, who was
-**also the head of the affected agency**, issued an authoritative denial — escalating to "a lie"
-— against a closed record generated inside his own agency, and maintained it through formal
-challenge by non-response. That is the Art. II(2)(d) act performed with constructive knowledge
-(II(3)(d)) against a legible record (II(3)(c)).
-
-**Does not establish:** that Rubio caused any death (not charged); specific intent (not required);
-or that a court will accept the State-Department-as-instrument characterization (the contested
-beam, II(3)(a)).
+| C1 | Rubio gave a reason for rejecting the estimate: it "assumes a near total freeze", and there was none | Hearing record, 20 May 2025, pp. 19–20 | P1 |
+| C2 | NPR reports that the model did assume all USAID programs were cut, and its author says "the error bars are huge" | NPR, 28 May 2025 | S1 |
+| C3 | The written answer states the basis of the 85% plainly, over the Secretary's name | Hearing record, 21 May 2025, p. 141 | P1 |
+| C4 | Rubio promised to share the second-quarter data | Same, p. 143 | P1 |
+| C5 | PEPFAR had a waiver from 1 February 2025, and awards were still open on 24 March | `rubio-waivers-nonfunctional` †; hearing record, p. 141 | S1; P1 |
+| C6 | The fact-check says a precise toll is hard to tie to the policy, since death certificates do not record lost funding | *Washington Post* fact-check, as reprinted | S1 |
+| C7 | The deaths of Babagana Bukar Mohammed, 7, and Suza Kenyaba, 5, came before 21 May but were reported afterward. Nothing held shows Rubio knew of them | `named-deaths` † | S1 |
+| C8 | Meng ran short of time and did not repeat the question about an assessment | Hearing record, p. 184 | P1 |

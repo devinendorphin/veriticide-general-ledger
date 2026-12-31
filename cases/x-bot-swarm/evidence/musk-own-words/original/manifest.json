@@ -1,0 +1,21 @@
+{
+  "item": "musk-own-words",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "techcrunch-2024-04-15.html": {
+      "source_url": "https://techcrunch.com/2024/04/15/elon-musk-plans-to-charge-new-x-users-to-enable-posting/",
+      "description": "TechCrunch, 15 April 2024",
+      "http_status": 200,
+      "sha256": "050f577592b6636ae12d5866810e56e03299f3f9732d72204614dfe0b5722363",
+      "bytes": 232898
+    },
+    "slate-2023-06.html": {
+      "source_url": "https://slate.com/technology/2023/06/musk-twitter-bots-spam.html",
+      "description": "Slate, June 2023, an opinion column",
+      "http_status": 200,
+      "sha256": "ae3019d8025b12bad0bd22e4e9b867cdeb4ffeaf926858f4c4628685b43074d8",
+      "bytes": 244585
+    }
+  }
+}

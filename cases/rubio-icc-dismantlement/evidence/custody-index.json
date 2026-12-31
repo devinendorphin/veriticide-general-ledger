@@ -1,9 +1,10 @@
 {
-  "generated": "2026-10-10",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 15,
+  "item_count": 25,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 15
+    "HASHED-PENDING-BACKUP": 15,
+    "VERIFIED": 10
   },
   "items": [
     {
@@ -12,7 +13,17 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "A / C",
       "source_url": "https://www.pbs.org/newshour/world/trumps-sanctions-on-iccs-chief-prosecutor-have-halted-tribunals-work-officials-and-lawyers-say",
-      "sha256_transcript": "2b97fb891cfe190e90506773322ab4f2c8a76b42ebda14b26c0dfffd5eb74d81"
+      "sha256_transcript": "9abb091da7b1080109fffcca02caacdc0bde3a2a52565769ae415dff2b97759e"
+    },
+    {
+      "item_id": "assembly-resolution-2026-12",
+      "grade": "S1 (Reuters, carried by SRN News)",
+      "custody_state": "VERIFIED",
+      "track": "C",
+      "source_url": [
+        "https://srnnews.com/icc-states-adopt-resolution-for-trying-to-mitigate-or-delay-us-sanctions/"
+      ],
+      "sha256_transcript": "2bb2b30bd334cc0480e917184b8d3d81719cc9ee06e99c5f8fec4cf0c555b1f1"
     },
     {
       "item_id": "civil-society-record",
@@ -28,7 +39,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "B",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2025/02/imposing-sanctions-on-the-international-criminal-court/",
-      "sha256_transcript": "ae695ad302703bd527e4663b2abef4de4f3284eb07c75db87372a2bfd9411021"
+      "sha256_transcript": "45f4de5648c8b8c37f94124d3b188aadaa7b9c044ad437cce0c5d18c3d5d7fb5"
     },
     {
       "item_id": "icc-institution-response",
@@ -39,12 +50,23 @@
       "sha256_transcript": "d0d14278d0bc6bbaa48c88c5eb5227dceac5fe3b949e6b027b3ccea1a8197391"
     },
     {
+      "item_id": "icc-israel-jurisdiction-2025",
+      "grade": "P1 (court records); interested",
+      "custody_state": "VERIFIED",
+      "track": "counter / C",
+      "source_url": [
+        "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180b5913d.pdf",
+        "https://www.icc-cpi.int/sites/default/files/CourtRecords/0902ebd180c1587a.pdf"
+      ],
+      "sha256_transcript": "6c87930fc838f433133a3eee07a260045da21c15fb978914f6207a328b2dcfdc"
+    },
+    {
       "item_id": "icc-non-ally-docket",
       "grade": "P1 (ICC)",
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "C",
       "source_url": "https://www.icc-cpi.int/darfur/abd-al-rahman",
-      "sha256_transcript": "71e299b396505b1d768a43897fbb5fdb1372249e5956aebe4352007f14925eb7"
+      "sha256_transcript": "6b97dc0b88c9df1b25ccb66d7f23235e76264f4c123351329599dbb68b945ba4"
     },
     {
       "item_id": "icc-palestine-warrants-2024",
@@ -52,7 +74,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "C",
       "source_url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
-      "sha256_transcript": "7df85db8631241743dfd654391652bcfe6835ead3843f84c58af8e289ee9fe88"
+      "sha256_transcript": "7408d390fff2ee037bf29d3b730a54d4bba9aeacd126adba3002a449b53ae079"
     },
     {
       "item_id": "khan-removal-2026",
@@ -63,6 +85,41 @@
       "sha256_transcript": "72719cd5d0571e0c07f40410b440f207a403a82d83c4d99a6e80fb27624d8707"
     },
     {
+      "item_id": "microsoft-correction-2026",
+      "grade": "S1 (The Register), quoting Microsoft on the record",
+      "custody_state": "VERIFIED",
+      "track": "A / C",
+      "source_url": [
+        "https://www.theregister.com/2026/02/18/microsoft_asks_uk_parliament_to_correct_record/"
+      ],
+      "sha256_transcript": "4423b4e5dd57902af5ab272c8566068692ee3ce7b498ac0f86ef50260bb84903"
+    },
+    {
+      "item_id": "ngo-icc-submissions",
+      "grade": "P1 (the organisations' own releases); interested",
+      "custody_state": "VERIFIED",
+      "track": "D",
+      "source_url": [
+        "https://www.alhaq.org/advocacy/22138.html",
+        "https://reliefweb.int/report/occupied-palestinian-territory/palestinian-human-rights-organisations-submit-amicus-curiae-observations-international-criminal-court-oslo-accords-enar"
+      ],
+      "sha256_transcript": "1be493b2245c7850e61f374a89ec5237643d1938ace2442c93ee57222d5628fa"
+    },
+    {
+      "item_id": "ofac-licences-2026-10-09",
+      "grade": "P1 (U.S. Treasury)",
+      "custody_state": "VERIFIED",
+      "track": "A / counter",
+      "source_url": [
+        "https://ofac.treasury.gov/recent-actions/20261009",
+        "https://ofac.treasury.gov/system/files/2026-10/icc_gl13.pdf",
+        "https://ofac.treasury.gov/system/files/2026-10/icc_gl14.pdf",
+        "https://ofac.treasury.gov/system/files/2026-10/icc_gl15.pdf",
+        "https://ofac.treasury.gov/system/files/2026-10/icc_gl16.pdf"
+      ],
+      "sha256_transcript": "528be580271990f761202259eb33097c825f78bf9f87d194863134ebfb300224"
+    },
+    {
       "item_id": "rome-statute-text",
       "grade": "P1 (ICC-hosted PDF)",
       "custody_state": "HASHED-PENDING-BACKUP",
@@ -71,12 +128,42 @@
       "sha256_transcript": "1e8c73eb6f5110dce31ea11567d9fd41543e829969d8715da0f3e258e0ca2df9"
     },
     {
+      "item_id": "s-res-546",
+      "grade": "P1 (U.S. Senate)",
+      "custody_state": "VERIFIED",
+      "track": "B",
+      "source_url": [
+        "https://www.congress.gov/117/bills/sres546/BILLS-117sres546ats.htm"
+      ],
+      "sha256_transcript": "f9b3d86d0c6b6929aad6467077b245f5fe5235cd8b4091ce09164867b5165687"
+    },
+    {
+      "item_id": "senators-letter-2024",
+      "grade": "P1 text as reprinted by the Council on Foreign Relations (S1 for the reprint); date S1",
+      "custody_state": "VERIFIED",
+      "track": "B",
+      "source_url": [
+        "https://www.cfr.org/articles/international-criminal-court-prosecutor-threatens-united-states-senators"
+      ],
+      "sha256_transcript": "07fdfde147367170bf6f00aaab189a7f8fc57460c6766467a2066addb8a7cbab"
+    },
+    {
       "item_id": "state-albanese-designation",
       "grade": "P1 (State Dept)",
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "D",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/07/sanctioning-lawfare-that-targets-u-s-and-israeli-persons/",
-      "sha256_transcript": "d7fddf1241ca25b93fd05c57799eec7ff8ca2bd7e72800da09bc743a3a96b7f6"
+      "sha256_transcript": "b5a42ecf631949bd018d159df22eac87a422726fb2143cc73557640e47e99dab"
+    },
+    {
+      "item_id": "state-ending-sanctions-2021",
+      "grade": "P1",
+      "custody_state": "VERIFIED",
+      "track": "B",
+      "source_url": [
+        "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/"
+      ],
+      "sha256_transcript": "b7fce38eff11d381f7fd896558058c7cf9aac8eb5043f8fc2213ba5228efc720"
     },
     {
       "item_id": "state-icc-campaign-launch",
@@ -92,7 +179,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "A / B / D",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/08/advancing-the-united-states-campaign-to-address-the-threat-posed-by-the-international-criminal-court/",
-      "sha256_transcript": "ef3797f44ede8ac50b064b6e0113822a2436fb6371ea665bef03e45be0de6a5a"
+      "sha256_transcript": "7948107ebd785b337a5521716572990281cebf6ef86ed13cd9a0121cef56115b"
     },
     {
       "item_id": "state-icc-institution-designation",
@@ -103,12 +190,24 @@
       "sha256_transcript": "666096c38ba4c7ed5abba216590b91e372483335d62b7be50dce169b417b402a"
     },
     {
+      "item_id": "state-june-2025-fact-sheet",
+      "grade": "P1 text as reprinted (S1 for the reprints)",
+      "custody_state": "VERIFIED",
+      "track": "A / D",
+      "source_url": [
+        "https://www.neglobal.eu/washington-orders-sanctions-responding-to-icc-actions-targeting-the-united-states-and-israel/",
+        "https://complianceconcourse.willkie.com/?p=16555",
+        "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf"
+      ],
+      "sha256_transcript": "4e0fc49e1715998c380c04adbf9ca469b55a328f49af0cc1c7c35d8a547af5d0"
+    },
+    {
       "item_id": "state-palestinian-ngo-designations",
       "grade": "P1 (State Dept)",
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "D",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/09/sanctioning-foreign-ngos-directly-engaged-in-iccs-illegitimate-targeting-of-israel/",
-      "sha256_transcript": "a67076facef1c33a4693ad5586db0146c2aaef30741a077a2831ce0552096f94"
+      "sha256_transcript": "d68b3688916487b46cb10b97fa4092ad2a56420181a2439890f699b01256b110"
     },
     {
       "item_id": "un-and-states-reaction",
@@ -119,12 +218,30 @@
       "sha256_transcript": "2b0cb4471f499ef9ecbede0ebb91b7571c009b84f6e456cf61244f148af885f6"
     },
     {
+      "item_id": "us-court-opinions",
+      "grade": "P1 (court records) + P1-pleaded for the judges' complaint",
+      "custody_state": "VERIFIED",
+      "track": "D / F / counter",
+      "source_url": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640571/gov.uscourts.nysd.640571.70.0.pdf",
+        "https://www.courthousenews.com/wp-content/uploads/2026/09/latest-icc-sanctions-order.pdf",
+        "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0688-48",
+        "https://storage.courtlistener.com/pdf/2026/06/15/massimiliano_cali_v._donald_trump.pdf",
+        "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177699.pdf",
+        "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/177700.pdf",
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.668333/gov.uscourts.nysd.668333.59.0.pdf",
+        "https://www.justiceinitiative.org/uploads/dd9dcd20-b90f-43a8-8c22-cb612850f919/osji-prost-et-al-v-trump-opinion-and-order-20261123.pdf",
+        "https://www.justiceinitiative.org/uploads/29cdff2d-2797-4edf-9fee-94ac03e3b0a1/prost_v_trump_complaint_20260624.pdf"
+      ],
+      "sha256_transcript": "9577b4905bc507b8a3fe24e10e46f5242379fde67fe853d0f05983600fc8c60d"
+    },
+    {
       "item_id": "us-court-rulings-eo14203",
       "grade": "S1 (party-interest flagged; opinions P1 owed)",
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "D / F",
       "source_url": "https://www.aljazeera.com/news/2026/5/14/federal-judge-blocks-us-sanctions-against-un-rapporteur-francesca-albanese",
-      "sha256_transcript": "d7a4dd23206534b2dd59792c3ce19ba9005127173d450628fa173bdc3de69c5b"
+      "sha256_transcript": "632ebc52ca698eaa661f3f975ef271605ab9a694df2773e761155c8c9c2ddef1"
     }
   ]
 }

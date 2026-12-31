@@ -20,3 +20,5 @@ decided May 23, 2024; 6–3; opinion by Justice Alito.
 
 **Why it is here:** the burden-shift institutionalizes performed ignorance as a *standard* — the victim
 must out-compute the State to prove what the State's own optimizer already quantified.
+
+**Dated note, 2026-12-31.** Corrected: the last paragraph said that the challenger "must out-compute the State". The Court asked challengers for an alternative map that meets the State's political aims with a better racial balance, and said such a map is easy to produce. It is a heavy burden of proof. It is not a statement that an effect cannot be known.

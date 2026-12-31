@@ -1,0 +1,18 @@
+{
+  "item_id": "sdny-class-action",
+  "title": "Three survivors v. Attorney General Blanche, S.D.N.Y., 17 December 2026",
+  "grade": "S1 on P1 (complaint not held)",
+  "track": "A",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://gsmglobalnews.com/article/d20261217-epsteinclass1.html",
+    "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+    "https://www.yahoo.com/news/politics/articles/every-epstein-files-lawsuit-against-143938057.html",
+    "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+  ],
+  "sha256_transcript": "e58fe2b5b7c5fd2d09b625491509df71e72c08742ff69c797c08493414b9f4fb",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 5 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

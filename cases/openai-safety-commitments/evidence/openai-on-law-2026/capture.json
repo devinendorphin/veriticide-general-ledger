@@ -1,0 +1,18 @@
+{
+  "item_id": "openai-on-law-2026",
+  "title": "OpenAI on regulation in 2026",
+  "grade": "P1 for OpenAI; S1 for Transformer and Reuters",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://openai.com/index/our-views-on-ai-policy-and-political-advocacy/",
+    "https://openai.com/index/ai-policy-window/",
+    "https://www.transformernews.ai/p/is-openai-changing-its-tune-on-ai-laws-illinois-regulation",
+    "https://www.thestar.com.my/tech/tech-news/2026/10/21/openai-president-urges-ai-safeguards-as-group-he-funds-opposes-regulation"
+  ],
+  "sha256_transcript": "2b2e083ef0e73df8b63fcf0a8994b9bd2a8ffc874f7d28c465cae932fe259320",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 11 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 8 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

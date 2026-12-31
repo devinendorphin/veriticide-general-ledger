@@ -1,0 +1,44 @@
+[
+  {
+    "file": "pi-hearing-excerpt.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.105.0.pdf",
+    "sha256": "b381e41d7312608a72dd61bf758d565baa1b5ba29264c88fb9aa7fb68dec9db3",
+    "bytes": 458765,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "gerritson-declaration.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.3.pdf",
+    "sha256": "d51d2db461efedf70ddb885ba0e9cbd0de7497c69ebaff4bd2d91f456570e557",
+    "bytes": 4579214,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "clarke-declaration.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.4.pdf",
+    "sha256": "552aa9e200d1e5ce15e4de9bbc65a3f23ca97124ac85ce6553167c83941c2e15",
+    "bytes": 383486,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "johnston-declaration.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.152.3.pdf",
+    "sha256": "7781125dccd10f3e339c41c7a2a4bf0905dd3bd31666418c1b338598b0a2db93",
+    "bytes": 277923,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "eagle-forum-motion.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.0.pdf",
+    "sha256": "9db93acb75e665cd1733c2cfa50f8182a80dde454fc900e9a2a1cbd30ea09891",
+    "bytes": 213269,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "southeast-law-motion.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.152.0.pdf",
+    "sha256": "c4745f6388d2a76031c5271e568d5c88686e86c78ec040ca9ce830fe14a9c248",
+    "bytes": 186986,
+    "captured_at": "2026-12-30"
+  }
+]

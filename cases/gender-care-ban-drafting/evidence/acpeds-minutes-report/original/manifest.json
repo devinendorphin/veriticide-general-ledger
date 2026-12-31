@@ -1,0 +1,15 @@
+{
+  "item": "acpeds-minutes-report",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "splc-hatewatch-2023.html": {
+      "source_url": "https://www.splcenter.org/resources/hate-watch/documents-reveal-adf-requested-anti-trans-research-american-college-pediatricians/",
+      "description": "SPLC Hatewatch, 5 June 2023",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "84a7b4de8d863bd72bcd54fc59248d94fc8996d0d6157f24cbdb9b3125da337e",
+      "bytes": 263540
+    }
+  }
+}

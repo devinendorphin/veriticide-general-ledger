@@ -1,0 +1,21 @@
+{
+  "item": "contract-record",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "ice-limited-sources-justification-2025.pdf": {
+      "source_url": "https://iptp-production.s3.amazonaws.com/media/documents/2025.04.17_ICE_Limited_Sources_Justification_for_70CTD022FR0000170.pdf",
+      "description": "ICE J&A-25-0092 (a scan)",
+      "http_status": 200,
+      "sha256": "bb301ec4a745f0e87fccdce00df70257805b1e272c63166fbead52ff4f691953",
+      "bytes": 2077052
+    },
+    "usaspending-2026-12-31.json": {
+      "source_url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730/",
+      "description": "Federal award record as served on 31 December 2026",
+      "http_status": 200,
+      "sha256": "41cd31c9040a9f49fc19a47876df1900d669a4c37820425c71f64b5384725c3d",
+      "bytes": 6878
+    }
+  }
+}

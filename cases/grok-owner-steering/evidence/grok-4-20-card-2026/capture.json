@@ -1,0 +1,16 @@
+{
+  "item_id": "grok-4-20-card-2026",
+  "title": "xAI's Grok 4.20 System Card, 7 April 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf"
+  ],
+  "sha256_transcript": "9edcdec783c226b5e27c58c0f4c87093e1368e6ed2be826352ded925dfc970c0",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 1631a61db1ea00c13e03ecaa7542c552355b8ae2fe5d2dae2900ccc08cfb452e",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Myes please\", in answer to a question that included \"Do you want me to mark those three evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-4.md); (3) content: 5 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

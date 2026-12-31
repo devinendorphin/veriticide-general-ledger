@@ -1,0 +1,58 @@
+[
+  {
+    "file": "breitbart-2020.html",
+    "source_url": "https://www.breitbart.com/politics/2020/03/07/georgia-bill-would-make-child-transgender-surgeries-drugs-illegal/",
+    "sha256": "85d872df667a70ba95a713e801b8941626e3b6aa3646e252f4580dd90b268763",
+    "bytes": 137208,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "ncregister-2019.html",
+    "source_url": "https://www.ncregister.com/news/georgia-bill-would-make-transgender-treatment-for-minors-a-felony",
+    "sha256": "c0891bd04692316f156b93fb4bcd680afdd7fbcf1bee2d50e1ca548d7f31fab0",
+    "bytes": 131650,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alreporter-2020.html",
+    "source_url": "https://www.alreporter.com/2020/03/09/senate-passes-bill-banning-treatments-surgeries-for-transgender-youth/",
+    "sha256": "4a2eb0607068affb171e4cf785063fa6a301bd5263c9287a878775d0531bbf1b",
+    "bytes": 253624,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "1819news-april-2022.html",
+    "source_url": "https://1819news.com/news/item/lawmakers-doctors-and-advocates-push-transgender-age-restriction-04-01-2022",
+    "sha256": "0a2f3374586b1a20adab000683e3a7f3e6baba3044114ed29b238796a60662f7",
+    "bytes": 89544,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "alreporter-2022.html",
+    "source_url": "https://www.alreporter.com/2022/09/08/eagle-forum-fighting-doj-subpoena-over-bill-targeting-trans-medical-treatment-ban/",
+    "sha256": "6aa93bb0e94f365fd62af6536b511a8d048641cc595407dd8f09b2aa296798a0",
+    "bytes": 256493,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "ohio-van-mol-2022.pdf",
+    "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/committees/cmte_h_families_aging_1/meetings/cmte_h_families_aging_1_2022-05-19-0900_1395/testimony/14125/hb454.dr.andre.van.mol.proponent.pdf",
+    "sha256": "2e5882124cbd3e5df47764706bf0b9e655b7d0c6f0f31dd1b0cff510dfcd145e",
+    "bytes": 177825,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "dakota-free-press-2020.html",
+    "source_url": "https://dakotafreepress.com/2020/01/22/out-of-state-interests-persuade-gop-majority-to-advance-hb-1057/",
+    "sha256": "b4b1f153e68a49ea26b88b3629d63bb23753fc60d1662f0adc105a78ae7952bf",
+    "bytes": 77448,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "wolf-2020.html",
+    "source_url": "https://womensliberationfront.org/news/south-dakotas-vulnerable-child-protection-act-passes-committee",
+    "sha256": "adb1de9ca56620b46713a17f8a29afe1678647b1900f8224d58fd52ace900c4c",
+    "bytes": 227710,
+    "captured_at": "2026-12-30"
+  }
+]

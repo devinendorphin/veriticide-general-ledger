@@ -1,0 +1,28 @@
+{
+  "item": "openai-response-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "openai-2267-response-to-statement-of-facts.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.606655/gov.uscourts.nysd.606655.1425.0.pdf",
+      "description": "Defendants' response to the class plaintiffs' Rule 56.1 statement, 24 October 2026, public redacted version, 535 pages (Doc. 2267 of No. 1:25-md-03143)",
+      "http_status": 200,
+      "sha256": "d7f58df5d3a77fec0cc91c48921774bc05fc7961aa84dffc2ae744a896589e8d",
+      "bytes": 4014055
+    },
+    "openai-2312-opposition.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2312.0.pdf",
+      "description": "OpenAI's opposition to the class plaintiffs' motion, 29 October 2026, redacted",
+      "http_status": 200,
+      "sha256": "647f2232f843add5f1317083119332de64d6cdd990f66f9b0ff6bee1cfe575a1",
+      "bytes": 414813
+    },
+    "openai-2580-counterstatement.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2580.0.pdf",
+      "description": "OpenAI's response to the plaintiffs' additional facts, 20 November 2026, redacted",
+      "http_status": 200,
+      "sha256": "02184ec47391ee65c1067b518f311ccbf7983a6b12a682ae2c116dfab738bb87",
+      "bytes": 5903045
+    }
+  }
+}

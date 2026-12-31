@@ -1,39 +1,29 @@
-# 06 — TIMELINE
+# TIMELINE: NORTH CAROLINA'S 2017 MAPS
 
-*The performed-ignorance arc, in order: the apparatus that could recognize vote dilution is removed
-piece by piece across thirteen years, while the apparatus that computes the dilution gets more precise.*
-
-**Types:** **MEAS** removal/limit of a measurement-or-remedy mechanism · **COMP** evidence the effect
-is computed/admitted · **CTRL** a CONTROL (recognition occurs) · **HARM** realized harm / live dispute.
-
-| Date | Type | Event | Item |
-|---|---|---|---|
-| 2013-06-25 | **MEAS** | *Shelby County v. Holder*, 570 U.S. 529 — §4(b) preclearance coverage formula struck ("things have changed"); the prospective mechanism that **measured** discriminatory voting changes goes dark | `shelby` |
-| 2015 | **COMP** | GOP mapmaker's private study concludes a census citizenship question would let districts be drawn **"advantageous to Republicans and Non-Hispanic Whites"** — the effect computed, the rationale concealed | `hofeller-files` |
-| 2016 | **COMP** | North Carolina redistricting chair states on the record: **"…a partisan advantage to 10 Republicans and 3 Democrats…"** — the precise intended effect admitted | `rucho-record` |
-| 2019-06-27 | **MEAS** | *Rucho v. Common Cause*, 588 U.S. 684 — partisan gerrymandering declared **non-justiciable**, "beyond the reach of the federal courts," *despite* the admitted target | `rucho` |
-| 2019–2020 | **COMP** | Hofeller files published (Stephanie Hofeller via Common Cause/NPR); 4th Circuit had cited the study on the **pretext** question for the census citizenship add | `hofeller-files` |
-| 2023-06-08 | **CTRL** | *Allen v. Milligan*, 599 U.S. 1 — §2 **upheld**; second majority-Black district ordered in Alabama — the dilution **recognized** (the CONTROL) | `milligan-control` |
-| 2024-05-23 | **MEAS** | *Alexander v. SC NAACP*, 602 U.S. 1 — **"presumption of legislative good faith"**; challengers must **"disentangle race and politics,"** typically via an alternative map | `alexander` |
-| 2025 | **HARM** | Mid-decade map war: Texas redraws (Trump-urged, ~+5 GOP seats) — a 2-1 federal panel finds "substantial evidence" of a **racial** gerrymander; California's Prop 50 responds (~+5 Dem seats), drawn **overwhelmingly for partisan reasons**, no race-predominance finding — the live race/party discriminator | `tx-ca-2025` |
-| 2026-04-29 | **MEAS** | *Louisiana v. Callais*, No. 24-109 — §2 racial-vote-dilution enforcement **eviscerated**; stricter challenger standard imposed; the §2 path *Milligan* ran on is narrowed | `callais` |
-| 2026 (post-Callais) | **HARM** | Realized cascade: Louisiana enacts a map **eliminating a majority-Black district**; **Tennessee** eliminates its **sole** majority-minority district; **Florida** moves to dismantle majority-minority districts — representation opportunities removed **for the 2026 elections** | `callais` |
-
-## What the ordering establishes
-
-1. **The measurement apparatus was removed in stages** while the **computing apparatus improved** —
-   the defining shape of performed ignorance: not a sudden lie, but the patient production of a
-   condition in which a quantified harm cannot be officially recognized.
-2. **The receipts predate the unknowability.** The effect was computed (2015) and the target admitted
-   (2016) **before** the holding that the effect is beyond judicial reach (2019) — the conjunction that
-   makes the ignorance *performed*, not held.
-3. **The CONTROL dates the closing.** *Milligan* (2023) shows the forum **could** still recognize
-   dilution; *Callais* (2026) narrows that forum — so the CONTROL marks the last clear opening, and its
-   narrowing is part of the arc, not a refutation of it.
-
-## What this timeline does NOT establish
-
-That any holding was decided with veriticidal intent (doctrinal intent open); that partisanship as
-such is wrongful (the 2025 row is a discriminator, not a verdict); or the specific internal data behind
-any single enacted map (the map-drawing working files are the upgrade, named in `05`). Dates are from
-the public record; pull the slip opinions and dockets to fix any exact day at capture.
+| Date | Event | Item |
+|---|---|---|
+| Aug 2016 | Federal court: 28 legislative districts are racial gerrymanders | `covington-orders` |
+| Nov 2016 | Earliest dated spreadsheet scoring a draft Senate map | `nc-court-findings` |
+| 5 Jun 2017 | The Supreme Court affirms | `covington-orders` |
+| 13 and 14 Jun 2017 | Spreadsheets count 28 of 50 Senate and 74 of 120 House seats above 53% Republican | `nc-court-findings` |
+| 24 Jun 2017 | Draft Senate map, 95.6% of people in final districts | `nc-court-findings` |
+| 27 Jun 2017 | Hofeller retained | `nc-court-findings` |
+| 28 Jun 2017 | Draft House map, 88.2% of people in final districts | `nc-court-findings` |
+| Late Jun 2017 | An aide to the leaders asks for the files of a set of demonstration maps | `nc-court-findings` |
+| 5 and 8 Jul 2017 | Hofeller's spreadsheets score those maps | `nc-court-findings` |
+| 6 Jul 2017 | The leaders ask the federal court for time until 15 November | `nc-statements-2017` |
+| Jul 2017 | Signed paper: Lewis does not know if Hofeller has drawn a map | `nc-leaders-answer` |
+| 26 Jul 2017 | Lewis to colleagues: "Not that I know of, sir" | `nc-statements-2017` |
+| 31 Jul 2017 | No special election. New maps due in September | `covington-orders` |
+| 4 Aug 2017 | Lewis: not aware of anyone working with the leadership who has drawn maps | `nc-statements-2017` |
+| 10 Aug 2017 | Rules for drawing the maps adopted. Lewis: no "goal of maintaining the current partisan advantage". Hofeller is told the rules the next day | `nc-court-findings`; `covington-2018` |
+| 19 and 20 Aug 2017 | Hofeller's Senate and House maps released | `covington-2018` |
+| 31 Aug 2017 | Maps become law | `nc-statements-2017` |
+| 7 Sep 2017 | Filing to the court lists alternatives, not Hofeller's drafts | `nc-statements-2017` |
+| 21 Jan 2018 | Federal court: four of the new districts are still racial gerrymanders. An outside expert redraws them | `covington-2018` |
+| 28 Jun 2018 | The Supreme Court affirms on those four | `nc-court-findings` |
+| 2018 | Hofeller dies. Election held on the maps as amended | `nc-court-findings` |
+| 13 Mar 2019 | The plaintiffs' lawyers receive Hofeller's drives under subpoena | order of 23 Sep 2019, read by eye |
+| 6 and 17 Jun 2019 | The accusation, and the leaders' answer | `nc-statements-2017`; `nc-leaders-answer` |
+| 3 Sep 2019 | State court strikes the maps and finds the drafts were largely done in June 2017 | `nc-court-findings` |
+| 28 Apr 2023 | State's highest court: partisan-map claims are not for courts | `nc-supreme-court-2023` |

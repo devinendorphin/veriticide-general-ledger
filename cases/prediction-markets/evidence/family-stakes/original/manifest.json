@@ -1,0 +1,28 @@
+{
+  "item": "family-stakes",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "bookmakersreview-2026-11.html": {
+      "source_url": "https://www.bookmakersreview.com/industry/donald-trump-jr-exits-kalshi-amid-polymarket-investment/",
+      "description": "Bookmakers Review, citing AP, CNBC, Reuters and Bloomberg",
+      "http_status": 200,
+      "sha256": "dd383fa9485b88a76498db5bb5934c7c203155e6655361cde1283ab26e7b56c7",
+      "bytes": 328453
+    },
+    "front-office-sports-2025-08.html": {
+      "source_url": "https://frontofficesports.com/donald-trump-jr-kalshi-polymarket/",
+      "description": "Front Office Sports",
+      "http_status": 200,
+      "sha256": "645553c00f2c3c31a66c5724bc0978f5cb2c3d71ea232ffb7a4c253249a17404",
+      "bytes": 244794
+    },
+    "curtis-request.html": {
+      "source_url": "https://www.yahoo.com/news/politics/articles/republican-senator-wants-trump-jr-084715326.html",
+      "description": "On Senator Curtis's request",
+      "http_status": 200,
+      "sha256": "4dd08c98861680334a19a958b07c80a30d8b254c746afd471fe0cd854fdc7950",
+      "bytes": 533335
+    }
+  }
+}

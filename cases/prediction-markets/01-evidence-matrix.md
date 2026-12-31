@@ -1,75 +1,45 @@
-# 01 — EVIDENCE MATRIX
+# EVIDENCE MATRIX
 
-*The reality-pricing case, organized by what each element requires. All items live in this packet's
-`evidence/`.*
+**P1** = official or company record. **S1** = news report.
 
-> ⚠️ **Custody** is authoritative in the canonical index — `evidence/custody-index.md`. The index
-> governs; per-row marks below are indicative. Grade legend: P1 primary artifact · P2 named
-> on-record statement · S1 reputable secondary · S2 expert/modeling · T1 witness testimony.
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| 0a | The CFTC registered the exchange on 9 July 2025 and barred brokers | `polymarket-order-2025` | P1 |
+| 0b | Polymarket's request ran from 14 August to 24 November 2025, and was granted that day on the strength of its representations | `polymarket-order-2025` | P1 |
+| 0c | The investment was announced on 26 August 2025 | `polymarket-order-2025` | S1 |
+| 0d | In October 2026 the CFTC was reported to be investigating Polymarket again, its American platform included | `polymarket-probe-2026` | S1, unnamed sources |
+| 1 | Since 2011, registered markets have been barred from listing war, terrorism and assassination contracts | `cftc-rules` | P1 |
+| 2 | The 2024 proposal was withdrawn in February 2026 without having taken effect | `cftc-rules` | P1 |
+| 3 | The proposed and final rules say that war, terrorism and assassination contracts are "highly likely to be against the public interest" | `cftc-rules` | P1 |
+| 4 | The final rule drops the flat bar for a test. Markets can still list a contract on their own word, and the CFTC may then step in | `cftc-rules` | P1 |
+| 5 | A law signed in late December 2026 bans contracts on registered markets that expressly refer to terrorism, assassination, war or military operations, or that should turn mainly on a death | `death-bets-law-text`; `death-bets-act` | P1 + S1 |
+| 6 | The Maduro and Iran bets were on Polymarket's foreign platform | `offshore-market` | S1 + P1 |
+| 7 | The soldier was convicted of wire fraud and acquitted on four counts. Jurors gave doubts about the place of trial as one reason | `vandyke-verdict`; `verdict-jurors` | S1 + S2 |
+| 8 | Donald Trump Jr. advised Kalshi from January 2025 to November 2026, and Polymarket from August 2025 | `family-stakes` | S1 |
+| 9 | Officials who questioned Polymarket's protections were removed or investigated | `regulator-staff` | S1, one newspaper |
+| 10 | The chairman knew of the son's advisory roles, and did not answer yes or no on the financial stake or on the White House | `hearing-2026-04-16` | P1 |
+| 11 | The rules do not mention the family's stakes | `cftc-rules` | P1, by text search |
 
----
+## Counter-evidence held
 
-## A — The good-faith case, granted first (Art. V / the CONTROL the thesis needs)
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| C1 | The White House: "There are no conflicts of interest." | `regulator-staff` | S1 |
+| C2 | Trump Jr.'s spokesman says he does not trade on these markets or speak to the government for either company. Both companies deny that family ties shaped regulation | `family-stakes` | S1 |
+| C3 | No finding that either company improperly influenced a decision | `family-stakes` | S1 |
+| C4 | Kalshi fined three candidates who bet on their own races, and bans war contracts | `kalshi-candidate-enforcement-2026`; `death-bets-act` | S1 |
+| C5 | Kalshi's prices forecast inflation as well as, or better than, the usual survey | `fed-paper` | P1 |
+| C6 | The CFTC brought its own case against the soldier | `cftc-rules` | P1 |
+| C7 | The approval came with conditions and named safeguards | `polymarket-order-2025` | P1 |
+| C8 | The exchange was first registered in July 2025, before the investment | `polymarket-order-2025` | P1 |
 
-*What is true about the engine before any charge.*
+One fact against Kalshi is also held. It listed a contract on whether Iran's leader would be "out", and promoted it on the day of the strikes in which he died (`offshore-market`).
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Prediction markets aggregate dispersed knowledge and on some questions match/beat survey + Bloomberg consensus forecasts | `fed-staff-forecast-accuracy` | S1 (PENDING-PRIMARY) |
+## Unknown
 
-## B — The act: the two channels + the foreclosure (Art. II(2)(c)+(d), II(3)(c)/(d))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The outcome channel, documented: an insider with the lever won ~$410K on the operation he helped plan (~$33K staked) | `vandyke-venezuela-insider-bet-2026` | P1 + S1 |
-| Foreseeability on the record: operators had to enforce against candidates betting their own races (the harm was known-live) | `kalshi-candidate-enforcement-2026` | P2 + S1 |
-| The benefit/care reframe: betting recast as "event contracts" / financial innovation that must "thrive" | `trump-cftc-thrive-post-2026` | P2 + S1 |
-| **The foreclosure (apex):** proposed ban on political/sports contracts withdrawn; permissive rules drafted over war/assassination-flagged categories, by a sole commissioner, *after* the harm record | `cftc-withdraws-political-sports-ban-2026` | S1 + embedded P1 |
-
-## C — The convergence: pricer and producer merging (Art. II(2)(c); Track B authorization)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Operator node: Don Jr. advises both dominant platforms at once (paid Kalshi advisor + Polymarket advisory board via 1789 Capital) | `trumpjr-dual-platform-roles-2026` | S1 |
-| Competitor node: Trump Media's Truth Predict enters as a direct competitor on a Nasdaq-listed vehicle | `truth-predict-competitor-2026` | S1 |
-| Authorization node: the President endorsed CFTC exclusivity and that the markets "thrive," praising the chairman by name; sued states restricting them | `trump-cftc-thrive-post-2026` | P2 + S1 |
-| The convergence is reported openly across mainstream outlets (declaration-mode; not one source's framing) | `prediction-market-conflict-coverage-2026` | S1 |
-
-## D — The forecast/cause collapse + the persistence of the menu (terminal node)
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The destruction-skewed contract menu (war/assassination/regime-change/War-Powers-by-date) was *live and tradable* — the Venezuela contracts are the worked instance | `vandyke-venezuela-insider-bet-2026` | P1 + S1 |
-| The protective wall over those categories was stood down *after* the harm record, not before — the menu persists by regulatory choice | `cftc-withdraws-political-sports-ban-2026` | S1 + embedded P1 |
-
-## E — The partial CONTROL (logged, not buried)
-
-The Kalshi candidate enforcement (`kalshi-candidate-enforcement-2026`) is the closest thing on the
-record to the exclusion wall the falsification memo (§E) demands: a rule against trading what you can
-influence, *enforced*. It is logged as a point **in the architecture's favor**. Its limit — it fired
-on $100 candidate bets but did not catch the $33K classified-insider war bet *ex ante* — is what
-keeps it a *partial*, not a sufficient, control.
-
-## F — Custody
-
-Governed by `evidence/custody-index.md`. Built in a Trusted/Custom-egress environment (403 on source
-hosts; archive.org throttled), so all eight items are **LOCATOR-VERIFIED** — canonical URL + verbatim
-text + hashed transcript — pending an open-egress `capture.sh --promote` run. See
-`05-custody-manifest.md`. The `fed-staff-forecast-accuracy` item is additionally **PENDING-PRIMARY**
-(carried from the source, not web-confirmed this session).
-
----
-
-## What this matrix establishes, and does not
-
-**Establishes:** that the reality-pricing engine reframes betting on war/assassination/elections as
-truth-seeking financial innovation (II(2)(c)); that the outcome channel is the documented present
-(an insider won ~$410K on a lethal operation he helped plan) and the operators already knew the harm
-was live (candidate enforcement); that the protective wall over the statute's flagged contract
-categories was stood down *after* that record by a sole, presidentially-praised commissioner
-(II(2)(d) + II(3)(c)/(d)); and that the entity pricing reality and the entity producing it are
-merging within one family network (the convergence).
-
-**Does not establish:** that anyone **intends** to cause wars/atrocities for payout (conceded — the
-contested beam); that any specific price **caused** an outcome; that Don Jr. placed any trade; or the
-Fed-accuracy finding beyond a single secondary citation (PENDING-PRIMARY).
+- Whether the staff's concerns were answered before the approval.
+- Why the officials were put on leave.
+- Why similar investigations were closed in 2025.
+- Whether the CFTC sought ethics advice about the family's stakes.
+- Who placed the well-timed bets on Iran and Cuba.
+- Whether any quoted price has changed an election or a decision.

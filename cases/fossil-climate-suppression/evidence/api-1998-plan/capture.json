@@ -1,0 +1,16 @@
+{
+  "item_id": "api-1998-plan",
+  "title": "Global Climate Science Communications Action Plan, 3 April 1998",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://insideclimatenews.org/wp-content/uploads/2015/12/Global-Climate-Science-Communications-Plan-1998.pdf"
+  ],
+  "sha256_transcript": "72b7cfa2fc1227df0c70b36779813d66d3ca0f13d2ce32e55dc9fa1db722c7f0",
+  "note": "An image-only scan published by Inside Climate News. Quotations were read from the page images.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: 13 quoted passages were read by eye from page images at capture (the scan has no reliable text layer) and were not re-read for this promotion. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: the opinion survey on page 2, the project goal, and the reason for changing the argument added. The originals did not change. Previous transcript hash: 721e2e38fcd258f40ae51cf9fc2c8b83e4a2f18b554722bed0a8a8e27e9ebd6b"
+}

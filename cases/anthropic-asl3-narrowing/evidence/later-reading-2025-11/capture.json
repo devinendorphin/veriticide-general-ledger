@@ -1,0 +1,16 @@
+{
+  "item_id": "later-reading-2025-11",
+  "title": "Anthropic staff on the May 2025 change, November 2025 to January 2026",
+  "grade": "P2",
+  "track": "A",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.lesswrong.com/posts/zumPKp3zPDGsppFcF/anthropic-is-probably-not-meeting-its-rsp-security"
+  ],
+  "sha256_transcript": "a7126ed06274c949a82fa98a17174cd699f11aa749065721edce34e4af72ceaa",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 777f292bce4452064296575f2ff98b43e7406563d65d099a2d6eeb216511f2ac",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-6.md); (3) content: every quoted passage found in the named file and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

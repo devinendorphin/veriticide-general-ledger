@@ -1,0 +1,21 @@
+{
+  "item": "county-answers-2025-06",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "r-0602.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-response-to-selc-comments-2025-06-02.pdf",
+      "description": "Health department to SELC, 2 June 2025 (filed in court as Doc. 60-6)",
+      "http_status": 200,
+      "sha256": "2cbddf81417b3e268e78765decc00154a506eb7fd79a421119cea4c26de84c67",
+      "bytes": 3028065
+    },
+    "r-0609.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-to-epa-nonroad-2025-06-09.pdf",
+      "description": "Health department to EPA enforcement staff, 9 June 2025",
+      "http_status": 200,
+      "sha256": "74e4d272585087c7165afd5b77855338715c096f9f57e0f361569cc4d95c5add",
+      "bytes": 517222
+    }
+  }
+}

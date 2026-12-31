@@ -1,0 +1,15 @@
+{
+  "item": "skrmetti-opinion",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "skrmetti-opinion.pdf": {
+      "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf",
+      "description": "Slip opinion",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "85fb5ba49289e9d7908024b83f67b4c5dd03b7a68deae061af098f85dcb0323f",
+      "bytes": 558300
+    }
+  }
+}

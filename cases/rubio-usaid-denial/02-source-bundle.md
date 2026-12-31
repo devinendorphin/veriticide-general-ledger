@@ -1,60 +1,32 @@
-# 02 — SOURCE BUNDLE
+# SOURCE BUNDLE: RUBIO / "NO ONE HAS DIED"
 
-*Graded sources for the Rubio-denial case. Two new items are in this packet's `evidence/`; the
-rest are **shared** with the DOGE packet and referenced, not duplicated. Grade legend below.*
+**Grades:** P1 primary record · P2 a named person's on-record account · S1 reputable reporting · S2 expert analysis or modeling. Custody states are in `evidence/custody-index.md` and, for shared items, `../doge-usaid-pepfar/evidence/custody-index.md`.
 
-> ⚠️ Custody is authoritative in the canonical indexes (`evidence/custody-index.md` for the two
-> new items; `../doge-usaid-pepfar/evidence/custody-index.md` for shared items). Grades here are
-> kept in sync with those indexes. Reported-primary items are graded **S1 + embedded P1**.
+## This packet's items
 
-**Grade legend:** P1 primary artifact · P2 named on-record statement · S1 reputable secondary ·
-S2 expert/modeling · T1 witness testimony.
+| Item | What it is | Grade |
+|---|---|---|
+| [`hearing-record-2025`](evidence/hearing-record-2025/) | The printed records of the hearings of 20 and 21 May and 15 July 2025, with Rubio's written answers, and Meeks's October letter | P1 |
+| [`rubio-acting-administrator`](evidence/rubio-acting-administrator/) | State Department notice of the USAID appointment | P1, with S1 |
+| [`wapo-factchecker-four-pinocchios`](evidence/wapo-factchecker-four-pinocchios/) | *The Washington Post's* fact-check, 28 May 2025 | S1 |
 
----
+## Shared items, in `../doge-usaid-pepfar/evidence/`
 
-## New items (this packet's `evidence/`)
+| Item | What it is | Grade |
+|---|---|---|
+| `enrich-statement` | Account by USAID's head of global health, 1 April 2025 | P2 |
+| `hfac-letter-jan24` | Letters of 24 January and 10 February 2025 | P1 |
+| `propublica-internal-memos` | Reporting on USAID's internal warnings | S1 |
+| `tamlyn-cable` | Reporting on the ambassador's cable of 21 April 2025 | S1 |
+| `named-deaths` | Reported deaths, with the date each was first reported | S1 |
+| `meeks-demands` | Letters of June and October 2025 | P1 |
+| `rubio-waivers-nonfunctional` | Reporting on the waivers | S1 |
+| `rubio-hfac-testimony` | NPR's report of the May hearings. The hearing record now replaces it for quotations | S1 |
 
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `rubio-acting-administrator` | State Dept official appointment notice; NPR/CNN/Al Jazeera, Feb 3, 2025 | P1 (State Dept) + S1 | Role + mental element — the denier ran the agency |
-| `wapo-factchecker-four-pinocchios` | WaPo Fact Checker, "Rubio's claim that it's 'a lie' …," May 28, 2025 | S1 | The "a lie" escalation + independent four-Pinocchios falsity finding |
+## Not held
 
-Canonical URLs:
-- `https://www.state.gov/secretary-marco-rubio-appointed-as-acting-administrator-for-the-united-states-agency-for-international-development-usaid`
-- `https://www.npr.org/2025/02/03/nx-s1-5285308/secretary-of-state-marco-rubio-announces-hes-the-acting-director-of-usaid`
-- `https://www.washingtonpost.com/politics/2025/05/28/rubio-aid-cuts-deaths-fact-checker/`
-
-## Shared items (referenced at `../doge-usaid-pepfar/evidence/<id>/`)
-
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `rubio-hfac-testimony` | Rubio, House Foreign Affairs, May 21, 2025 (congressional record); NPR | P2 | The denial (the act) |
-| `meeks-demands` | House Foreign Affairs releases, Jun + Oct 2025 | P1 | Terminal-node / non-response |
-| `tamlyn-cable` | WaPo investigation reproducing the Apr 21 cable | S1 + embedded P1 | His own ambassador's warning |
-| `propublica-internal-memos` | ProPublica, internal USAID memos | S1 + embedded P1 | His own agency's warning |
-| `named-deaths` | NPR / WaPo / ProPublica (Babagana, Suza, Evan Anzoo, Pe Kha Lau, etc.) | S1/T1 | The record the denial was made against |
-| `hfac-letter-jan24` | House Foreign Affairs (Jan 24 Meeks/Frankel; Feb 10 Kelly/Pocan) | P1 | Formal notice to the decision-maker |
-| `secondary-mortality-modeling` | UNAIDS, medRxiv, PMC, UCLA/Lancet, CGD, Oxfam, WFP | S2 | Foreseeability scale |
-| `schatz-record` | Sen. Schatz, congressional record | P1/P2 | Realized mortality on the record |
-| `gawande-democracynow` | Democracy Now, Nov 13, 2025 | P2 | Realized mortality outlasting the denial |
-| `rubio-waivers-nonfunctional` | Intercept/HRW/CGD/ProPublica/KFF | S1 + reported P1 | Rubio's waiver claims also part of the denial pattern |
-
-## Priority capture (this packet)
-
-1. **`wapo-factchecker-four-pinocchios`** — the apex act ("a lie") + independent adjudication;
-   capture the WaPo Fact Checker page original-form.
-2. **`rubio-acting-administrator`** — capture the State Dept official notice (direct .gov
-   primary) + the NPR report.
-
-Shared items inherit the DOGE packet's capture priorities (`rubio-hfac-testimony`,
-`tamlyn-cable`, `propublica-internal-memos` are highest-value there too). Use the shared
-`evidence/CAPTURE-RUNBOOK.md`.
-
-## Honesty notes
-
-- **No CONTROL/NULL on record for Rubio** (consistent with the DOGE packet's finding). The
-  hostile-commentary cluster attacking the WaPo Fact Checker is logged in
-  `wapo-factchecker-four-pinocchios/transcript.md` — it contests the *adjudicator*, not the
-  underlying record, and is not exculpatory of the denial.
-- **Projections vs realized harm** kept distinct, as in the DOGE packet: the named deaths and
-  Gawande's attestation are realized; the modeling is foreseeability.
+- The department's reply of 9 July 2025.
+- The briefing papers behind "85 percent" and "no one has died".
+- PEPFAR's second-quarter data for fiscal 2025.
+- Any mortality assessment, or a record that none was made.
+- The *Post* fact-check and the *Post's* Congo investigation in original form. The site refused the capture. The fact-check was read in a reprint: <https://dianeravitch.net/2025/06/06/glenn-kessler-fact-checks-marco-rubios-claim-that-no-one-died-when-foreign-aid-stopped/>.

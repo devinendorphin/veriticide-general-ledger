@@ -73,5 +73,5 @@ typology.
 - that Thiel's gatherings match the class at the load-bearing joint.
 
 **Cross-references:** `thiel-map-2026-10-03.md` §4b; `household-sexual-power-public-tier-2026-10-03.md`
-(P-11, H12); `cases/epstein-survivor-unredaction/07-powerful-associates-annex.md`;
+(P-11, H12); `docs/thiel-valar-releases-2026-10-03.md`;
 `singularity-summit-genealogy-2026-10-02.md`.

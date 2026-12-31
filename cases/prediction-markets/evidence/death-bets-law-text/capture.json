@@ -1,0 +1,17 @@
+{
+  "item_id": "death-bets-law-text",
+  "title": "The DEATH BETS Act: the text Congress passed, and the White House notice of signing",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/html/BILLS-119s4035enr.htm",
+    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+  ],
+  "sha256_transcript": "f6e2d3c0f120faaf4ee8590ba7512d0890d080e832cc805f420810d643636e6f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: quotations extended or labels made clearer before promotion. The originals did not change. Previous transcript hash: b13c5c0befdb7762722e230e72c336633a3b187da66311bc2b8a90997226bc2d",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those eight new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-3.md); (3) content: 3 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

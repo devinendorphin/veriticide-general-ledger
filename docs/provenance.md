@@ -819,7 +819,7 @@ previous section. The operator then ruled: "import doge-mapping as Entry 21".
     and names the Musk→Grok relay of the bar as stigmergic coordination `[HYPOTHESIS]`. It is marked
     as the merging instance's reading against the Addendum, not the original analyst's.
 - **Cluster 3 Entry 3.8: Grok USAID-mortality thread** (filed as 3.6, already taken). **3.7 is
-  skipped:** an adversarial check present on `main` since at least July cites the CTF-1 chud/breakcore
+  skipped:** an adversarial check present on `main` since at least July cites the CTF-1 music-post
   record as "Entry 3.7", although that record's heading has no number. The Cluster 3 selection-effect
   declaration records the supplemental batch.
 - **Musk denial: not imported as a second entry.** The branch's Cluster 4 entry duplicates main's
@@ -1594,3 +1594,43 @@ SPECIMEN stands.
 **Limits.** Live copies of 2026-12-30. The system card was corrected after launch.
 
 **Scope.** Custody only. No grade, classification or claim changes. All five items in the packet are now `VERIFIED`.
+
+## 2026-12-30 (cases) — 17 case packets cut from the ledger
+
+**Instruction (Endorphin):** "Okay. Whatever in the ledger can be made into a case, make into a case. Don't stop at one case, do them all, get it as complete as you can. You have my authorization to make copies of whatever materials you need for the case, for the evidence, and report back with the various cases, and we'll go one by one on them."
+
+**Done.** Packets, evidence captures and a triage of what was not cut (`cases/TRIAGE-2026-12-30.md`). Quotes in each item's transcript were matched by script to the captured text, or read by eye from a scan where the locator says so.
+
+**Ledger corrections found while cutting.** Dated notes at Cluster 1, Entries 2.1, 7.2 and 7-D, Cluster 9, TB-002, TB-004, TB-009, TB-010, TC-002, TC-004A, TC-005, TC-007, TC-009 and TD-009. Earlier text was left in place.
+
+**Custody.** New items are `HASHED-PENDING-BACKUP`. Twelve archives of originals went to Drive and were read back with matching hashes. Four were over the connector's size limit and have no second custodian. `anthropic-internal-dissent` holds no new originals. No promotion was made.
+
+**Analyst calls, open to the operator.** Band placement. Tiers declined or held as candidates. Cutting Anthropic's agent incidents as well as OpenAI's. Leaving the complaint out of the Altman packet.
+
+## 2026-12-30 (custody) — 32 items in 12 of the new case packets promoted to VERIFIED
+
+**Question put to the operator:** whether to mark the evidence in the 12 cases backed up to Drive as `VERIFIED`, or to decide case by case.
+
+**Decision (Endorphin):** "Mark as verified".
+
+**Basis.** Bytes hashed. Drive copies read back with matching hashes. Every file in the read-back copies opens as the named document, and all 109 quoted passages were matched again in those copies.
+
+**Held back.** `objection-ai/site-shell`. The page is a JavaScript shell that shows only its title, and `docs/custody-status-2026-07-02.md` holds such captures back.
+
+**Not covered.** The four packets with no second custodian (`anthropic-silent-safeguards`, `fossil-climate-suppression`, `gender-care-ban-drafting`, `openai-safety-commitments`), and two shared stores with their own custody records: `openai-row9-reports-2026-12-17` and the Inspector General item borrowed from `doge-usaid-pepfar`.
+
+**Scope.** Custody only. No grade, tier, classification or claim changes.
+
+## 2026-12-30 (revision) — 16 case packets reread against held evidence, v0.1 to v0.2
+
+**Instruction (Endorphin):** "Actually why don't you go to all of the other 16 cases and look at the held evidence and reshape the cases as need be."
+
+**Done.** For each packet, the repo was searched for what it already held on the subject, and the captured originals were read again on the points charged. Each README footer says what changed. Limits on what was read are stated there and in the matrices.
+
+**Charges removed or narrowed on the evidence.** The largest: the "commitment redescribed as an aspiration" act in `hyperscaler-emissions`; "three hidden episodes" in `grok-owner-steering`; "scored reporters" in `objection-ai`; "told everyone late" in `openai-agent-intrusions`; a court finding on the adviser title in `doge-unconfirmed-authority`.
+
+**New captures.** `flock-abortion-search/audit-log-retention`, `hyperscaler-emissions/earlier-statements` and `hyperscaler-emissions/full-reports-2026`. All are `HASHED-PENDING-BACKUP`. The first two have Drive copies, read back with matching hashes. The third is 30 MB and has none.
+
+**Ledger.** Dated notes were extended at Cluster 1, Entries 2.1 and 2.5, TB-004, TB-006, TB-011 and TD-011, and one was added at TC-009.
+
+**Not verification.** The same model drafted and reread them.

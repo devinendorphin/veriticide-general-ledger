@@ -7,14 +7,25 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-07-02 · **Items:** 4 · **States:** HASHED-PENDING-BACKUP 4
+**Generated:** 2026-12-31 · **Items:** 15 · **States:** HASHED-PENDING-BACKUP 4, VERIFIED 11
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `redaction-asymmetry` | S1 (CNN) on P1 conduct | HASHED-PENDING-BACKUP | Redaction Inversion — load-bearing (II(2)(d)) | `7c8bfa297d4f…` |
-| `survivors-lawsuit` | S1 on P1 court filing | HASHED-PENDING-BACKUP | realized harm (Tier 3) + inversion (Move 3 / DARVO) | `b64436df7c11…` |
-| `technical-error-framing` | S1 (PBS/CBC) on P2 govt characterization | HASHED-PENDING-BACKUP | Move 5 — euphemism | `b95936362e9c…` |
-| `victim-info-exposed` | S1 (multiple outlets) on P1 (DOJ releases) | HASHED-PENDING-BACKUP | II(2)(d) — predicate exposure | `3469d38cc44b…` |
+| `doj-court-letters` | P1 | VERIFIED | A / C | `5e85009a432c…` |
+| `doj-letter-and-protocol-2026-01` | P1 | VERIFIED | F | `95dc1a954228…` |
+| `doj-public-statements` | P1 / P2 | VERIFIED | B / C | `3486d2600dfb…` |
+| `mens-names-restored` | S1 on P1 | VERIFIED | B | `2306b4663a73…` |
+| `phang-v-blanche` | P1 | VERIFIED | B | `50141c6c56e8…` |
+| `privacy-act-ruling` | P1 | VERIFIED | A / D | `a94568f4ca08…` |
+| `redaction-asymmetry` | S1 (CNN) on P1 conduct | HASHED-PENDING-BACKUP | Redaction Inversion — load-bearing (II(2)(d)) | `ab7c178838d8…` |
+| `reuters-harassment` | S1 | VERIFIED | D | `9336bd6606a7…` |
+| `sdny-class-action` | S1 on P1 (complaint not held) | VERIFIED | A | `e58fe2b5b7c5…` |
+| `survivors-lawsuit` | S1 on P1 court filing | HASHED-PENDING-BACKUP | realized harm (Tier 3) + inversion (Move 3 / DARVO) | `8f457cddf131…` |
+| `technical-error-framing` | S1 (PBS/CBC) on P2 govt characterization | HASHED-PENDING-BACKUP | Move 5 — euphemism | `4af1274cc8ad…` |
+| `transparency-act` | P1 | VERIFIED | the rule | `a5c5a55f8d14…` |
+| `victim-info-exposed` | S1 (multiple outlets) on P1 (DOJ releases) | HASHED-PENDING-BACKUP | II(2)(d) — predicate exposure | `5fc0815fe614…` |
+| `victims-counsel-letter` | P1 (court filing); counsel's account | VERIFIED | A | `b4ce7a2dcc02…` |
+| `watchdog-reviews` | P1 | VERIFIED | C | `c88e02f5f1c2…` |
 
 ## Custody states
 

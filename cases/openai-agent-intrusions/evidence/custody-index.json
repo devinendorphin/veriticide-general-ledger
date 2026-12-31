@@ -1,0 +1,115 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 15,
+  "custody_states": {
+    "VERIFIED": 14,
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1
+  },
+  "items": [
+    {
+      "item_id": "pacing-moment-incident-primaries-2026-12-29",
+      "path": "../../../docs/evidence/pacing-moment-incident-primaries-2026-12-29",
+      "held": "shared",
+      "grade": "per artifact; see original/manifest.json",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-row9-reports-2026-12-17",
+      "path": "../../../docs/evidence/openai-row9-reports-2026-12-17",
+      "held": "shared",
+      "grade": "S1 relay. The primaries (NYT, WSJ, Bloomberg) are not captured: NYT and WSJ are paywalled, and the syndicated NYT copy (nwaonline.com) was paywalled at capture.",
+      "custody_state": "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note"
+    },
+    {
+      "item_id": "sworn-declarations-2026",
+      "path": "../../../cases/openai-safety-dismissals/evidence/sworn-declarations-2026",
+      "held": "shared",
+      "grade": "P1 as court filings; the content is sworn first-hand testimony, P2",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "australia-record",
+      "path": "australia-record",
+      "held": "this packet",
+      "grade": "P1 (transcript); S1 (press)",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "australian-review-2026-11",
+      "path": "australian-review-2026-11",
+      "held": "this packet",
+      "grade": "S2",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "congress-letters",
+      "path": "congress-letters",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "medicare-press",
+      "path": "medicare-press",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "metr-investigation",
+      "path": "metr-investigation",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-hf-notice",
+      "path": "openai-hf-notice",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-misalignment-reports",
+      "path": "openai-misalignment-reports",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-on-australia",
+      "path": "openai-on-australia",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-reply-to-congress",
+      "path": "openai-reply-to-congress",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-road-ahead",
+      "path": "openai-road-ahead",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "transluce-agent-activity",
+      "path": "transluce-agent-activity",
+      "held": "this packet",
+      "grade": "P1 for its own findings",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "us-follow-up",
+      "path": "us-follow-up",
+      "held": "this packet",
+      "grade": "P1 (letter); S1 (press)",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

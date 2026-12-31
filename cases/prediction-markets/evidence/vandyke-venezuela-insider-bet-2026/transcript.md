@@ -1,5 +1,13 @@
 # Evidence item: U.S. soldier charged for Polymarket insider bets on the Venezuela operation (April 2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** A jury reached a verdict on 18 December 2026: guilty of wire fraud, and **not guilty** on the other four counts, including misuse of classified information (`vandyke-verdict`). The bets were on Polymarket's foreign platform, which the CFTC does not regulate (`offshore-market`). This item said that the bets came "before the regulator withdrew the proposed ban". That proposal would not have reached them.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (the outcome channel — "bet on what you control"), `01-evidence-matrix.md` §B,
 `06-timeline.md`. The documented present of the outcome channel.

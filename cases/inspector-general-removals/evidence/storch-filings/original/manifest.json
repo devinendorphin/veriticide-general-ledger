@@ -1,0 +1,58 @@
+[
+  {
+    "file": "storch-1-complaint.pdf",
+    "source_url": "https://iptp-production.s3.amazonaws.com/media/documents/2025.02.12_Complaint_-_Storch_v._Hegseth.pdf",
+    "sha256": "1f8b7ebd4c91cadb91bd4c899d74436c03b4f7429ea3e17243c015cf9c9e707a",
+    "bytes": 324171,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-14-5-press-gaggle.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.14.5.pdf",
+    "sha256": "d654feaa65b90ab2d7a2c438fb9f8e7436ed6fcab99af14db088111b555433f4",
+    "bytes": 1018534,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-59.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.59.0.pdf",
+    "sha256": "2b30d5b725c39aed47dfea45e56e35c07b8bde0afcf18eb48b17f955e7144084",
+    "bytes": 178423,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-61.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.61.0.pdf",
+    "sha256": "d06e631f999623e6e5ab5fa34c4871698709b1a7cd778411328fd294759c1a30",
+    "bytes": 163724,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-65-1.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.65.1.pdf",
+    "sha256": "87c8c68adb8dbf2fefe774076f3b9fc3ed43abd7b3d35f3e1d3a78aa4d9c10b2",
+    "bytes": 376318,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-66.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.66.0.pdf",
+    "sha256": "a9dc3743496e607e3c8ca9cbc50ae8d1cc1c65ed0a746f086e387f8dd169f120",
+    "bytes": 538216,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-66-1.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.66.1.pdf",
+    "sha256": "1999f8f27d8fd26a1b8dce9e577762b7ffcbe7bd84a24fbd390747725b8e5300",
+    "bytes": 401978,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "storch-68.pdf",
+    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.277385/gov.uscourts.dcd.277385.68.0.pdf",
+    "sha256": "17b1d51ad76d11b1df7069d0b851ccbf5248505880751eb32a54bd1e44a023dd",
+    "bytes": 355603,
+    "captured_at": "2026-12-30"
+  }
+]

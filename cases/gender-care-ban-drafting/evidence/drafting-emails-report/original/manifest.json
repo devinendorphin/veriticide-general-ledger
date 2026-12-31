@@ -1,0 +1,15 @@
+{
+  "item": "drafting-emails-report",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "motherjones-draft.html": {
+      "source_url": "https://www.motherjones.com/politics/2023/03/anti-trans-transgender-health-care-ban-legislation-bill-minors-children-lgbtq/",
+      "description": "Mother Jones, March 2023",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "fdba7bb6c5e106979247f707cb1bb0a6abf948df39e938cac8239f4b7eb91742",
+      "bytes": 231208
+    }
+  }
+}

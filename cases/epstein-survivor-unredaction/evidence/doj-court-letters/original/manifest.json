@@ -1,0 +1,21 @@
+{
+  "item": "doj-court-letters",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "maxwell-ecf-848.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.848.0.pdf",
+      "description": "DOJ letter, 2 Feb 2026, 20 Cr. 330, Dkt. 848",
+      "http_status": 200,
+      "sha256": "e74042497489adc1c2cf83960f8cfb64c106bfacc03134bfa945e3f98c60da23",
+      "bytes": 227064
+    },
+    "maxwell-ecf-851.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.851.0.pdf",
+      "description": "DOJ letter, 5 Feb 2026, with the judge's note, Dkt. 851",
+      "http_status": 200,
+      "sha256": "fc049105c672a1d6ac7d8c9ffaebdd53071dc8cd5c417fee608cc24a2453d9c0",
+      "bytes": 356422
+    }
+  }
+}

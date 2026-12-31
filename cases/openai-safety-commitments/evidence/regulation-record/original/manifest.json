@@ -1,0 +1,47 @@
+{
+  "item": "regulation-record",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "altman-testimony.pdf": {
+      "source_url": "https://www.judiciary.senate.gov/imo/media/doc/2023-05-16%20-%20Bio%20&%20Testimony%20-%20Altman.pdf",
+      "description": "Written testimony, Senate Judiciary subcommittee, 16 May 2023",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "474ee639fd8d5c1bf458578378718cd5f2c59b254a3ed6b5f6be216188def794",
+      "bytes": 172863
+    },
+    "ostp-2025.pdf": {
+      "source_url": "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+      "description": "Submission to the White House science office, 13 March 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "249bd2a2b99aa007d3de3636c2407d817983aa981941ff12510166ec339eadd9",
+      "bytes": 487973
+    },
+    "newsom-letter.html": {
+      "source_url": "https://openai.com/global-affairs/letter-to-governor-newsom-on-harmonized-regulation/",
+      "description": "Letter to Governor Newsom, August 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "74aa64bc38ded96bbe41e663006750dca08b39d0820b2b193c299e1c554a757d",
+      "bytes": 326848
+    },
+    "wiener-response.html": {
+      "source_url": "https://sd11.senate.ca.gov/news/senator-wiener-responds-openai-opposition-sb-1047",
+      "description": "State senator's response to OpenAI's SB 1047 letter, August 2024",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ed26cefd0218cc2907fcaa789dcb20e620f573a503ff94b2029b1374edd97587",
+      "bytes": 35889
+    },
+    "techcrunch-sb1047.html": {
+      "source_url": "https://techcrunch.com/2024/08/21/openais-opposition-to-californias-ai-law-makes-no-sense-says-state-senator/",
+      "description": "TechCrunch, 21 August 2024 [S1]",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "aee84937b21f1fc87994ecace6b408d25ff433c07d97ce66694dd1c58554d60f",
+      "bytes": 237977
+    }
+  }
+}

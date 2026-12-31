@@ -1,5 +1,13 @@
 # Evidence item: Mainstream coverage of the prediction-market conflict and the insider-trading scandal (2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** News coverage that a conflict has been *reported* does not show that the public was kept from seeing it. This item was used for that, and it points the other way.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (declaration-mode; the convergence read), `01-evidence-matrix.md` §C/§D,
 `06-timeline.md`.

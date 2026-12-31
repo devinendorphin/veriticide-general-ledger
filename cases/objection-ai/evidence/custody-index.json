@@ -1,0 +1,52 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 6,
+  "custody_states": {
+    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP": 1
+  },
+  "items": [
+    {
+      "item_id": "founder-interview-2026-04",
+      "path": "founder-interview-2026-04",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "press-reports",
+      "path": "press-reports",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "primary-rules-2026-12",
+      "path": "primary-rules-2026-12",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "rename-to-primary",
+      "path": "rename-to-primary",
+      "held": "this packet",
+      "grade": "P1 for the release and the page; S1 for the rest",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "site-shell",
+      "path": "site-shell",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "verdicts-and-cases",
+      "path": "verdicts-and-cases",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

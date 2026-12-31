@@ -1,0 +1,37 @@
+[
+  {
+    "file": "crs-in12363.html",
+    "source_url": "https://www.everycrsreport.com/reports/IN12363.html",
+    "sha256": "5387085468acb256f549b92d854ee39a0dbe61d8c63e6a9a9ebb87657eee7473",
+    "bytes": 51741,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "govexec-exim.html",
+    "source_url": "https://www.govexec.com/oversight/2025/10/trump-fires-another-inspector-general-raising-fears-about-oversight-independence/408950/",
+    "sha256": "6442c9bc2ee3b854dfeddebeac5a0f322b411a35cf639064c25c045e308c9019",
+    "bytes": 159261,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "partnership-output.html",
+    "source_url": "https://ourpublicservice.org/know-the-facts/resource-library/publications/trump-inspector-general-oig-conducting-less-oversight-staff-shrink",
+    "sha256": "055017e85ff8d6fba32c57591d1bf7f3722545f3124bbe4054a9e47d79464496",
+    "bytes": 139558,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "grassley-durbin-release.html",
+    "source_url": "https://www.judiciary.senate.gov/press/rep/releases/grassley-durbin-seek-presidential-explanation-for-ig-dismissals",
+    "sha256": "1572a6013b2b5910d0d2de347875a297ad5facdc8753198d5afd04b1048d0035",
+    "bytes": 107501,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "public-citizen.html",
+    "source_url": "https://www.citizen.org/article/undoing-accountability/",
+    "sha256": "5982adbcd1dd72d5b105766b6c080f493bb4959e0bf42d263b31167ff1b88a21",
+    "bytes": 154375,
+    "captured_at": "2026-12-30"
+  }
+]

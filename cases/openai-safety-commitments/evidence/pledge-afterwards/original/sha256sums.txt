@@ -1,0 +1,4 @@
+adb905ab87cb66c9fcee13926d66aa12f92a310f38ac852b8a725be7d43dd6ef  new-yorker.html
+4ed415a718c110d4c69e2807cf936ad1cac931aef4b93d37d4a7de12f0d8ecb6  openai-safety-update-2024.html
+3251a8dd4909e7fd54515ce91f52ba1867e9a824d0efbe1e7e4b2fc19b25dcea  openai-impact-report-2026.pdf
+737f7c24bedde9ba36aa812c49903e11e72cb87dc9870a80bc5ec08c2046c5d9  openai-news-feed.xml

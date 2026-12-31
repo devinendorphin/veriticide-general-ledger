@@ -1,0 +1,17 @@
+{
+  "item_id": "answers-on-record",
+  "title": "Where criticism from inside or outside got a recorded answer",
+  "grade": "P1",
+  "track": "D",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.anthropic.com/document/aug-2026-risk-report-review",
+    "https://metr.org/assets/2025_pilot_risk_report_metr_review.pdf",
+    "https://aiwi.org/anthropic-publishes-their-partial-whistleblowing-policy-first-thoughts-and-context/"
+  ],
+  "sha256_transcript": "f6292b5d012a2020522dc2c447836a1c6c94dcd5c19319bfd3b7848233acbdcf",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 9 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -1,91 +1,40 @@
-# 04 — FALSIFICATION MEMO
+# FALSIFICATION MEMO: RUBIO / THE INTERNATIONAL CRIMINAL COURT
 
-*The conditions under which this case is wrong, stated in advance. A case that charges a penalty on
-the forum where claims are tested must itself be testable.*
+## What would end each part
 
-> Re-run this memo against every revision.
+**Penalty for ruling**
+1. The administrative record shows the judges were sanctioned for something other than their rulings, and the public statements were shorthand.
 
----
+**Penalty for speaking to the Court**
+1. The record shows conduct that is not speech or evidence, such as material support for violence, proved and not only asserted.
+2. The letters turn out to contain real threats, and the record shows that those were the reason.
+3. For the groups, the record names an act other than supplying information or argument.
 
-## A. What would falsify form 1 (penalty on adjudication)
+**Disabling the Court**
+1. The sanctions on the Court are lifted, or licensed for good, with no condition about which cases it hears.
+2. A settlement leaves its judges free to hear every case. The claim about effect would then fail. The penalties already imposed would remain part of the record.
 
-1. **The ground was not the ruling.** The designation records (administrative record; FOIA)
-   show the judges were designated for conduct **other than** their judicial acts, such as
-   documented misconduct or acts outside office. The fact sheet's "for ruling to authorize" would
-   then be shorthand, not the ground.
-2. **The reasoning was engaged.** A State or Treasury document is found that engages the Chambers'
-   reasoning on Art. 12(2)(a) or Art. 19 on the merits as part of the designation. That would move
-   form 1 toward the protected path. Argument published alongside a penalty does not by itself
-   neutralize the penalty; the memo records it as a partial falsifier.
+## What would narrow it
 
-## B. What would falsify form 2 (penalty on testimony)
+- A State Department document that answers the judges' reasoning and was part of the decision.
+- Licences for the individuals that restore ordinary banking and travel.
+- The Court finding, on the substance, that it has no jurisdiction over Israelis. The objection would be proved right. A penalty on a judge for a ruling later reversed is still a penalty for ruling.
 
-1. **Non-speech conduct.** The administrative record shows Albanese or the NGOs engaged in
-   conduct other than communication and evidence-supply, such as material support for violence
-   established on evidence. This must be established on evidence, not by characterization; the
-   antisemitism and terrorism-support language in the press statement does not meet this condition.
-2. **The neutral findings reverse.** An appellate court holds that the designations as applied
-   regulate conduct, not speech, and the reasoning reaches the Albanese and NGO records. *(A
-   reversal on standing or remedy alone does not falsify the characterization.)*
+## What would strengthen it
 
-## C. What would falsify form 3 (disabling the forum) and its reach
+- An internal document that discusses how sanctions would affect the next vote.
+- A finding that the three judges' designations were arbitrary, or an abuse of discretion.
+- A case outside the United States and Israel shown to have stopped because of the sanctions.
 
-1. **The aim is withdrawn.** The institutional designation is revoked or licensed in full without
-   conditions on the Court's investigations of protected persons. The avowed aim would then be
-   rhetoric not carried into act.
-2. **The reach is confined.** The general licences are extended or amended so that all
-   proceedings not involving protected persons (Darfur, Philippines, Ukraine, Myanmar, and others)
-   operate without restriction. The "reach beyond the stated class" limb would then fail.
-3. **A negotiated outcome that preserves judicial independence.** If the 180-day process ends in
-   an arrangement under which the Court continues all proceedings, including those concerning
-   protected persons, the **effect** claim fails. The act as committed between Feb 2025 and Oct
-   2026 is a matter of record and is not undone.
+## What has already changed
 
-## D. What would falsify the protected-path removal (the case is narrower than it looks, or wider)
+| Date | What the packet said | What happened to it |
+|---|---|---|
+| Oct 2026 | The effect is to disable the Court | Narrowed to the stated aim |
+| Oct 2026 | The Philippines shows harm beyond the order's terms | Withdrawn |
+| Dec 2026 | A neutral judge found that Albanese did "nothing more than speak" | Kept as a quotation only. The ruling is stayed |
+| Dec 2026 | With the USAID packet, a candidate recurrence | Withdrawn |
 
-1. **Narrower:** the record shows the U.S. took the protected path **and** the penalties were
-   strictly necessary to it. This would need a showing that no means short of penalizing judges
-   and witnesses could protect U.S. nationals. Non-cooperation under ASPA, which does not depend on
-   the Court's officials, is the existing counterexample.
-2. **Wider:** if the Court's jurisdiction over the U.S./Israel situations is authoritatively
-   rejected (an Appeals Chamber ruling on a renewed Art. 19 challenge), the jurisdictional premise
-   gains weight. **This does not falsify forms 1–2**: penalizing a judge for a ruling later reversed
-   on appeal is still a penalty on adjudication. It does strengthen Defense 1.
+## Conditions on this packet
 
-## E. What would falsify the instrument characterization (Art. II(3)(a))
-
-1. A tribunal holds that "instrument" means a justification generator, not an enforcement network.
-   *Partial falsifier:* the case shifts to the **Art. IV(3)** fallback.
-2. Compliance propagation is shown not to occur: banks, IT providers, and NGOs continued normal
-   dealings with designated persons. The AP record says otherwise, but it rests partly on anonymous
-   and interested sources.
-
-## F. The CONTROL/NULL condition
-
-**On record for this respondent:** the Aug 20, 2025 fact sheet and the Oct 9, 2026 fact sheet are
-**NULL as to language moves**: plain listing, grounds, and legal mechanics. They are logged as
-ledger entry 11.5. **No CONTROL is on record.**
-
-> What a CONTROL would require: a State Department statement on the ICC that **engages the
-> evidence** in a Chamber decision or a rapporteur's report on its merits. It would contest a
-> specific finding, give reasons, and offer contrary evidence, with the penalty absent or
-> independently grounded. A published legal argument on Art. 12(2)(a) would be a **CONTROL-shaped
-> fact** for the jurisdictional strand.
-
-## G. The reflexivity condition (the case turning in the hand)
-
-This packet charges a state with characterizing witnesses in place of engaging them. **If this
-packet characterizes the U.S. position instead of engaging it, it falls under its own terms.**
-Examples: calling the jurisdictional argument "pretext" without evidence, adopting advocacy
-"genocide" language as fact, or treating the Khan removal as political retaliation without
-evidence. The test: every characterization of the respondent here must be traceable to the
-respondent's own words in `evidence/`. If one is not, strike it.
-
-## H. Pattern condition (what would change the sibling relation)
-
-With `rubio-usaid-denial`, this makes **two** Art. II(2)(d) instances by one respondent in
-different forms. That is a **candidate recurrence**, not an established tendency. *Upgrade
-condition:* further dated instances of the same direction (penalty or standing-attack in place of
-engagement, against testimony naming harm), recorded with custody. *Downgrade condition:* dated
-instances of the respondent engaging adverse evidence on its merits. These would be logged as
-CONTROL entries and weighed as a rate, per the standing note on tendencies.
+It charges a government with answering speakers by describing them. Every description of Rubio's purpose here must rest on the State Department's words, Rubio's signature or a court record. If one does not, strike it.

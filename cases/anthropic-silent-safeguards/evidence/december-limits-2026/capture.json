@@ -1,0 +1,21 @@
+{
+  "item_id": "december-limits-2026",
+  "title": "The limits of December 2026, and answers held back without notice",
+  "grade": "P1 for Anthropic's documents. The study is P2. TNW is S1",
+  "track": "E",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "https://www.anthropic.com/news/claude-opus-5-6",
+    "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6",
+    "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-fable-5-2",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun"
+  ],
+  "sha256_transcript": "0d5976450ec38c4cc60cc3dc0a580de94b8fec6a71adc566347a4ba19a3feab2",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 7 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 12 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: The size and method of the outside study were added. The originals did not change. Previous transcript hash: a033568b4857c446740d7ac0b0412ee78e88fea17ad981884dcfa3a59ad12500"
+}

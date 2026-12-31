@@ -1,0 +1,39 @@
+{
+  "item": "july-2025",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "npr-july.html": {
+      "source_url": "https://www.npr.org/2025/07/09/nx-s1-5462609/grok-elon-musk-antisemitic-racist-content",
+      "description": "NPR, 9 July 2025",
+      "http_status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "1c835220f4e90537abb89432dd23c025c442a4bcbcdcac5a62c36dd86253572e",
+      "bytes": 181952
+    },
+    "techcrunch-grok4-musk.html": {
+      "source_url": "https://techcrunch.com/2025/07/10/grok-4-seems-to-consult-elon-musk-to-answer-controversial-questions/",
+      "description": "TechCrunch, 10 July 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "da9930865c35776906f160543c4b18578fad9647e4cee82bacf7855237904b2e",
+      "bytes": 248332
+    },
+    "willison-grok-musk.html": {
+      "source_url": "https://simonwillison.net/2025/Jul/11/grok-musk/",
+      "description": "Simon Willison, 11 July 2025, updated 15 July",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "af503367d97eaf8127a6915fb0ffbff6042fdc4db948900a791490fa3ed9069a",
+      "bytes": 27846
+    },
+    "techcrunch-july.html": {
+      "source_url": "https://techcrunch.com/2025/07/12/xAI-and-grok-apologize-for-horrific-behavior/",
+      "description": "TechCrunch, 12 July 2025",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "ed44d69ea30b08803092e73af484ded91072cfc50f67feebd857ae54783d3c8c",
+      "bytes": 234660
+    }
+  }
+}

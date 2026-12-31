@@ -1,0 +1,16 @@
+[
+  {
+    "file": "anthropic-evaluators.html",
+    "source_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+    "sha256": "46cddb453accd25fc87a94efe2d046f24cb3b80fe1b08bbd4d7ef46aa46e89b1",
+    "bytes": 163954,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "digg-post-relay.html",
+    "source_url": "https://digg.com/ai/n1ovjchf",
+    "sha256": "71c7b17221b87a7cacad48d6c949b94520adf2c393522ddeeb50c93ccc58cc6f",
+    "bytes": 423999,
+    "captured_at": "2026-12-30"
+  }
+]

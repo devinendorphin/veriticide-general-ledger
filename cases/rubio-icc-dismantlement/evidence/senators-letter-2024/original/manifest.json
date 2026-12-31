@@ -1,0 +1,14 @@
+{
+  "item": "senators-letter-2024",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "cfr-letter-text.html": {
+      "source_url": "https://www.cfr.org/articles/international-criminal-court-prosecutor-threatens-united-states-senators",
+      "description": "Council on Foreign Relations, full text of the letter with the twelve names",
+      "http_status": 200,
+      "sha256": "67717684203241e46852d588706636ee32aed52e78be1247de5eddfef2165725",
+      "bytes": 355634
+    }
+  }
+}

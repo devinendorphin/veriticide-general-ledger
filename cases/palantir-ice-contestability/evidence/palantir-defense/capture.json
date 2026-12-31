@@ -6,12 +6,14 @@
   "captured_at": "2026-06-30T21:39:38.786024Z",
   "bears_date": "2026-01-00",
   "grade": "P1 (company's own published statement)",
-  "track": "counter-register (first-party) \u2014 the neutral-tool defense",
+  "track": "counter-register (first-party) — the neutral-tool defense",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "63e5ac4f9a1fecc7fa58d03d4fda0777ba9f223e0b533d3a41944a3e8c3532ac",
+  "sha256_transcript": "f48f8f1142794e08be62ce7194c58370a9978bffe21e5949d7a10baad66e36c5",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
-  "original_form_capture": "PENDING \u2014 blocked.",
-  "notes": "Palantir's first-party verbatim defense."
+  "original_form_capture": "PENDING — blocked.",
+  "notes": "Palantir's first-party verbatim defense.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 63e5ac4f9a1fecc7fa58d03d4fda0777ba9f223e0b533d3a41944a3e8c3532ac",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top. The originals did not change. Previous transcript hash: f1a5856028846b0e248a9db95c4557d8af879d8b753b5f6a8f8b5350425f5d55"
 }

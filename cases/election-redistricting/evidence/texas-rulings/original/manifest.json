@@ -1,0 +1,21 @@
+{
+  "item": "texas-rulings",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "25a608.pdf": {
+      "source_url": "https://www.supremecourt.gov/opinions/25pdf/25a608_7khn.pdf",
+      "description": "Order, concurrence and dissent, No. 25A608",
+      "http_status": 200,
+      "sha256": "980b35bc80a5e7fd33e109ea783ecf60135405f71014a6d2cecb3adf92b6f3bc",
+      "bytes": 127615
+    },
+    "order-list-2026-04-27.pdf": {
+      "source_url": "https://redistricting.lls.edu/wp-content/uploads/TX-lulac-20260427-reverse.pdf",
+      "description": "Order list, 27 April 2026, No. 25-845",
+      "http_status": 200,
+      "sha256": "20ad1300431b95199d62c2cb0926ce0625333df2a85d94395ea61a6f2541c754",
+      "bytes": 60891
+    }
+  }
+}

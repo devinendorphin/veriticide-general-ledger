@@ -1,0 +1,14 @@
+{
+  "item": "elite-guide",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "california-v-hhs-ecf-156-5.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.156.5.pdf",
+      "description": "Article of 15 January 2026, filed as an exhibit; it reproduces pages of the transcript and the contract record",
+      "http_status": 200,
+      "sha256": "05a2b763c456d51f1246930920177717924c0f936d19cf261b7c1894b6bba436",
+      "bytes": 9111012
+    }
+  }
+}

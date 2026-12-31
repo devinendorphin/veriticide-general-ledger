@@ -1,0 +1,4 @@
+29372c50d22f369101accbcf7edb74f560b0f0991a9645bad3fb326277be6b58  techpolicy-senate-hearing.html
+2904aafafba62c920c05b4d849875f1fbe7ee9d497bb9df08729b9d3e96e3466  nbc-altman-declines.html
+f0902eaf2163990fe4260ba71d2b6eac207e927969a2780af544b94638e94f7b  gottheimer-letter.pdf
+af899ea20eb10d01079f52b51adb324d4d497d09e57e7b83077a297c6aa337b2  cbs-us-sites.html

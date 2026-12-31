@@ -7,20 +7,32 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-07-02 · **Items:** 10 · **States:** HASHED-PENDING-BACKUP 6, LOCATOR-VERIFIED 1, VERIFIED 3
+**Generated:** 2026-12-31 · **Items:** 22 · **States:** HASHED-PENDING-BACKUP 6, LOCATOR-VERIFIED 1, VERIFIED 15
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `contestability` | S1 (journalism) + court testimony | VERIFIED | contestability failure — ELITE scores vs warrant standard | `b5b524a32dfa…` |
-| `contract` | P1 (federal award record — structured JSON) | VERIFIED | authorization/instrument — the ICE sole-source award | `ab9fbaace817…` |
-| `counter-register` | ADV (aggregator) + Palantir position as reported | HASHED-PENDING-BACKUP | counter-register + charge aggregator | `da0be6fc7761…` |
-| `harm-citizen-suit` | P1 (party press + court filing) | HASHED-PENDING-BACKUP | harm specimen — U.S. citizen wrongful arrest | `1b64a92f8aa1…` |
-| `harm-npr` | S1 (journalism) | HASHED-PENDING-BACKUP | harm pathway — people caught in the surveillance web | `849385241e31…` |
-| `instrument-scope` | S1 (policy journalism) | HASHED-PENDING-BACKUP | instrument scope — data fusion + functions | `339a5f343e98…` |
-| `medicaid-feed` | ADV/S1 (EFF report) | VERIFIED | NULL/PARTIAL — Medicaid-data feed | `377e22317b56…` |
-| `oversight-goldman` | P1 (congressional press) | HASHED-PENDING-BACKUP | recognition-live — Goldman/Wyden/Velazquez demand | `bc5eda4060c9…` |
-| `oversight-menendez` | P1 (congressional letter) | HASHED-PENDING-BACKUP | authorization/foreseeability — congressional oversight | `ea43a123b5af…` |
-| `palantir-defense` | P1 (company's own published statement) | LOCATOR-VERIFIED | counter-register (first-party) — the neutral-tool defense | `63e5ac4f9a1f…` |
+| `citizen-count` | S1 | VERIFIED | correction | `2874a9834215…` |
+| `congress-letter` | P1 | VERIFIED | whether anyone can check | `459a7817254d…` |
+| `contestability` | S1 (journalism) + court testimony | VERIFIED | contestability failure — ELITE scores vs warrant standard | `f925903e9a93…` |
+| `contract-record` | P1 | VERIFIED | the instrument | `615f61764be3…` |
+| `contract` | P1 (federal award record — structured JSON) | VERIFIED | authorization/instrument — the ICE sole-source award | `3e1cf026063b…` |
+| `counter-register` | ADV (aggregator) + Palantir position as reported | HASHED-PENDING-BACKUP | counter-register + charge aggregator | `5ec8e744f161…` |
+| `dhs-ai-list` | P1 | VERIFIED | what the public was told: DHS | `b7cf28a85fbb…` |
+| `elite-guide` | S1 + embedded P1 | VERIFIED | the instrument | `2e1bf0b154c4…` |
+| `gao-taxpayer` | S1 (report of a P1) | VERIFIED | a second set of records | `457f8180d0fb…` |
+| `harm-citizen-suit` | P1 (party press + court filing) | HASHED-PENDING-BACKUP | harm specimen — U.S. citizen wrongful arrest | `60d54a874ea9…` |
+| `harm-npr` | S1 (journalism) | HASHED-PENDING-BACKUP | harm pathway — people caught in the surveillance web | `19db01ce1f25…` |
+| `ice-declarations` | P1 | VERIFIED | what the court was told | `38a067e00aaf…` |
+| `instrument-scope` | S1 (policy journalism) | HASHED-PENDING-BACKUP | instrument scope — data fusion + functions | `4e768845838a…` |
+| `medicaid-feed` | ADV/S1 (EFF report) | VERIFIED | NULL/PARTIAL — Medicaid-data feed | `97011fa3d915…` |
+| `medicaid-orders` | P1 | VERIFIED | the rule | `7a94e02b4aed…` |
+| `oregon-ruling` | P1 | VERIFIED | use in the field | `3778b1c639ca…` |
+| `oversight-goldman` | P1 (congressional press) | HASHED-PENDING-BACKUP | recognition-live — Goldman/Wyden/Velazquez demand | `50cfb67e38d3…` |
+| `oversight-menendez` | P1 (congressional letter) | HASHED-PENDING-BACKUP | authorization/foreseeability — congressional oversight | `376f128e7092…` |
+| `palantir-chat` | P1 | VERIFIED | what was left out | `367647c5e6a5…` |
+| `palantir-defense` | P1 (company's own published statement) | LOCATOR-VERIFIED | counter-register (first-party) — the neutral-tool defense | `f48f8f114279…` |
+| `palantir-letter` | P1 | VERIFIED | what the public was told: Palantir | `5ee8748a4b45…` |
+| `records-suit` | P1 for the filing | VERIFIED | whether anyone can check | `30d82754b834…` |
 
 ## Custody states
 

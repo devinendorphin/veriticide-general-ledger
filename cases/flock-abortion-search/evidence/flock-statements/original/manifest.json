@@ -1,0 +1,23 @@
+{
+  "item": "flock-statements",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "flock-network-sharing.pdf": {
+      "source_url": "https://haveibeenflocked.com/blog/the-platform/flock-blog-statement-network-sharing.pdf",
+      "description": "Statement, 19 June 2025",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "88c1e9edfbecacf3fd8d889fbe095e02e66ba5b4e7bcc9a30ad33a63404edf1c",
+      "bytes": 660429
+    },
+    "flock-changes-2025-06.html": {
+      "source_url": "https://www.flocksafety.com/blog/ensuring-local-compliance",
+      "description": "Announced changes",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "839435b1db0e07e7ce16cf7c9e6d0ed3402daa0c85193f8f638836e0545fb662",
+      "bytes": 169776
+    }
+  }
+}

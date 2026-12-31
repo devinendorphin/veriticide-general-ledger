@@ -1,0 +1,21 @@
+{
+  "item": "nc-leaders-answer",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "legislative-defendants-response-2019-06-17.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-17-Response%20to%20Motion%20for%20Direction.pdf",
+      "description": "Response to the motion for direction, Common Cause v. Lewis",
+      "http_status": 200,
+      "sha256": "2b88fd1e20dedcb5393a7a49eb7f3e8601a0976e19ae4024b8d256c53a8b6fc6",
+      "bytes": 18907698
+    },
+    "wral-2019-06-17.html": {
+      "source_url": "https://www.wral.com/gop-lawmakers-we-didn-t-lie-about-election-maps/18457541/",
+      "description": "WRAL report, 17 June 2019",
+      "http_status": 200,
+      "sha256": "9b3643d629f7cf952e1fded32bcb8660ba9af5f4d579937383cd09e01897a4cd",
+      "bytes": 66158
+    }
+  }
+}

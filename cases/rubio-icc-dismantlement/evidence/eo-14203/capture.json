@@ -11,10 +11,11 @@
   "grade": "P1 (White House)",
   "track": "B",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "ae695ad302703bd527e4663b2abef4de4f3284eb07c75db87372a2bfd9411021",
+  "sha256_transcript": "45f4de5648c8b8c37f94124d3b188aadaa7b9c044ad437cce0c5d18c3d5d7fb5",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 2 artifact(s) in original/ (manifest.json). Content checked against extracted text 2026-10-10 (not interstitials). VERIFIED requires a 2nd custodian + off-platform backup.",
-  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only."
+  "notes": "rubio-icc-dismantlement packet. No screenshot/PDF render; WARC + body only.",
+  "transcript_corrected": "2026-12-31, after outside-read round 2: scope of allied persons corrected. The originals did not change. Previous transcript hash: ae695ad302703bd527e4663b2abef4de4f3284eb07c75db87372a2bfd9411021"
 }

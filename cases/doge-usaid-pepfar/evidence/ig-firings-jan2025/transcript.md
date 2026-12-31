@@ -79,10 +79,9 @@ Sources:
 The mass firing establishes unlawful removal of the oversight **corps** (per the *Storch* ruling)
 but the stated ground was the generic "changing priorities" — it does **not**, on the public
 record, tie each removal to a specific pending review. The **USAID/Martin** removal is the one case
-where **foreclosure of a specific review** is supported, by **one-day temporal proximity** between
-a published OIG report naming the precise harm (food aid at risk; waiver uncertainty; oversight
-gap) and the IG's termination. That single case additionally implicates foreseeability/knowledge
-(Convention Art. II(3)(c)/(d)), because the review it foreclosed had already named the harm.
+where a link to a specific report is a **live question**: the report naming the harm (food aid at risk; waiver uncertainty; oversight
+gap) was published one day before the IG's termination. The report was not stopped. Whether later work was stopped needs
+separate evidence. *(Corrected 2026-12-31: this paragraph used to say that a review had been foreclosed.)*
 
 ## Original-form capture queue (to reach VERIFIED)
 

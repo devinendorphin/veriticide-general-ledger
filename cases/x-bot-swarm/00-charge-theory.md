@@ -1,135 +1,54 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: X'S "VERIFIED" MARK AND THE RESEARCHERS IT KEPT OUT
 
-*One page. The manufactured-consensus case, in a breath, then the elements walk.*
+## The charge
 
----
+X sold the "verified" mark with only a phone and payment check, and kept the look that had stood for a check of identity. It also kept qualified researchers from public data. The European Commission found both, on 5 December 2025.
 
-## The charge, in one sentence
+**Protected interest (Art. II(1), second limb):** people's shared ability to judge who is speaking to them, and to have that checked from outside. **Respondents:** X, and Elon Musk as its owner. The Commission's fines bind both.
 
-**As owner and controller of X Corp, Elon Musk built and maintained a platform habitat whose
-incentive and amplification architecture foreseeably enables coordinated inauthentic amplification
-(manufactured consensus), and issued and sustained an authoritative verdict that the bots had been
-"defeated" while foreclosing the independent measurement that could test it — thereby corrupting
-the shared capacity to distinguish organic from manufactured public opinion.**
+## The acts
 
-This is **instrumental veriticide at the consensus layer**: the Article II(2)(d) act — rendering
-the measurement of the harm inadmissible — performed not by a single false statement but by an
-**architecture plus a verdict**, by the actor with the greatest power over the field on which
-public opinion is read.
+| # | Date | Act | Item |
+|---|---|---|---|
+| 1 | Nov 2022 to spring 2023 | The mark goes on sale. The older, checked marks are taken away from people who do not pay. The look stays | `eu-decision` |
+| 2 | Feb to spring 2023 | Free data access ends. So does the program for university researchers | `eu-decision`; `research-api-foreclosure-2023` |
+| 3 | Aug 2023 | X's own risk report says that users "may mistakenly interpret" the mark. It later tells the Commission that it ran no tests on this. The mark stays as it is | `eu-decision` |
+| 4 | To May 2024 | X rejects 95.3% of the researchers' applications it decides under the new European law, often with a standard message. The Commission examines four closely. All four applicants had given evidence that they qualified, and X later defended the refusals "with entirely new arguments" | `eu-decision` |
 
-## The spine (order of proof)
+## How intent is read here
 
-> Prove the promise · prove the habitat · prove the persistence · prove the verdict ·
-> prove the foreclosure of measurement · prove the role/knowledge · preserve the chain.
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."*
 
-## What this case charges — and the joint it deliberately sidesteps
+| Intended or known? | What points to it | What points away | Reading |
+|---|---|---|---|
+| **X knew that the mark could mislead** | Its own risk report; the wave of impostors in November 2022, which made it pause sales | It explained the change on its help pages and in the news | **Shown** |
+| **To earn money from the mark** | It was sold by subscription | — | **Shown.** Not a wrong in itself |
+| **X kept the old look because it carried trust** | It copied the design and the word when it weakened the check. The Commission wrote that it "intentionally maintained" them "so as to deceive" | X says that it acted in good faith and that everyone knew | **Strongly supported. Under appeal** |
+| **X meant to keep researchers out** | The four refusals of people who had shown that they qualified; the new reasons given afterwards; the 95.3%; terms that forbade collecting data; a suit against a critic that a judge said was brought "to punish" | X says that it guards its users' privacy and its servers, and rejected people who did not qualify. A high share of refusals can also mean many weak applications. It calls the four "a small number of isolated alleged errors". Musk named bot abuse as the reason in 2023 | **Supported. Under appeal** |
+| **Musk personally directed the refusals** | He owns X and announced the end of free access | Nothing held shows him deciding on applications. X says that he should not have been included | **Not shown** |
+| **The aim was to hide bots** | It had this effect in part | Musk talked about the bots constantly, and openly said that they were a flood | **Not supported** |
 
-The hardest joint in any bot-swarm case is **attribution**: *who* manufactured the consensus? The
-ecosystem has at least four actor-roles — the owner who sets incentives, third-party operators who
-run swarms, clients who pay to lift messages, and the recommender that rewards the result — and no
-single node holds the whole act. That diffusion of causality is not a weakness of the analysis;
-it is the laundering mechanism (Pattern Registry Entry 15, Mechanism 2).
+**The strongest innocent reading.** Musk believed that a price would keep out cheap fakes, and an expert who spoke to the Commission said that it can stop some of them. Free data access was in fact abused. The rules were new and vague. X explained the new mark publicly, suspended accounts by the hundred million, and later showed where accounts are based. **What it leaves unexplained:** why the word "verified" stayed after August 2023, when X's own report said that it could mislead people.
 
-This case **does not charge Musk with authoring, funding, or directing any specific bot-swarm.**
-It charges the **habitat and the purge-claim**: the affirmative design decisions that make the
-habitat hospitable to manufactured consensus, and the verdict-without-measurement that conceals it.
-This is the same move the Rubio packet makes with but-for-causation-of-death and the DOGE packet
-makes with causation generally — the Tier 4 harm (defeat of recognition) is cognizable *in itself*
-under Art. IV(4), without resolving the attribution of any individual swarm.
+## What the tests removed
 
-## The protected interest (Art. II(1), second limb)
-
-The **discernment commons at the consensus layer** — society's shared capacity to recognize what a
-population actually thinks, as distinct from a synthetically produced *appearance* of agreement,
-volume, and momentum. Manufactured consensus is the substrate on which every other claim is
-weighed; corrupting it is the defining Tier 4 injury (PR Entry 15, Mechanism 4).
-
-## The act (Art. II(2)(c)+(d)) — habitat + verdict + foreclosure
-
-| # | The act | Item |
-|---|---|---|
-| 1 | The care-register promise that sets the standard: "we will defeat the spam bots or die trying" | `musk-defeat-spam-bots-2022` |
-| 2 | The habitat: paid verification + creator revenue-sharing monetize engagement-farming (II(3)(a) instrument) | `incentive-redesign-blue-revenue-sharing` |
-| 3 | The persistence the verdict denies: coordinated bot clusters amplifying his own posts; bot prevalence persisting/worsening | `cyabra-gzero-coordinated-clusters-2024`, `post-takeover-bot-persistence` |
-| 4 | **The verdict** — Apr 4, 2024 "system purge of bots & trolls underway" / Apr 9, 2026 "208 bots per minute," asserted as a bare verdict (II(2)(d)) | `musk-bot-purge-verdict-2024` |
-| 5 | **The foreclosure** — independent bot-measurement priced/shut out (the verdict made unfalsifiable by design) | `research-api-foreclosure-2023` |
-
-Step 5 is the apex: it is what converts an ordinary boast into veriticide — the verdict is asserted
-*as the instruments that could test it are removed.*
-
-## The instrument (Art. II(3)(a)) — *here, a genuine system (the inverse of the Rubio beam)*
-
-Unlike the Rubio packet — where "instrument" was the contested beam (an office, not a system) —
-this case's instrument is **an actual system operating at scale beyond unaided human agency**: the
-recommender that amplifies engagement (and owner-aligned content), plus the incentive architecture
-(paid verification selling the legibility signal; revenue-sharing monetizing engagement). This is a
-**fluent justificatory instrument** in the paradigm sense. The contested beam here is not the
-instrument; it is **attribution** (see above).
-
-## The elements (Art. II(3), base offence under v0.2.1)
-
-| Element | Status |
+| Claim | Result |
 |---|---|
-| (a) **Instrument** | **Met (strong).** The platform's amplification + incentive architecture — a system, at scale. |
-| (b) **Conscription** | **Aggravating, not constitutive (Track E).** The recommender is trained on, and the manufactured volume launders, authentic users' uncompensated engagement signals. Logged as aggravating per Convention v0.2.1; the base charge does not depend on it. |
-| (c) **Legibility** | **Met.** Bot persistence/worsening was reported on the record (CHEQ 2023; Cyabra/GZERO; academic); the prevalence was a known, contested quantity even on Musk's own 2022 commissioned numbers. |
-| (d) **Mental element** | **Met (strong).** Musk **named** the bot problem, **commissioned firms to measure it**, **declared victory**, and personally controls the incentive-design and API-access decisions. Constructive + actual knowledge; engineered un-measurability = II(3)(d). |
+| Musk declared victory over the bots | **FAILS.** No such statement was found |
+| The victory claim was protected by cutting off measurement | **FAILS** with it. Outside studies went on |
+| The payments fed the bots | **NOT SHOWN** |
+| Fake accounts on X fell after 2022 | **NOT SHOWN either.** A peer-reviewed study to June 2023 found no fall |
 
-## Tier placement
+## Elements (Art. II(3))
 
-- **Tier 4 — Veriticide proper.** The attack on the discernment commons at the consensus layer:
-  producing a synthetic picture of public opinion and a verdict of cleanliness faster than — and
-  insulated from — the independent measurement that could correct it.
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes | The design of the service, seen by all its users |
+| (b) Conscription | Not charged | — |
+| (c) Legibility | Yes | X's own report; the Commission's first findings, sent to X on 12 July 2024 |
+| (d) Mental element | Supported, under appeal | "intentionally or, at the very least, negligently" |
 
-## Named respondent
+## Forum now
 
-**Elon Musk** — owner and controller of X Corp (and of xAI/Grok; see ledger Entry 2.5). The
-affirmative conduct charged (the 2022 promise; the incentive redesign; the victory verdict; the
-API-access decisions) is his and his company's. (Contrast the Rubio packet's single-statement
-attribution: here the conduct is architectural and multi-decision, but still owner-controlled.)
-
-## What this charge theory does NOT establish
-
-- That Musk or X **runs, funds, or directs** any specific bot-swarm (not charged — the harm is
-  habitat + verdict + foreclosure, not authorship of a swarm).
-- That Musk **runs, funds, or directs** any operator or lift-client. (The paid-lift node itself is
-  now *documented* — `paid-lift-operations`: Doppelganger/SDA, Team Jorge/AIMS, Meliorator/RT, all
-  on X — but every documented operator is a third-party or foreign-state actor; **none is
-  Musk-attributed**, and Musk-direct-authorship remains the open, conceded sub-question.)
-- A **platform-wide** inauthentic-activity prevalence figure (foreclosed by the very measurement
-  shutdown charged in Step 5).
-- That honest content-moderation or free-speech choices are wrongful — they are **protected**; the
-  protected-activity wall (Reflexivity Clause / Art. V) is load-bearing here (see
-  `03-adversarial-check.md`, Defense 1).
-
-
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation demand** to X Corp for bot-prevalence metrics, enforcement data, and the API/research-
-  access decision records — the very measurement foreclosed in Step 5 of the charge.
-- **Regulatory comment/complaint** — FTC (the "bots defeated" claim as a deceptive representation to
-  users/advertisers) and the **EU DSA** systemic-risk/transparency track (X is a designated VLOP; the EC
-  already has an open DSA proceeding — a live docket).
-- **Researcher-access advocacy** — restoration of vetted data access under **DSA Art. 40** (the
-  `research-api-foreclosure-2023` item).
-- **Journalism-with-custody** — the 7/8 Internet-Archive-attested evidence set.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **FTC / EC enforcement escalation** (deceptive-practices or a DSA systemic-risk finding).
-  *Preconditions to flip:* a regulator taking it up (the EC's open DSA case is a real instance in another's
-  hands) and a materially-false public claim shown. *Register shift:* from "demand the metrics" to "assert
-  a deceptive claim / DSA breach."
-- **Any Musk-direct-authorship charge — OFF, and expected to stay OFF.** The packet **concedes** the
-  attribution joint (every documented operator is a third-party or foreign-state actor). *Precondition to
-  flip:* evidence of Musk-direct swarm authorship the packet explicitly does not have. Flipping without it
-  is the over-reach `03-adversarial-check.md` (Defense 1) forbids.
-
----
-
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 15 (Manufactured Consensus as
-Permissive-Enablement Architecture — The Bot-Swarm Habitat) and Cluster 3 (Musk/X). This page is
-the cold extract; the ledger is the source of record.*
+- **OPEN:** X's appeal in the General Court of the European Union; the Commission's supervision of the plan; its separate case on X's handling of manipulation; the American appeal on X's suit against a research group.
+- **NOT ASSERTED:** any violation of American law. The findings rest on a European statute.

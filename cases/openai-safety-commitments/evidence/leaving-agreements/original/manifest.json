@@ -1,0 +1,15 @@
+{
+  "item": "leaving-agreements",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "vox-nda.html": {
+      "source_url": "https://www.vox.com/future-perfect/351132/openai-vested-equity-nda-sam-altman-documents-employees",
+      "description": "Vox",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f43cfda4df3a0478bf2104dd391021d15376a17403349ad1d6d023cd359ec364",
+      "bytes": 339920
+    }
+  }
+}

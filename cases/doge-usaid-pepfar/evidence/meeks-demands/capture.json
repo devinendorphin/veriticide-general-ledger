@@ -7,7 +7,7 @@
   "bears_date": "2025-06 / 2025-10",
   "grade": "P1",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "6492894c88c2465630bfc49b5ffc67edf7fde30205d92c4d187027bf478a7390",
+  "sha256_transcript": "6255f848fba14938e74001445bb3d1e9b8ed1726d6f6974bd018434d89917dc0",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git): integrity records (original/manifest.json, sha256sums.txt, capture-report.json)",
     "Google Drive: the veriticide suite/case-evidence/doge-usaid-pepfar/capture-2026-11-18/meeks-demands (https://drive.google.com/drive/folders/1y0Xnp8LuwG-SeebLATZUVuAkm5l-eelm): raw original/* bytes, md5 verified against Drive on upload"
@@ -19,5 +19,6 @@
   "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
   "capture_method_initial": "Sanctioned web search via Claude Code agent proxy. Direct WebFetch/curl to source host denied by org egress policy (HTTP 403). Content/locator verified; original-form bytes not retrieved.",
   "verified_at": "2026-11-18T16:57:33.209850Z",
-  "verified_basis": "2026-11-18, operator-authorized: (1) original-form bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive holds all 14 files, md5 matched on upload, sha256 tied to the committed sha256sums.txt; (3) content confirmed real for every URL (content-check-2026-11-18.json). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-11-18, operator-authorized: (1) original-form bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive holds all 14 files, md5 matched on upload, sha256 tied to the committed sha256sums.txt; (3) content confirmed real for every URL (content-check-2026-11-18.json). No Internet Archive snapshot. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected": "2026-12-31: analysis corrected after an outside read, checked against the official records. The originals did not change. Previous transcript hash: 6492894c88c2465630bfc49b5ffc67edf7fde30205d92c4d187027bf478a7390"
 }

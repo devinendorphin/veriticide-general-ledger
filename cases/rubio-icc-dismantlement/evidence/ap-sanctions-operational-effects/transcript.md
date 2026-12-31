@@ -77,3 +77,5 @@ institutional designation.
 **Does not establish alone:** that the reported effects are accurate in each instance (sources are
 anonymous or interested). It does not establish which effects persisted, or that any atrocity went
 unprosecuted because of them.
+
+**Dated note, 2026-12-31.** In February 2026 Microsoft accepted that its representative had wrongly told the UK Parliament that the Court alone turned off the Prosecutor's email, and spoke of "the disconnection of its sanctioned official from Microsoft services". It denies ever suspending service to the Court. See `microsoft-correction-2026`.

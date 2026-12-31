@@ -1,0 +1,44 @@
+[
+  {
+    "file": "california-complaint.pdf",
+    "source_url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
+    "sha256": "8bdb2ced76570d8af68c754145f1345b126cee082f68cf643307fe6e76f3926e",
+    "bytes": 495536,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "california-press-release.html",
+    "source_url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+    "sha256": "b9ffbf08b64c2ecf890bd2e8c10c6ac5dc02c2d996adb73234fb99bb3d7f03f4",
+    "bytes": 53547,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "nbc-california-suit.html",
+    "source_url": "https://www.nbcnews.com/tech/tech-news/california-sues-chatgpt-maker-openai-rogue-hacking-incidents-rcna609596",
+    "sha256": "969381f2a0b364549068e5b903de6637f588a35bc4fa84a0ab4e84e8841b9ce8",
+    "bytes": 390425,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "california-openai-agreement-2025.pdf",
+    "source_url": "https://oag.ca.gov/system/files/attachments/press-docs/Final%20Executed%20MOU%20Between%20OpenAI%20and%20California%20AG%20re%20Notice%20of%20Conditions%20of%20Non-Objection%20%2810.27.2025%29%20%28Signed%20by%20OpenAI%29%20%28Signed%20by%20CA%20DOJ%29.pdf",
+    "sha256": "7f0576e803eecf7a1d3d05a94884ee09effbc217453b903e388950478b71c81d",
+    "bytes": 184302,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "fortune-midas.html",
+    "source_url": "https://www.yahoo.com/news/politics/articles/openai-may-violated-california-ai-154139451.html",
+    "sha256": "9f8e0e1e2f6e078ab13bcb2367d991047ee5ca05b3d06b75863361f84c91980e",
+    "bytes": 530892,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "five-company-suit.html",
+    "source_url": "https://companyscope.io/register/air-2026-025",
+    "sha256": "8cb964c5d89b737dce327f90ebd62989c46cea0460d081ff45c4e0c769d90df3",
+    "bytes": 141992,
+    "captured_at": "2026-12-30"
+  }
+]

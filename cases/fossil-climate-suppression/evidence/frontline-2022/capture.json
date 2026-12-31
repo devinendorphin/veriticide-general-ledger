@@ -1,0 +1,17 @@
+{
+  "item_id": "frontline-2022",
+  "title": "FRONTLINE, The Power of Big Oil, Parts One to Three (April 2022), transcripts",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-one-denial-redxh6/",
+    "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-two-doubt-wbrjhi/",
+    "https://www.thirteen.org/programs/frontline/the-power-of-big-oil-part-three-delay-nte18d/"
+  ],
+  "sha256_transcript": "8269c10d8a8bdde44f7b7da40b7a606fa60f4070382cfdc3673346b4297dd6a0",
+  "note": "Investigative journalism. Documents read aloud on camera are held only as read. Read in full for this packet.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (05-custody-manifest.md of this packet, read back 2026-12-30); (3) content: 13 quoted passage(s) matched in the named file(s). Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

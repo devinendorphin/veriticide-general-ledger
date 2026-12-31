@@ -14,3 +14,5 @@ Bears date: 2025-05-19 · Grade: S1 (secondary) + ADV (SELC aerial/thermal image
 Instrument scale (matrix item 1): presence of "dozens" of turbines (VERIFIED), with the exact count
 CONTESTED (Chamber: "only 15 operational"). The May removals are a CONTROL (credited mitigation),
 recorded here beside the specimen, not suppressed.
+
+**Dated note, 2026-12-31.** The CNN page also says that 33 turbines "were producing heat, suggesting they were operating". The analysis above left that out and called the count contested on the word of the Chamber. The county itself wrote in June 2025 that there were 35 temporary turbines. How many ran at any one time, and for how long, is not on record.

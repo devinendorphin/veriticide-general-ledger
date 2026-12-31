@@ -1,0 +1,108 @@
+{
+  "generated": "2026-12-31",
+  "item_count": 14,
+  "custody_states": {
+    "VERIFIED": 13,
+    "HASHED-PENDING-BACKUP": 1
+  },
+  "items": [
+    {
+      "item_id": "acpeds-minutes-report",
+      "path": "acpeds-minutes-report",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "alabama-officials-2025",
+      "path": "alabama-officials-2025",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "alabama-papers-withheld",
+      "path": "alabama-papers-withheld",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "alabama-who-wrote-it",
+      "path": "alabama-who-wrote-it",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "committee-asks-sponsor",
+      "path": "committee-asks-sponsor",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "drafting-emails-report",
+      "path": "drafting-emails-report",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "drafting-said-openly",
+      "path": "drafting-said-openly",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "findings-word-match",
+      "path": "findings-word-match",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "hhs-review-2025",
+      "path": "hhs-review-2025",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "hrw-2025",
+      "path": "hrw-2025",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "idaho-hb71",
+      "path": "idaho-hb71",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "lee-2024",
+      "path": "lee-2024",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "skrmetti-opinion",
+      "path": "skrmetti-opinion",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "subpoena-letters-2022",
+      "path": "subpoena-letters-2022",
+      "held": "this packet",
+      "grade": "P1; S1; S2",
+      "custody_state": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item_id": "site-shell",
+  "title": "The site as served to an automated reader, 30 December 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://objection.ai/"
+  ],
+  "sha256_transcript": "6d4229008f60b9155bb1abcf0d95841315a1b684fadbc6cc7a4a7b3cf78310a0",
+  "note": "Held at HASHED-PENDING-BACKUP on 2026-12-30, when the rest of the packet was promoted. The bytes are hashed and a Drive copy was read back, but the page is a JavaScript shell that shows only its title, and shells do not meet the confirmed-content test (precedent: docs/custody-status-2026-07-02.md)."
+}

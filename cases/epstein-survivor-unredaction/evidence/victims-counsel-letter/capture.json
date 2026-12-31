@@ -1,0 +1,15 @@
+{
+  "item_id": "victims-counsel-letter",
+  "title": "Letter of victims' counsel to the court, 1 February 2026, and the court's order of 3 February",
+  "grade": "P1 (court filing); counsel's account",
+  "track": "A",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.849.0.pdf"
+  ],
+  "sha256_transcript": "b4ce7a2dcc02b7e1e49fd61ee1a4163b167ff755edd4145d6eabbd4575cda397",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 7 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

@@ -1,0 +1,18 @@
+{
+  "item_id": "sworn-declarations-2026",
+  "title": "Sworn declarations of the three dismissed researchers, November 2026",
+  "grade": "P1 as court filings; the content is sworn first-hand testimony, P2",
+  "track": "D",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.13.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.9.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.15.pdf"
+  ],
+  "sha256_transcript": "009cce4a9f1517a3244bd4cfbb4b4f3799c868f28f103f74c1067d489182712f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 28 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the full passage on the July pause was added, because Case 26 now uses it, and three passages on Cases 28's own facts. The originals did not change. Previous transcript hash: 394ee9c69739e5b58cf4c83bca2c76b038a37c081b1c0e02b952533e3e5ada81"
+}

@@ -1,0 +1,15 @@
+{
+  "item": "anthropic-electricity",
+  "captured_at": "2026-12-30",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "anthropic-elec.html": {
+      "source_url": "https://www.anthropic.com/news/covering-electricity-price-increases",
+      "description": "Anthropic, 11 February 2026",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "92ddca704c35359342119d4465ceebbf416052f5056c3f58e7d3cc9cafa0e565",
+      "bytes": 142383
+    }
+  }
+}

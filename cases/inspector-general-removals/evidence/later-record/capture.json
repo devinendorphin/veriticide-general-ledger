@@ -1,0 +1,19 @@
+{
+  "item_id": "later-record",
+  "title": "The 2024 comparison, the October 2025 removal, and watchdog output since",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "VERIFIED",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://www.everycrsreport.com/reports/IN12363.html",
+    "https://www.govexec.com/oversight/2025/10/trump-fires-another-inspector-general-raising-fears-about-oversight-independence/408950/",
+    "https://ourpublicservice.org/know-the-facts/resource-library/publications/trump-inspector-general-oig-conducting-less-oversight-staff-shrink",
+    "https://www.judiciary.senate.gov/press/rep/releases/grassley-durbin-seek-presidential-explanation-for-ig-dismissals",
+    "https://www.citizen.org/article/undoing-accountability/"
+  ],
+  "sha256_transcript": "f33807e81b0b75b48d0377b663b89ae5f5514bbdcff0971632a2c832e6bc80c4",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-30",
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"promote the evidence sets to verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: every file in the read-back copy opens as the named document, and the 13 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+}

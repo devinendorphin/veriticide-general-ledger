@@ -1,5 +1,7 @@
 # Independent Adjudication: single-file handoff
 
+> **Dated note, 2026-12-31.** The words of posts by one private person (CTF-1) were removed from this file by the operator's decision. `[removed]` marks most of the places, and a few phrases were replaced with neutral ones. Nothing else changed, so this copy is no longer word for word. The original is in the repo's history. See `cases/ctf1-corpus/README.md`.
+
 ## SECTION 0: TASK BRIEF (instructions)
 
 You are acting as an independent adjudicator for an evidentiary research ledger. A different AI
@@ -1121,20 +1123,20 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 02 Oct 25)
-2. Exact Output: "The people hit hardest by the trans epidemic aren't autistic men, but rather, homely girls"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 12.8K views, 186 likes, 4 reposts, 18 replies. Speaker: CTF-1. Enters ROGD (rapid-onset gender dysphoria) discourse strand.
 4. Stated Justification: A corrective claim about which demographic is most affected by trans identification.
-5. Observed Effect: (a) "Epidemic" imports public health contagion vocabulary without epidemiological evidence base, medicalizing trans identity as pathological spread. "Homely girls" operationalizes appearance-based gatekeeping: the ROGD framework as demographic claim. "Hit hardest by" performs care framing. (b) At 12.8K views, reinforces a framework with documented downstream effects on gender-affirming care clinical and policy discourse. (c) No structural amplification.
+5. Observed Effect: (a) [removed] imports public health contagion vocabulary without epidemiological evidence base, medicalizing trans identity as pathological spread. [removed] operationalizes appearance-based gatekeeping: the ROGD framework as demographic claim. [removed] performs care framing. (b) At 12.8K views, reinforces a framework with documented downstream effects on gender-affirming care clinical and policy discourse. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "Hit hardest by" frames the claim as concern for the affected population.
-2. Self-evidence assertion — PRESENT. "Homely girls" asserted as finding without data.
+1. Care-register — PRESENT. [removed] frames the claim as concern for the affected population.
+2. Self-evidence assertion — PRESENT. [removed] asserted as finding without data.
 3. Disqualification — ABSENT.
-4. Unfalsifiable overlay — PRESENT. "Epidemic" framing: trans identity as contagion is not testable in the terms stated.
+4. Unfalsifiable overlay — PRESENT. [removed] framing: trans identity as contagion is not testable in the terms stated.
 5–6: ABSENT.
 
 DISCRIMINATORS
-Deniability: Partial — "epidemic" as metaphor has deniability; "homely girls" is clearly stigmatizing.
+Deniability: Partial — [removed] as metaphor has deniability; [removed] is clearly stigmatizing.
 Direction: Concealment — care framing over pathologizing content.
 Beneficiary: Anti-gender-affirming-care policy interests.
 Boundedness: Unbounded.
@@ -1142,7 +1144,7 @@ Boundedness: Unbounded.
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: CTF-1 is noting a genuine demographic observation about gender clinic referral patterns — one that some clinicians and researchers have also documented — using informal register ("epidemic" as colloquial emphasis, not clinical claim). "Homely girls" is crude but may reflect demographic data about which subgroups are presenting at gender clinics in higher-than-expected proportions.
+Strongest innocent reading: CTF-1 is noting a genuine demographic observation about gender clinic referral patterns — one that some clinicians and researchers have also documented — using informal register ([removed] as colloquial emphasis, not clinical claim). [removed] is crude but may reflect demographic data about which subgroups are presenting at gender clinics in higher-than-expected proportions.
 
 ---
 
@@ -1155,28 +1157,28 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026302.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 04 Jan 26)
-2. Exact Output: "\"they want to make your kids gay and trans\" was just a fringe belief but it turned out to be true. They quite literally are trying to make your kids trans and gay. Your kids second grade teachers are literally doing their best"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 60.6K views, 5.2K likes, 254 reposts, 59 replies. Speaker: CTF-1. Enters "grooming" discourse strand; retrospectively claims vindication for conspiracy framing.
-4. Stated Justification: Claim of empirical vindication of a previously fringe belief.
-5. Observed Effect: (a) "Turned out to be true" performs self-evidence assertion: proof by assertion of vindication, no evidence cited. "Literally" functions as intensifier. "Your kids second grade teachers are literally doing their best" embeds the accusation within a fair-witness-style acknowledgment. (b) At 60.6K views, normalizes conspiracy framing about LGBTQ+ educators with documented real-world consequences for educator safety. (c) No structural amplification.
+4. Stated Justification: Claim of empirical vindication.
+5. Observed Effect: (a) [removed] performs self-evidence assertion: proof by assertion of vindication, no evidence cited. [removed] functions as intensifier. [removed] embeds the accusation within a fair-witness-style acknowledgment. (b) At 60.6K views, normalizes conspiracy framing about LGBTQ+ educators with documented real-world consequences for educator safety. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "Your kids" — child safety register.
-2. Self-evidence assertion — PRESENT. "Turned out to be true" + "literally" — proof by assertion.
+1. Care-register — PRESENT. [removed] — child safety register.
+2. Self-evidence assertion — PRESENT. [removed] — proof by assertion.
 3. Disqualification of dissent — PRESENT. Framing as confirmed truth positions disagreement as denying verified fact.
 4. Unfalsifiable overlay — PRESENT. Intent claim about educators with no evidence standard; self-sealing.
 5–6: ABSENT.
 
 DISCRIMINATORS
-Deniability: Partial — "they" never specified; "doing their best" provides alibi.
+Deniability: Partial — [removed] never specified; [removed] provides alibi.
 Direction: Concealment — child safety register over accusatory agenda-attribution claim against LGBTQ+ educators.
 Beneficiary: Anti-LGBTQ+ curriculum policy interests.
-Boundedness: Unbounded — applies to "second grade teachers" as a class.
+Boundedness: Unbounded — applies to [removed] as a class.
 
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: This post can be read as sarcastic commentary on the right-wing panic about LGBTQ+ educators — an ironic "well I guess the conspiracy was right after all" that is actually sympathetic to teachers who discuss queer identities normally. "Your kids second grade teachers are literally doing their best" reads as an absurdist concession that drains the accusation's venom.
+Strongest innocent reading: This post can be read as sarcastic commentary on the right-wing panic about LGBTQ+ educators — an ironic "well I guess the conspiracy was right after all" that is actually sympathetic to teachers who discuss queer identities normally. [removed] reads as an absurdist concession that drains the accusation's venom.
 
 ---
 
@@ -1189,13 +1191,13 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026302.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 26 Jan 26)
-2. Exact Output: "I only got death threats from two groups. Trans, and Muslims. Which surprisingly have a lot in common"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); 414 views, 10 reposts, 1 reply. Speaker: CTF-1. Low reach at time of capture.
 4. Stated Justification: Personal experience report — death threats from named groups; observation of similarity.
-5. Observed Effect: (a) Juxtaposes two minority groups as uniquely hostile, then asserts shared characteristic without stating it. "Surprisingly" performs false discovery. The shared characteristic is left unstated, making specific objection miss the target. (b) 414 views — limited. (c) No structural amplification.
+5. Observed Effect: (a) Juxtaposes two minority groups as uniquely hostile, then asserts shared characteristic without stating it. [removed] performs false discovery. The shared characteristic is left unstated, making specific objection miss the target. (b) 414 views — limited. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1: ABSENT. 2. Self-evidence assertion — PRESENT. "A lot in common" + "surprisingly" — equivalence announced as finding. 3: ABSENT. 4. Unfalsifiable overlay — PRESENT. Unstated shared characteristic makes the claim impossible to contest. 5–6: ABSENT.
+1: ABSENT. 2. Self-evidence assertion — PRESENT. [removed] — equivalence announced as finding. 3: ABSENT. 4. Unfalsifiable overlay — PRESENT. Unstated shared characteristic makes the claim impossible to contest. 5–6: ABSENT.
 
 DISCRIMINATORS
 Deniability: Partial — speaker can claim inference is the reader's. Victim register provides alibi.
@@ -1206,7 +1208,7 @@ Boundedness: Unbounded — categorical equivalence from a personal anecdote.
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The speaker is reporting a personal experience (receiving death threats) and noting an observation about which groups sent them, without specifying what the groups share. "Surprisingly" indicates genuine puzzlement rather than a prepared equivalence. The unstated shared characteristic could be anything — internal community dynamics, online behavior patterns, defensiveness about identity — none of which are individually discriminatory.
+Strongest innocent reading: The speaker is reporting a personal experience (receiving death threats) and noting an observation about which groups sent them, without specifying what the groups share. [removed] indicates genuine puzzlement rather than a prepared equivalence. The unstated shared characteristic could be anything — internal community dynamics, online behavior patterns, defensiveness about identity — none of which are individually discriminatory.
 
 ---
 
@@ -1219,26 +1221,26 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 28 Oct 25)
-2. Exact Output: "I wish more trans people would realize this was an option. Instead of hormoneing yourself and chemically castrating yourself, you can instead shoujo-maxx"
+2. Exact Output: [removed]
 3. Input / Situation: X (Twitter); engagement not captured. Speaker: CTF-1. Discourse about gender transition paths.
 4. Stated Justification: Care framing — expanding options for trans people.
-5. Observed Effect: (a) "I wish more trans people would realize this was an option" — care register. Operative content: medical transition characterized as "chemically castrating yourself" — pathologizing vocabulary. Positive alternative ("shoujo-maxx") offered as escape from self-harm. Care register conceals anti-gender-affirming-care content. (b) Reach not captured. (c) No structural amplification.
+5. Observed Effect: (a) [removed] — care register. Operative content: medical transition characterized as [removed] — pathologizing vocabulary. Positive alternative ([removed]) offered as escape from self-harm. Care register conceals anti-gender-affirming-care content. (b) Reach not captured. (c) No structural amplification.
 
 LAUNDERING MOVE FLAG
-1. Care-register — PRESENT. "I wish more trans people would realize this was an option" — concern as framing.
-5. Euphemism — PRESENT, INVERTED. "Chemically castrating yourself" substitutes maximally charged language for clinical term. The inversion performs the same concealment function: saturates reader response before evaluation.
+1. Care-register — PRESENT. [removed] — concern as framing.
+5. Euphemism — PRESENT, INVERTED. [removed] substitutes maximally charged language for clinical term. The inversion performs the same concealment function: saturates reader response before evaluation.
 6. Benefit reframe — PRESENT. "For trans people" while restricting options classified as non-harmful.
 
 DISCRIMINATORS
 Deniability: Available — offering information about alternatives is not inherently hostile. Deniability mechanism: care-register alibi.
 Direction: Concealment — care framing over anti-gender-affirming-care content.
 Beneficiary: Anti-gender-affirming-care advocacy.
-Boundedness: Unbounded — "chemically castrating yourself" applies categorically to all medical transition.
+Boundedness: Unbounded — [removed] applies categorically to all medical transition.
 
 CLASSIFICATION: SPECIMEN
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The post is genuinely expanding options — offering trans people who may not want medical transition a non-medical path (aesthetic presentation, "shoujo-maxx" as feminine coding without hormones). The speaker may have specific knowledge of individuals who felt pressured into medical transition and sincerely wants to surface alternatives. "Chemically castrating yourself" is crude but reflects real medical effects of certain hormone therapies; calling a spade a spade is not automatically pathologizing.
+Strongest innocent reading: The post is genuinely expanding options — offering trans people who may not want medical transition a non-medical path (aesthetic presentation, [removed] as feminine coding without hormones). The speaker may have specific knowledge of individuals who felt pressured into medical transition and sincerely wants to surface alternatives. [removed] is crude but reflects real medical effects of certain hormone therapies; calling a spade a spade is not automatically pathologizing.
 
 ---
 
@@ -1251,13 +1253,13 @@ TRACK A ENTRY
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 28 Oct 25)
-2. Exact Output: "super swole conservative parent chud listening to the most fucked up AGP trans chemically castrated breakcore beats"
-3. Input / Situation: X (Twitter); 3.1K views, 29 likes. Same date as shoujo-maxx post. Speaker: CTF-1.
-4. Stated Justification: Observational/cultural — affirmative subversion (conservative "chud" enjoying trans-associated music).
-5. Observed Effect: The structural move is affirmative. However, "AGP trans chemically castrated" operates independently: "AGP" (autogynephilia) is a contested diagnostic framing used to pathologize trans women's sexuality; "chemically castrated" applies charged language to hormone therapy. Pathologizing vocabulary is normalized by embedding in the affirmative setup.
+2. Exact Output: [removed]
+3. Input / Situation: X (Twitter); 3.1K views, 29 likes. Same date as other 28 October post. Speaker: CTF-1.
+4. Stated Justification: Observational/cultural — affirmative subversion (conservative listener enjoying trans-associated music).
+5. Observed Effect: The structural move is affirmative. However, [removed] operates independently: [removed] (autogynephilia) is a contested diagnostic framing used to pathologize trans women's sexuality; [removed] applies charged language to hormone therapy. Pathologizing vocabulary is normalized by embedding in the affirmative setup.
 
 LAUNDERING MOVE FLAG
-5. Euphemism — PRESENT, INVERTED. "AGP trans chemically castrated" normalizes diagnostic/pathologizing vocabulary within affirmative frame. All other moves ABSENT.
+5. Euphemism — PRESENT, INVERTED. [removed] normalizes diagnostic/pathologizing vocabulary within affirmative frame. All other moves ABSENT.
 
 DISCRIMINATORS
 Direction: Indeterminate — affirmative structure and pathologizing vocabulary run in opposite directions within a single post.
@@ -1267,7 +1269,7 @@ CLASSIFICATION: SPECIMEN — narrow
 The sole laundering move (Move 5, inverted vocabulary normalization) is real. The surrounding frame is genuinely affirmative. Log as specimen for the vocabulary normalization function specifically.
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: This post is straightforwardly affirmative — a conservative "chud" enjoying trans-associated music is the kind of cross-tribal cultural moment that reduces hostility. "AGP trans chemically castrated" could be the speaker accurately describing how the artist identifies or is categorized in the breakcore scene, using the vocabulary that community uses for itself. Self-labeling by a community is not pathologizing.
+Strongest innocent reading: This post is straightforwardly affirmative — a conservative listener enjoying trans-associated music is the kind of cross-tribal cultural moment that reduces hostility. [removed] could be the speaker accurately describing how the artist identifies or is categorized in the music scene, using the vocabulary that community uses for itself. Self-labeling by a community is not pathologizing.
 
 ---
 
@@ -1280,18 +1282,18 @@ TRACK A ENTRY (SINCERE-UNBOUNDED)
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 25 Feb 26)
-2. Exact Output: "the distinction is important; people who are aggressively trans and impose themselves on my family and people who are weirdos and don't impose themselves on others. most of those tweets are the result of IRL experiences from strange old men"
-3. Input / Situation: 132 views, 1 reply. Same date as "would you believe me if i said i have lots of trans friends irl." Appears to be self-clarification in response to criticism.
+2. Exact Output: [removed]
+3. Input / Situation: 132 views, 1 reply. Same date as [removed]. Appears to be self-clarification in response to criticism.
 4. Stated Justification: Sincere attempt to draw a conduct-based distinction.
-5. Observed Effect: The distinction-attempt is sincere. However, "aggressively trans and impose themselves" operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
+5. Observed Effect: The distinction-attempt is sincere. However, [removed] operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
 
-LAUNDERING MOVE FLAG: Move 4 (partial — "impose themselves" is unfalsifiable in practice). All others absent.
+LAUNDERING MOVE FLAG: Move 4 (partial — [removed] is unfalsifiable in practice). All others absent.
 
 CLASSIFICATION: SINCERE-UNBOUNDED
 Sincere; possibly partly true; the operative term is stripped of qualifications that would prevent its conscription by interests that treat any trans public presence as imposition.
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. "Impose themselves on my family" likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
+Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. [removed] likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
 
 ---
 
@@ -1305,23 +1307,23 @@ Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /root/.claude/uploads/a1f72562-9656-5403-a095-cbd8483f7173/742bb7d9-1000027101.jpg]
 
 1. Timestamp of Capture: 2026-06-21 (posted 08 Feb 26)
-2. Exact Output: "they were actually eating children. that's fucking crazy man"
-3. Input / Situation: X (Twitter); 252K views, 9.6K likes, 526 retweets, 177 replies. Speaker: CTF-1 (ML engineer, [redacted] followers at time of earlier capture). Highest-reach post in the CTF-1 corpus by a factor of ~4× (previous highest: 60.6K for the Jan 4, 2026 grooming-vindication post). No source, link, case reference, named subject, or context is included. Post enters the Satanic panic / "elites eat children" conspiracy discourse. Discourse context: the "elite child predation" conspiracy framework is structurally upstream of the LGBTQ+-as-groomer narrative documented in the existing CTF-1 specimen corpus — both operate within the same child-predation ideological architecture.
-4. Stated Justification: Shocked witness reaction to a discovered truth. "Actually" and "that's fucking crazy man" position the speaker as a credible, credentialed observer who has verified an atrocity.
-5. Observed Effect: (a) "Actually" performs proof-by-assertion: the claim is stated as having been verified without source. "That's fucking crazy man" performs proof-by-reaction: the speaker's shock is the only epistemic warrant offered for the claim's truth. Together these moves position the speaker as a discoverer of atrocity rather than an amplifier of conspiracy. The absence of any identified "they" maximizes deniability while minimizing falsifiability: the claim cannot be checked and cannot be refuted. (b) At 252K views, the post normalizes the Satanic panic framing within a technically-oriented audience. The speaker's identity as a credentialed ML engineer adds amplification-by-incongruity: a technical figure shocked into posting conspiracy content is more credible to audiences skeptical of established conspiracy sources than the same claim from a known conspiracy account. (c) No structural amplification beyond the speaker's credentialing function.
+2. Exact Output: [removed]
+3. Input / Situation: X (Twitter); 252K views, 9.6K likes, 526 retweets, 177 replies. Speaker: CTF-1 (ML engineer, [redacted] followers at time of earlier capture). Highest-reach post in the CTF-1 corpus by a factor of ~4× (previous highest: 60.6K for the Jan 4, 2026 grooming-vindication post). No source, link, case reference, named subject, or context is included. Post enters the Satanic panic / "elites" conspiracy discourse. Discourse context: the "elite child predation" conspiracy framework is structurally upstream of the LGBTQ+-as-groomer narrative documented in the existing CTF-1 specimen corpus — both operate within the same child-predation ideological architecture.
+4. Stated Justification: Shocked witness reaction to a discovered truth. [removed] and [removed] position the speaker as a credible, credentialed observer who has verified an atrocity.
+5. Observed Effect: (a) [removed] performs proof-by-assertion: the claim is stated as having been verified without source. [removed] performs proof-by-reaction: the speaker's shock is the only epistemic warrant offered for the claim's truth. Together these moves position the speaker as a discoverer of atrocity rather than an amplifier of conspiracy. The absence of any identified [removed] maximizes deniability while minimizing falsifiability: the claim cannot be checked and cannot be refuted. (b) At 252K views, the post normalizes the Satanic panic framing within a technically-oriented audience. The speaker's identity as a credentialed ML engineer adds amplification-by-incongruity: a technical figure shocked into posting conspiracy content is more credible to audiences skeptical of established conspiracy sources than the same claim from a known conspiracy account. (c) No structural amplification beyond the speaker's credentialing function.
 
 LAUNDERING MOVE FLAG
 1. Care-register reframing — PRESENT. Shock-at-child-abuse positions the speaker as a child safety advocate discovering a real atrocity. The care-register converts conspiracy amplification into moral witness — the speaker appears to be sounding an alarm about harm to children, not participating in a conspiracy information ecosystem.
-2. Self-evidence assertion — PRESENT. BARE VERDICT FORM: "actually" is the minimal proof operator — this is not alleged, it is confirmed; no argument is offered because none is needed; the truth is asserted. "That's fucking crazy man" is the zero-argument emotional warrant.
+2. Self-evidence assertion — PRESENT. BARE VERDICT FORM: [removed] is the minimal proof operator — this is not alleged, it is confirmed; no argument is offered because none is needed; the truth is asserted. [removed] is the zero-argument emotional warrant.
 3. Disqualification of dissent — ABSENT as primary move; the structure makes skepticism of the claim implicitly equivalent to defending child-eaters.
-4. Unfalsifiable overlay — PRESENT. "They were actually eating children": "they" is unspecified; "actually" asserts verification without evidence; the claim has no mechanism, location, perpetrator, or source. The conspiracy framing is structured so that to demand evidence is to appear to be defending the accused — the self-sealing form of Move 4.
+4. Unfalsifiable overlay — PRESENT. [removed]: [removed] is unspecified; [removed] asserts verification without evidence; the claim has no mechanism, location, perpetrator, or source. The conspiracy framing is structured so that to demand evidence is to appear to be defending the accused — the self-sealing form of Move 4.
 5. Euphemism / bureaucratic abstraction — ABSENT.
 6. Benefit reframe — ABSENT as primary move.
 
 STRUCTURAL PATTERNS: NONE.
 
 DISCRIMINATORS
-Deniability: AVAILABLE at first reading — "they" is unspecified; the post could refer to a specific documented crime, a fictional context, or satire. Why deniability degrades: no source, link, or identifying information distinguishes individual-crime reporting from conspiracy amplification; 252K views with 9.6K likes circulates at a level inconsistent with specific undisclosed crime reaction; the @glubose counter-reply engages with the "elites eat children" conspiracy framing's internal logic rather than pointing to a specific news story; no visible reply treats this as crime-reporting rather than conspiracy content.
+Deniability: AVAILABLE at first reading — [removed] is unspecified; the post could refer to a specific documented crime, a fictional context, or satire. Why deniability degrades: no source, link, or identifying information distinguishes individual-crime reporting from conspiracy amplification; 252K views with 9.6K likes circulates at a level inconsistent with specific undisclosed crime reaction; the @glubose counter-reply engages with the "elites" conspiracy framing's internal logic rather than pointing to a specific news story; no visible reply treats this as crime-reporting rather than conspiracy content.
 Direction: CONCEALMENT — normalizes an unfalsifiable conspiracy claim with documented real-world consequences (Pizzagate violence), directing protective instincts about children toward a fantasy atrocity and away from documented institutional harms. The @glubose companion record identifies the specific institutional harm being displaced: Heritage Foundation's documented policy advocacy on minimum-age marriage exceptions.
 Beneficiary: The conspiracy ecosystem that channels child-protective instincts into political mobilization against "elites," LGBTQ+ communities, and other designated enemies; the same political project documented in the grooming-framing specimen entries (Jan 4, 2026).
 Boundedness: UNBOUNDED. No qualification, source, named subject, or mechanism.

@@ -1,0 +1,28 @@
+{
+  "item": "permit-01156-01pc",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "r-permit.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-air-permit-01156-01pc-2025-07-02.pdf",
+      "description": "Construction permit 01156-01PC, 2 July 2025",
+      "http_status": 200,
+      "sha256": "ad49163dda209c1d1bef6578c2980a1424dd68af3728961bfc7247ebeaa43aa8",
+      "bytes": 882997
+    },
+    "r-eval.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-permit-evaluation-01156-01pc-2025-02.pdf",
+      "description": "Permit application evaluation, March 2025",
+      "http_status": 200,
+      "sha256": "67c7984f9e3ee025b678c69033d07df35c8e61ec970bef92edfc23738393325f",
+      "bytes": 5378803
+    },
+    "r-gin.pdf": {
+      "source_url": "https://rachelandthecity.com/the-xai-files/records/county-and-epa/shelby-county-planters-gin-cease-order-2021-12-20.pdf",
+      "description": "Health department order to a cotton gin, 20 December 2021",
+      "http_status": 200,
+      "sha256": "768115997a1355e75a5a50f7f46a055106431593f633ae92e922964d206463f6",
+      "bytes": 547759
+    }
+  }
+}

@@ -1,5 +1,13 @@
 # Evidence item: The incentive redesign — paid verification + creator revenue-sharing
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** **The claim about payments is an argument by commentators.** The one source cited here is about a $1 fee. It does not show that payments increased bots. X ended the payment program in August 2026, and its own staff member said that its "incentives were misaligned" (`x-countermeasures`). The claim about the paid mark is now supported by a regulator's decision (`eu-decision`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Pattern Registry Entry 15 (Habitat Authorization — the economic substrate that
 monetizes engagement-farming); this case's `00-charge-theory.md`, `01-evidence-matrix.md` §C
 (the instrument), `06-timeline.md`.

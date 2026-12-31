@@ -1,0 +1,21 @@
+{
+  "item": "acting-administrator",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "american-oversight-v-doge-complaint.pdf": {
+      "source_url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/159475.pdf",
+      "description": "American Oversight v. U.S. Department of Government Efficiency, No. 25-1251 (D.D.C.), complaint, 23 April 2025",
+      "http_status": 200,
+      "sha256": "00ba5a102a902fab96ba4a092108763fb09979d6b85f84f9f512a831c76f136b",
+      "bytes": 475280
+    },
+    "gao-26-108403.html": {
+      "source_url": "https://files.gao.gov/reports/GAO-26-108403/index.html",
+      "description": "GAO-26-108403, on DOGE personnel, 2026",
+      "http_status": 200,
+      "sha256": "4ffc9f98f70e61ab820a4f62b77d5e1980d54546f8a48786b161091c2a88d5e0",
+      "bytes": 335765
+    }
+  }
+}

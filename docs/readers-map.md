@@ -19,17 +19,22 @@ files it points to. It adds no new claim.*
   `docs/custody-status-2026-07-02.md`; per-case counts are in the README's case tables.
 - **Bands and custody are separate axes.** A case's band grades what it rests on (mortality modeling
   and statute; documented structure; interpretation), not its custody. Two of the three Band-1 cases
-  (DOGE, redistricting) hold no `VERIFIED` items as of 2026-10-05.
+  (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds seven and redistricting nine.
+  **A `VERIFIED` item can still have been misread.** The mark covers the saved copy only.
+
+**Rechecked on 2026-12-31:** ten of the eleven older packets were corrected or rebuilt against their sources. CTF-1 is now one page of correction, with no charge, and the prediction-markets charge is withdrawn; an open question replaces it. The Flock and Primary (Objection.ai) cases were rebuilt the same day after an outside read. After the same read, the fossil fuel case no longer charges Tier 4, and the AI training case no longer charges Tier 2. The same read led to corrections in the four cases on AI safety promises: no tier is charged in the ones on OpenAI's commitments and on Anthropic's silent safeguards. The last four cases, on AI break-ins and safety staff, were corrected the same way and charge no tier either. A last read covered the whole set, and every packet but CTF-1 was corrected again. 23 of the 28 are live cases; the README names the other five. Read each case's README for what changed.
+
+**New on 2026-12-30:** 17 first-version packets, listed with their bands in the README. `cases/TRIAGE-2026-12-30.md` says what was left uncut and why.
 
 ## If you are a journalist
 
 1. Start with a **Band-1** case: `cases/doge-usaid-pepfar/`, `cases/election-redistricting/`, or
-   `cases/xai-boxtown-turbines/`. Of these, only Boxtown currently holds `VERIFIED` items; check the
+   `cases/xai-boxtown-turbines/`. All three hold some `VERIFIED` items and some that are not; check the
    custody state of anything you intend to cite (step 3).
 2. Read its `00-charge-theory.md` (one page), then `01-evidence-matrix.md` and `02-source-bundle.md`.
 3. **Verify before you cite:** `evidence/custody-index.md` + `evidence/custody-receipt.md` give the
    per-item sha256 and Internet-Archive URLs. Custody receipts exist for DOGE, Rubio, Boxtown,
-   X bot-swarm, and Palantir only; redistricting, Epstein, and CTF-1 have none. Cite only what an
+   X bot-swarm, and Palantir. Redistricting, Epstein and CTF-1 have them only for what was added on 2026-12-31. Cite only what an
    item's custody state supports — a `LOCATOR-VERIFIED` item is a locator, not a held original, and a
    `HASHED-PENDING-BACKUP` item has no second custodian.
 4. Read `03-adversarial-check.md` (the story's own strongest rebuttals) before publishing.

@@ -76,7 +76,7 @@ That is false. **Every rung is evidence-bearing.** Every rung can be shown. What
 
 **Nearest lever — and the most mature on the whole ladder:** copyright and fair-use lawsuits. Real courts are already deciding and settling cases about tools built from taken work, right now. This rung is not theory. It is being litigated.
 
-**Named example:** an AI trained on the writing of authors and artists who never agreed and were never paid, then sold to businesses to replace those same authors and artists — while the company frames the training as inevitable progress and the model's outputs as neutral, expert, objective.
+**Named example:** an AI trained on the writing of authors and artists who never agreed and were never paid, then sold to businesses to replace those same authors and artists — while the company frames the training as inevitable progress and the model's outputs as neutral, expert, objective. *(Dated note, 2026-12-31: this is an example of the kind. The case file on pirated books, `cases/ai-training-conscription/`, does not claim this rung. The taking is shown there. Use against the same authors is not.)*
 
 ---
 
@@ -98,8 +98,8 @@ A "subgraph" is just a defined slice of a larger population — a nameable group
 
 **Named examples:**
 - **The USAID / PEPFAR cuts.** Life-saving AIDS medicine and children's emergency food cut off, sold to the public as fighting "waste and fraud," while named children died. (Built as a case file.)
-- **The Boxtown turbines.** Unpermitted gas turbines run next to a community already carrying heavy pollution. (Built as a case file.)
-- **Redistricting.** Voting maps drawn to erase a group's voting power, with the intent hidden behind claimed ignorance. (Built as a case file.)
+- **The Boxtown turbines.** Gas turbines run without a permit near a community already carrying heavy pollution. (Built as a case file. *Dated note, 2026-12-31: the case no longer claims this rung. The missing permit is shown. Harm from these turbines is not.*)
+- **Redistricting.** Voting maps drawn to erase a group's voting power, with the intent hidden behind claimed ignorance. (Built as a case file. *Dated note, 2026-12-31: the case no longer claims this rung. It now rests on what North Carolina's leaders told a federal court in 2017.*)
 - **The drug war** stands as the mature, decades-old template for this whole rung: a group acted on through a stand-in (a substance), the harm sold as care and public safety.
 
 ---
@@ -115,6 +115,8 @@ This is the rung the whole project is named after.
 **The harm:** you deploy a tool that defeats that shared eyesight. It does two things. It pumps out reasonable-sounding excuses faster than anyone can form a clear picture of the whole. And it makes the testimony of people who *do* name the pattern sound crazy, sick, or conspiratorial.
 
 **The key idea — this attacks the correction machinery itself.** A normal lie plants one false belief. This attacks the *ability to catch lies at all.* It destroys the conditions under which a false belief could be met, weighed, and corrected. That is why it is "unforgivable" in a structural sense: once a society's shared eyesight is corrupted at scale, the society can no longer see the harm well enough to halt it. It is charged on the *pattern*, never on one instance — because the excuses are designed to each look fine on their own.
+
+**The form most case files use.** Many cases are about one part of this: an act against the person or body that could have caught the harm. The files call it the *correction-environment form*. It has a written test, used the same way for governments and companies: `docs/tier4-correction-environment-test-2026-12-31.md`.
 
 **The disguise — a fixed set of moves.** There are thirteen: definitional quarantine, category-error, dilution, specificity demand, reverse-symmetry, medicalization, concern-trolling, empirical hostage, tone tax, historicism, proceduralism, meta-doubt, and exhaustive confession. You do not need the jargon. They all share one property: **none of them argues that the claim is false. Every one of them argues that you have no standing to say it.** They go after the speaker, not the point. And the more machinery it takes, the bigger the lie underneath.
 
@@ -140,7 +142,7 @@ This is the rung the whole project is named after.
 
 **How it is proven:** by a verified pattern of conduct plus the salvation-talk that runs alongside it. The conduct is documented — retired coal capacity restarted to power AI data centers; coal-plant retirements postponed — and paired with the "we are saving the planet" outputs. The honest boundary is carried on the record: data centers are still a modest share of total emissions, so the charge is precisely the *directional reversal at the moment the curve was bending down* — not the raw share.
 
-**Nearest levers — real ones:** utility rate cases, Clean-Air-Act permits (the Boxtown appeal *is* one), federal energy dockets that can and do say no, and the live movement to make ecocide a crime. Not theory. Permitted, litigated, and being written into law.
+**Nearest levers — real ones:** utility rate cases, Clean-Air-Act permits (the Boxtown appeal was one, until a county board dismissed it as moot in December 2025), federal energy dockets that can and do say no, and the live movement to make ecocide a crime. Not theory. Permitted, litigated, and being written into law.
 
 **Named examples (mostly not yet built into cases):**
 - **Coal for compute.** Retired or retiring coal plants kept alive or restarted to feed AI data-center demand, narrated as compatible with — even good for — the climate.
