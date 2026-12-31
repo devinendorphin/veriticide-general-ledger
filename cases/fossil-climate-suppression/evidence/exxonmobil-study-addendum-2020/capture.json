@@ -1,0 +1,14 @@
+{
+  "item_id": "exxonmobil-study-addendum-2020",
+  "title": "Addendum to the 2017 study of ExxonMobil's climate communications, 2020",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5",
+    "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5/pdf"
+  ],
+  "sha256_transcript": "36fe61097516dc7c33a879eb4555ba31330e72ed4755567a83e557136a40b7db",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -6,6 +6,8 @@
 
 Summary judgment order. <https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0_1.pdf>
 
+- Books3, in the first Llama's data: "With the exception of Books3, none of the sources contained any copyrighted material at issue in this case."
+- on the safeguards against repeating books, p. 12: "appear to have been successful"
 - escalation: "after failing to acquire licenses and following escalation to CEO Mark Zuckerberg, Meta decided to just use the works acquired from LibGen as training data"
 - limits: "this ruling does not stand for the proposition that Meta's use of copyrighted materials to train its language models is lawful"
 - budget, p. 10: "discussed spending up to $100 million on"

@@ -22,5 +22,7 @@ May 2024. <https://blogs.microsoft.com/on-the-issues/2024/05/15/microsoft-enviro
 2026. <https://blogs.microsoft.com/on-the-issues/?p=67696>
 
 - fiscal 2025: "Our total emissions (Scopes 1, 2, and 3) increased 25% year over year, driven primarily by the expansion of our datacenter infrastructure"
+- counter: on the rise: "Growth-related emissions pressure was expected."
+- where it is: "Scope 3 remains the largest share of our footprint overall"
 - the pathway: "focused on outcomes rather than attached to any single pathway"
 - counter: the goal stands: "It does not mean we are lowering our ambition."

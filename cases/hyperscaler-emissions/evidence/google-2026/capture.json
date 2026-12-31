@@ -10,9 +10,10 @@
     "https://sustainability.google/google-2026-environmental-report/",
     "https://trellis.net/article/googles-ai-expansion-weighs-heavily-on-climate-goals/"
   ],
-  "sha256_transcript": "aafdcceda7c5c1f95a53ad41a096d748c7c3ddf32c62794a97c0db327206d3a8",
+  "sha256_transcript": "a1922d5b096e9be342293d20e15248997cd9c345bb9d84bff9fae160f9cd98fc",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 5 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: the supply-chain rise is marked as standing in the same post. The originals did not change. Previous transcript hash: aafdcceda7c5c1f95a53ad41a096d748c7c3ddf32c62794a97c0db327206d3a8"
 }

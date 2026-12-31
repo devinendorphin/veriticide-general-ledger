@@ -8,7 +8,13 @@
 
 **"Our own report says the gap has widened."** Conceded, for Google.
 
-**"The deal was signed after the year the report covers."** Conceded, for Microsoft.
+**"The gas plant is not built, and the deal was signed after the year the report covers."** Conceded.
+
+**"Nothing is due until 2030."** Conceded.
+
+**"In 2024 we were speaking of indirect emissions, not of the whole goal."** Conceded.
+
+**"The 34 million is labeled as an estimate, and the rise is stated beside it."** Conceded.
 
 **"The figures and the goal are both still published. Anyone can compare them."** Conceded.
 
@@ -22,13 +28,23 @@
 
 **"Shareholders voted it down."** Conceded.
 
-**"A forecast would be speculative."** Microsoft's board is reported to have said this. It charted a 2030 target against its emissions in 2025, and said where it stood in 2024. The request is for that again, with a plan.
+**"A forecast would be speculative."** Both boards said something like this. It is a fair reason for giving a range and not a single number. It does not explain why a marker for 2030 was taken off the emissions chart, since a target is not a forecast.
+
+**"We report progress elsewhere."** Microsoft names CDP and its near-term science-based target. Those filings were not read for this packet, so this may answer part of it.
 
 ## What survives
 
-A promise to cut by about half by 2030, a rise of more than half by 2025, and no statement found of whether the promise will be kept. For Microsoft, there was such a statement in 2024, and it has not been repeated.
+A goal to cut by about half by 2030, a rise of more than half by 2025, and no expected result found. For Microsoft, an explicit assessment of the largest part of its goal, given once in 2024 and not repeated.
 
-**Weakest joint:** the promise has not come due. Nothing is broken until 2030. The second weakest is that act 3 rests on what is absent from a report, and a redesigned report drops many things.
+**Weakest joint:** act 3 rests on what is absent from a report, and a redesigned report drops many things.
+
+## After notice
+
+| Company | What it was asked | What it did |
+|---|---|---|
+| Microsoft | Shareholders asked for more on how it will manage its commitments | The board opposed it and said that enough is disclosed. The proposal lost, with 21.66% |
+| Alphabet | Shareholders asked how it will meet its commitments | The same. The proposal lost, with about 7% |
+| Microsoft | A reporter asked about progress toward the hourly goal | No answer on progress, by the reporter's account |
 
 ## Symmetry table
 

@@ -1,0 +1,14 @@
+{
+  "item_id": "unfiled-discovery-rules",
+  "title": "What the law says about discovery that was never filed in court",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://static.case.law/f3d/585/cases/1061-01.json",
+    "https://www.law.cornell.edu/rules/frcp/rule_26"
+  ],
+  "sha256_transcript": "4464a292b383cf0f26547c9e47f2a2e75dd2a890dbb4ce9b963466c156647c95",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

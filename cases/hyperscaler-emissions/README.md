@@ -1,49 +1,53 @@
-# CASE FILE: GOOGLE AND MICROSOFT / 2030 CLIMATE PLEDGES AND THE AI BUILDOUT
+# CASE FILE: GOOGLE AND MICROSOFT / WHERE THE 2030 CLIMATE GOALS STAND
 
 *A cold extract from the Veriticide Master Ledger (Cluster 9, Section B; TB-011).*
 
 > **Stake declared.** Drafted by a Claude model. Anthropic runs on data centers of this kind, including Google's and Microsoft's, and is part of the demand. Its disclosures are weaker than theirs, as `03` shows.
 
+**Read this first.** Two different things are easy to run together. One is a promise that has not been kept. The other is a fact that has been hidden. **Neither is shown here.** The goals fall due in 2030, and both companies print the rise in their emissions. This is a case about what readers are told of the distance between the two.
+
 ## What happened
 
-**The promises, 2020 to 2022.** Microsoft: "By 2030 Microsoft will be carbon negative", with emissions cut "by more than half by 2030", supply chain included. Google: net zero by 2030, with a 50% cut from 2019, and carbon-free energy everywhere at all hours.
+**The goals. They are not the same.**
 
-**The numbers, from the companies' own reports.**
+- **Microsoft, 2020:** "By 2030 Microsoft will be carbon negative", with emissions cut "by more than half by 2030", supply chain included.
+- **Google, 2020 to 2022:** net zero by 2030, with a 50% cut from 2019, and carbon-free energy everywhere at all hours. It called these aims "intentionally aspirational".
+
+**The numbers, by each company's own measure.**
 
 | | At the start | Fiscal or calendar 2025 | Change |
 |---|---|---|---|
-| Microsoft, total | 12.9 million tons (2020) | 20.3 million | **about +58%** |
-| Google, total | 2019 | 14.5 million | **+81%** |
+| Microsoft, total, by the method it manages to | 12.9 million tons (2020) | 20.3 million | **about +58%** |
+| Google, "ambition-based" total, which leaves some supply-chain activities out | 2019 | 14.5 million | **+81%** |
 | Google, its own operations and electricity | 2019 | 2.9 million | **+240%** |
 
 **What Microsoft has told readers, year by year.**
 
-- **2024.** Its report named two areas "where we’re not yet on track". One was its supply-chain emissions, which are most of its total.
-- **2025.** The sentence was gone. A chart set each year's emissions beside a bar for the 2030 target.
-- **2026.** The biggest one-year rise in the series. The emissions chart no longer has a 2030 bar. Two waste charts in the same report still mark their targets, and Microsoft is below one of them. The foreword instead compares 20 million tons with a modeled 34 million, what emissions "may have been" without some of Microsoft's efforts. The one-page summary lists four achievements under "Carbon" and does not mention the rise.
-- **The hourly goal.** The 2024 and 2025 reports promised zero-carbon power "100% of the time" by 2030. A word search of the 2026 report finds no such goal. In May 2026, Bloomberg had reported that Microsoft was thinking of delaying or dropping it.
+- **2024.** Its report named two areas "where we’re not yet on track". One was "Reducing our Scope 3, or indirect, emissions", which are most of its total. It said that it was on track in four other areas.
+- **2025.** That sentence was gone. A chart set each year's emissions beside a bar for the 2030 target.
+- **2026.** The emissions chart has no 2030 bar. Two waste charts in the same report still mark their targets. The foreword gives the year's 25% rise, and part of the reason: Microsoft had stopped using a weak kind of energy certificate. It also compares 20 million tons with a modeled 34 million, labeled "Estimated emissions without select interventions".
+- **The hourly goal.** The 2024 and 2025 reports promised zero-carbon power "100% of the time" by 2030. A word search of the 2026 report finds no such goal.
 
-**What each did in 2026.**
+**What shareholders asked, and what the boards answered.** Trillium Asset Management asked both companies how they would meet their goals. Among the items it suggested was each company's "anticipated" path of emissions. Both boards advised a vote against.
 
-- **Microsoft signed for gas.** In June it agreed to buy power for 20 years from a new 2.67-gigawatt gas plant in West Texas. Lawmakers who oppose the plant say that it could emit "more than 12 million metric tons" a year, close to Microsoft's whole 2020 total. The climate report, out the next month, does not mention it. Texas approved the air permits on 16 December. The plant is not built.
-- **Google may do the same.** A 933-megawatt gas plant is planned at a Texas campus built for Google. Google says it has not signed for its power.
-- **Shareholders asked for a plan, and both boards opposed it.** Alphabet's proposal got about 7% in June. By the proposer's count it got 19.6% without the insiders' votes. Microsoft's got 21.7% on 8 December.
+- **Microsoft** said that a report on "speculative future outcomes" would add little, and that its disclosures already cover "progress toward our environmental targets". The proposal got 21.66% on 8 December.
+- **Alphabet** said that its "existing environmental reporting" was detailed, and that uncertainty affects "the precision of our forecasting". The proposal got about 7% in June.
+
+**New gas power is a separate, later matter.** In June 2026 Microsoft agreed to buy power for 20 years from a gas plant in West Texas that is not yet built. None of that is in the totals above. Google says that it has not signed for power from a gas plant planned at a campus built for it. Neither fact is evidence about the emissions already reported.
 
 ## The charge
 
-**Each company promised to cut its emissions by about half by 2030. Each has raised them by more than half and still restates the goal. Neither says whether it will be met. When shareholders asked how it would be managed, both boards said no.**
+**Both companies report emissions well above their baselines while keeping their 2030 commitments. Microsoft has stopped giving an explicit assessment of its progress on indirect emissions, and has taken the 2030 marker off its emissions chart. Neither 2026 report was found to say what the company expects its emissions to be in 2030. The public record does not establish whether either company's internal projections support its goal.**
 
-**Microsoft has a further charge: it used to say.** In 2024 it told readers that it was off track on its supply chain. As the gap grew, that statement, the target bar and the hourly goal left its report.
+**No tier is charged. Tier 4 is declined.** Both publish the figures that make the case.
 
-**Tier 4 is declined.** Both publish the figures that make the case. **Tier 1 is not charged.** This is an accountability case, bounded.
-
-Not charged: that the figures are false, that either company hid the rise, that Microsoft removed those items in order to mislead, that Google has contracted for the Texas plant, or that either is lying about its goals.
+Not charged: that a promise has been broken, that the figures are false, that either company hid the rise, that either has decided or concluded that it will miss its goal, that Microsoft removed those items in order to mislead, that a comparison with a modeled number is a false saving, or that Google has contracted for the Texas plant.
 
 ## The cold extracts
 
 | # | Extract | File |
 |---|---|---|
-| 00 | Charge theory + Forum-Now | `00-charge-theory.md` |
+| 00 | Charge theory, intent, Forum-Now | `00-charge-theory.md` |
 | 01 | Evidence matrix | `01-evidence-matrix.md` |
 | 02 | Graded source bundle | `02-source-bundle.md` |
 | 03 | Adversarial check, symmetry, countermeasures | `03-adversarial-check.md` |
@@ -61,6 +65,8 @@ Not charged: that the figures are false, that either company hid the rise, that 
 
 *v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
 
-*v0.2, 2026-12-30. The full reports were captured and the packet now rests on them. v0.1's main act was tested against Google's 2020 announcement and removed. The rise since the pledges is stated from the companies' own tables.*
+*v0.2, 2026-12-30. The full reports were captured and the packet now rests on them. v0.1's main act was tested against Google's 2020 announcement and removed.*
 
-*v0.3, 2026-12-31 (UTC). Microsoft's full 2024 and 2025 reports were read against its 2026 report, and what dropped out is now charged. Added: the two shareholder votes, the gas contract and Google's 240% operational rise. v0.2 missed all of them, and the 240% was in a report it already held.*
+*v0.3, 2026-12-31 (UTC). Microsoft's full 2024 and 2025 reports were read against its 2026 report. Added: the two shareholder votes, the gas contract and Google's 240% operational rise.*
+
+*v0.4, 2026-12-31. Corrected after an outside read (`docs/external-review-2026-12-31-all-cases-round-5.md`), with each point checked against its source. **Withdrawn:** "it used to say", as an answer about the whole goal: the 2024 statement was about indirect emissions only. "A rise shown as a saving": the label says that the number is an estimate. "When shareholders asked how it would be managed, both boards said no": they opposed a particular report. The gas contract as part of the record of emissions. **Corrected:** the Texas date, which falls on a Sunday and rolls to Monday, 11 January 2027. Act 6 had left out that Google's post gives its 25% supply-chain rise. **Added:** both companies' own proxy statements, and a table of intent.*

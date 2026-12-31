@@ -1,0 +1,28 @@
+{
+  "item": "proxy-statements-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "ms-proxy-2026.docx": {
+      "source_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/2026_ProxyStatement.docx",
+      "description": "Microsoft, 2026 proxy statement, Word version from its investor site",
+      "http_status": 200,
+      "sha256": "7773e7e23802ff2515083de0afa4bd1984a82f12d0d09868db042e808fea0492",
+      "bytes": 3455754
+    },
+    "alphabet-proxy-2026.pdf": {
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_downloads/2026/GOOG_PXY_2026_WO27_WKV_WR-IR.pdf",
+      "description": "Alphabet, 2026 proxy statement",
+      "http_status": 200,
+      "sha256": "15593c0a260f39246097bf34bbb33211ff06754db7baade1f8e2ee704c6839d4",
+      "bytes": 7070267
+    },
+    "ms-voting-results-2026.html": {
+      "source_url": "https://www.microsoft.com/en-us/investor/corporate-governance/votingresults",
+      "description": "Microsoft, voting results, meeting of 8 December 2026",
+      "http_status": 200,
+      "sha256": "d2638e895ff0e33035fac26198a7bbe2d1736f1825bb86e31b13d6a4ec4ae780",
+      "bytes": 187070
+    }
+  }
+}

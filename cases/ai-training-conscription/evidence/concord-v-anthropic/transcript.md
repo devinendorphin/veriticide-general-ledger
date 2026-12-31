@@ -2,7 +2,7 @@
 
 *Transcript of the passages relied on. Captured 2026-12-30. The originals are held outside this public repo; `original/manifest.json` has their addresses, hashes and sizes.*
 
-N.D. Cal. No. 5:26-cv-00880. The complaint is the publishers' account. It quotes court papers that are not held. Pages 24 to 26 are images with long blacked-out passages; the quotes from page 24 were read by eye and typed. No answer from Anthropic or Dr. Amodei to this complaint has been found.
+N.D. Cal. No. 5:26-cv-00880. The complaint is the publishers' account. It quotes court papers that are not held. Pages 24 to 26 are images with long blacked-out passages; the quotes from page 24 were read by eye and typed. No answer from Anthropic or Dr. Amodei to this complaint has been found. Mr. Mann's amended answer to the earlier complaint is held in `mann-amended-answer-2026`.
 
 ## `concord-147-third-amended-complaint.pdf`
 

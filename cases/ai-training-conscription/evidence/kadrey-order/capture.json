@@ -8,9 +8,10 @@
   "source_url": [
     "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0_1.pdf"
   ],
-  "sha256_transcript": "e306730c7a5bf4650d0a6792bcabeb5ca21cc628463f98bf1c0858331781c932",
+  "sha256_transcript": "a11bfe7a3c2907b484f6b5789a0e456b1c2135e46715f4dc95af06ebbb3a3b0e",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 2 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round5": "2026-12-31, after outside-read round 5: Books3 named separately from LibGen, and the finding on safeguards, added. The originals did not change. Previous transcript hash: e306730c7a5bf4650d0a6792bcabeb5ca21cc628463f98bf1c0858331781c932"
 }

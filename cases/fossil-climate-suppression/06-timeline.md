@@ -9,8 +9,10 @@
 | Jan 1996 | Committee reviews the primer and drops the contrarian section | gcc-1996-minutes-reports |
 | 18 Jan 1996 | Car importers' association passes it to its members | gcc-1995-primer |
 | 3 Apr 1998 | Draft Global Climate Science Communications Action Plan, circulated for comment | api-1998-plan |
+| 1999 | Exxon and Mobil merge into ExxonMobil | exxonmobil-study-addendum-2020 |
 | 2001 | Randol's fax to the Bush administration | frontline-2022 |
 | 23 Aug 2017 | Supran & Oreskes published | exxon-communications-studies |
+| 2020 | The first study enlarged and defended | exxonmobil-study-addendum-2020 |
 | Apr 2022 | FRONTLINE airs *The Power of Big Oil* | frontline-2022 |
 | Jan 2023 | Projection-accuracy study published | exxon-communications-studies |
 | 30 Apr 2024 | Joint congressional staff report | congress-2024-report |

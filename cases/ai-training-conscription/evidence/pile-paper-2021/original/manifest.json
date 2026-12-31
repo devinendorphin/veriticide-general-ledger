@@ -1,0 +1,14 @@
+{
+  "item": "pile-paper-2021",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "the-pile-2101.00027.pdf": {
+      "source_url": "https://arxiv.org/pdf/2101.00027",
+      "description": "Gao and others, \"The Pile\", 31 December 2020",
+      "http_status": 200,
+      "sha256": "f75f972e587cd9dc1ebdc69d11bab0c966fe75a3b0a9b7314abfd7d53cef2f5f",
+      "bytes": 1528989
+    }
+  }
+}

@@ -16,6 +16,8 @@ OpenAI, "Scaling Laws for Neural Language Models", January 2020. <https://arxiv.
 
 Anthropic, "A General Language Assistant as a Laboratory for Alignment", December 2021. This describes research models. <https://arxiv.org/pdf/2112.00861>
 - Anthropic: "32% internet books (128B tokens)"
+- Each part was read once: "we train for one epoch on all sub- components (i.e. we do not repeat any data)"
+- Among its authors are Ben Mann, Dario Amodei, Tom Brown, Jack Clark and Sam McCandlish. All five are named in the messages about LibGen at OpenAI (`openai-response-2026`).
 ## `meta-2023-llama1-paper.pdf`
 
 Meta, "LLaMA", February 2023. <https://arxiv.org/pdf/2302.13971>

@@ -2,7 +2,7 @@
 
 *Transcript of the passages relied on. Captured 2026-12-30. The originals are held outside this public repo; `original/manifest.json` has their addresses, hashes and sizes.*
 
-S.D.N.Y. No. 25-md-3143. No ruling on the books has been made. OpenAI's written answer to the authors' statement of facts was due in October 2026 and **has not been found**.
+S.D.N.Y. No. 25-md-3143. No ruling on the books has been made. OpenAI's written answer to the authors' statement of facts is in `openai-response-2026`. It was found on 2026-12-31.
 
 ## `openai-1221-openai-motion.pdf`
 
@@ -18,7 +18,8 @@ The authors' corrected statement of undisputed facts, 17 September 2026. Paragra
 - Paragraph 149, the first download: "downloaded approximately 117,859 books"
 - Paragraph 336, what Sam Altman sent Bill Gates in April 2019: "added another ~11B words from Library Genesis (LibGen)"
 - Paragraph 153, a researcher's testimony on downloading: "no administrative burden"
-- Paragraph 274, Mr. Mann's comment on the draft GPT-3 paper: "given fuzziness on licensing for this dataset, do we want to just say 'a large corpus of books?'"
+- **Paragraph 341, Sam McCandlish, 19 July 2019, on another paper:** "I was just worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website' showing up on HN would be unfortunate."
+- Paragraph 274, Mr. Mann's comment on what the authors call the draft GPT-3 paper. OpenAI says that it was an internal memo: "given fuzziness on licensing for this dataset, do we want to just say 'a large corpus of books?'"
 - Paragraph 275, Mr. Mann, asked to be more specific: "deliberately vague since it's libgen"
 - Paragraph 276, Dr. Amodei, in May 2020: "Is it sketchy to call our corpuses 'Books1' and 'Books2' and not say what they are, particularly when in fact they are Libgen (which is a slightly sketchy source)."
 - Paragraph 277, the reply: "Google in the Meena chatbot paper completely obfuscates where they got the data."

@@ -1,0 +1,13 @@
+{
+  "item_id": "pile-paper-2021",
+  "title": "The size of Books3, from the paper that released it",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://arxiv.org/pdf/2101.00027"
+  ],
+  "sha256_transcript": "bf62bb10182a07fd2138dfedafbdbed1dc64f3ad0af59fd472cb4accdb33a7b3",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

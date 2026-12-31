@@ -12,6 +12,7 @@ Publishers' complaint, 5 May 2026. <https://publishers.org/wp-content/uploads/20
 - Paragraph 93: "discussed increasing the company's 'dataset licensing' budget from $17 to $200 million between January to April 2023"
 - Paragraph 94, an employee, as quoted: "if we license once [sic] single book, we won't be able to lean into the fair use strategy"
 - Paragraph 99: "it downloaded 134.6 TB of data from the internet, while also uploading (i.e., distributing) 40.42 TB"
+- Paragraph 101, the same memo, as quoted: "a dataset we know to be pirated"
 - Paragraph 101, an internal memo of 13 December 2023, as quoted: "we would not disclose use of Libgen datasets used to train"
 ## `kadrey-897-plaintiffs-motion.pdf`
 

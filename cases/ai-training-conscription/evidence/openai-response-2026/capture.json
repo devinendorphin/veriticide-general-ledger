@@ -1,0 +1,15 @@
+{
+  "item_id": "openai-response-2026",
+  "title": "OpenAI's answers to the authors, October and November 2026",
+  "grade": "P1",
+  "track": "E",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.606655/gov.uscourts.nysd.606655.1425.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2312.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2580.0.pdf"
+  ],
+  "sha256_transcript": "e0893ee6fd0addc408db34ceaebd6da601de64b038105782a3fb0ce9167d9768",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

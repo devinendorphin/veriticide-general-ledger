@@ -6,6 +6,9 @@
 
 Order on fair use, 23 June 2025. <https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_4.pdf>
 
+- by library, p. 3: "at least five million copies of books from Library Genesis, or LibGen, which he knew had"
+- and, p. 3: "in July 2022, Anthropic likewise downloaded at least two million"
+- Books3, p. 3: "books that he knew had been assembled from unauthorized copies of copyrighted"
 - finding: "thereby pirated over seven million copies of books"
 - turn: "not so gung ho about"
 - record: "Anthropic has resisted putting into the record what"

@@ -1,0 +1,21 @@
+{
+  "item": "unfiled-discovery-rules",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "bond-v-utreras-2009.json": {
+      "source_url": "https://static.case.law/f3d/585/cases/1061-01.json",
+      "description": "Bond v. Utreras, 585 F.3d 1061 (7th Cir. 2009)",
+      "http_status": 200,
+      "sha256": "a0f228771025f3f949077df4d715c4a0046385591ab9f001d07a6cf2ca0862f5",
+      "bytes": 104083
+    },
+    "frcp-26.html": {
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "description": "Federal Rule of Civil Procedure 26, a copy at Cornell",
+      "http_status": 200,
+      "sha256": "589a12e473a7b17945707c882551a9bf7ca65394d0b5f474cb11f2e6ec90e3bc",
+      "bytes": 264492
+    }
+  }
+}

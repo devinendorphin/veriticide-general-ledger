@@ -7,6 +7,9 @@ Page numbers are PDF pages.
 
 Google, 30 June 2026. <https://sustainability.google/files/google-2026-environmental-report.pdf>
 - the goal, p. 74: "We aim to reach net-zero emissions across all of our operations and value chain by 2030."
+- **what the measure is,** p. 74: "In 2025, our total ambition-based emissions were approximately 14.5 million tCO2e"
+- what that leaves out: "ambition-based boundary exclusions and market instrument reductions"
+- what it expects from building data centers: "we expect a near-term increase in emissions from data center"
 - the measure, p. 74: "an 18% year-on-year increase and an 81%"
 - the second goal: "We aim to run on 24/7 carbon-free energy on every grid where we operate by 2030."
 - its progress: "a global average of approximately 65% CFE"
@@ -27,6 +30,7 @@ Google, 30 June 2026. <https://sustainability.google/files/google-2026-environme
 Microsoft, July 2026. <https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf>
 - the goal: "Become carbon negative by 2030"
 - the year: "increased 25% year over year"
+- **counter: part of the rise is a change it chose, and disclosed,** p. 6: "pausing our use of non-additional, unbundled renewable energy certificates as we prioritize investments that bring net new power to grids"
 - counter: the reason: "it enables us to increase the development of new CFE rather than relying on certificates alone"
 - The 2026 chart, p. 6, compares its emissions with a modeled 34 million tons: "Estimated emissions without select interventions"
 - The emissions chart, p. 30, has a bar for each year from fiscal 2020 to 2025 and none for 2030: "Managing energy and emissions"
