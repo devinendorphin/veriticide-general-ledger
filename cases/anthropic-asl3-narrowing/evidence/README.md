@@ -1,12 +1,12 @@
 # Evidence for this packet
 
-`custody-index.md` governs custody. Two of the five items are shared ledger stores in `docs/evidence/`. They are read in place and are not
+`custody-index.md` governs custody. Two of the six items are shared ledger stores in `docs/evidence/`. They are read in place and are not
 copied here, because a second copy could drift from the first.
 
 The claim-by-claim check of the declaration against Anthropic's own documents (C1–C12) is
 `../../../docs/evidence/anthropic-rsp-primaries-2026-12-17/verification-memo.md`.
 
-**This packet's three items** were captured 2026-12-30. The page bytes are third-party content and are not in the public repo. The repo holds their
+**This packet's four items** were captured 2026-12-30 and, for `later-reading-2025-11`, 2026-12-31. The page bytes are third-party content and are not in the public repo. The repo holds their
 hashes, sizes, URLs and the passages relied on.
 
 ```bash

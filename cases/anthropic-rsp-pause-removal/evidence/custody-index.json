@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 9,
+  "generated": "2026-12-31",
+  "item_count": 10,
   "custody_states": {
-    "VERIFIED": 9
+    "VERIFIED": 9,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -60,6 +61,13 @@
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "share-sale-filing-2026",
+      "path": "share-sale-filing-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "threshold-crossed-2026",

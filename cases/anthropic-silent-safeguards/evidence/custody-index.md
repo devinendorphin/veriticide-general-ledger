@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-30 · **Items:** 7 · **States:** VERIFIED 7
+**Generated:** 2026-12-31 · **Items:** 7 · **States:** VERIFIED 7
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|

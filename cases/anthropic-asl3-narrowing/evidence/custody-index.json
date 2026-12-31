@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 5,
+  "generated": "2026-12-31",
+  "item_count": 6,
   "custody_states": {
-    "VERIFIED": 5
+    "VERIFIED": 5,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -39,6 +40,13 @@
       "held": "this packet",
       "grade": "P1 as a dated public post; its content is outside expert opinion (S2)",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "later-reading-2025-11",
+      "path": "later-reading-2025-11",
+      "held": "this packet",
+      "grade": "P2",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }

@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 12,
+  "generated": "2026-12-31",
+  "item_count": 13,
   "custody_states": {
-    "VERIFIED": 12
+    "VERIFIED": 12,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -67,6 +68,13 @@
       "held": "this packet",
       "grade": "P1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "preparedness-recruiting-2026",
+      "path": "preparedness-recruiting-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "preparedness-team",
