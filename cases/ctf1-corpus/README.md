@@ -25,7 +25,7 @@
 
 ## What is still in the repo
 
-The six post records are still in `evidence/`. The ledger still quotes the posts, and so do four review documents from October 2026. **New outside readers no longer get them.** Whether to remove them is Endorphin's decision. See `05-custody-manifest.md`.
+**On 31 December 2026 Endorphin decided to delete the six post records.** Their words were also removed from the ledger and from four October 2026 documents. The ledger still has the old analysis of them, marked as withdrawn. It also still quotes some other posts by the same person, which were never charged. Old versions of everything remain in this public repo's history. See `05-custody-manifest.md`.
 
 ---
 
@@ -33,4 +33,4 @@ The six post records are still in `evidence/`. The ledger still quotes the posts
 
 *v0.2, 2026-12-31. The charge was withdrawn.*
 
-*v0.3, 2026-12-31. Cut to this page after an outside read, which said that the withdrawal was right and that a folder about the person should not exist (`docs/external-review-2026-12-31-all-cases-round-4-disposition.md`). Six pages that described the posts were removed.*
+*v0.3, 2026-12-31. Cut to this page after an outside read, which said that the withdrawal was right and that a folder about the person should not exist (`docs/external-review-2026-12-31-all-cases-round-4-disposition.md`). Six pages that described the posts were removed, and later that day the six post records.*

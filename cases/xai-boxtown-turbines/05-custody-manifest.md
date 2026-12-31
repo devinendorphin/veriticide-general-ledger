@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` is the authority. It is built from each item's `capture.json`. If this page differs from it, the index is right.
 
-**20 items: 17 `VERIFIED`, 3 `HASHED-PENDING-BACKUP`.** Only Endorphin can promote an item. `federal-turbine-rules` was added after an outside read and is pending (`evidence/custody-receipt-drive-2026-12-31-outside-read-4.md`). The items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
+**20 items: 18 `VERIFIED`, 2 `HASHED-PENDING-BACKUP`.** Only Endorphin can promote an item. `federal-turbine-rules` was added after an outside read and promoted the same day (`evidence/custody-receipt-drive-2026-12-31-outside-read-4.md`). The items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
 
 | Set | Captured | Where the original bytes are |
 |---|---|---|

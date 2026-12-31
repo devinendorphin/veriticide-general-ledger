@@ -3,8 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 20,
   "custody_states": {
-    "VERIFIED": 17,
-    "HASHED-PENDING-BACKUP": 3
+    "VERIFIED": 18,
+    "HASHED-PENDING-BACKUP": 2
   },
   "items": [
     {
@@ -113,14 +113,14 @@
     {
       "item_id": "federal-turbine-rules",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=KKKK",
         "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=A",
         "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=1068&subpart=A"
       ],
-      "sha256_transcript": "eb099c8d8e0cf557d0856467040dd9293640e3f7c068681b9f63819bb93b6391"
+      "sha256_transcript": "4bc7d63d240feee72cbeb908bfab6c6d872eef1dd81e25438dcc696f3d518cf5"
     },
     {
       "item_id": "permit-01156-01pc",

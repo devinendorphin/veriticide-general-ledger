@@ -7,7 +7,7 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 20 · **States:** HASHED-PENDING-BACKUP 3, VERIFIED 17
+**Generated:** 2026-12-31 · **Items:** 20 · **States:** HASHED-PENDING-BACKUP 2, VERIFIED 18
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@
 | `ej-harm` | S1 | VERIFIED | protected population + harm pathway — Boxtown, non-attainment, asthma/cancer | `341ebc53070c…` |
 | `epa-action` | P1 (party/counsel press) — EPA + court track | VERIFIED | recognition continues in court (2026); EPA context | `5e887955716d…` |
 | `epa-rule-january-2026` | P1 | VERIFIED | what the rule was | `ee0bc9b4cb9a…` |
-| `federal-turbine-rules` | P1 | HASHED-PENDING-BACKUP | F | `eb099c8d8e0c…` |
+| `federal-turbine-rules` | P1 | VERIFIED | F | `4bc7d63d240f…` |
 | `permit-01156-01pc` | P1 | VERIFIED | the permit | `e263ad73938e…` |
 | `permit-appeal-p1` | P1 (the appeal legal filing itself) | VERIFIED | authorization/recognition — the P1 appeal document | `c1224e8afe08…` |
 | `permit-grant` | S1 (embeds P1: SCHD permit) | VERIFIED | authorization — SCHD permit, 15 turbines, 2025-07-02 | `cbf8eb2749a1…` |

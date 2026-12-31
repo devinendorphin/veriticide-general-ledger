@@ -3,11 +3,14 @@
   "title": "TechCrunch's transcript of its interview with the founder, April 2026",
   "grade": "S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://techcrunch.com/2026/04/15/full-transcript-conversation-with-aron-dsouza-on-objection-and-ai-in-journalism/"
   ],
-  "sha256_transcript": "1346def2819539e88c5bb1af45c34276e800d9c71678034dea6525c5b993a97a",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "2eabfdb47586395d9d53c7d4ed72b453331159b2387873367d2046f9e2cdbcb5",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 1346def2819539e88c5bb1af45c34276e800d9c71678034dea6525c5b993a97a",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Myes please\", in answer to a question that included \"Do you want me to mark those three evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-4.md); (3) content: 11 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

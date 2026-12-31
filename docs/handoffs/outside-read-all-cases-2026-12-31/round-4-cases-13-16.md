@@ -185,7 +185,7 @@ It has Cases 13–16. Do round 4 and stop. Where a case points to one that is no
 
 ##### What is still in the repo
 
-The six post records are still in `evidence/`. The ledger still quotes the posts, and so do four review documents from October 2026. **New outside readers no longer get them.** Whether to remove them is Endorphin's decision. See `05-custody-manifest.md`.
+**On 31 December 2026 Endorphin decided to delete the six post records.** Their words were also removed from the ledger and from four October 2026 documents. The ledger still has the old analysis of them, marked as withdrawn. It also still quotes some other posts by the same person, which were never charged. Old versions of everything remain in this public repo's history. See `05-custody-manifest.md`.
 
 **END OF CASE 13**
 
@@ -193,7 +193,7 @@ The six post records are still in `evidence/`. The ledger still quotes the posts
 
 # CASE 14: grok-owner-steering
 
-**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 7
+**Custody states:** VERIFIED 8
 
 ## Case 14, Part 1: the case
 
@@ -460,7 +460,8 @@ Version 0.3 of this case said that this card could not be found. An outside read
 
 - What the section measures: "harmful propensities in the model that might cause either catastrophic harm (such as deception or sabotage), or non-catastrophic harm (such as sycophancy or overconfidence)"
 - **What it says about being misled by a user:** "Compared to previous versions, Grok 4.20 more frequently corrects rather than validates persistent user delusions"
-- A result that got worse, and was published: "Grok 4.20 shows increased vulnerability to system prompts that encourage misuse."
+- **The overall result on misuse:** "Grok 4.20 shows broadly lower cooperation with misuse than Grok 4.1 and is roughly comparable to Grok 4 in both chat and agentic settings."
+- A result that got worse, and was published. The card calls it a side effect of following instructions better: "Grok 4.20 shows increased vulnerability to system prompts that encourage misuse."
 - How the model is described: "a helpful, truth- seeking AI assistant"
 
 **What is not in it.** A text search of the whole card found neither "political" nor "bias". The Grok 4 and Grok 4 Fast cards of 2025 had a political-bias score. The Grok 4.1 card and this one do not.
@@ -783,7 +784,7 @@ Who made the change on 14 May 2025? Why did the log stop? What did the bias test
 
 # CASE 15: objection-ai
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 4
+**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 5
 
 ## Case 15, Part 1: the case
 
@@ -1032,12 +1033,13 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 - **The private check was an idea, and not yet a feature:** "What I’ve asked my engineers to build is a cryptographic hash."
 - What a reporter would hand over: "upload information about the recording from the source, pieces of identity verification, etc."
 - How much: "Or as much information as you feel comfortable providing, and it would just give an evidence score on the back."
+- Counter: why he wanted it, on a source's information: "Protecting a source’s information is a vital way of telling an important story"
 - What the reporter would get: "a certificate to say you can use that anonymous source in a certain way"
 - The scale: "A level one piece of evidence is an unimpeachable primary source document, something that could be tendered in court. All the way down to a level five piece of evidence, which is a rumor."
 - **On the method, then:** "the full white paper, methodology, and algorithm are all outlined in excruciating mathematical detail on our website, Objection.ai."
 - Counter: his reason: "The subject gets reported upon, but there’s no way to critique the source."
 - Counter: on cost: "we’ll give them a complimentary subscription. I’ll pay for it out of my own pocket."
-- Counter: on who gains: "our business model depends on adjudication"
+- Counter: on who gains: "our business model depends on adjudication. We want to be a trusted source of adjudication, not just for media disputes but for everything."
 
 ##### BOUNDARY
 
@@ -1340,7 +1342,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 # CASE 16: xai-boxtown-turbines
 
-**Custody states:** HASHED-PENDING-BACKUP 3, VERIFIED 17
+**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 18
 
 ## Case 16, Part 1: the case
 
@@ -1356,7 +1358,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 - **June 2024.** xAI began to place gas turbines at its new data center in southwest Memphis. By the lawyers' account, up to 18 were running in June and July. They made electricity until the grid could supply enough. xAI had no air permit. Boxtown, a mostly Black neighborhood already near heavy industry, is two to three miles away.
 - **16 August 2024.** The county's health director wrote to the federal Environmental Protection Agency (EPA). The letter said that by EPA staff's guidance such turbines need "Title V local air permits" only after 364 days in one place. It asked for a statement saying so, which "would be advantageous to all parties concerned". Title V is the federal operating-permit program. The letter did not mention construction permits.
-- **26 August 2024.** Lawyers for local groups sent the county the federal rule. An engine does not count as a "nonroad" engine if the federal standards for new sources cover it. They said that the four largest turbines plainly were covered.
+- **26 August 2024.** Lawyers for local groups sent the county the federal rule. An engine does not count as a "nonroad" engine if the federal standards for new sources cover it. They said that the four largest turbines plainly were covered. The turbine standards themselves say that a covered turbine may "be mounted on a vehicle for portability".
 - **30 August 2024.** The county sent the lawyers' letter on to EPA and asked for "careful attention and a response".
 - **1 November 2024.** EPA answered that its staff had given only "informal feedback". It would now do a formal review. It asked for a list of the turbines. The county passed this letter to the lawyers the same day and promised updates. EPA had a draft answer with its lawyers by early 2025. No final answer has been found.
 - **January 2025.** xAI applied for a permit for 15 turbines, about seven months after the first ones came.
@@ -1509,6 +1511,7 @@ Endorphin's rule for this repo: "Intent can be inferred through one's actions. C
 | 11 | The permit: 15 turbines, 87.14 tons for the site in any 12 months, controls by 1 September 2025 | `permit-01156-01pc` | P1 | Shown |
 | 11a | If the federal turbine standards covered these units, they set limits and required a first test, permit or no permit | `federal-turbine-rules` | P1 | Shown as the text of the rules. Whether they applied is the dispute |
 | 11b | xAI quoted the county's "has not objected" sentence to a federal court in July 2026 | `southaven-separate-site` | P1 | Shown |
+| 11c | The older turbine rule already covered portable units: a stationary turbine may "be mounted on a vehicle for portability" | `federal-turbine-rules` | P1 | Shown as the text of the rule in force in June 2025 |
 | 12 | The board dismissed the appeal without deciding the law | `board-hearing-december-2025` | S1 | Shown. The order is not held |
 
 ##### Counter-evidence
@@ -1890,10 +1893,16 @@ Both papers came after the turbines had left the Memphis site or been permitted.
 **The exception.** 40 CFR 1068.30, "Nonroad engine", paragraph (2)(ii).
 
 - An engine is not a nonroad engine if: "The engine is regulated under 40 CFR part 60 , (or otherwise regulated by a federal New Source Performance Standard promulgated under section 111 of the Clean Air Act"
+- **The limit on that exception:** "Note that this criterion does not apply for engines meeting any of the criteria of paragraph (1) of this definition that are voluntarily certified under 40 CFR part 60 ."
+The lawyers dealt with this point in their appeal, footnote 3. They say that part 60 has no voluntary certification for gas turbines, and that neither the county nor the company had claimed one (original held under `permit-appeal-p1`).
 
 **Who the turbine standards cover.** 40 CFR 60.4305.
 
 - By size and date: "with a heat input at peak load equal to or greater than 10.7 gigajoules (10 MMBtu) per hour, based on the higher heating value of the fuel, which commenced construction, modification, or reconstruction after February 18, 2005"
+
+**A turbine can be portable and still be covered.** 40 CFR 60.4420, "Stationary combustion turbine".
+
+- What "stationary" means there: "Stationary means that the combustion turbine is not self propelled or intended to be propelled while performing its function. It may, however, be mounted on a vehicle for portability."
 
 **What they require, with or without a local permit.**
 
@@ -2169,13 +2178,15 @@ returned empty to automated capture; the SELC page is the held original-form art
 
 **Defense 11: "The county had a second argument, and it was in the letter."** Conceded.
 
+**Defense 12: "Your exception has an exception of its own."** True. It does not apply to an engine "voluntarily certified" under the standards for new sources. The lawyers say that no such certification exists for gas turbines, and that neither the county nor the company had claimed one.
+
 ##### The analyst's conflicts
 
 The analyst is an AI made by Anthropic, a competitor of xAI that also uses very large data centers. That is a reason to doubt this packet. The first version did not declare it.
 
 ##### Where this is weakest
 
-1. The strongest fact about the law, EPA's rule, came after the events.
+1. EPA's clearest statement about the law came after the events. The older rule already said that a covered turbine may be "mounted on a vehicle for portability" (`federal-turbine-rules`).
 2. No measurement ties the unpermitted turbines to the air in Boxtown.
 3. The case against the county rests on what a letter leaves out. The reason for the omission is not known.
 4. Some records come through a writer who opposes the project. The release numbers and the court copies support them.

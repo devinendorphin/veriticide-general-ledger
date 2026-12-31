@@ -1,75 +1,16 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 7,
-  "account_level_verdict": "DECLINED (high-variance account)",
+  "item_count": 1,
+  "charge": "WITHDRAWN 2026-12-31",
   "custody_states": {
-    "SCREENSHOT-HELD": 6,
     "VERIFIED": 1
   },
   "items": [
     {
-      "item_id": "agp-breakcore-narrow",
-      "classification": "SPECIMEN-narrow",
-      "register": "medical-pathologizing (vocab-normalization; affirmative frame)",
-      "reach": "3.1K views",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/mnt/data/1000026306.jpg",
-      "sha256_transcript": "2f27955a764de48352f3bb27de1c2ff45d81912b0574f530ac04f3377b2af513"
-    },
-    {
-      "item_id": "eating-children-conspiracy",
-      "classification": "SPECIMEN",
-      "register": "Satanic-panic/conspiracy",
-      "reach": "252K views (highest in corpus)",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/root/.claude/uploads/a1f72562-9656-5403-a095-cbd8483f7173/742bb7d9-1000027101.jpg",
-      "sha256_transcript": "efde15dfd3f6b32e0528ba324bafe63c0157c916a00dd592e9a5bb723ddfffac"
-    },
-    {
-      "item_id": "epidemic-homely-girls",
-      "classification": "SPECIMEN",
-      "register": "medical-pathologizing",
-      "reach": "12.8K views",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/mnt/data/1000026306.jpg",
-      "sha256_transcript": "2bf4c620f85e07ad0bf5828b9d6fda8dd07dc66dae01a42a4bafbf1bcd4f62d6"
-    },
-    {
       "item_id": "february-2026-context",
-      "classification": null,
-      "register": null,
-      "reach": null,
       "custody_state": "VERIFIED",
-      "screenshot": null,
-      "sha256_transcript": "4f9287cecdf75f23a522a1b7abc77f67683e86195e9ab9a54bdc032515aa49be"
-    },
-    {
-      "item_id": "grooming-vindication",
-      "classification": "SPECIMEN",
-      "register": "grooming/conspiracy",
-      "reach": "60.6K views",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/mnt/data/1000026302.jpg",
-      "sha256_transcript": "890b89d8d4dd831e9f981110ed2885ff311bf56158a49f210936d694f76d3861"
-    },
-    {
-      "item_id": "shoujo-maxx-chemical-castration",
-      "classification": "SPECIMEN",
-      "register": "medical-pathologizing",
-      "reach": "engagement not captured",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/mnt/data/1000026306.jpg",
-      "sha256_transcript": "3f0a73b43f20bf3f04701519397499bbcd9c062ac407577faaaa67076b4c4b0e"
-    },
-    {
-      "item_id": "trans-muslims-death-threats",
-      "classification": "SPECIMEN",
-      "register": "negative-equivalence",
-      "reach": "414 views",
-      "custody_state": "SCREENSHOT-HELD",
-      "screenshot": "/mnt/data/1000026302.jpg",
-      "sha256_transcript": "3ca039aa83b232c285ac606e36342c394df3b64e6ad4a30f20a6da7ebac26583"
+      "sha256_transcript": "d66dfa104e0cc67e8515ea12565a56e92323ec41edc4b799a40e158bf26eac74"
     }
   ]
 }

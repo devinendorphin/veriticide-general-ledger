@@ -819,7 +819,7 @@ previous section. The operator then ruled: "import doge-mapping as Entry 21".
     and names the Musk→Grok relay of the bar as stigmergic coordination `[HYPOTHESIS]`. It is marked
     as the merging instance's reading against the Addendum, not the original analyst's.
 - **Cluster 3 Entry 3.8: Grok USAID-mortality thread** (filed as 3.6, already taken). **3.7 is
-  skipped:** an adversarial check present on `main` since at least July cites the CTF-1 chud/breakcore
+  skipped:** an adversarial check present on `main` since at least July cites the CTF-1 music-post
   record as "Entry 3.7", although that record's heading has no number. The Cluster 3 selection-effect
   declaration records the supplemental batch.
 - **Musk denial: not imported as a second entry.** The branch's Cluster 4 entry duplicates main's

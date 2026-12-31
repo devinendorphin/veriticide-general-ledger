@@ -12,4 +12,4 @@ This covers `grok-4-20-card-2026`.
 
 The archive also holds the originals of two other cases. Match files by hash to `original/manifest.json`.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Myes please"). The mark covers the saved copy. It does not say that the content is true.

@@ -4,7 +4,7 @@
 - **How it was checked.** Every point that changed a case went to the primary source first (`RULES.md` R4).
 - **Who wrote this.** The same Claude model line that wrote the cases. It is not independent. Anthropic competes with xAI and buys computing power from its parent, and its models were named as jurors in Case 15.
 
-## 1. Conceded; each is applied, except the part of row 1 that is Endorphin's to decide
+## 1. Conceded; each is applied
 
 | # | Case | Finding | Who the error favored |
 |---|---|---|---|
@@ -49,7 +49,7 @@
 
 ## 2. What changed
 
-- **Case 13 is now one page of correction.** Six pages that described the posts are gone. The reader's files no longer carry the posts. The six post records, the ledger's quotations and four October documents that quote the posts are still in the repo, and whether to remove them is Endorphin's decision.
+- **Case 13 is now one page of correction.** Six pages that described the posts are gone. The reader's files no longer carry the posts. The six post records, the ledger's quotations and four October documents that quote the posts were left for Endorphin to decide. **Decided the same day:** the six records are deleted, and the posts' words are out of the ledger and the four documents. The history still holds them.
 - **Case 14** charges only what xAI's public record no longer shows. It has a table on intent and a section on what xAI did after it learned of the problem.
 - **Case 15 is rebuilt.** The old charge and both tiers are withdrawn. The new charge is about a public score for people who never signed up, its stated uses, and a method that could not be read.
 - **Case 16** is corrected, with a table of what the county did after it was told, and a model demand.
@@ -70,6 +70,7 @@ Yes.
 - **Case 16: the county had sent EPA's letter to the lawyers itself,** on 1 November 2024, and promised updates. The case had said that the county did not tell them that EPA's review was open. The lawyers' own letter of April 2025, already held, shows this. **The error favored the charge.** What remains is the exception that was left out, and a review that had given no answer for seven months.
 - **Case 16: a sentence from the appeal was misquoted.** The words "and, thereafter," had been dropped, so installing and running seemed to start together. This favored the charge.
 - **Case 16: in July 2026 xAI quoted the county's sentence about EPA to a federal court.** Its footnote also told the court about the unanswered review.
+- **Case 16: the federal exception had been quoted without its own limit,** on engines "voluntarily certified" under the standards. This favored the charge. The lawyers say that the limit does not reach gas turbines. In the same rules, a covered turbine may "be mounted on a vehicle for portability". That was missing, and it favors the charge. Both are added.
 - **Case 14: xAI's table does not say whether 0.36 is the score before or after its added instructions.** The two cards also describe their questions differently.
 - **Case 14: the instruction not to look up its makers' views dates from 13 July 2025,** and not from November. This helps xAI.
 - **Case 15: in April the founder said that the whole method was on the website.** That makes the later gap easier to put right, and harder to explain.

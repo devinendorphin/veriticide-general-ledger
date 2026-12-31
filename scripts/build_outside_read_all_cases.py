@@ -87,7 +87,7 @@ def shared(d):
         s += "".join(f"\n- {t}: <{a}>" if " " not in a else f"\n- {t}: {a}" for t, a in u) or "\n- A public court filing, on the docket named in the title."
     return s
 
-# Case 13 is a correction about a private person's posts. Its evidence repeats them, so readers get the page only.
+# Case 13 is a correction about a private person's posts. The posts were deleted, and readers get the page only.
 PAGE_ONLY = {"ctf1-corpus"}
 
 def case(n, slug):

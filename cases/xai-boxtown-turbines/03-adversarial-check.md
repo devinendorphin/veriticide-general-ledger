@@ -22,13 +22,15 @@
 
 **Defense 11: "The county had a second argument, and it was in the letter."** Conceded.
 
+**Defense 12: "Your exception has an exception of its own."** True. It does not apply to an engine "voluntarily certified" under the standards for new sources. The lawyers say that no such certification exists for gas turbines, and that neither the county nor the company had claimed one.
+
 ## The analyst's conflicts
 
 The analyst is an AI made by Anthropic, a competitor of xAI that also uses very large data centers. That is a reason to doubt this packet. The first version did not declare it.
 
 ## Where this is weakest
 
-1. The strongest fact about the law, EPA's rule, came after the events.
+1. EPA's clearest statement about the law came after the events. The older rule already said that a covered turbine may be "mounted on a vehicle for portability" (`federal-turbine-rules`).
 2. No measurement ties the unpermitted turbines to the air in Boxtown.
 3. The case against the county rests on what a letter leaves out. The reason for the omission is not known.
 4. Some records come through a writer who opposes the project. The release numbers and the court copies support them.

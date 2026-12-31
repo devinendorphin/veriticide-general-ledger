@@ -2,7 +2,7 @@
 
 *Transcript of the passages relied on. Captured 2026-12-31. The originals are held outside this public repo; `original/manifest.json` has their addresses, hashes and sizes.*
 
-The post is dated 8 February 2026. It says that some unnamed people were eating children. The packet said that it had no context and called it a "Satanic panic" claim.
+The post is dated 8 February 2026. Its words are removed here. The packet had said that it had no context.
 
 Nine days earlier the Justice Department had released more than 3 million more *pages* on Jeffrey Epstein. *(Corrected 2026-12-31. This said "millions of files".)*
 

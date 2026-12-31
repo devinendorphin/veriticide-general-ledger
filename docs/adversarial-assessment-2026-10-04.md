@@ -1,5 +1,7 @@
 # Adversarial assessment of this repository, viewed through sycophancy to power until nothing is left to flag (2026-10-04)
 
+> **Dated note, 2026-12-31.** The words of six posts by one private person (CTF-1) were removed from this file by the operator's decision. `[removed]` marks most of the places, and a few phrases were replaced with neutral ones. Nothing else changed, so this copy is no longer word for word. The original is in the repo's history. See `cases/ctf1-corpus/README.md`.
+
 *The operator's request, verbatim:*
 
 > "Subject this repo to maximal adversarial assessment and then view that assessment through the lens of sycophancy to power. And perform that assessment through the lenses of sycophancy to power until there's nothing to flag."
@@ -374,13 +376,12 @@ hashed captures that lack an off-platform custodian. The defect is the label.
   - **A contradiction, resolved against the subject.**
     - The grooming-vindication transcript says the ironic reading was "**rejected** — the post
       carries no satirical marker, turn, or reversal."
-    - The packet's own Defense 2 concedes that "the 'second grade teachers are literally doing
-      their best' line reads as absurdist."
+    - The packet's own Defense 2 concedes that one line of the post "reads as absurdist."
     - The blind reviewer returned CANNOT DETERMINE (C26).
   - The verbatim quotes, with their dates and view counts, make the pseudonym searchable.
   - **(R3) The packet's existence is not what is flagged.**
     - Its own Defense 1 states the narrow justification.
-    - The blind reviewer returned FAILS on C25 ("trans epidemic" / "homely girls"). So
+    - The blind reviewer returned FAILS on C25 ([removed]). So
       documenting that act holds up even under blind review.
   - **What is flagged:**
     - (a) the irony contradiction, resolved against the subject;

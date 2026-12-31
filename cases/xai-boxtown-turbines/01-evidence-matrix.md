@@ -16,6 +16,7 @@
 | 11 | The permit: 15 turbines, 87.14 tons for the site in any 12 months, controls by 1 September 2025 | `permit-01156-01pc` | P1 | Shown |
 | 11a | If the federal turbine standards covered these units, they set limits and required a first test, permit or no permit | `federal-turbine-rules` | P1 | Shown as the text of the rules. Whether they applied is the dispute |
 | 11b | xAI quoted the county's "has not objected" sentence to a federal court in July 2026 | `southaven-separate-site` | P1 | Shown |
+| 11c | The older turbine rule already covered portable units: a stationary turbine may "be mounted on a vehicle for portability" | `federal-turbine-rules` | P1 | Shown as the text of the rule in force in June 2025 |
 | 12 | The board dismissed the appeal without deciding the law | `board-hearing-december-2025` | S1 | Shown. The order is not held |
 
 ## Counter-evidence

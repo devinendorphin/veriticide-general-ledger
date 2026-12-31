@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 8,
   "custody_states": {
-    "VERIFIED": 7,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 8
   },
   "items": [
     {
@@ -18,7 +17,7 @@
       "path": "grok-4-20-card-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "july-2025",

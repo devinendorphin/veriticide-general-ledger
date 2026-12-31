@@ -5,10 +5,16 @@
 **The exception.** 40 CFR 1068.30, "Nonroad engine", paragraph (2)(ii).
 
 - An engine is not a nonroad engine if: "The engine is regulated under 40 CFR part 60 , (or otherwise regulated by a federal New Source Performance Standard promulgated under section 111 of the Clean Air Act"
+- **The limit on that exception:** "Note that this criterion does not apply for engines meeting any of the criteria of paragraph (1) of this definition that are voluntarily certified under 40 CFR part 60 ."
+The lawyers dealt with this point in their appeal, footnote 3. They say that part 60 has no voluntary certification for gas turbines, and that neither the county nor the company had claimed one (original held under `permit-appeal-p1`).
 
 **Who the turbine standards cover.** 40 CFR 60.4305.
 
 - By size and date: "with a heat input at peak load equal to or greater than 10.7 gigajoules (10 MMBtu) per hour, based on the higher heating value of the fuel, which commenced construction, modification, or reconstruction after February 18, 2005"
+
+**A turbine can be portable and still be covered.** 40 CFR 60.4420, "Stationary combustion turbine".
+
+- What "stationary" means there: "Stationary means that the combustion turbine is not self propelled or intended to be propelled while performing its function. It may, however, be mounted on a vehicle for portability."
 
 **What they require, with or without a local permit.**
 

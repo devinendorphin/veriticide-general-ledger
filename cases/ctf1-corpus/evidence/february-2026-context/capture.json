@@ -8,9 +8,9 @@
   "source_url": [
     "https://www.yahoo.com/news/articles/fact-check-breaking-down-mentions-140000640.html"
   ],
-  "sha256_transcript": "4f9287cecdf75f23a522a1b7abc77f67683e86195e9ab9a54bdc032515aa49be",
+  "sha256_transcript": "d66dfa104e0cc67e8515ea12565a56e92323ec41edc4b799a40e158bf26eac74",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
   "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 4 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the unit corrected. The originals did not change. Previous transcript hash: 27c88aaf48dcef50809e86258e956c5a0181aef65561b9515b7922fe0c247218"
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the unit corrected, and the description of the post cut. The originals did not change. Previous transcript hash: 4f9287cecdf75f23a522a1b7abc77f67683e86195e9ab9a54bdc032515aa49be"
 }
