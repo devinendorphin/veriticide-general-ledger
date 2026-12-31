@@ -1,0 +1,15 @@
+{
+  "item_id": "polymarket-order-2025",
+  "title": "The regulator's two orders on Polymarket's American exchange, July and November 2025",
+  "grade": "P1; S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.cftc.gov/media/12806/download",
+    "https://www.cftc.gov/filings/documents/2025/orgdcmqcexorderofd250709.pdf",
+    "https://finance.yahoo.com/news/donald-trump-jr-joins-polymarket-175527312.html"
+  ],
+  "sha256_transcript": "606ca43940597b35d1bce3f4da901bd69ed7157b5eee9e2229db72229fcaba7b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

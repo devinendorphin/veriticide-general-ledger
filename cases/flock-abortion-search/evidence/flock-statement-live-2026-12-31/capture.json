@@ -1,0 +1,13 @@
+{
+  "item_id": "flock-statement-live-2026-12-31",
+  "title": "Flock's statement of 19 June 2025, still online on 31 December 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.flocksafety.com/blog/statement-network-sharing-use-cases-federal-cooperation"
+  ],
+  "sha256_transcript": "6fddf424bd9d26c6e20968c837f1ff1002838ae6a1b331082f6d0428c8e2ddf6",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

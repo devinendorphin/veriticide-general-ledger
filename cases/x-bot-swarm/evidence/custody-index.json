@@ -1,19 +1,29 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 18,
+  "item_count": 19,
   "custody_states": {
-    "VERIFIED": 17,
-    "HASHED-PENDING-BACKUP": 1
+    "HASHED-PENDING-BACKUP": 2,
+    "VERIFIED": 17
   },
   "items": [
+    {
+      "item_id": "appeal-notice",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://media.reclaimthenet.org/documents/2026/09/sM5dEyjhCQU2.pdf"
+      ],
+      "sha256_transcript": "97334e6e680aa1e73fdc67cfadb7730ba53b245b63d2892f7c2eb3de675ae96f"
+    },
     {
       "item_id": "bot-count-deal-leverage-2022",
       "grade": "S1 (reputable secondary)",
       "custody_state": "VERIFIED",
       "track": "legibility / the concern-is-fungible tell",
       "source_url": "https://www.cbsnews.com/news/elon-musk-twitter-bots-new-owner-2022/",
-      "sha256_transcript": "4c7292c799468b7efaee85b32a2062b3dc1745d9d07869317fcd426ba9c80f6a"
+      "sha256_transcript": "bd19e9a89b521654e7c40e88d5823c821b7ae8cd3df9b25a63fc38e0c4618139"
     },
     {
       "item_id": "cyabra-gzero-coordinated-clusters-2024",
@@ -21,7 +31,7 @@
       "custody_state": "VERIFIED",
       "track": "II(2)(d) / legibility \u2014 the swarm-substitution instance",
       "source_url": "https://www.gzeromedia.com/news/analysis/musk-promised-to-rid-x-of-bots-but-they-love-his-tweets",
-      "sha256_transcript": "3f20e2acab18b6f5d02634d85e8cb95f95995ba6ad56d55d9ba7f967bd542cdd"
+      "sha256_transcript": "8a5a474a5af2f8a6f845ab3febb9eb2c2165915fe26b1d3111c9d1ea9b613c71"
     },
     {
       "item_id": "cyabra-midterms",
@@ -70,7 +80,7 @@
         "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2934/IP_25_2934_EN.pdf",
         "https://www.techpolicy.press/eu-decision-behind-120m-fine-on-musks-x-released-by-us-lawmakers/"
       ],
-      "sha256_transcript": "ceafbec18080e606c8508e7e312b13352f242ecc2583d924f2350cda1f85dec6"
+      "sha256_transcript": "0f50877dd2e82313bc0ead525663f81e1105ea7362052505d9d06762ce3f3d8d"
     },
     {
       "item_id": "inauthentic-study",
@@ -88,7 +98,7 @@
       "custody_state": "VERIFIED",
       "track": "II(3)(a) instrument \u2014 habitat economic substrate",
       "source_url": "https://theconversation.com/x-twitter-imposing-a-us-1-bot-tax-on-new-customers-will-only-make-the-platforms-problems-worse-216193",
-      "sha256_transcript": "16fa585cf59f9718107efe055d687e5772fedc75ae667484c17b45dc1031a38c"
+      "sha256_transcript": "3bafc7015d93da91d59c5b488eac9cd32a4dc0677e1784075837553babd74e23"
     },
     {
       "item_id": "investor-verdict",
@@ -108,7 +118,7 @@
       "custody_state": "VERIFIED",
       "track": "II(2)(d) \u2014 the bare-verdict half of the act (crackdown declared)",
       "source_url": "https://restofworld.org/2024/twitter-x-bots-elon-musk-elections/",
-      "sha256_transcript": "0919d6d50541c25656121789d18ee0f301fd494d3c1e64e0a801c811d2044847"
+      "sha256_transcript": "b5f9a3e6f188ebd027e495121aa7a5dfe4026884a2e69ceffc8bf5b2fc554a78"
     },
     {
       "item_id": "musk-defeat-spam-bots-2022",
@@ -116,7 +126,7 @@
       "custody_state": "VERIFIED",
       "track": "II(2)(c) \u2014 the purge-claim origin (care-register frame)",
       "source_url": "https://x.com/elonmusk/status/1517215066550116354",
-      "sha256_transcript": "37ab3478cddbd5861bd353a3bee503cf153b56652d40d1016d28dff1342d24c2"
+      "sha256_transcript": "2378de1df2722415ad8282fa9853aa49f871923eeda4c9fc4a338f408c7b2c9e"
     },
     {
       "item_id": "musk-own-words",
@@ -135,7 +145,7 @@
       "custody_state": "VERIFIED",
       "track": "II(3)(c) legibility + II(3)(a) habitat \u2014 the paid-lift node (NOT Musk-attributed)",
       "source_url": "https://www.justice.gov/usao-edpa/pr/justice-department-disrupts-covert-russian-government-sponsored-foreign-malign",
-      "sha256_transcript": "18d45db5c492ff262f529b76b62d658b74c223d50606c5ba97df096106c25741"
+      "sha256_transcript": "53f25533b47c26eb3734e184ba12efe3c3a9dcf6540bd8c4d13f762a1a5a9aac"
     },
     {
       "item_id": "post-takeover-bot-persistence",
@@ -143,7 +153,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "legibility \u2014 no observable cessation",
       "source_url": "https://cybernews.com/tech/twitter-bot-struggle/",
-      "sha256_transcript": "8915126cd7b9aaaffd15bacf3c3ce0a7d44e3e6bd254bc06983725a66b5c8cc4"
+      "sha256_transcript": "dfc11811f42a1ae270d10518732f81a03b679ca9397667bc1e10ab0c888530b0"
     },
     {
       "item_id": "research-api-foreclosure-2023",
@@ -151,7 +161,7 @@
       "custody_state": "VERIFIED",
       "track": "II(2)(d) \u2014 measurement foreclosure",
       "source_url": "https://techcrunch.com/2023/02/14/twitters-restrictive-api-may-leave-researchers-out-in-the-cold/",
-      "sha256_transcript": "e25533a8e86130e8331c25263418365434f388af383f6b218166402296e06872"
+      "sha256_transcript": "3f5bb457a3d3381c183f9122c71ff4f4f94e827b317a0ba5356788ffb54615cf"
     },
     {
       "item_id": "researcher-suit",
@@ -173,7 +183,7 @@
       "source_url": [
         "https://arxiv.org/pdf/2304.14939"
       ],
-      "sha256_transcript": "b5c4342d5123d04aa00590cdf7f7aa49323262a1b789b70dd5bf8112b006512c"
+      "sha256_transcript": "cb579ee7b99dedb42891f97771f378c64d015e3d3d154a10337171c41c006d9b"
     },
     {
       "item_id": "x-countermeasures",

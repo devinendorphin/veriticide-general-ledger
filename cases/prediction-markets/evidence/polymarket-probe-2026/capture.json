@@ -1,0 +1,13 @@
+{
+  "item_id": "polymarket-probe-2026",
+  "title": "Reuters, October 2026: the regulator is investigating Polymarket again",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://finance.yahoo.com/markets/crypto/articles/exclusive-us-agency-again-probing-172501676.html"
+  ],
+  "sha256_transcript": "a425f0223148ba5ed174949a7fa5377cc797647bc2848551cd882b0a41d71d8f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

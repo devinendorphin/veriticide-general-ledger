@@ -2,12 +2,12 @@
 
 `evidence/custody-index.md` is the authority. It is built from each item's `capture.json`. If this page differs from it, the index is right.
 
-**18 items: 17 `VERIFIED`, 1 `HASHED-PENDING-BACKUP`.** Only Endorphin can promote an item. The items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
+**19 items: 17 `VERIFIED`, 2 `HASHED-PENDING-BACKUP`.** Only Endorphin can promote an item. All but one of the items added on 31 December 2026 were promoted that day, after a copy in Drive was read back (`evidence/custody-receipt-drive-2026-12-31-recheck.md`).
 
 | Set | Captured | Where the original bytes are |
 |---|---|---|
 | The eight June items | June 2026; captured again on 2 July 2026 | Seven have an Internet Archive copy and a receipt in the Drive folder. `post-takeover-bot-persistence` does not |
-| The ten new items | 31 December 2026 | Outside this public repo. Each `original/manifest.json` has the address, hash and size |
+| The ten new items, and `appeal-notice` | 31 December 2026 | Outside this public repo. Each `original/manifest.json` has the address, hash and size |
 
 **`VERIFIED` means that the saved original is authentic and backed up. It does not mean that the packet read it correctly.** `musk-bot-purge-verdict-2024` was `VERIFIED` while its reading was wrong.
 

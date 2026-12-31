@@ -7,16 +7,17 @@
 ## What happened
 
 - **April 2022.** Musk promised to "defeat the spam bots or die trying".
-- **November 2022.** Twitter began to sell the blue "verified" mark. Until then the mark had meant that the company had checked who someone was. It kept the same look and the same word.
+- **November 2022.** Twitter began to sell the blue "verified" mark. Until then the mark had meant that the company had checked who someone was. It kept the same look and the same word. Buyers now had to have a phone number and a way to pay, which says little about who they are.
 - **February 2023.** Twitter ended free access to its data. Musk wrote that free access was "being abused badly right now by bot scammers & opinion manipulators". The best-known public bot checker shut down its original site.
-- **From August 2023** European law required X to give qualified researchers access to its public data. By May 2024 X had rejected 95.3% of the applications it had decided.
+- **From August 2023** European law required X to give qualified researchers access to its public data. By May 2024 X had rejected 95.3% of the applications it had decided. The Commission looked closely at four of them. It found that all four applicants had shown that they qualified.
+- **August 2023.** X's own risk report said that some users "may mistakenly interpret" the mark as a sign that identities had been checked.
 - **5 December 2025.** The Commission found that the mark deceives users and that X unlawfully kept researchers out. It fined X 120 million euros. It made Musk personally liable, together with his companies.
-- **February 2026.** X and Musk appealed.
+- **February 2026.** X and Musk appealed. X says that it was kept from the evidence, that the file its advisers saw was "curated, unreliable and incomplete", that the findings are wrong, and that the other companies and people should not have been included.
 - **July 2026.** The Commission accepted X's plan to give eligible researchers free access within six months. A board of national regulators thought the plan insufficient.
 
 ## The charge
 
-**X kept a mark that told people "this account has been checked" after it had stopped checking, and it kept out researchers who could have shown what was going on.** This took away tools that people used to judge who is speaking to them.
+**X kept the look and the word of its old identity check after greatly weakening what they proved about an account. Its own risk report saw that people would be misled. The European Commission also found that X shut out researchers who qualified, including four whose cases it examined one by one.** This took away tools that people used to judge who is speaking to them.
 
 **Tier 4 (Veriticide proper), correction-environment form, for the European Union since 28 August 2023.** The basis is a regulator's decision that is under appeal. If the court annuls it, this case must be looked at again.
 
@@ -65,3 +66,10 @@
 - *The central statement charged was not one that Musk is recorded as making.*
 - *The Commission's decision, public since January 2026, was missing. It is the best evidence in the case.*
 - *X's answers, its suspension figures and its country labels were missing. So was Musk's stated reason for ending free access.*
+
+*v0.3, 2026-12-31, after an outside read (ChatGPT, round 3). Changed:*
+
+- *Corrected in X's favor: it had not "stopped checking", because phone and payment checks remained. The Commission examined 4 refusals closely, and not 12. In the 2023 survey most people knew that the mark was sold; about half still thought that identity was checked. The case had run those two together.*
+- *Corrected against X: its risk report is dated August 2023. The case had called it undated. A June item said that the free tier allowed 1,500 reads a month, when it allowed no reading at all.*
+- *X's grounds of appeal are now set out from the official notice.*
+- *Seven items written for the withdrawn "bots defeated" charge are now marked at the top as withdrawn readings.*

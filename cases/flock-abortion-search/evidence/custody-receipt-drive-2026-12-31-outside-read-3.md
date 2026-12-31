@@ -1,0 +1,15 @@
+# CUSTODY RECEIPT: Drive second custodian, 2026-12-31 (UTC), outside-read round 3
+
+This covers `virginia-retention-law` and `flock-statement-live-2026-12-31`.
+
+- **Operator instruction:** "You have my authorization to make copies of whatever materials you need for the case, for the evidence".
+- **Held in:** Google Drive, `the veriticide suite/docs-evidence/capture-2026-12-30-case-packets/`. Private to its owner when checked.
+- **Read back:** yes. The archive was downloaded again, and its hash matched.
+
+| Archive | Bytes | SHA-256 | File id |
+|---|---|---|---|
+| `outside-read-3-originals-2026-12-31.zip` | 3,770,027 | `6c96e707562850321847ef928fe0782dab6f27aea214d691585f7491154c09ab` | `1PtVEGO0S27D5Y7dyiCibXuLJF5KHA_wY` |
+
+The archive also holds the originals of two other cases. Match files by hash to `original/manifest.json`.
+
+The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.

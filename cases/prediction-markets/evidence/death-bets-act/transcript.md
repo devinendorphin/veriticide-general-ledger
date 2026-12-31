@@ -11,4 +11,4 @@
 
 ## BOUNDARY
 
-The law covers markets registered with the CFTC. It does not reach Polymarket's foreign platform (`offshore-market`). The Block gives both Monday and Wednesday as the day of signing. The text of the act was not read.
+The law covers markets registered with the CFTC. It does not reach Polymarket's foreign platform (`offshore-market`). The Block gives both Monday and Wednesday as the day of signing. The White House notice is dated Wednesday, 30 December. The text of the act has now been read, and it is narrower than this summary (`death-bets-law-text`).

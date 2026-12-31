@@ -12,7 +12,9 @@ Statement, 19 June 2025. <https://haveibeenflocked.com/blog/the-platform/flock-b
 - the logs, June 2025: "search and search reason is preserved permanently in the audit"
 - who can see them: "trail of every agency whose camera was included in the search"
 - source of the account: "According to the Sheriff in Johnson County himself, this claim is"
-- Illinois, since January 2024: "immigration offenses, gender affirming care, and abortion"
+- Illinois, since January 2024, the barred purposes: "immigration offenses, gender affirming care, and abortion"
+- what the check was: "required agencies outside the state of Illinois to attest to comply with this Illinois policy when accessing Illinois data"
+- **blocking by search term came only in June 2025, after this search:** "After discovering that certain non-Illinois agencies were using impermissible search reasons to access Illinois data, we released a new feature to automatically flag and exclude any search"
 ## `flock-changes-2025-06.html`
 
 Statement on local compliance, published 25 August 2025. <https://www.flocksafety.com/blog/ensuring-local-compliance>

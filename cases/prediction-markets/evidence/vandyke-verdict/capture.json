@@ -9,8 +9,9 @@
     "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
     "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets"
   ],
-  "sha256_transcript": "0d6f36d1a9a1ca17c83a3e133044714abaaef95bd306b962ccb1544adc696839",
+  "sha256_transcript": "c292240aeea88621416fad3cb85f5cf1b515ce3d32c8390db8704896755e7f6f",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 6 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: a note on the jurors' reasons. The originals did not change. Previous transcript hash: 0d6f36d1a9a1ca17c83a3e133044714abaaef95bd306b962ccb1544adc696839"
 }

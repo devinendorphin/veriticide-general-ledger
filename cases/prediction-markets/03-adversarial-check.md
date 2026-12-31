@@ -8,7 +8,13 @@
 
 **Defense: "Your own test has been met."** Correct. The packet said that it would fail if the war and assassination categories were screened out. Congress and the President have done that for registered markets.
 
+Details are in `07-withdrawn-charge.md`.
+
 ## Against the open question
+
+**Defense 0: "Look at the order. We found that the company could comply, and we bound it to its promises."** This is the best defense, and it is an official record. The order names the safeguards. **It does not say whether they met the officials' concerns.** It rests on what the company represented. If the staff memos show that each concern was answered, this question closes in the regulator's favor.
+
+**Defense 0a: "The company was registered before the family invested."** Correct. The registration of July 2025 is not in question. The question is about what was added in November.
 
 **Defense 1: "This is one newspaper quoting unhappy former staff."** That is the main weakness. The report names the officials, and a senator put it to the agency in writing. No official record is held on either side. The question stays a question until one is.
 
@@ -22,10 +28,10 @@
 
 The analyst is an AI made by Anthropic. AI systems are used to forecast and to trade, and Anthropic sells to financial firms. No tie to Kalshi or Polymarket is known to this analyst.
 
-The larger risk ran the other way. The first version was attracted to a large idea, that a market could swallow the difference between predicting an event and causing it. It fitted the facts to the idea. It dated three events seven months to a year late, and it left out the one sentence in the rule that answered it.
+The larger risk ran the other way. The first version fitted the facts to an idea (`07-withdrawn-charge.md`).
 
 ## Where this is weakest
 
-1. One newspaper, read through others.
+1. The staff's side of it comes from one newspaper, read through others.
 2. No tier, and no element fully shown.
-3. A reader could fairly ask why it is still a case file. It is kept so that the withdrawn charge and the reasons stay on the record.
+3. A reader could fairly ask why it is still a case file. The approval is a real decision with a date, and one question about it has not been answered. The withdrawn charge is kept beside it so that the reasons stay on the record.

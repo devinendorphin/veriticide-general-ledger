@@ -1,5 +1,13 @@
 # Evidence item: Documented paid / state-financed lift-operations on X (operator · client · message-set · price)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** Confirmed for the Russian "Meliorator" accounts: X suspended them voluntarily, "but only after a court-ordered search and more than a month of filings and procedure" (`earlier-sources`). The Team Jorge meetings were recorded before Musk bought Twitter or within two months of it, so they do not show the effect of his changes.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Pattern Registry Entry 15 (the paid-lift node of the ecosystem — "other entities…
 paid to lift up messages"); this case's `03-adversarial-check.md` (Defense 1 — the attribution
 beam), `01-evidence-matrix.md` §A/§D, `00-charge-theory.md`, `06-timeline.md`. Addresses Gap
@@ -73,7 +81,7 @@ Sources:
 - **Message-set:** disinformation "to and about the U.S., Poland, Germany, the Netherlands, Spain,
   Ukraine and Israel."
 - **Platform:** "**As of June 2024, Meliorator only worked on X**." DOJ/FBI (with Canada and the
-  Netherlands) seized **two domains and 968 X accounts**.
+  Netherlands) seized **two domains** and *searched* **968 X accounts**. *(Corrected 2026-12-31. This said that the accounts were seized.)*
 - **Price:** state-financed (Kremlin). **Terminal-node tell:** X "**voluntarily suspended the
   remaining bot accounts** identified in the court documents" — i.e., action followed the court
   filing, echoing the case's "nothing happened when reported" pattern (Cyabra/GZERO; Rest of World).
@@ -93,5 +101,3 @@ things and they're paid to lift up messages") is not speculative. They leave the
 question exactly where the case left it: **conceded and uncharged.** Their load-bearing function is
 to convert the paid-lift node from "hypothetical" to "documented," and to add a second court-grade
 instance of the terminal-node pattern (platform action only after external/legal force).
-
-**Dated note, 2026-12-31.** Confirmed for the Russian "Meliorator" accounts: X suspended them voluntarily, "but only after a court-ordered search and more than a month of filings and procedure" (`earlier-sources`). The Team Jorge meetings were recorded before Musk bought Twitter or within two months of it, so they do not show the effect of his changes.

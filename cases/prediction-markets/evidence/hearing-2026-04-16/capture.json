@@ -1,0 +1,13 @@
+{
+  "item_id": "hearing-2026-04-16",
+  "title": "House Agriculture Committee, 16 April 2026: the official record of the questions about the family",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/pdf/CHRG-119hhrg64650.pdf"
+  ],
+  "sha256_transcript": "32f25560ed63d42200ea726ccaba5f8cbd161b23ec293319acac64191d448f28",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

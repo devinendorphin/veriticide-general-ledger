@@ -8,7 +8,7 @@
   "grade": "P1 (federal award record — structured JSON)",
   "track": "authorization/instrument — the ICE sole-source award",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "45fe4672d745813e416e46846139c79d84b1346f4eacdb202d02ca24a38c185f",
+  "sha256_transcript": "3e1cf026063ba908773726b2a07f5eec8fe494a2d508f4b2b8afe2a9c49f46df",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git) — integrity records",
     "Internet Archive / Wayback (Save Page Now) — 1 snapshot(s), independent third party",
@@ -19,5 +19,6 @@
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "verified_at": "2026-07-02T08:56:09.889915Z",
   "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: ab9fbaace817627be5625d90410ab581257c46c43184a40cad72f8091449274d"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: ab9fbaace817627be5625d90410ab581257c46c43184a40cad72f8091449274d",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top. The originals did not change. Previous transcript hash: 45fe4672d745813e416e46846139c79d84b1346f4eacdb202d02ca24a38c185f"
 }

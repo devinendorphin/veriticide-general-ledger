@@ -8,7 +8,7 @@
   "grade": "P2 (named on-record statements) + S1",
   "track": "II(2)(d) — the bare-verdict half of the act (crackdown declared)",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "0919d6d50541c25656121789d18ee0f301fd494d3c1e64e0a801c811d2044847",
+  "sha256_transcript": "b5f9a3e6f188ebd027e495121aa7a5dfe4026884a2e69ceffc8bf5b2fc554a78",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git) — integrity records",
     "Internet Archive / Wayback (Save Page Now) — 2 snapshot(s), independent third party",
@@ -19,5 +19,7 @@
   "promoted_at": "2026-07-02T08:29:17.817251Z",
   "verified_at": "2026-07-02T08:46:03.913125Z",
   "verified_basis": "2026-07-02 open-egress re-capture: real original-form content confirmed (WARC/HTML/PDF hashed in original/manifest.json), 2 Internet-Archive snapshot(s) as independent custodian, and off-platform custody receipt in the veriticide suite Drive. Any x.com/interstitial sub-URLs are documented in 05-custody-manifest.md and corroborated by fully-rendered outlet captures.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: a972e0926e085065b92357282215a45bdc1932beeb9a27f433381a4df24d3894"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: a972e0926e085065b92357282215a45bdc1932beeb9a27f433381a4df24d3894",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 0919d6d50541c25656121789d18ee0f301fd494d3c1e64e0a801c811d2044847"
 }

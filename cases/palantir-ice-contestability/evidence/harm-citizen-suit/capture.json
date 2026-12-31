@@ -8,7 +8,7 @@
   "grade": "P1 (party press + court filing)",
   "track": "harm specimen — U.S. citizen wrongful arrest",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "4018d3021d06862973ba93dad4cfa5d183231cc69915a41879936f7f7cc88b4f",
+  "sha256_transcript": "60d54a874ea98c540277bfc90b47ffc4762161b784e019668c4c647b04ce48ce",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
@@ -16,5 +16,7 @@
   "notes": "Named contestability-failure instance (citizen wrongly seized).",
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 1b64a92f8aa1c11b56843393fe36a718f766544b2b27d575bdda68470ad3a7cc"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 1b64a92f8aa1c11b56843393fe36a718f766544b2b27d575bdda68470ad3a7cc",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 4018d3021d06862973ba93dad4cfa5d183231cc69915a41879936f7f7cc88b4f"
 }

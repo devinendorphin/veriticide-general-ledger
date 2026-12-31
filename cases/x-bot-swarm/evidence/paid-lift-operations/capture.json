@@ -8,7 +8,7 @@
   "grade": "P1 (DOJ/court + Treasury) + S1 (Guardian/Forbidden Stories)",
   "track": "II(3)(c) legibility + II(3)(a) habitat — the paid-lift node (NOT Musk-attributed)",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "18d45db5c492ff262f529b76b62d658b74c223d50606c5ba97df096106c25741",
+  "sha256_transcript": "53f25533b47c26eb3734e184ba12efe3c3a9dcf6540bd8c4d13f762a1a5a9aac",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git) — integrity records",
     "Internet Archive / Wayback (Save Page Now) — 5 snapshot(s), independent third party",
@@ -19,5 +19,7 @@
   "promoted_at": "2026-06-29T01:59:30.841315Z",
   "verified_at": "2026-07-02T08:46:03.913742Z",
   "verified_basis": "2026-07-02 open-egress re-capture: real original-form content confirmed (WARC/HTML/PDF hashed in original/manifest.json), 5 Internet-Archive snapshot(s) as independent custodian, and off-platform custody receipt in the veriticide suite Drive. Any x.com/interstitial sub-URLs are documented in 05-custody-manifest.md and corroborated by fully-rendered outlet captures.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 56de605d334927e3d49e9a3e8f2568ea4728ccc8da6b36a8d9fc89f73e7359bf"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 56de605d334927e3d49e9a3e8f2568ea4728ccc8da6b36a8d9fc89f73e7359bf",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 05e8e1f0d49d4f19fd38c6a9ecf7e26f382b65b54f5e8cfa783fe9db19fa3c4d",
+  "role": "withdrawn-reading"
 }

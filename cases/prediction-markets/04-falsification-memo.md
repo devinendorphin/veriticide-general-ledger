@@ -1,25 +1,31 @@
 # FALSIFICATION MEMO
 
-## The test that was set in June, and its result
+There are two questions here. An answer to one does not settle the other.
 
-| The packet said it would fail if | What happened | Result |
+## 1. Was the approval sound?
+
+| Record | Finding that would answer it | Effect |
 |---|---|---|
-| "the destruction-skewed, single-actor-causable categories" were in fact excluded | The final rule leans strongly against them, and a law bans them on registered markets | **Met. The charge fails** |
-| The permissive turn came before the harm | The withdrawn proposal had never been in force, and did not cover the platform used | **The comparison was wrong from the start** |
-| Resolution records whether an insider caused the event | Not found | Not met |
-| The family gave up its positions | Trump Jr. left Kalshi in November 2026. He stays with Polymarket | Partly met |
+| The staff memos on Polymarket's request | Each concern was dealt with before 24 November 2025 | **This half closes in the regulator's favor** |
+| The same | Concerns were left open, and the order was signed anyway | The question becomes a charge to test |
+| The company's submissions, August to November 2025 | New safeguards were added in answer to staff | The same as the first row |
+| The new investigation of the American platform | It finds nothing wrong | The concerns look weaker in hindsight |
 
-## What would settle the open question
+## 2. Why were the officials put out?
+
+| Record | Finding that would answer it | Effect |
+|---|---|---|
+| The stated reason for each suspension | Reasons unrelated to Polymarket, recorded at the time | **This half closes** |
+| A reply to Senator Warren's letter of 5 June 2026 | The same | The same |
+| The agency's staff cuts in 2025 | These posts were on a list made before the concerns were raised | The same |
+
+**Ordinary reasons for the suspensions would not close the first question.** The approval can still be examined on its own.
+
+## About the family's stake
 
 | Record | What it would show |
 |---|---|
-| The CFTC's stated reasons for each suspension in 2025 | Reasons unrelated to Polymarket would end this case |
-| The staff memos on Polymarket's request | Whether the concerns were answered or ignored |
-| Any ethics advice about the family's stakes | Whether the agency dealt with the question |
-| A reply to Senator Warren's letter of 5 June 2026 | The same |
+| Any ethics advice about it | Whether the agency dealt with the question |
+| Contacts between the White House, the company and the agency's leaders, August to November 2025 | Whether anyone raised it |
 
-If these show ordinary reasons, the case should be closed.
-
-## What would reopen the old charge
-
-If the CFTC approved a contract on war or assassination despite the new law, or if a government official were shown to have caused an event in order to win a bet on it.
+If both halves close, the case should be closed. The test set in June for the first charge, and its result, are in `07-withdrawn-charge.md`.

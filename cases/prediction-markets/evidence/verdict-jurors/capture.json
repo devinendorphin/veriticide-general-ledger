@@ -1,0 +1,14 @@
+{
+  "item_id": "verdict-jurors",
+  "title": "Why the soldier's jury acquitted on some counts",
+  "grade": "S2; S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.newsbreak.com/the-national-law-review-329296004/5090218490533-the-van-dyke-verdict-a-conviction-but-no-clarity-on-swaps",
+    "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm"
+  ],
+  "sha256_transcript": "fcb9223956b20c0a4fe2f1756b51af7d2be4c484a22b56df0ea88d11a496c53f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

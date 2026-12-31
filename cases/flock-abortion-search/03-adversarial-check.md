@@ -2,23 +2,25 @@
 
 ## The defenses, at their strongest
 
-**"We relied on the sheriff."** A fair answer for June 2025. It is not one for the period after the affidavit.
+**"We relied on the sheriff."** A fair answer for June 2025. Whether it is still one after October 2025 depends on whether anyone at Flock read the published records.
 
 **"She was never charged."** Conceded. The statement went further: she was "never under criminal investigation".
 
-**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "a missing person, not a suspect".
+**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "never", whatever else was going on.
 
-**"The officer who ran the search says it was for welfare."** He does, in a report written after the controversy began. It is the best evidence for Flock's account. It should be read beside the affidavit, the case number and the words typed into the log on the day. EFF adds that the event was more than two weeks old when deputies were called, which is hard to square with an emergency.
+**"They were worried about her."** The sergeant who ran the search says so, in a report written after the controversy began. It is the best evidence for Flock's account, and it may be true. An investigation can include real concern for the person being looked for. It does not make the investigation disappear. The affidavit, the case number and the words typed into the log all point to one.
 
 **"The towns opted in."** Conceded, for those that knew what they were joining. One Illinois police department says it did not.
 
-**"State law makes us delete the logs."** In part. By Flock's own account one state requires deletion after two years and another requires keeping for five. It chose the shorter for every state.
+**"State law makes us delete the logs."** In part. Virginia's law does require it after two years, but not for a log that is part of an open investigation or court case. Utah requires police to keep certain records for five years. Flock chose one rule for every state and left the exceptions to the agencies. That is a policy choice with stated reasons.
+
+**"We answered a false story, and nobody has shown that we saw anything later."** Fair, on what is held. Whether Flock read the October records is the main thing this case asks to be told.
 
 **"The tool finds missing children and thieves."** Conceded. It is not an answer about this search.
 
 ## What survives
 
-A public denial that sworn records contradict, still uncorrected so far as the search found.
+A public denial, in absolute words, that police records do not support. It was still online on 31 December 2026.
 
 **Weakest joint:** the affidavit is quoted through an advocacy group that opposes Flock. The group published excerpts, and 404 Media reported the same documents. The incident report has not been seen whole, and two police accounts differ on why the search was run.
 

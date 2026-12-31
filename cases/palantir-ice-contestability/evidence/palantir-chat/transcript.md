@@ -40,4 +40,4 @@ The states had asked for a sworn statement on whether Palantir had ever used the
 
 ## BOUNDARY
 
-No record shows this file inside ELITE's map. The government says it never got there, and the chat supports that. ICE received Medicaid data on states outside the lawsuit in December 2025, and nothing held says that was unlawful.
+No record shows this file inside ELITE's map. The government says it never got there. The chat says so for one copy, the one that HSI held. It does not speak for the others. ICE received Medicaid data on states outside the lawsuit in December 2025, and nothing held says that was unlawful.

@@ -4,15 +4,15 @@
 
 | Act | What would defeat it |
 |---|---|
-| DHS's entry left out how the tool is used | DHS's written reasons for the exemption, showing that it weighed the map, the score and the officers' testimony |
-| Palantir's account of purpose did not match its tool | Records showing that area search was added by ICE without Palantir, or that Palantir raised the use in Oregon with ICE |
-| Palantir's letter left out the deletion message | Proof that the letter's author did not know, or was barred from saying so |
+| *(question)* DHS's entry left out how the tool is used | DHS's written reasons for the exemption, showing that it weighed the map, the score and the officers' testimony |
+| *(question)* Palantir's account of purpose did not match its tool | Records showing that area search was added by ICE without Palantir, or that Palantir raised the use in Oregon with ICE |
+| *(question)* Palantir's letter left out the deletion message | Proof that the letter's author did not know, or was barred from saying so |
 | ICE's April statement left out Palantir | A filing before 5 June 2026 that told the court or the states. None was found on the docket |
 
 ## What would strengthen it
 
 - The names in the February chat, if the official who swore the April statement was among them.
-- Palantir's own logs. Palantir says that every action is recorded "from data ingest onwards". They would show what happened to the file.
+- Palantir's own logs. Palantir says that every action is recorded "from data ingest onwards". They could show whether the file ever entered the platform. They would not cover a file that stayed in Teams, so the Teams access and deletion records are needed as well.
 - A wrongful arrest traced to an ELITE result.
 
 ## What would change the tier

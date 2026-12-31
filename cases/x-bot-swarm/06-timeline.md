@@ -11,6 +11,7 @@
 | Spring 2023 | The old checked marks go. The program for university researchers ends | `eu-decision` |
 | Jun 2023 | Musk claims that at least 90% of scams are gone | `musk-own-words` |
 | Jul 2023 | X sues the Center for Countering Digital Hate | `researcher-suit` |
+| Aug 2023 | X's own risk report says that some users may misread the mark | `eu-decision` |
 | 28 Aug 2023 | The European duties begin to apply to X | `eu-decision` |
 | 21 Feb 2024 | Botometer returns with old data only | `earlier-sources` |
 | 25 Mar 2024 | A judge dismisses X's suit | `researcher-suit` |
@@ -20,7 +21,7 @@
 | 31 Oct 2024 | GZERO and Cyabra report on accounts that boosted Musk's election posts | `cyabra-gzero-coordinated-clusters-2024` |
 | Nov 2025 | X shows the country where accounts are based | `x-countermeasures` |
 | 5 Dec 2025 | The Commission's decision and fines | `eu-decision` |
-| Feb 2026 | X and Musk appeal | `eu-action-plan` |
+| 16 Feb 2026 | X appeals. Musk appeals separately | `appeal-notice`; `eu-action-plan` |
 | 20 Mar 2026 | A jury finds that two of Musk's 2022 posts misled investors | `investor-verdict` |
 | 9 Apr 2026 | X's head of product: 208 bots a minute | `musk-bot-purge-verdict-2024` |
 | 16 Jul 2026 | The Commission accepts X's plan for researchers | `eu-action-plan` |

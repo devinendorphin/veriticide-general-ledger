@@ -14,9 +14,11 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | 4 | Prosecutors were consulted and said she could not be charged | Same | S1 |
 | 5 | Flock said she was searched for as a missing person and was never under criminal investigation | Flock | P1 |
 | 5a | In June 2025 Flock said search logs are "preserved permanently". In December 2026 it announced deletion after two years | Flock, both | P1 |
-| 5b | Since January 2024 Flock had run a check for Illinois that named abortion as a barred search purpose | Flock | P1 |
+| 5b | From January 2024 agencies outside Illinois had to tick a promise not to search Illinois cameras for barred purposes, abortion among them. Blocking by search term began in June 2025, after this search | Flock | P1 |
+| 5bb | Cameras in Illinois were among those searched | House letter | P1 letter, citing the press |
 | 5c | In August 2025 Flock publicly corrected other statements | Flock | P1 |
-| 6 | No correction was found | Search, 30 December 2026 | Negative search result |
+| 6 | The statement was still online on 31 December 2026 | `flock-statement-live-2026-12-31` | P1 |
+| 6a | No correction was found | Search, 30 December 2026 | Negative search result. It proves nothing about what Flock knew |
 
 ## Counter-evidence, kept in view
 
@@ -24,8 +26,9 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 |---|---|---|---|
 | C1 | No charges were filed against her | Flock; EFF | P1; S1 |
 | C2 | The sheriff publicly gave welfare as the reason, and Flock cited him | Flock; EFF | P1; S1 |
-| C2a | The sergeant who ran the search wrote that it was for welfare, and cited "a large amount of blood". The detective's affidavit does not mention any | EFF, on both reports | S1 for P1 records |
+| C2a | The sergeant who ran the search wrote of fears for her safety. The words "to check their welfare" are about looking up her address, just before the camera search. The report cites "a large amount of blood". The detective's affidavit does not mention any | EFF, on both reports | S1 for P1 records |
 | C2b | EFF did not ask Flock for comment on the October report. Flock had refused to answer it until it corrected its earlier one | EFF | S1 |
 | C3 | The system logged the reason, and that log is how this became known | EFF | S1 |
-| C3a | Virginia does require deletion after two years, by Flock's account, and Utah requires five years' keeping. Flock offers agencies an export tool | Flock | P1 |
+| C3a | Virginia requires deletion after two years, except where a log is part of an investigation, a prosecution or a civil case. Utah requires police to keep certain records for five. Flock offers agencies an export tool | Virginia Code; Flock | P1 |
+| C3b | Flock also says that records should not be kept forever without a specific reason | Flock | P1 |
 | C4 | Flock says customers choose whom to share with | Flock | P1 |

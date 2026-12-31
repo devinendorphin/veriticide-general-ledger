@@ -8,7 +8,7 @@
   "grade": "S1 (journalism) + court testimony",
   "track": "contestability failure — ELITE scores vs warrant standard",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "27e642385dac8331722a797c358aab686ec115d6f3f59837d0bd2f655eef1e2d",
+  "sha256_transcript": "f925903e9a9340d3d1dc2022a6cb9e74e59ed998a451810382746cbe102a3161",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git) — integrity records",
     "Internet Archive / Wayback (Save Page Now) — 1 snapshot(s), independent third party",
@@ -19,5 +19,7 @@
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "verified_at": "2026-07-02T08:56:09.889465Z",
   "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: b5b524a32dfafbafed92650691ef94023c6d92300f322e00313fbd35f0082af0"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: b5b524a32dfafbafed92650691ef94023c6d92300f322e00313fbd35f0082af0",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 27e642385dac8331722a797c358aab686ec115d6f3f59837d0bd2f655eef1e2d"
 }

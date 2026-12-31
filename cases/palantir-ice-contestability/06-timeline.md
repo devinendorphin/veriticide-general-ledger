@@ -13,7 +13,7 @@
 | 7 Jan 2026 | ICE receives the Medicaid file. It later goes to the ELITE team and Palantir by chat | `ice-declarations`; `palantir-chat` |
 | 15 Jan 2026 | 404 Media reports on the user guide | `elite-guide` |
 | 28 Jan 2026 | DHS posts its AI list, with ELITE marked not high-impact | `dhs-ai-list` |
-| 13 Feb 2026 | The Electronic Frontier Foundation writes to Palantir about the testimony | `palantir-letter` |
+| 13 Feb 2026 | The Electronic Frontier Foundation writes to Palantir about the testimony. It quotes an earlier reply in which Palantir already denied that ELITE is for ranking areas | `palantir-letter` |
 | 24 Feb 2026 | ICE tells Palantir staff to delete the Medicaid data | `palantir-chat` |
 | 27 Feb 2026 | Oregon judge: ELITE leads are "generally speaking" "not accurate" | `oregon-ruling` |
 | 6 Mar 2026 | Palantir's public letter | `palantir-letter` |

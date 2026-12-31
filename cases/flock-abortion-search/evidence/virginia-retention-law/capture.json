@@ -1,0 +1,13 @@
+{
+  "item_id": "virginia-retention-law",
+  "title": "Virginia Code \u00a7 2.2-5517: how long camera search logs may be kept",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://law.lis.virginia.gov/vacode/title2.2/chapter55.3/section2.2-5517/"
+  ],
+  "sha256_transcript": "738dfbd1a5ef93d23cbe9b0b191ac820b7d17297d14362b3b800f20af6b2e643",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

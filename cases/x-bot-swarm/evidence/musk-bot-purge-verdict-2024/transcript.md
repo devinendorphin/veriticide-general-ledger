@@ -1,5 +1,13 @@
 # Evidence item: The bot-purge victory verdict (April 2024 "system purge"; 2026 "208/min")
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** **The reading of this item is withdrawn.** It treats two statements about work in progress as a claim that the bots were "defeated". "System purge of bots & trolls underway" says that a purge has begun. "Currently identifying and suspending 208 bots per minute and growing" says that it goes on. No statement by Musk that the bots were defeated was found. Eleven days after the first post he wrote of "the relentless onslaught of bots" (`musk-own-words`). The "University of Queensland" report quoted from Social Media Today appears to be work from the Queensland University of Technology. The site refused a new request, so its wording could not be checked again.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Pattern Registry Entry 15 (the act, Step 4 — the bare-verdict half: "we defeated the
 bots" / crackdown-accomplished); this case's `00-charge-theory.md` (act table, row 4),
 `01-evidence-matrix.md` §B, `06-timeline.md`. This item closes the NOT-PRESERVED row under
@@ -53,5 +61,3 @@ Sources:
 - Nikita Bier (@nikitabier), tweet, Apr 9, 2026 — https://x.com/nikitabier/status/2042121229998682517
 - Rest of World, "Elon Musk said he'd eliminate bots from X. Instead, election influence campaigns are running wild" (2024) — https://restofworld.org/2024/twitter-x-bots-elon-musk-elections/
 - Social Media Today, "X eliminates thousands of accounts in new bot purge" — https://www.socialmediatoday.com/news/x-formerly-twitter-conducting-bot-purge-removal/817160/
-
-**Dated note, 2026-12-31.** **The reading of this item is withdrawn.** It treats two statements about work in progress as a claim that the bots were "defeated". "System purge of bots & trolls underway" says that a purge has begun. "Currently identifying and suspending 208 bots per minute and growing" says that it goes on. No statement by Musk that the bots were defeated was found. Eleven days after the first post he wrote of "the relentless onslaught of bots" (`musk-own-words`). The "University of Queensland" report quoted from Social Media Today appears to be work from the Queensland University of Technology. The site refused a new request, so its wording could not be checked again.

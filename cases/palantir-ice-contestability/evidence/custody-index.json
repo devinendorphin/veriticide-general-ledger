@@ -35,7 +35,7 @@
       "custody_state": "VERIFIED",
       "track": "contestability failure \u2014 ELITE scores vs warrant standard",
       "source_url": "https://www.biometricupdate.com/202601/ice-using-data-and-probability-to-decide-where-to-detain-and-arrest-people",
-      "sha256_transcript": "27e642385dac8331722a797c358aab686ec115d6f3f59837d0bd2f655eef1e2d"
+      "sha256_transcript": "f925903e9a9340d3d1dc2022a6cb9e74e59ed998a451810382746cbe102a3161"
     },
     {
       "item_id": "contract-record",
@@ -54,7 +54,7 @@
       "custody_state": "VERIFIED",
       "track": "authorization/instrument \u2014 the ICE sole-source award",
       "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CTD022FR0000170_7012_GS35F0086U_4730",
-      "sha256_transcript": "45fe4672d745813e416e46846139c79d84b1346f4eacdb202d02ca24a38c185f"
+      "sha256_transcript": "3e1cf026063ba908773726b2a07f5eec8fe494a2d508f4b2b8afe2a9c49f46df"
     },
     {
       "item_id": "counter-register",
@@ -62,7 +62,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "counter-register + charge aggregator",
       "source_url": "https://www.aclu.org/news/privacy-technology/palantir-deportation-roundup",
-      "sha256_transcript": "bcb728f09987843cd6d973bdf4c2667134db347e80263b3903ee666ba6a60ff8"
+      "sha256_transcript": "5ec8e744f1615c6246e76653c0503e07bac9eae40ecf30461064d5147180d146"
     },
     {
       "item_id": "dhs-ai-list",
@@ -74,7 +74,7 @@
         "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
         "https://fedscoop.com/dhs-ai-inventory-mobile-fortify-palantir/"
       ],
-      "sha256_transcript": "2f8c94835885efcce954f3478ad8cd7ca57765795d0e54401e38eee6d03233d9"
+      "sha256_transcript": "b7cf28a85fbbac52c782c72e5b8d332e82100045ed69f1267c5088f6d3c413e8"
     },
     {
       "item_id": "elite-guide",
@@ -102,7 +102,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "harm specimen \u2014 U.S. citizen wrongful arrest",
       "source_url": "https://www.aclusocal.org/press-releases/us-citizen-unlawfully-arrested-handcuffed-and-jailed-ice-sues-government/",
-      "sha256_transcript": "4018d3021d06862973ba93dad4cfa5d183231cc69915a41879936f7f7cc88b4f"
+      "sha256_transcript": "60d54a874ea98c540277bfc90b47ffc4762161b784e019668c4c647b04ce48ce"
     },
     {
       "item_id": "harm-npr",
@@ -110,7 +110,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "harm pathway \u2014 people caught in the surveillance web",
       "source_url": "https://www.npr.org/2026/03/04/nx-s1-5717031/ice-dhs-immigrants-surveillance-confrontation-deportation-mobile-fortify",
-      "sha256_transcript": "bda8b7114f8dfc41d8816fce0beb36a898cd4f96276aa6914bd1af83b4ab45c0"
+      "sha256_transcript": "19db01ce1f25be5eac30f19a66bad572ba1b1cb730975f85ce79d4dbd9b1a524"
     },
     {
       "item_id": "ice-declarations",
@@ -127,7 +127,7 @@
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.180.2.pdf",
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.181.1.pdf"
       ],
-      "sha256_transcript": "ba8e78ae8da3ac6287f9ca207cc534ba79b439decdd1688c01db579d3040ea94"
+      "sha256_transcript": "38a067e00aaf15114995558f0ac35f402fff524357d00fe41c0262453551b296"
     },
     {
       "item_id": "instrument-scope",
@@ -135,7 +135,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "instrument scope \u2014 data fusion + functions",
       "source_url": "https://www.americanimmigrationcouncil.org/blog/ice-immigrationos-palantir-ai-track-immigrants/",
-      "sha256_transcript": "d7b029817054110739465e069a870477dd55146c6cf46e3de14baa0e1d173692"
+      "sha256_transcript": "4e768845838a3ee8c87ebd9ca188622276c2b2f3185ae4d14871e59e2d6da647"
     },
     {
       "item_id": "medicaid-feed",
@@ -143,7 +143,7 @@
       "custody_state": "VERIFIED",
       "track": "NULL/PARTIAL \u2014 Medicaid-data feed",
       "source_url": "https://www.eff.org/deeplinks/2026/01/report-ice-using-palantir-tool-feeds-medicaid-data",
-      "sha256_transcript": "b28b8b31fe5c952298080f7d86336540440001b054b74dd60ecc78d918c326d8"
+      "sha256_transcript": "97011fa3d915a83b82c4a2e34856eceba55529a9e2483616a35aa766f9dcfd26"
     },
     {
       "item_id": "medicaid-orders",
@@ -174,7 +174,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "recognition-live \u2014 Goldman/Wyden/Velazquez demand",
       "source_url": "https://goldman.house.gov/media/press-releases/goldman-wyden-velazquez-demand-answers-ice-use-palantir-developed-technologies",
-      "sha256_transcript": "e917cebdd540324a26fe236eccd7953f75135cec676e8d856cc54f4ab4d68fe0"
+      "sha256_transcript": "50cfb67e38d31fe94d1274004566c96eda8780906fb9b50ccac434e460031ce7"
     },
     {
       "item_id": "oversight-menendez",
@@ -182,7 +182,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "authorization/foreseeability \u2014 congressional oversight",
       "source_url": "https://menendez.house.gov/imo/media/doc/palantir_letter.pdf",
-      "sha256_transcript": "2c9de23399af13bf882b40494b6df8be961425ea3391e3c8785e096e9e0ce42f"
+      "sha256_transcript": "376f128e7092019c41215710ce9d6717b5199b84230a1383a645f369d5712b9c"
     },
     {
       "item_id": "palantir-chat",
@@ -197,7 +197,7 @@
         "https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.206.0.pdf",
         "https://www.kuow.org/npr-news/2026-07-17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir"
       ],
-      "sha256_transcript": "ec39ebbfa0fa7fca2133f667b98340472d749293a145c3d77a846cb1d18dcc51"
+      "sha256_transcript": "367647c5e6a5f2963be92c80f8ce13bb5ab7f1ae1398db8f2cb2dfa226152e4a"
     },
     {
       "item_id": "palantir-defense",
@@ -205,7 +205,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "counter-register (first-party) \u2014 the neutral-tool defense",
       "source_url": "https://blog.palantir.com/correcting-the-record-response-to-the-eff-january-15-2026-report-on-palantir-4b3a12536cd2",
-      "sha256_transcript": "f1a5856028846b0e248a9db95c4557d8af879d8b753b5f6a8f8b5350425f5d55"
+      "sha256_transcript": "f48f8f1142794e08be62ce7194c58370a9978bffe21e5949d7a10baad66e36c5"
     },
     {
       "item_id": "palantir-letter",
@@ -216,7 +216,7 @@
         "https://www.eff.org/files/2026/04/20/response_letter_from_palantir_technologies_inc_6_march_2026_0.pdf",
         "https://www.eff.org/files/2026/04/20/letter_from_cindy_cohn_electronic_frontier_foundation_feb._13_2026_0.pdf"
       ],
-      "sha256_transcript": "bbbf834a013ca1989fd529b9d430323362c74bedbc7bc1b432f5dfa2b5beca1f"
+      "sha256_transcript": "5ee8748a4b45c0e1c59b410308b01a91cba9d4243371ca6b4e8202d95ad265f7"
     },
     {
       "item_id": "records-suit",

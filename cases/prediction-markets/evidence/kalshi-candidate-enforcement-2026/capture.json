@@ -8,11 +8,13 @@
   "grade": "P2 (named enforcement actions) + S1",
   "track": "II(3)(c) foreseeability + partial CONTROL (the exclusion wall, applied)",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "b0d6f013e5d2cab0717dd49df5aaeacd27ae292f6d4f3f34ba7aab32098c5466",
+  "sha256_transcript": "bd297333e4d8c31f6f1b13482e17349af5d8537a40dd9e66fc2016e9c688e6a4",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment).",
   "notes": "Kalshi fined/suspended (5-yr) Moran (VA, >$6,200, refused agreement), Klein (MN-02, >$530), Enriquez (TX-21, >$780) for betting their own races. Cuts both ways: partial CONTROL (the wall exists and fired) AND foreseeability (operators knew the outcome-channel harm was live).",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 3a161f9323fb92282ed6d32718e2f56bc0f5c1678fd668d579b266307de07aff"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 3a161f9323fb92282ed6d32718e2f56bc0f5c1678fd668d579b266307de07aff",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: b0d6f013e5d2cab0717dd49df5aaeacd27ae292f6d4f3f34ba7aab32098c5466"
 }

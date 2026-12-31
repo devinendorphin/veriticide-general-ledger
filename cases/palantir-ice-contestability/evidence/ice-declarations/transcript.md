@@ -27,6 +27,7 @@ Neither the declaration nor the brief mentions Palantir, the ELITE team, or copi
 
 - "However, ICE discovered a copy of January 7, 2026 file in the AWS S3 Production environment bucket."
 - "ICE’s comprehensive search did not identify any additional copies of the data."
+- What a later search found, by the fourth declaration, paragraph 16: "The logs showed that six users had a copy of the file and only one of the users had downloaded the file."
 
 **7 July 2026.** The government told the court that the health department had sent ICE the same file again on 9 June.
 

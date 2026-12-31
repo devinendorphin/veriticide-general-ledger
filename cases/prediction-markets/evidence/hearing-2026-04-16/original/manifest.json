@@ -1,0 +1,14 @@
+{
+  "item": "hearing-2026-04-16",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "chrg-119hhrg64650.pdf": {
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/pdf/CHRG-119hhrg64650.pdf",
+      "description": "Printed hearing record",
+      "http_status": 200,
+      "sha256": "c7101c03194b629c4bba8944e5f3aa1108db0b24f3456a297de5ecd3578ceb12",
+      "bytes": 3012045
+    }
+  }
+}

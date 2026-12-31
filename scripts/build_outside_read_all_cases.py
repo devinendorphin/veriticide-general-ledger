@@ -96,8 +96,15 @@ def case(n, slug):
     s = f"\n\n---\n\n# CASE {n}: {slug}\n\n**Custody states:** {states[1] if states else 'see the public index'}\n\n## Case {n}, Part 1: the case"
     for p in [d / "README.md"] + top(0) + top(1) + top(2) + top(6): s += f(p)
     s += f"\n\n## Case {n}, Evidence: passages relied on"
-    for p in sorted(d.glob("evidence/*/transcript.md")): s += f(p)
+    T = sorted(d.glob("evidence/*/transcript.md"))
+    old = [p for p in T if "**WITHDRAWN READING.**" in p.read_text()]
+    for p in T:
+        if p not in old: s += f(p)
     s += shared(d)
+    if old:
+        s += (f"\n\n## Case {n}, Evidence kept from a withdrawn charge (NOT relied on)\n\nThese items were written for a charge "
+              "that the case has dropped. Their claims are not made any more. They are here so that you can check whether the charge was rightly dropped.")
+        for p in old: s += f(p)
     s += f"\n\n## Case {n}, Part 2: the writer's answer to the defense"
     for p in top(3) + top(4) + top(7): s += f(p)
     return s + f"\n\n**END OF CASE {n}**"

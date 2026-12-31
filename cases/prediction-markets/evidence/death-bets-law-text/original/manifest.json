@@ -1,0 +1,21 @@
+{
+  "item": "death-bets-law-text",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "s4035-enrolled.htm": {
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/html/BILLS-119s4035enr.htm",
+      "description": "S. 4035, enrolled bill",
+      "http_status": 200,
+      "sha256": "4243728716be8d998866547fd9bb21d1fff4eca0858de3f6fb0ed8b68ed26989",
+      "bytes": 2867
+    },
+    "white-house-2026-12-30.html": {
+      "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "description": "White House, 30 December 2026: 65 bills signed",
+      "http_status": 200,
+      "sha256": "a20140c8bd485a0fec5c93cecdb6ed3e342d02f10b5dc89ee086869bec9adf0c",
+      "bytes": 282854
+    }
+  }
+}

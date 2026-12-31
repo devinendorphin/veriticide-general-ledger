@@ -7,27 +7,28 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 18 · **States:** HASHED-PENDING-BACKUP 1, VERIFIED 17
+**Generated:** 2026-12-31 · **Items:** 19 · **States:** HASHED-PENDING-BACKUP 2, VERIFIED 17
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
-| `bot-count-deal-leverage-2022` | S1 (reputable secondary) | VERIFIED | legibility / the concern-is-fungible tell | `4c7292c79946…` |
-| `cyabra-gzero-coordinated-clusters-2024` | S1 (reputable secondary) + embedded S2 (Cyabra analysis) | VERIFIED | II(2)(d) / legibility — the swarm-substitution instance | `3f20e2acab18…` |
+| `appeal-notice` | P1 | HASHED-PENDING-BACKUP | F | `97334e6e680a…` |
+| `bot-count-deal-leverage-2022` | S1 (reputable secondary) | VERIFIED | legibility / the concern-is-fungible tell | `bd19e9a89b52…` |
+| `cyabra-gzero-coordinated-clusters-2024` | S1 (reputable secondary) + embedded S2 (Cyabra analysis) | VERIFIED | II(2)(d) / legibility — the swarm-substitution instance | `8a5a474a5af2…` |
 | `cyabra-midterms` | S2 (a company's own study) | VERIFIED | whether it goes on | `cc0d2d1810e1…` |
 | `earlier-sources` | S1 + P1 | VERIFIED | original copies | `2223e4d3a290…` |
 | `eu-action-plan` | P1 + S1 | VERIFIED | the case's own test | `df19ec9752f2…` |
-| `eu-decision` | P1 | VERIFIED | the charge | `ceafbec18080…` |
+| `eu-decision` | P1 | VERIFIED | the charge | `0f50877dd2e8…` |
 | `inauthentic-study` | S2 (peer-reviewed study) | VERIFIED | whether the bots went away | `382e868c2a9a…` |
-| `incentive-redesign-blue-revenue-sharing` | S1/S2 (reputable secondary + analysis) | VERIFIED | II(3)(a) instrument — habitat economic substrate | `16fa585cf59f…` |
+| `incentive-redesign-blue-revenue-sharing` | S1/S2 (reputable secondary + analysis) | VERIFIED | II(3)(a) instrument — habitat economic substrate | `3bafc7015d93…` |
 | `investor-verdict` | S1 | VERIFIED | the 2022 dispute | `897a677a8375…` |
-| `musk-bot-purge-verdict-2024` | P2 (named on-record statements) + S1 | VERIFIED | II(2)(d) — the bare-verdict half of the act (crackdown declared) | `0919d6d50541…` |
-| `musk-defeat-spam-bots-2022` | P2 (named on-record statement) + S1 | VERIFIED | II(2)(c) — the purge-claim origin (care-register frame) | `37ab3478cddb…` |
+| `musk-bot-purge-verdict-2024` | P2 (named on-record statements) + S1 | VERIFIED | II(2)(d) — the bare-verdict half of the act (crackdown declared) | `b5f9a3e6f188…` |
+| `musk-defeat-spam-bots-2022` | P2 (named on-record statement) + S1 | VERIFIED | II(2)(c) — the purge-claim origin (care-register frame) | `2378de1df272…` |
 | `musk-own-words` | S1, quoting his posts | VERIFIED | the "victory" claim, tested | `fe1763eef5e6…` |
-| `paid-lift-operations` | P1 (DOJ/court + Treasury) + S1 (Guardian/Forbidden Stories) | VERIFIED | II(3)(c) legibility + II(3)(a) habitat — the paid-lift node (NOT Musk-attributed) | `18d45db5c492…` |
-| `post-takeover-bot-persistence` | S1/S2 (reputable secondary + academic) | HASHED-PENDING-BACKUP | legibility — no observable cessation | `8915126cd7b9…` |
-| `research-api-foreclosure-2023` | S1 (reputable secondary) + embedded P1 (OSoMe/Botometer makers) | VERIFIED | II(2)(d) — measurement foreclosure | `e25533a8e861…` |
+| `paid-lift-operations` | P1 (DOJ/court + Treasury) + S1 (Guardian/Forbidden Stories) | VERIFIED | II(3)(c) legibility + II(3)(a) habitat — the paid-lift node (NOT Musk-attributed) | `53f25533b47c…` |
+| `post-takeover-bot-persistence` | S1/S2 (reputable secondary + academic) | HASHED-PENDING-BACKUP | legibility — no observable cessation | `dfc11811f42a…` |
+| `research-api-foreclosure-2023` | S1 (reputable secondary) + embedded P1 (OSoMe/Botometer makers) | VERIFIED | II(2)(d) — measurement foreclosure | `3f5bb457a3d3…` |
 | `researcher-suit` | P1 (court) + S1 | VERIFIED | pressure on researchers | `6e92f60c9514…` |
-| `verification-survey` | S2 (peer-reviewed study) | VERIFIED | whether people were misled | `b5c4342d5123…` |
+| `verification-survey` | S2 (peer-reviewed study) | VERIFIED | whether people were misled | `cb579ee7b99d…` |
 | `x-countermeasures` | P1 (company) + S1 | VERIFIED | the respondent's record | `c0ab7b379bc7…` |
 
 ## Custody states

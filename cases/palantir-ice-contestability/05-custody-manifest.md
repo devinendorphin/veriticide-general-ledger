@@ -29,3 +29,5 @@ cd cases/palantir-ice-contestability/evidence
 for d in */; do (cd "$d" && sha256sum -c sha256.txt); done
 python3 build-custody-index.py
 ```
+
+**Transcripts corrected on 31 December 2026, after the outside read:** `dhs-ai-list`, `palantir-letter`, `palantir-chat` and `ice-declarations`. The originals did not change. The earlier hashes are in `capture.json`. The June items carry their notes at the top.

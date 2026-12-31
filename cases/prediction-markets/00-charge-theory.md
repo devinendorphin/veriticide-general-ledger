@@ -1,51 +1,46 @@
-# CHARGE THEORY: PREDICTION MARKETS AND THE REGULATOR
+# THE OPEN QUESTION
 
-## The charge as filed, and why it is withdrawn
+The first charge is withdrawn (`07-withdrawn-charge.md`). What follows is a question with a basis for asking it.
 
-The packet had four steps. Each was checked.
+**Protected interest:** a regulator whose staff can object, and whose reasons the public can see. **Who is asked:** the leadership of the CFTC in 2025. No individual is charged.
 
-| Step | Result | Why |
-|---|---|---|
-| The regulator took down the protection over war and assassination contracts | **FAILS** | The 2024 proposal was never in force. The 2011 bar stayed. The new rule leans strongly against these contracts, and a new law bans them on registered markets |
-| It did so after the harm was known | **FAILS** | The soldier's bets were on a foreign platform that no version of these rules covered |
-| The family that prices events and the government that causes them merged within weeks | **FAILS as dated** | The roles began in January, August and October 2025. The stakes are real |
-| The public lost the ability to tell a forecast from a caused event | **NOT SHOWN** | An argument, with no measured effect. The soldier's bets were noticed within days, charged within four months and tried within the year |
-
-**What is true in it.** The final rule does loosen the form. A flat bar became a review of each contract. One factor in that review favors allowing a contract if banning it would send bettors abroad. Critics raised this, and the rule records their objections. An open change with a stated reason is a policy choice. It is not the hiding of a harm.
-
-## The question left open
-
-**Protected interest:** a regulator whose staff can object, and whose reasons the public can see. **Respondent, if the report is confirmed:** the leadership of the CFTC, for 2025. No individual is charged.
+## The facts
 
 | # | Fact | Strength |
 |---|---|---|
-| 1 | The President's son advised both leading companies in 2025 and 2026, and his firm invested in one | Undisputed |
-| 2 | Officials who questioned Polymarket's protections were put on leave, investigated or had their jobs cut. None was told why | One newspaper, from current and former staff |
-| 3 | The CFTC lost about a quarter of its staff, and has one commissioner in five seats | Undisputed |
-| 4 | Asked in Congress about the family's stake, the chairman called it a hypothetical and a "political exercise" | On the record |
-| 5 | The final rule runs to well over a hundred pages of reasons and does not mention the stake | A text search |
+| 1 | Polymarket asked from 14 August 2025 for brokers to be allowed. The CFTC agreed on 24 November 2025 | The regulator's order |
+| 2 | The order finds that the exchange "has demonstrated its ability to comply". It rests on what the exchange represented, and binds the exchange to it | The same |
+| 3 | The investment by the firm of the President's son was announced twelve days after the first submission | News reports and the order |
+| 4 | Two senior officials voiced concerns about Polymarket's protections against fraud before the approval | One newspaper |
+| 5 | They were then investigated or had their jobs cut, and were not told why | One newspaper, from current and former staff |
+| 6 | The order does not mention any concern | Read in full. An order of this kind may not record such things |
+| 7 | The CFTC lost about a quarter of its staff | Undisputed |
+
+**What decides it.** The order names safeguards: systems to watch trading, and tests of reporting before trading began. The officials' concerns were about fraud. Either those safeguards answered the concerns or they did not. The staff memos would show which.
 
 ## How intent is read here
 
-*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."*
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
 | Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| **The CFTC's leaders knew of the family's stakes** | They were public. The chairman said that he knew | — | **Shown** |
-| **Staff were removed because they objected** | The reported order of events; no reason given to them | The agency was shrinking everywhere. No record of the reasons is held | **Plausible, not shown** |
-| **The aim was to help the family** | The companies helped, by the report, had ties to it | No instruction is reported. The White House says that there are no conflicts. The family's gain is indirect | **Open** |
-| **The President meant to allow betting on war** | — | He signed the ban | **Contradicted** |
+| **To encourage prediction markets** | The approval; the President's public support; the agency's own words | — | **Established.** An open policy, and lawful |
+| **To let Polymarket in** | The order did so | The first registration came in July, before the investment. The order has conditions | **The result is shown.** That it was favored over others is not |
+| **To remove staff because they objected** | The reported order of events; no reason given to them | The agency was shrinking everywhere. No record of the reasons is held | **Not resolved** |
+| **To benefit the President's family** | The stake was public, and the company gained | No instruction is reported. The White House says that there are no conflicts. The gain is indirect | **Open** |
+| **The leaders of 2025 knew of the stake** | It was announced and widely reported | None of them is on record about it. The chairman who said "I am aware" of the advisory roles came later | **Likely, not shown** |
+| **To allow betting on war** | — | The rule leans against it, and the President signed a ban | **Contradicted** |
 
-**The strongest innocent reading.** A shrinking agency under new leaders changed its priorities, as the voters' choice of President allows. It favored a new industry openly. Staff who disagreed lost influence. Its own rule then came down against the worst contracts, prosecutors charged the soldier, and Congress and the President finished the job. **What that leaves unexplained:** why the officials who asked about fraud were investigated, and why nobody will say.
+**The strongest innocent reading.** A shrinking agency under new leaders openly favored a new industry, as an elected President may direct. Staff raised concerns, the company answered them with new systems and promises, and the Commission made those promises binding. The two officials lost their places for reasons that had nothing to do with it. A year later the agency was checking up on the company. **What that leaves unexplained:** why officials were investigated and, by the report, never told what they had done wrong, and why nobody has answered a senator who asked.
 
-## Elements (Art. II(3)), for the open question
+## Elements (Art. II(3))
 
 | Element | Shown? | Basis |
 |---|---|---|
-| (a) Instrument | No | A personnel decision, as reported |
+| (a) Instrument | No | An approval and a personnel decision |
 | (b) Conscription | No | — |
 | (c) Legibility | Partly | A senator asked for the reasons in June 2026. No reply was found |
-| (d) Mental element | Rated above | Not shown |
+| (d) Mental element | **Not shown** | See the table |
 
 The elements are not met. That is why no tier is assigned.
 

@@ -12,8 +12,9 @@
     "https://kesq.com/money/cnn-business-consumer/2026/04/16/trumps-top-regulator-for-prediction-markets-pledges-crackdown-on-insider-trading/",
     "https://www.ingame.com/selig-house-ag-committee-hearing-041626/"
   ],
-  "sha256_transcript": "49f26fc782280d7fa493e00bd6556457ce5a9643481f00d52bc3a613943f9b8c",
+  "sha256_transcript": "176a496811887a76d7a8d197c0433682d2554cb3aa0cb3dfdcbe0322b69e7bea",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 11 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 11 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the doubt about dates settled, and the kind of request added. The originals did not change. Previous transcript hash: 49f26fc782280d7fa493e00bd6556457ce5a9643481f00d52bc3a613943f9b8c"
 }

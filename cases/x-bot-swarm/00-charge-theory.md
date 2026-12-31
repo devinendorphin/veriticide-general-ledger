@@ -2,7 +2,7 @@
 
 ## The charge
 
-X sold the "verified" mark without checking identity and kept the look that had meant a check. It also kept qualified researchers from public data. The European Commission found both, on 5 December 2025.
+X sold the "verified" mark with only a phone and payment check, and kept the look that had stood for a check of identity. It also kept qualified researchers from public data. The European Commission found both, on 5 December 2025.
 
 **Protected interest (Art. II(1), second limb):** people's shared ability to judge who is speaking to them, and to have that checked from outside. **Respondents:** X, and Elon Musk as its owner. The Commission's fines bind both.
 
@@ -12,8 +12,8 @@ X sold the "verified" mark without checking identity and kept the look that had 
 |---|---|---|---|
 | 1 | Nov 2022 to spring 2023 | The mark goes on sale. The older, checked marks are taken away from people who do not pay. The look stays | `eu-decision` |
 | 2 | Feb to spring 2023 | Free data access ends. So does the program for university researchers | `eu-decision`; `research-api-foreclosure-2023` |
-| 3 | To May 2024 | X rejects 95.3% of the researchers' applications it decides under the new European law, often with a standard message | `eu-decision` |
-| 4 | Undated in the decision | X's own risk report says that users "may mistakenly interpret" the mark. It tells the Commission that it ran no tests on this | `eu-decision` |
+| 3 | Aug 2023 | X's own risk report says that users "may mistakenly interpret" the mark. It later tells the Commission that it ran no tests on this. The mark stays as it is | `eu-decision` |
+| 4 | To May 2024 | X rejects 95.3% of the researchers' applications it decides under the new European law, often with a standard message. The Commission examines four closely. All four applicants had given evidence that they qualified, and X later defended the refusals "with entirely new arguments" | `eu-decision` |
 
 ## How intent is read here
 
@@ -22,11 +22,13 @@ X sold the "verified" mark without checking identity and kept the look that had 
 | Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
 | **X knew that the mark could mislead** | Its own risk report; the wave of impostors in November 2022, which made it pause sales | It explained the change on its help pages and in the news | **Shown** |
-| **X kept the old look because it carried trust** | It copied the design and the word when it dropped the check. The Commission wrote that it "intentionally maintained" them "so as to deceive" | X says that it acted in good faith and that everyone knew | **Strongly supported. Under appeal** |
-| **X meant to keep researchers out** | The 95.3%; stock rejections; terms that forbade collecting data; a suit against a critic that a judge said was brought "to punish" | X says that it guards its users' privacy and its servers, and rejected people who did not qualify. Musk named bot abuse as the reason in 2023 | **Supported. Under appeal** |
+| **To earn money from the mark** | It was sold by subscription | — | **Shown.** Not a wrong in itself |
+| **X kept the old look because it carried trust** | It copied the design and the word when it weakened the check. The Commission wrote that it "intentionally maintained" them "so as to deceive" | X says that it acted in good faith and that everyone knew | **Strongly supported. Under appeal** |
+| **X meant to keep researchers out** | The four refusals of people who had shown that they qualified; the new reasons given afterwards; the 95.3%; terms that forbade collecting data; a suit against a critic that a judge said was brought "to punish" | X says that it guards its users' privacy and its servers, and rejected people who did not qualify. A high share of refusals can also mean many weak applications. It calls the four "a small number of isolated alleged errors". Musk named bot abuse as the reason in 2023 | **Supported. Under appeal** |
+| **Musk personally directed the refusals** | He owns X and announced the end of free access | Nothing held shows him deciding on applications. X says that he should not have been included | **Not shown** |
 | **The aim was to hide bots** | It had this effect in part | Musk talked about the bots constantly, and openly said that they were a flood | **Not supported** |
 
-**The strongest innocent reading.** Musk believed that a price would keep out cheap fakes, and an expert who spoke to the Commission said that it can stop some of them. Free data access was in fact abused. The rules were new and vague. X explained the new mark publicly, suspended accounts by the hundred million, and later showed where accounts are based. **What it leaves unexplained:** why the word "verified" stayed, after X's own report said that it misled people.
+**The strongest innocent reading.** Musk believed that a price would keep out cheap fakes, and an expert who spoke to the Commission said that it can stop some of them. Free data access was in fact abused. The rules were new and vague. X explained the new mark publicly, suspended accounts by the hundred million, and later showed where accounts are based. **What it leaves unexplained:** why the word "verified" stayed after August 2023, when X's own report said that it could mislead people.
 
 ## What the tests removed
 

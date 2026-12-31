@@ -1,0 +1,14 @@
+{
+  "item": "flock-statement-live-2026-12-31",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "flock-network-sharing-2026-12-31.html": {
+      "source_url": "https://www.flocksafety.com/blog/statement-network-sharing-use-cases-federal-cooperation",
+      "description": "Flock's own site, opened on 31 December 2026",
+      "http_status": 200,
+      "sha256": "4c258ac7cb3d05d84eaaa425fb0a575bd8257424952d64322c3a8556b3ee8845",
+      "bytes": 181034
+    }
+  }
+}

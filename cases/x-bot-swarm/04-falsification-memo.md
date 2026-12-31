@@ -14,7 +14,7 @@
 | Finding | Effect |
 |---|---|
 | The General Court annuls the finding on the mark or on researchers | That half loses its main support |
-| A sound, recent survey shows that people know the mark is bought | The first half becomes past conduct |
+| A sound, recent survey shows that people know that the mark does not mean a check of identity | The first half becomes past conduct |
 | X's internal records show that refusals followed the law's criteria | The second half fails |
 
 ## What would strengthen it

@@ -1,10 +1,11 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 15,
+  "item_count": 20,
   "custody_states": {
     "VERIFIED": 7,
-    "LOCATOR-VERIFIED": 8
+    "LOCATOR-VERIFIED": 8,
+    "HASHED-PENDING-BACKUP": 5
   },
   "items": [
     {
@@ -18,7 +19,7 @@
         "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02454.pdf",
         "https://www.govinfo.gov/content/pkg/FR-2024-06-10/pdf/2024-12125.pdf"
       ],
-      "sha256_transcript": "2dec48c98c46c14048f41f47663a7aaa4208b8ec084b5610e7d654cfff8444c2"
+      "sha256_transcript": "e73829a30669284a802997fbc51151eb46cc68cda58ff2f2393e7122aa284319"
     },
     {
       "item_id": "cftc-withdraws-political-sports-ban-2026",
@@ -26,7 +27,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(2)(d) \u2014 the apex act (permissive-posture foreclosure of the protective wall) + II(3)(d)",
       "source_url": "https://www.ropesgray.com/en/insights/alerts/2026/06/rewriting-the-rulebook-cftc-proposes-rule-changes-for-prediction-market-contracts",
-      "sha256_transcript": "8c404d8c350baf09220c6b5d4415ff1cd056e9f03367869ff11bcb51e6cc8aa0"
+      "sha256_transcript": "d05e062fa6bd7ecc3fd0e77510630046f8205441693fc4e0d1ac2238bbae50a2"
     },
     {
       "item_id": "death-bets-act",
@@ -37,7 +38,18 @@
         "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
         "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
       ],
-      "sha256_transcript": "8e188c1c29b8a1b64ae30b4823d6f2809b8a2fff3d0ca05c36e3618d8900a215"
+      "sha256_transcript": "3b21180adb2b73476e6e7f019d2e69da835f900abef0b6e31a6fe93fbd561009"
+    },
+    {
+      "item_id": "death-bets-law-text",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/html/BILLS-119s4035enr.htm",
+        "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      ],
+      "sha256_transcript": "b13c5c0befdb7762722e230e72c336633a3b187da66311bc2b8a90997226bc2d"
     },
     {
       "item_id": "family-stakes",
@@ -67,7 +79,17 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "CONTROL / good-faith anchor (Art. V protected-activity reference)",
       "source_url": "https://tsimagine.com/insights/global-regulation-prediction-event-markets/",
-      "sha256_transcript": "7ce7d23617e72a3954c6c0158da069669392e898213a47ecf49d5abeec0bc6ad"
+      "sha256_transcript": "c799a69a778874d2a1cc65bf1a7abfde83eeb11000f9e6b54eec342d6227f15d"
+    },
+    {
+      "item_id": "hearing-2026-04-16",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64650/pdf/CHRG-119hhrg64650.pdf"
+      ],
+      "sha256_transcript": "32f25560ed63d42200ea726ccaba5f8cbd161b23ec293319acac64191d448f28"
     },
     {
       "item_id": "kalshi-candidate-enforcement-2026",
@@ -75,7 +97,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(3)(c) foreseeability + partial CONTROL (the exclusion wall, applied)",
       "source_url": "https://www.cnbc.com/2026/04/22/kalshi-insider-trading-congress.html",
-      "sha256_transcript": "b0d6f013e5d2cab0717dd49df5aaeacd27ae292f6d4f3f34ba7aab32098c5466"
+      "sha256_transcript": "bd297333e4d8c31f6f1b13482e17349af5d8537a40dd9e66fc2016e9c688e6a4"
     },
     {
       "item_id": "offshore-market",
@@ -90,12 +112,34 @@
       "sha256_transcript": "2e3eeda57f495fb769602f8e889727bfc18ede3d44e820c78676095b61af716c"
     },
     {
+      "item_id": "polymarket-order-2025",
+      "grade": "P1; S1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.cftc.gov/media/12806/download",
+        "https://www.cftc.gov/filings/documents/2025/orgdcmqcexorderofd250709.pdf",
+        "https://finance.yahoo.com/news/donald-trump-jr-joins-polymarket-175527312.html"
+      ],
+      "sha256_transcript": "606ca43940597b35d1bce3f4da901bd69ed7157b5eee9e2229db72229fcaba7b"
+    },
+    {
+      "item_id": "polymarket-probe-2026",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://finance.yahoo.com/markets/crypto/articles/exclusive-us-agency-again-probing-172501676.html"
+      ],
+      "sha256_transcript": "a425f0223148ba5ed174949a7fa5377cc797647bc2848551cd882b0a41d71d8f"
+    },
+    {
       "item_id": "prediction-market-conflict-coverage-2026",
       "grade": "S1 (multiple independent outlets)",
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(2)(c) corroboration \u2014 declaration-mode + convergence (context)",
       "source_url": "https://www.cnn.com/2026/05/15/politics/prediction-markets-kalshi-polymarket-gambling-explained",
-      "sha256_transcript": "bad82083d54cab7edc0c09e336bb7c42786260a2056559de5f934aea16a57f81"
+      "sha256_transcript": "47a122233288d5730299f5ef3dd35cdc10b7f2a1b717cba29f7a958d4c74a9a2"
     },
     {
       "item_id": "regulator-staff",
@@ -109,7 +153,7 @@
         "https://kesq.com/money/cnn-business-consumer/2026/04/16/trumps-top-regulator-for-prediction-markets-pledges-crackdown-on-insider-trading/",
         "https://www.ingame.com/selig-house-ag-committee-hearing-041626/"
       ],
-      "sha256_transcript": "49f26fc782280d7fa493e00bd6556457ce5a9643481f00d52bc3a613943f9b8c"
+      "sha256_transcript": "176a496811887a76d7a8d197c0433682d2554cb3aa0cb3dfdcbe0322b69e7bea"
     },
     {
       "item_id": "trump-cftc-thrive-post-2026",
@@ -117,7 +161,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "Track B constructive authorization (executive endorsement) + Move 6 benefit reframe",
       "source_url": "https://thehill.com/homenews/administration/5896316-trump-cftc-prediction-markets/",
-      "sha256_transcript": "68c3d7bc0c6a9d79414152dca349f6cada1f1bd285c361e48e88a378393a291e"
+      "sha256_transcript": "8736878886dac281ec3b74655b332f23b24bfd439e0edf42cb145e1b756f83aa"
     },
     {
       "item_id": "trumpjr-dual-platform-roles-2026",
@@ -125,7 +169,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(2)(c) \u2014 the operator node of the vertical stack",
       "source_url": "https://frontofficesports.com/donald-trump-jr-kalshi-polymarket/",
-      "sha256_transcript": "d0434dfc75d3a8fb12391f087466b4b908372e063eeead1c4ec3fae83206b59b"
+      "sha256_transcript": "3d8dd59301c41d63d1a1083c064acf1242aac3d752179e92cbc231ec19a3df3e"
     },
     {
       "item_id": "truth-predict-competitor-2026",
@@ -133,7 +177,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(2)(c) \u2014 the competitor node of the vertical stack",
       "source_url": "https://www.cryptotimes.io/2026/05/27/trump-backs-prediction-markets-as-family-holds-ties-to-polymarket-kalshi/",
-      "sha256_transcript": "f0f331292c7602b4d48a2d354c912388d4a0327e4c8a70eb528ef679ccb882d9"
+      "sha256_transcript": "a0667933ad927bc4b9ac9e09f5e614e3d0c7629aef32965b4fb266f0686845e7"
     },
     {
       "item_id": "vandyke-venezuela-insider-bet-2026",
@@ -141,7 +185,7 @@
       "custody_state": "LOCATOR-VERIFIED",
       "track": "II(2)(d) + II(3)(c) \u2014 the outcome channel made concrete; foreseeability anchor",
       "source_url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
-      "sha256_transcript": "71b2f02a558bdc994638fe933426918b418d5bb982fceb0453c6d2920bf04992"
+      "sha256_transcript": "69fc4a887e8652846a0e0e79d491a57ef95f3c2500677f8b292e111446be77f2"
     },
     {
       "item_id": "vandyke-verdict",
@@ -152,7 +196,18 @@
         "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
         "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets"
       ],
-      "sha256_transcript": "0d6f36d1a9a1ca17c83a3e133044714abaaef95bd306b962ccb1544adc696839"
+      "sha256_transcript": "c292240aeea88621416fad3cb85f5cf1b515ce3d32c8390db8704896755e7f6f"
+    },
+    {
+      "item_id": "verdict-jurors",
+      "grade": "S2; S1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.newsbreak.com/the-national-law-review-329296004/5090218490533-the-van-dyke-verdict-a-conviction-but-no-clarity-on-swaps",
+        "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm"
+      ],
+      "sha256_transcript": "fcb9223956b20c0a4fe2f1756b51af7d2be4c484a22b56df0ea88d11a496c53f"
     }
   ]
 }

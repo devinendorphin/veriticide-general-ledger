@@ -6,21 +6,27 @@
 
 ## What happened
 
-- **9 May 2025.** A Texas sheriff's office searched Flock Safety's license-plate camera network for a woman. The reason typed in was "had an abortion, search for female". The wider of two searches covered 6,809 camera networks and 83,345 cameras, many in states where abortion is legal. Both searches carried the case number of an open death investigation.
-- **19 June 2025.** After press reports, Flock's chief executive published a statement. It said the reporting was "purposefully misleading" and that "She was being searched for as a missing person, not as a suspect of a crime". It said "she was never under criminal investigation". It cited the sheriff. It also said that every search and its reason "is preserved permanently".
-- **October 2025.** Court and police records were released. The lead detective's sworn affidavit calls the matter a "death investigation" of a "non-viable fetus". Deputies had collected evidence of the abortion and asked prosecutors about charges. They were told
-  that "the State could not statutorily charge" her. A second report, by the sergeant who ran the search, says he did it "to check their welfare". It was written on 5 June, after the story broke. It does not explain the logged reason. Both reports are marked "death investigation".
+- **9 May 2025.** A Texas sheriff's office searched Flock Safety's license-plate camera network for a woman. The reason typed in was "had an abortion, search for female". The wider of two searches covered 6,809 camera networks and 83,345 cameras, some in states where abortion is legal. Both searches carried the case number of an open death investigation.
+- **19 June 2025.** After press reports, Flock's chief executive published a statement. It called the reporting "purposefully misleading". It said: "she was never under criminal investigation by Johnson County. She was being searched for as a missing person, not as a suspect of a crime." It cited the sheriff. It also said that every search and its reason "is preserved permanently". On 31 December 2026 the statement was still online.
 - **August 2025.** Flock admitted that some of its public statements on another subject, federal pilot programs, were inaccurate, and said it would correct them. It did not mention this one.
+- **October 2025.** An advocacy group, the Electronic Frontier Foundation (EFF), published parts of the police records. They give two accounts.
+  - **The lead detective's sworn affidavit** calls the matter a "death investigation" of a "non-viable fetus". Deputies collected evidence of the abortion. They asked prosecutors whether she could be charged, and were told that "the State could not statutorily charge" her.
+  - **The sergeant who ran the search** wrote on 5 June, after the story broke, that there were fears for her safety. By that report the sergeant looked up her address "to check their welfare", and then ran her plate through Flock. The report does not explain the reason typed into the log.
 - **December 2026.** Flock announced that it will delete search logs older than two years. The first deletion is set for 1 February 2027. The logs of this search reach that age in May 2027. Those logs are how the case became known.
-- **As of 30 December 2026.** No retraction by Flock was found.
 
 ## The charge
 
-**Flock told the public that a search made during an investigation of a woman's abortion was a search for a missing person, and accused those who reported otherwise of spreading falsehood.** A sworn record contradicts it. No correction was found, and the company now plans to delete the logs that exposed it.
+**Flock told the public, as settled fact, that this woman was "never under criminal investigation", and accused those who reported otherwise of misleading people. Its own search log had tied the search to her abortion. Police records published later describe a death investigation in which deputies asked whether she could be charged.** No correction was found.
 
-**Tier 1 (Constraint)** for the search itself, which the county ran on Flock's system. **Tier 4 is a candidate** for the uncorrected account.
+**Concern for her safety and an investigation can both have been real.** The charge does not depend on choosing between them. It is about the word "never", and about calling the reporting false.
 
-Not charged: that Flock ordered or knew the purpose of the search, that it knew its June statement was false when made, that the log deletion is aimed at this case, or that its investors directed any of it.
+**The means and the harm.** The search itself happened, and it exposed one person's movements to a nationwide look-up. The county ran it. What Flock answers for is its public account.
+
+**Tier 4 is a candidate** for that account. Knowledge is not shown (`00`).
+
+**Withdrawn: Tier 1 for the search.** That tier covers a system made to act against its own rules. Flock's system had one such rule for one state's cameras, and it was a box to tick. The rest worked as built. That is a reason to question the design. It is not Tier 1.
+
+**Not charged:** that Flock ordered the search or knew its purpose at the time; that it knew its June statement was false when made; that the log deletion is aimed at this case; that its investors directed any of it.
 
 ## The cold extracts
 
@@ -43,8 +49,16 @@ Not charged: that Flock ordered or knew the purpose of the search, that it knew 
 
 ---
 
-*v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet.*
+*v0.1, 2026-12-30, drafted by a Claude model and operator-directed ("Whatever in the ledger can be made into a case, make into a case"). No outside read yet at that version.*
 
 *v0.2, 2026-12-30. The held reports were read in full, and Flock's December 2026 deletion notice was found and captured. Added: the sergeant's welfare report, the visible logs, Flock's correction on another subject, and the deletion dates.*
 
 *v0.2.1, 2026-12-30. Two facts from the held EFF report were added against the welfare account. v0.2 had left them out. Draft records requests added.*
+
+*v0.3, 2026-12-31, after an outside read (ChatGPT, round 3). It found that this case had not been held to the standard of the rebuilt ones, and that was right. Changed:*
+
+- *The charge now rests on "never under criminal investigation". It no longer says that a safety search is ruled out.*
+- *Each purpose is weighed separately, with the strongest innocent reading.*
+- *Tier 1 and the "conscription" element are withdrawn. Failing to find a correction is recorded as a failed search, and no longer as an act of withholding.*
+- *Corrected in Flock's favor: the Virginia law's exceptions come from Flock's own notice, which the case had cut; so does its second reason for the deletion; and the sergeant's stated fear for her was missing.*
+- *Corrected against Flock: the words "to check their welfare" were about an address look-up that came before the camera search, and the Illinois check of 2024 was only a promise to tick.*

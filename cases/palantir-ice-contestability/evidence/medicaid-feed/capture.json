@@ -8,7 +8,7 @@
   "grade": "ADV/S1 (EFF report)",
   "track": "NULL/PARTIAL — Medicaid-data feed",
   "custody_state": "VERIFIED",
-  "sha256_transcript": "b28b8b31fe5c952298080f7d86336540440001b054b74dd60ecc78d918c326d8",
+  "sha256_transcript": "97011fa3d915a83b82c4a2e34856eceba55529a9e2483616a35aa766f9dcfd26",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git) — integrity records",
     "Internet Archive / Wayback (Save Page Now) — 1 snapshot(s), independent third party",
@@ -19,5 +19,6 @@
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "verified_at": "2026-07-02T08:56:09.891235Z",
   "verified_basis": "2026-07-02 verification: real original-form content in original/manifest.json, 1 Internet-Archive snapshot(s) as independent custodian, off-platform custody receipt in the veriticide suite Drive.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 377e22317b562e81d9ce1fdaacc7325343c493f4edd0b82c64e2655c674d069c"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 377e22317b562e81d9ce1fdaacc7325343c493f4edd0b82c64e2655c674d069c",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top. The originals did not change. Previous transcript hash: b28b8b31fe5c952298080f7d86336540440001b054b74dd60ecc78d918c326d8"
 }

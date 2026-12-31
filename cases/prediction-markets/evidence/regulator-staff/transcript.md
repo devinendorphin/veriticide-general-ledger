@@ -8,6 +8,7 @@
 - On Polymarket's request, one report: "each voiced concerns about Polymarket’s anti-fraud protocols."
 - What followed: "In the end, Polymarket’s request was approved, while Berdansky was placed under investigation and put on administrative leave. She later retired, while Varma’s position was eliminated."
 - What they were told: "None were told what they had done wrong."
+- What the request was, by the same report: "requested permission to take wagers through intermediaries"
 - When the money came: "Two weeks after that request was made, 1789 Capital made its investment in Polymarket."
 - **The White House:** "“There are no conflicts of interest.”"
 
@@ -26,4 +27,4 @@
 
 ## BOUNDARY
 
-All of this rests on one newspaper's reporting, read here through others. No official record of why these people were suspended is held. The dates given for the Polymarket request and the investment do not fit easily with an investment announced in August 2025, and that has not been resolved. The events were under the acting chair, before the present chairman took office.
+All of this rests on one newspaper's reporting, read here through others. No official record of why these people were suspended is held. The first version said that the dates of the request and the investment did not fit together. They do. The regulator's own order dates the first submission to 14 August 2025, and the investment was announced on 26 August (`polymarket-order-2025`). The events were under the acting chair, before the present chairman took office.

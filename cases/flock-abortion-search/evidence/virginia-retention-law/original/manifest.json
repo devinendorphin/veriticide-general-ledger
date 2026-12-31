@@ -1,0 +1,14 @@
+{
+  "item": "virginia-retention-law",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "virginia-code-2.2-5517.html": {
+      "source_url": "https://law.lis.virginia.gov/vacode/title2.2/chapter55.3/section2.2-5517/",
+      "description": "Virginia's official online code",
+      "http_status": 200,
+      "sha256": "19dc7a996c54bf3b1a57ca74178cfc6237f446cf4b40aa241bf784ecb480c366",
+      "bytes": 44774
+    }
+  }
+}

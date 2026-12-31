@@ -8,11 +8,13 @@
   "grade": "P2 (Presidential statement) + S1",
   "track": "Track B constructive authorization (executive endorsement) + Move 6 benefit reframe",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "68c3d7bc0c6a9d79414152dca349f6cada1f1bd285c361e48e88a378393a291e",
+  "sha256_transcript": "8736878886dac281ec3b74655b332f23b24bfd439e0edf42cb145e1b756f83aa",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment). The Truth Social post is the underlying P1; capture the post itself plus outlet corroboration.",
   "notes": "Trump Truth Social post: CFTC 'exclusive authority ... maintained, and that they will thrive'; praised chairman Selig by name; 'Gold Standard'; 'remain at the top'. Admin sued MN, NY, AZ, WI, CT over state restrictions. The executive-endorsement / authorization node.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 7482ee2beb64713f9e5d1bf6db6b2eddbe0034544808cf3a320e18724eaf52c8"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 7482ee2beb64713f9e5d1bf6db6b2eddbe0034544808cf3a320e18724eaf52c8",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: 68c3d7bc0c6a9d79414152dca349f6cada1f1bd285c361e48e88a378393a291e"
 }

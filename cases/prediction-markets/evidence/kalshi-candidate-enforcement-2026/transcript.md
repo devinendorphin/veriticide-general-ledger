@@ -1,5 +1,13 @@
 # Evidence item: Kalshi fines and suspends three congressional candidates for betting on their own races (April 2026)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** Still accurate as to the fines. One of the three, Klein, apologized and called the bet "a mistake". The comparison with "a $33K classified-insider war bet" was unfair to Kalshi: that bet was on a different company's foreign platform (`offshore-market`), and the jury did not find a misuse of classified information (`vandyke-verdict`).
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (the partial CONTROL + foreseeability), `01-evidence-matrix.md` §B/§E,
 `04-falsification-memo.md` §E, `06-timeline.md`.
@@ -42,5 +50,3 @@ Sources (confirm verbatim at original-form capture):
 - PBS NewsHour, "Kalshi fines and suspends 3 congressional candidates for betting on their own elections" — https://www.pbs.org/newshour/politics/kalshi-fines-and-suspends-3-congressional-candidates-for-betting-on-their-own-elections
 - NBC News, "Kalshi fines, suspends politicians for trading on own elections" — https://www.nbcnews.com/business/markets/kalshi-fines-suspends-politicians-insider-trading-elections-rcna341505
 - CNN Politics, "Kalshi prediction site suspends three political candidates for betting on their own races" (Apr 22 2026) — https://www.cnn.com/2026/04/22/politics/kalshi-prediction-site-suspend-political-candidates
-
-**Dated note, 2026-12-31.** Still accurate as to the fines. One of the three, Klein, apologized and called the bet "a mistake". The comparison with "a $33K classified-insider war bet" was unfair to Kalshi: that bet was on a different company's foreign platform (`offshore-market`), and the jury did not find a misuse of classified information (`vandyke-verdict`).

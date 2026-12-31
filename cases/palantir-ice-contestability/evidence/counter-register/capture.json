@@ -8,7 +8,7 @@
   "grade": "ADV (aggregator) + Palantir position as reported",
   "track": "counter-register + charge aggregator",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "bcb728f09987843cd6d973bdf4c2667134db347e80263b3903ee666ba6a60ff8",
+  "sha256_transcript": "5ec8e744f1615c6246e76653c0503e07bac9eae40ecf30461064d5147180d146",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
@@ -16,5 +16,7 @@
   "notes": "Charge-side aggregator; Palantir's 'neutral tool/ethics' defense recorded as reported (verbatim statement pending).",
   "promoted_at": "2026-06-30T21:23:32.388541Z",
   "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
-  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: da0be6fc7761ad3842e7253cea4b545edcb0ef9879e2307e41d3fb7d0ed7306b"
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: da0be6fc7761ad3842e7253cea4b545edcb0ef9879e2307e41d3fb7d0ed7306b",
+  "role": "withdrawn-reading",
+  "transcript_corrected_round3": "2026-12-31, after outside-read round 3: the dated note was moved to the top, and the item was marked as a withdrawn reading. The originals did not change. Previous transcript hash: bcb728f09987843cd6d973bdf4c2667134db347e80263b3903ee666ba6a60ff8"
 }

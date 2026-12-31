@@ -1,5 +1,13 @@
 # Evidence item: The good-faith case — prediction markets' forecasting accuracy (CONTROL anchor)
 
+> **WITHDRAWN READING.** This item was written for a charge that this case no longer makes. It is kept as a record. At most, the case now takes a date or a quotation from it.
+
+**Dated note, 2026-12-31.** The paper has been found and read (`fed-paper`). It is a staff paper of February 2026. Kalshi did better than the Bloomberg consensus on headline inflation, about the same on core inflation and jobs, and never significantly worse. The authors say that the views are their own.
+
+---
+
+*The item as first written follows.*
+
 **Supports:** Ledger Pattern Registry Entry 17 (The Reality-Pricing Engine); this case's
 `00-charge-theory.md` (the granted good-faith case), `03-adversarial-check.md` (Defense 1),
 `04-falsification-memo.md` §B.
@@ -43,5 +51,3 @@ anything the charge depends on.
 Sources (confirm verbatim at original-form capture; PRIMARY PENDING):
 - TS Imagine, "Global Regulation of Prediction / Event Markets" (carried from source brainstorm) — https://tsimagine.com/insights/global-regulation-prediction-event-markets/
 - PRIMARY PENDING: the underlying Federal Reserve staff finding / working paper (to be located and captured).
-
-**Dated note, 2026-12-31.** The paper has been found and read (`fed-paper`). It is a staff paper of February 2026. Kalshi did better than the Bloomberg consensus on headline inflation, about the same on core inflation and jobs, and never significantly worse. The authors say that the views are their own.

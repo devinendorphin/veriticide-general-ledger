@@ -9,4 +9,4 @@
 - The amounts charged: "Van Dyke allegedly profited approximately $409,881."
 - When there was a rule against it: "The military policy prohibiting such trades was issued Feb. 17, more than a month after Van Dyke's Polymarket activity."
 
-The packet described the bets as an insider winning on "the operation he helped plan" and called it "the documented present" of its theory. A jury did not find that classified information was misused.
+The packet described the bets as an insider winning on "the operation he helped plan" and called it "the documented present" of its theory. A jury did not find that classified information was misused. Jurors later said that doubts about whether the case was brought in the right place drove at least some of the acquittals (`verdict-jurors`). So the verdict does not settle what the soldier knew or used.

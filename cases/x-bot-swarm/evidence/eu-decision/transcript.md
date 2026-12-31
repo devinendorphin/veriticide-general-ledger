@@ -19,12 +19,19 @@ The fines: 45 million euros for the mark, 35 million for the advertising archive
 
 - "combining a lenient vetting system that is significantly less rigorous than that previously in place with the same historical online interface design"
 - What the mark now means, by the Commission's account: "that status only means that an account has a verifiable phone number, credit card, and has not been detected by X to be impersonating an actual entity"
-- X's own risk report: "Some users may mistakenly interpret this as if the subscriber account’s identities have been verified – which is not necessarily the case – and allow such accounts to have undue influence over their civic beliefs"
+- X's own risk report, dated August 2023 in footnote 121: "Some users may mistakenly interpret this as if the subscriber account’s identities have been verified – which is not necessarily the case – and allow such accounts to have undue influence over their civic beliefs"
 - X, asked about tests: "No research or A/B testing was conducted about user perception of blue checkmarks"
 
 **Researchers**
 
 - As of 8 May 2024 X had approved "4.7% of the total" applications and rejected "95.3% of the total".
+- The examples: "12 specific examples of applications that were ultimately rejected"
+- **Four were examined closely:** "The Commission conducted an in-depth analysis of 4 of these 12 rejections"
+- All four got the same reason: "were rejected with the exact same generic motive"
+- **What those four had shown:** "had provided the provider of X with evidence that they satisfied the eligibility criteria"
+- X's later reasons: "with entirely new arguments post facto"
+- X's answer: "could, at most, potentially point to a small number of isolated alleged errors in the evaluation of a few applications among the many that X received"
+- The wider basis: "exchanges with more than 20 researchers and experts, including interviews with more than 15 of them"
 - "the provider of X took the deliberate decision to dismantle the Twitter Academic API program"
 
 **On intent**
