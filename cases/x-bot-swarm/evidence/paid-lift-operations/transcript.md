@@ -93,3 +93,5 @@ things and they're paid to lift up messages") is not speculative. They leave the
 question exactly where the case left it: **conceded and uncharged.** Their load-bearing function is
 to convert the paid-lift node from "hypothetical" to "documented," and to add a second court-grade
 instance of the terminal-node pattern (platform action only after external/legal force).
+
+**Dated note, 2026-12-31.** Confirmed for the Russian "Meliorator" accounts: X suspended them voluntarily, "but only after a court-ordered search and more than a month of filings and procedure" (`earlier-sources`). The Team Jorge meetings were recorded before Musk bought Twitter or within two months of it, so they do not show the effect of his changes.

@@ -1,0 +1,15 @@
+{
+  "item_id": "investor-verdict",
+  "title": "The jury verdict on Musk's 2022 bot statements",
+  "grade": "S1",
+  "track": "the 2022 dispute",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/",
+    "https://aljazeera.com/news/2026/3/21/us-jury-finds-elon-musk-misled-investors-during-twitter-purchase",
+    "https://topdisputes.com/disputes/pampena-v-musk"
+  ],
+  "sha256_transcript": "897a677a83759abbcf248109e0ae2132b4f22ac67f037404101d618670f6b869",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,0 +1,15 @@
+{
+  "item_id": "researcher-suit",
+  "title": "X's lawsuit against the Center for Countering Digital Hate",
+  "grade": "P1 (court) + S1",
+  "track": "pressure on researchers",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.cand.416212/gov.uscourts.cand.416212.75.0.pdf",
+    "https://www.nbcnews.com/tech/tech-news/elon-musk-x-twitter-ccdh-lawsuit-rcna144960",
+    "https://news.bloomberglaw.com/litigation/xs-lawsuit-against-watchdog-meets-dubious-ninth-circuit-panel"
+  ],
+  "sha256_transcript": "6e92f60c95140eeed182694c123deeebe6a246d066440b09ad9dabb58c3c374c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

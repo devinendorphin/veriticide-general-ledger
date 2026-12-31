@@ -35,3 +35,5 @@ made unavailable.
 Sources:
 - Cybernews, "Why is Elon Musk's Twitter struggling with bots?" — https://cybernews.com/tech/twitter-bot-struggle/
 - ScienceDirect, "Should we agree to disagree about Twitter's bot problem?" — https://www.sciencedirect.com/science/article/abs/pii/S2468696423000228
+
+**Dated note, 2026-12-31.** A stronger source now exists: a peer-reviewed study that found "no decrease, and a potential increase" in inauthentic activity to June 2023 (`inauthentic-study`).

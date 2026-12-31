@@ -1,0 +1,28 @@
+{
+  "item": "investor-verdict",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "d-and-o-diary-2026-03.html": {
+      "source_url": "https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/",
+      "description": "The D&O Diary, a legal blog, March 2026",
+      "http_status": 200,
+      "sha256": "1d35fb75d0e2023625ab64d7d47d73be54f06ba934b0c66004e8b1560c8c1e72",
+      "bytes": 147529
+    },
+    "al-jazeera-2026-03-21.html": {
+      "source_url": "https://aljazeera.com/news/2026/3/21/us-jury-finds-elon-musk-misled-investors-during-twitter-purchase",
+      "description": "Al Jazeera, 21 March 2026",
+      "http_status": 200,
+      "sha256": "56ca4e33529ad3ac631ebf95f76faf07ccfa3f01945e65f50500b0bcd4488592",
+      "bytes": 202049
+    },
+    "topdisputes-pampena.html": {
+      "source_url": "https://topdisputes.com/disputes/pampena-v-musk",
+      "description": "A case tracker, for the later steps",
+      "http_status": 200,
+      "sha256": "049402c2988cc2424e8cbe6d788aa132159556e6970e2e0eecda48667503d1f2",
+      "bytes": 44500
+    }
+  }
+}

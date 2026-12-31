@@ -1,75 +1,36 @@
-# 01 — EVIDENCE MATRIX
+# EVIDENCE MATRIX
 
-*The manufactured-consensus case, organized by what each element requires. All items live in this
-packet's `evidence/`.*
+**P1** = official or company record. **S1** = news report. **S2** = study.
 
-> ⚠️ **Custody** is authoritative in the canonical index — `evidence/custody-index.md`. The index
-> governs; per-row marks below are indicative. Grade legend: P1 primary artifact · P2 named
-> on-record statement · S1 reputable secondary · S2 expert/modeling · T1 witness testimony.
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| 1 | The Commission found that the "verified" mark deceives users | `eu-decision` | P1 |
+| 2 | The Commission found that X unlawfully kept researchers from public data | `eu-decision` | P1 |
+| 3 | X's risk report said that users may misread the mark | `eu-decision` | P1, as quoted there |
+| 4 | X approved 4.7% and rejected 95.3% of the applications it had decided by 8 May 2024 | `eu-decision` | P1 |
+| 5 | Musk is personally liable for the fines, with his companies | `eu-decision` | P1 |
+| 6 | In a 2023 survey, more than half misunderstood the mark | `verification-survey` | S2, 299 people |
+| 7 | The original Botometer site closed when free access ended | `earlier-sources` | P1 |
+| 8 | A judge found that X sued a research group to punish it for its publications | `researcher-suit` | P1. On appeal |
+| 9 | Inauthentic activity did not fall between 2022 and June 2023 | `inauthentic-study` | S2 |
+| 10 | Accounts posing as American had the mark and were run from abroad | `x-countermeasures` | S1 |
 
----
+## Counter-evidence held
 
-## A — The habitat and its foreseeable output (instrument + legibility, Art. II(3)(a)/(c))
+| # | Fact | Item | Grade |
+|---|---|---|---|
+| C1 | X says that it acted in good faith and that the public knew what the mark meant | `eu-decision` | P1 |
+| C2 | The German regulator noted that X's explanation of the mark was open to all | `eu-decision` | P1 |
+| C3 | The Commission said that a price on the mark might reduce fakes, and that this did not matter to its finding | `eu-decision` | P1 |
+| C4 | X reported suspending 463,960,085 accounts in half a year | `x-countermeasures` | P1, not audited |
+| C5 | X itself added the country labels that exposed the accounts in row 10 | `x-countermeasures` | S1 |
+| C6 | Musk said in 2024 that bots were a "relentless onslaught" | `musk-own-words` | S1 |
+| C7 | X agreed to give eligible researchers free access | `eu-action-plan` | P1 |
+| C8 | One vendor found a larger share of fake posts on TikTok than on X in 2026 | `cyabra-midterms` | S2 |
 
-*What was built, and what it foreseeably produced.*
+## Unknown
 
-| Proposition | Item | Grade |
-|---|---|---|
-| Paid verification + creator revenue-sharing monetize engagement-farming (the economic substrate of the habitat) | `incentive-redesign-blue-revenue-sharing` | S1/S2 |
-| Bot/inauthentic activity persisted and by measures worsened after the takeover | `post-takeover-bot-persistence` | S1/S2 |
-| Coordinated bot clusters disproportionately amplified Musk's own election posts (~20%; 40% on two anti-Harris–Walz posts; two clusters in tandem) | `cyabra-gzero-coordinated-clusters-2024` | S1 + embedded S2 |
-| Even on Musk's own 2022 commissioned numbers, inauthentic-account share was a measurable, contested quantity (CounterAction 10–14.2%; Cyabra 13.7%) | `bot-count-deal-leverage-2022` | S1 |
-| Paid/state-financed lift-operations run *on X* are documented and named (operator/client/message/price) — Doppelganger/SDA, Team Jorge/AIMS, Meliorator/RT — confirming the ecosystem the habitat hosts (NOT Musk-attributed) | `paid-lift-operations` | P1 + S1 |
-
-## B — The verdict and its foreclosure (the act, Art. II(2)(d))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The care-register promise setting the standard: "we will defeat the spam bots or die trying" | `musk-defeat-spam-bots-2022` | P2 + S1 |
-| **The victory verdict** — Apr 4, 2024 "system purge of bots & trolls underway… full force of the law"; Apr 9, 2026 Head of Product "208 bots per minute" (bare verdict against the persistence record) | `musk-bot-purge-verdict-2024` | P2 + S1 |
-| **The measurement foreclosure** — Feb 2023 API pricing ended free research access; Botometer disabled → archival-only; cannot detect AI-supercharged bots | `research-api-foreclosure-2023` | S1 + embedded P1 |
-
-## C — The instrument & the role (Art. II(3)(a) + the mental element, II(3)(d))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| The instrument is a system at scale (recommender + incentive architecture), not unaided agency | `incentive-redesign-blue-revenue-sharing` | S1/S2 |
-| Musk named the bot problem, commissioned its measurement, and declared its defeat — knowledge across the arc | `musk-defeat-spam-bots-2022` + `bot-count-deal-leverage-2022` | mixed |
-| The owner controls the incentive-design and API-access decisions that constitute the habitat and the foreclosure | `incentive-redesign-blue-revenue-sharing` + `research-api-foreclosure-2023` | mixed |
-
-## D — The persistence outlasting the verdict (terminal node, Art. IV(3))
-
-| Proposition | Item | Grade |
-|---|---|---|
-| Coordinated inauthentic amplification continued well after the 2022 victory framing (2024 election posts) | `cyabra-gzero-coordinated-clusters-2024` | S1 + embedded S2 |
-| Independent detection of the persistence was simultaneously foreclosed (the verdict maintained not by measurement but by un-measurability) | `research-api-foreclosure-2023` | S1 + embedded P1 |
-| Second court-grade terminal-node instance: in the Meliorator case X suspended 968 bot accounts **only after** the DOJ court filing — platform action following external legal force | `paid-lift-operations` | P1 |
-
-## E — Conscription — **aggravating, not constitutive (Track E)**
-
-The recommender is trained on, and the manufactured volume launders, authentic users'
-uncompensated engagement signals. Logged as an **aggravating** element per Convention v0.2.1; the
-base offence does not depend on it. Not separately itemized in this packet's evidence store.
-
-## F — Custody
-
-Governed by `evidence/custody-index.md`. Built in a full-egress environment; original-form capture
-(WARC/PDF/PNG, hashed into `<id>/original/manifest.json`) was run in place — see
-`05-custody-manifest.md` for the per-item VERIFIED/LOCATOR-VERIFIED split and the `x.com`
-JS-shell limitation.
-
----
-
-## What this matrix establishes, and does not
-
-**Establishes:** that the platform owner built an incentive/amplification architecture that
-foreseeably rewards manufactured consensus, that coordinated inauthentic amplification persisted on
-the platform (including on his own posts) after the purge was framed as won, and that the
-independent measurement which could test the purge verdict was priced/shut out — the Art. II(2)(d)
-act (habitat + verdict + foreclosure) performed with constructive knowledge (II(3)(d)) against a
-legible record (II(3)(c)) by a system-scale instrument (II(3)(a)).
-
-**Does not establish:** that Musk runs/funds/directs any specific swarm (not charged); the
-identity or paymaster of any operator/lift-client; or a platform-wide prevalence figure (foreclosed
-by the measurement shutdown itself). The attribution of any individual swarm is the contested beam
-(`03-adversarial-check.md`).
+- What share of X's accounts is fake. No outside figure was found.
+- How many people misread the mark today.
+- Whether X has carried out its plan for researchers.
+- The numbers blacked out in the Commission's decision.

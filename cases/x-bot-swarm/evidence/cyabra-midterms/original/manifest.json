@@ -1,0 +1,14 @@
+{
+  "item": "cyabra-midterms",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "cyabra-2026-midterms.html": {
+      "source_url": "https://cyabra.com/blog/inauthentic-accounts-crowd-midterm-candidates-replies/",
+      "description": "Cyabra, a company that sells detection of fake accounts",
+      "http_status": 200,
+      "sha256": "1681d53362f12f859627d47e48f1e540e95320ce373e50cffefe1a11d2749050",
+      "bytes": 256474
+    }
+  }
+}

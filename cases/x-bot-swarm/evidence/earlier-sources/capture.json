@@ -1,0 +1,17 @@
+{
+  "item_id": "earlier-sources",
+  "title": "Five of the June sources, now held",
+  "grade": "S1 + P1",
+  "track": "original copies",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.gzeromedia.com/news/analysis/musk-promised-to-rid-x-of-bots-but-they-love-his-tweets",
+    "https://www.cbsnews.com/news/elon-musk-twitter-bots-new-owner-2022/",
+    "https://restofworld.org/2024/twitter-x-bots-elon-musk-elections/",
+    "https://osome.iu.edu/research/blog/introducing-botometer-x",
+    "https://independenttechresearch.org/letter-twitters-new-api-plans-will-devastate-public-interest-research/"
+  ],
+  "sha256_transcript": "2223e4d3a290bff01e66e9d33073be60d5bb51d5b3b558f5ef50818836775100",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

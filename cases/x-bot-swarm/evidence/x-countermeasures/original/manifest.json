@@ -1,0 +1,35 @@
+{
+  "item": "x-countermeasures",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "x-global-transparency-report-2024-h1.pdf": {
+      "source_url": "https://transparency.x.com/content/dam/transparency-twitter/2024/x-global-transparency-report-h1.pdf",
+      "description": "X's own transparency report, January to June 2024",
+      "http_status": 200,
+      "sha256": "ff3ef346ea5e5330170e35f0ed861232d0f16a83fc7d67d4081d8d7546bd7419",
+      "bytes": 1980604
+    },
+    "ap-location-feature-2025-11-25.html": {
+      "source_url": "https://www.adn.com/business-economy/2025/11/25/xs-new-feature-raises-questions-about-the-foreign-origins-of-some-popular-us-political-accounts/",
+      "description": "Associated Press, November 2025, in the Anchorage Daily News",
+      "http_status": 200,
+      "sha256": "a18cc1e852be2ea8c29c56c0c09b52314ca9508a35703ca0596abc920216c9f4",
+      "bytes": 173530
+    },
+    "goodreturns-2025-10.html": {
+      "source_url": "https://www.goodreturns.in/news/x-cleans-house-1-7-million-bots-removed-as-elon-musk-targets-next-phase-of-ai-policing-011-1463001.html",
+      "description": "Goodreturns, October 2025",
+      "http_status": 200,
+      "sha256": "a1337fdf62967204652d90802be5e0575ddb5bc5039b34c36157c8bd12466e42",
+      "bytes": 451140
+    },
+    "techcrunch-2026-08-08.html": {
+      "source_url": "https://techcrunch.com/2026/08/08/x-replaces-misaligned-revenue-sharing-program-with-original-content-rewards/",
+      "description": "TechCrunch, 8 August 2026",
+      "http_status": 200,
+      "sha256": "cdf910a99d8a3b76e7c3c2259f1c7aa1fcb061c8665b68781791631a2cddcb23",
+      "bytes": 233638
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "item": "eu-action-plan",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "commission-accepts-action-plan-2026-07-16.html": {
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act",
+      "description": "European Commission, 16 July 2026",
+      "http_status": 200,
+      "sha256": "7a25d5b8b57a95f6b3b8cf92e36795bfeae83bd710c1f1069420af3146be3822",
+      "bytes": 50896
+    },
+    "tech-policy-press-action-plan.html": {
+      "source_url": "https://www.techpolicy.press/what-xs-corrected-action-under-the-dsa-fixes-on-data-access-and-whats-left-open/",
+      "description": "Tech Policy Press",
+      "http_status": 200,
+      "sha256": "f69c7e440a70fc1951b2169cf0063a70c29784151ab75ab5de12a9199d58bc33",
+      "bytes": 175612
+    },
+    "eu-perspectives-2026-03.html": {
+      "source_url": "https://euperspectives.eu/2026/03/x-to-change-blue-check-system-after-landmark-eu-ruling/",
+      "description": "EU Perspectives, March 2026",
+      "http_status": 200,
+      "sha256": "3f9ecb3e6f5299c7d1bbaa8b8f775e33affa87bb17bf6396a3b3f95641524318",
+      "bytes": 90194
+    },
+    "the-record-appeal-2026-02.html": {
+      "source_url": "https://therecord.media/musk-x-appeal-europe-fine",
+      "description": "The Record, on the appeal",
+      "http_status": 200,
+      "sha256": "08fc6fdce21b882a352bf9e4052ab11dec2f2cb29b5458e78069ab652585db53",
+      "bytes": 80606
+    }
+  }
+}

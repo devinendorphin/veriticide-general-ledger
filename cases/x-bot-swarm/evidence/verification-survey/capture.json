@@ -1,0 +1,13 @@
+{
+  "item_id": "verification-survey",
+  "title": "A survey of what people think the blue mark means, 2023",
+  "grade": "S2 (peer-reviewed study)",
+  "track": "whether people were misled",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://arxiv.org/pdf/2304.14939"
+  ],
+  "sha256_transcript": "b5c4342d5123d04aa00590cdf7f7aa49323262a1b789b70dd5bf8112b006512c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

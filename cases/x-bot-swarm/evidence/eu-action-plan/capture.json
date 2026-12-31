@@ -1,0 +1,16 @@
+{
+  "item_id": "eu-action-plan",
+  "title": "What happened after the decision, 2026",
+  "grade": "P1 + S1",
+  "track": "the case's own test",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act",
+    "https://www.techpolicy.press/what-xs-corrected-action-under-the-dsa-fixes-on-data-access-and-whats-left-open/",
+    "https://euperspectives.eu/2026/03/x-to-change-blue-check-system-after-landmark-eu-ruling/",
+    "https://therecord.media/musk-x-appeal-europe-fine"
+  ],
+  "sha256_transcript": "df19ec9752f2aac1a3181b820e18f4197a8261a19db8d6fbd66846424e50948d",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -1,54 +1,28 @@
-# 06 — PROMISE-VS-RECORD TIMELINE
+# TIMELINE
 
-*The Tier 4 chronology: the purge-claim arc on one side, the habitat and the persistence record on
-the other. The case is the gap between them — a victory declared and made unmeasurable while the
-inauthentic activity it named persisted.*
-
-**Types:** **PROMISE** the standard set · **LEVERAGE** the concern deployed for advantage ·
-**HABITAT** design decision building the habitat · **FORECLOSE** measurement removed ·
-**RECORD** persistence on the record · **VERDICT** the purge declared won · **NODE** a documented paid/state lift-operation on X (a habitat tenant — not Musk-attributed).
-
-Custody governed by `evidence/custody-index.md`. Dates via sanctioned search; confirm exact days at
-original-form capture (~ = approximate).
-
-| Date | Type | Event | Item |
-|---|---|---|---|
-| **2022-04-21** | **PROMISE** | "If our twitter bid succeeds, **we will defeat the spam bots or die trying!**" — the care-register standard | `musk-defeat-spam-bots-2022` |
-| **2022-05-13** | **LEVERAGE** | Musk puts the deal "temporarily on hold" pending bot/spam proportion; the dispute (Twitter <5% vs Musk's firms — CounterAction 10–14.2%; Cyabra 13.7%) runs through the May–Jul 2022 litigation window — the concern is fungible toward the speaker's interest | `bot-count-deal-leverage-2022` |
-| 2022-10 | — | Acquisition completes; Musk takes ownership/control of the platform | *(context)* |
-| **2023-02** | **FORECLOSE** | Free research API access ends; new pricing prices out academic detection. **Botometer disabled**; researchers warn it will "devastate public interest research" | `research-api-foreclosure-2023` |
-| ~2023 | **HABITAT** | Paid verification (Blue/Premium) sells the legibility signal; creator revenue-sharing **monetizes engagement** — the engagement-farming substrate | `incentive-redesign-blue-revenue-sharing` |
-| ~2023 | **RECORD** | Independent reporting: bot/invalid traffic persisted/worsened (CHEQ; academic; Cybernews) — no observable cessation | `post-takeover-bot-persistence` |
-| **2023-02-15** | **NODE** | Guardian/Forbidden Stories exposes **Team Jorge / AIMS** (Tal Hanan): thousands of fake **Twitter** avatars sold to manipulate opinion across 33 elections; **price €6m–€15m** per election | `paid-lift-operations` |
-| **2024-04-04** | **VERDICT** | Musk (10:58 AM): **"System purge of bots & trolls underway… X Corp will be tracing the people responsible and bringing the full force of the law to bear upon them."** — the crackdown framed as accomplished, applause from the user base | `musk-bot-purge-verdict-2024` |
-| **2024-07-09** | **NODE** | DOJ/FBI (+ Canada, NL) disrupt **Meliorator / RT** AI bot farm — Kremlin-financed, FSB-accessed, **"only worked on X"**; 968 X accounts; X suspended them **only after** the court filing | `paid-lift-operations` |
-| **2024-09-04** | **NODE** | DOJ seizes 32 domains; Treasury sanctions **Doppelganger / Social Design Agency** (Gambashidze, Tupikin) — directed by the **Russian Presidential Administration**; fake accounts "**mainly X** and Meta" to reduce support for Ukraine | `paid-lift-operations` |
-| ~2024 (UK 04 Jul; Rwanda 15 Jul) | **RECORD** | Persistence *during the purge*: Global Witness 610,000+ bot-like posts (UK election); Clemson 460+ coordinated accounts (Rwanda) — reported to X, "nothing happened" | `musk-bot-purge-verdict-2024` |
-| **2026-04-09** | **VERDICT** | Head of Product: X is "**identifying and suspending 208 bots per minute**" — verdict re-asserted as a quantified, externally-unauditable success metric | `musk-bot-purge-verdict-2024` |
-| 2024-02 | **FORECLOSE** | Botometer revived only as **Botometer X** — archival mode, no post-May-2023 accounts, **cannot detect AI-supercharged bots** | `research-api-foreclosure-2023` |
-| **2024-10-31** | **RECORD** | Cyabra/GZERO: ~20% bots on five election-related Musk posts (40% on two anti-Harris–Walz posts); **two coordinated clusters in tandem** driving disproportionate engagement — the verdict outlasted by the persistence, on his own posts | `cyabra-gzero-coordinated-clusters-2024` |
-
-## What the ordering establishes
-
-1. **The verdict post-dates the foreclosure.** By the time the bots are framed as defeated, the
-   independent instruments that could test the claim (Feb 2023 API shutdown; Botometer disabled)
-   were already removed. The cleanup is asserted into a measurement vacuum the same actor created.
-2. **The habitat and the promise run in opposite directions.** The 2022 promise to defeat bots is
-   followed by design decisions (selling the check; paying on engagement) that **reward** the
-   behavior — the asymmetry tell.
-3. **Persistence outlasts the verdict.** The 2024 Cyabra/GZERO finding lands coordinated
-   inauthentic clusters on the owner's own political posts, well after the victory framing.
-4. **The concern is fungible.** The same "bot problem" is maximized for deal-exit leverage (2022)
-   and declared solved for the ownership narrative — the tell that the concern tracks the speaker's
-   interest, not the harm.
-5. **The paid-lift node is documented, and the terminal-node pattern recurs.** Across 2023–2024 the
-   NODE rows establish that paid/state lift-operations on X are real and named (Team Jorge priced;
-   Doppelganger and Meliorator court-established) — and in the Meliorator case X acted **only after**
-   the DOJ filing, a second court-grade instance of the "nothing happens until external force" tell.
-
-## What this timeline does NOT establish
-
-Exact-day precision for `~` rows (confirm at capture); **that Musk authored, funded, or directed any
-swarm or any of the NODE operations** (all documented operators are third-party/foreign-state — not
-charged, and not advanced by the NODE rows); a platform-wide prevalence figure (foreclosed by the
-Feb 2023 shutdown).
+| Date | What happened | Item |
+|---|---|---|
+| 21 Apr 2022 | "we will defeat the spam bots or die trying!" | `musk-defeat-spam-bots-2022` |
+| 13 May 2022 | Musk says that the purchase is "temporarily on hold" over bot numbers | `investor-verdict` |
+| 27 Oct 2022 | He owns Twitter | `inauthentic-study` |
+| 9 to 11 Nov 2022 | The mark goes on sale. Impostors appear, and sales are paused | `eu-decision` |
+| 12 Dec 2022 | Sales start again, with a verified phone number required | `eu-decision` |
+| 2 Feb 2023 | Twitter says that free data access will end | `eu-decision` |
+| Spring 2023 | The old checked marks go. The program for university researchers ends | `eu-decision` |
+| Jun 2023 | Musk claims that at least 90% of scams are gone | `musk-own-words` |
+| Jul 2023 | X sues the Center for Countering Digital Hate | `researcher-suit` |
+| 28 Aug 2023 | The European duties begin to apply to X | `eu-decision` |
+| 21 Feb 2024 | Botometer returns with old data only | `earlier-sources` |
+| 25 Mar 2024 | A judge dismisses X's suit | `researcher-suit` |
+| 4 Apr 2024 | "System purge of bots & trolls underway" | `musk-bot-purge-verdict-2024` |
+| 15 Apr 2024 | "the relentless onslaught of bots" | `musk-own-words` |
+| 12 Jul 2024 | The Commission sends X its first findings | `eu-decision` |
+| 31 Oct 2024 | GZERO and Cyabra report on accounts that boosted Musk's election posts | `cyabra-gzero-coordinated-clusters-2024` |
+| Nov 2025 | X shows the country where accounts are based | `x-countermeasures` |
+| 5 Dec 2025 | The Commission's decision and fines | `eu-decision` |
+| Feb 2026 | X and Musk appeal | `eu-action-plan` |
+| 20 Mar 2026 | A jury finds that two of Musk's 2022 posts misled investors | `investor-verdict` |
+| 9 Apr 2026 | X's head of product: 208 bots a minute | `musk-bot-purge-verdict-2024` |
+| 16 Jul 2026 | The Commission accepts X's plan for researchers | `eu-action-plan` |
+| Aug 2026 | X says that it will end its payment program | `x-countermeasures` |
+| Mid-Jan 2027 | X's six months end | `eu-action-plan` |

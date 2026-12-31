@@ -1,0 +1,28 @@
+{
+  "item": "researcher-suit",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "order-dismissing-2024-03-25.pdf": {
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.416212/gov.uscourts.cand.416212.75.0.pdf",
+      "description": "Order granting motion to dismiss and strike, N.D. Cal., 25 March 2024",
+      "http_status": 200,
+      "sha256": "57e353950828e3e2537dace5516f91f3f5c59606992a12db7eb90791a3ee0618",
+      "bytes": 336399
+    },
+    "nbc-2024-03-25.html": {
+      "source_url": "https://www.nbcnews.com/tech/tech-news/elon-musk-x-twitter-ccdh-lawsuit-rcna144960",
+      "description": "NBC News",
+      "http_status": 200,
+      "sha256": "220f64aafe8fa31b3e82f7a57319ddb1b12213b9abe0fb27daaa4ba6084e1b8f",
+      "bytes": 387686
+    },
+    "bloomberg-law-ninth-circuit.html": {
+      "source_url": "https://news.bloomberglaw.com/litigation/xs-lawsuit-against-watchdog-meets-dubious-ninth-circuit-panel",
+      "description": "Bloomberg Law, on the appeal argument",
+      "http_status": 200,
+      "sha256": "36149da0af0135915bca36f44580c82a8d7e86d51fc95b7efd4c2ca1b53802da",
+      "bytes": 122954
+    }
+  }
+}

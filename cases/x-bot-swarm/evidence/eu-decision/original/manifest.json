@@ -1,0 +1,28 @@
+{
+  "item": "eu-decision",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "commission-decision-dsa-2025-12-05.pdf": {
+      "source_url": "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/2026-01/ACT_part1.pdf",
+      "description": "The decision, 184 PDF pages, redacted. Published by the majority of the House Judiciary Committee, which opposes it",
+      "http_status": 200,
+      "sha256": "e7f5732f772b0c883273316fcb94e4682e84017cd5c9adccb28310fb2739cbb4",
+      "bytes": 2567465
+    },
+    "commission-press-release-2025-12-05.pdf": {
+      "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2934/IP_25_2934_EN.pdf",
+      "description": "The Commission's press release",
+      "http_status": 200,
+      "sha256": "36d4a9c214f840ebd2c3f58db09923108b10254e46142f866aca5c0596d89a15",
+      "bytes": 44006
+    },
+    "tech-policy-press-release-of-decision.html": {
+      "source_url": "https://www.techpolicy.press/eu-decision-behind-120m-fine-on-musks-x-released-by-us-lawmakers/",
+      "description": "Tech Policy Press, on how the decision became public",
+      "http_status": 200,
+      "sha256": "3350491d95ad96ce2b68736d6e12fe380da07893a3774e2c2af5791a7b9d704b",
+      "bytes": 174019
+    }
+  }
+}

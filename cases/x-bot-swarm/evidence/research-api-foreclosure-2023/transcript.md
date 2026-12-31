@@ -49,3 +49,5 @@ Sources:
 - Columbia Journalism Review, "Q&A: What happened to academic research on Twitter?" — https://www.cjr.org/tow_center/qa-what-happened-to-academic-research-on-twitter.php
 - Coalition for Independent Technology Research, "Twitter's New API Plans Will Devastate Public Interest Research" — https://independenttechresearch.org/letter-twitters-new-api-plans-will-devastate-public-interest-research/
 - Observatory on Social Media (Indiana University), "Introducing Botometer X" — https://osome.iu.edu/research/blog/introducing-botometer-x
+
+**Dated note, 2026-12-31.** **"Unfalsifiable by design" is withdrawn.** Outside studies of fake accounts on X went on after 2023 (`inauthentic-study`, `cyabra-midterms`). It became much harder and more expensive. Musk gave a reason at the time: that free access was "being abused badly right now by bot scammers & opinion manipulators". In December 2025 the European Commission found that X unlawfully kept researchers from public data (`eu-decision`). In July 2026 it accepted X's plan to give eligible researchers free access (`eu-action-plan`).

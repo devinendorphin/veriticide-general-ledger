@@ -1,0 +1,14 @@
+{
+  "item_id": "musk-own-words",
+  "title": "What Elon Musk said about bots",
+  "grade": "S1, quoting his posts",
+  "track": "the \"victory\" claim, tested",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://techcrunch.com/2024/04/15/elon-musk-plans-to-charge-new-x-users-to-enable-posting/",
+    "https://slate.com/technology/2023/06/musk-twitter-bots-spam.html"
+  ],
+  "sha256_transcript": "fe1763eef5e6e97b664449595d2e6af31a3b0fb22349b86859fb3c46a4927273",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

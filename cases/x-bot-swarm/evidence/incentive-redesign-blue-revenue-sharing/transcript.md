@@ -39,3 +39,5 @@ recipient is inauthentic; only that the incentive structure foreseeably rewards 
 
 Sources:
 - The Conversation, "X/Twitter: imposing a US$1 bot tax on new customers will only make the platform's problems worse" — https://theconversation.com/x-twitter-imposing-a-us-1-bot-tax-on-new-customers-will-only-make-the-platforms-problems-worse-216193
+
+**Dated note, 2026-12-31.** **The claim about payments is an argument by commentators.** The one source cited here is about a $1 fee. It does not show that payments increased bots. X ended the payment program in August 2026, and its own staff member said that its "incentives were misaligned" (`x-countermeasures`). The claim about the paid mark is now supported by a regulator's decision (`eu-decision`).

@@ -32,3 +32,5 @@ Sources:
 - Elon Musk (@elonmusk), tweet, Apr 21, 2022 — https://x.com/elonmusk/status/1517215066550116354
 - CBS News, "As Twitter's new owner, Musk gets his chance to defeat bots" (2022) — https://www.cbsnews.com/news/elon-musk-twitter-bots-new-owner-2022/
 - Fox Business, "Elon Musk vows to 'defeat the spam bots' or 'die trying' if Twitter bid succeeds" — https://www.foxbusiness.com/technology/elon-musk-vows-to-defeat-the-spam-bots-or-die-trying-if-twitter-bid-succeeds
+
+**Dated note, 2026-12-31.** The promise is accurately quoted. No later "self-declared victory" by Musk was found (`musk-own-words`).

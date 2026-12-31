@@ -41,3 +41,5 @@ share was a measurable, contested quantity in 2022 — the baseline against whic
 
 Sources:
 - CBS News, "As Twitter's new owner, Musk gets his chance to defeat bots" (2022) — https://www.cbsnews.com/news/elon-musk-twitter-bots-new-owner-2022/
+
+**Dated note, 2026-12-31.** **Two corrections.** (1) Musk did not commission Cyabra's 13.7% figure. Cyabra posted it on 17 May 2022 to get his attention, and began to work with his side by the end of that month (`earlier-sources`). (2) A jury has since ruled on this episode. In March 2026 it found that two of his posts misled investors, and it rejected a "scheme to defraud". The judge later set aside the finding on one of the two posts. The case is on appeal (`investor-verdict`).
