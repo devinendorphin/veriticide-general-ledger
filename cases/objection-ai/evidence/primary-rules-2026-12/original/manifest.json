@@ -1,0 +1,65 @@
+[
+  {
+    "file": "primary-privacy.html",
+    "source_url": "https://theprimary.com/privacy",
+    "sha256": "79fab26af55062f594110b7b3776e3bf6fd48c7ca177e05587c19af6f03a9bc6",
+    "bytes": 31206,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-terms.html",
+    "source_url": "https://www.theprimary.com/terms-of-service",
+    "sha256": "e122f8d0d90487632b886ef9c5cc770db9d54277694db5cec741026f7acf9751",
+    "bytes": 41919,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-impressum.html",
+    "source_url": "https://theprimary.com/impressum",
+    "sha256": "558f2713ece9876d18fc094411f867c29be1a1d11fef6fd742c10d8f90a9cc3d",
+    "bytes": 24186,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-about.html",
+    "source_url": "https://theprimary.com/about",
+    "sha256": "f256a9e7927f36dd2887021bd9c019989a6787340caecd4571e3e61f3cda6422",
+    "bytes": 30840,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-retention.html",
+    "source_url": "https://theprimary.com/data-retention",
+    "sha256": "3089f77c26b4faf8a76e8bdf4ae76c61f672edf65177c8bbaa81e986f04ebca5",
+    "bytes": 34140,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "score-page.html",
+    "source_url": "https://app.theprimary.com/ (page address withheld: it contains the reporter's name)",
+    "sha256": "094a6d1783b73d7565f9b9b7794d4bb86a95f21e483f2b3d810ac2971306e625",
+    "bytes": 64819,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-methodology-404.html",
+    "source_url": "https://theprimary.com/methodology",
+    "sha256": "47e2e67ca608ee45f09eade42ee5e31abb7194c0b76f017ab71a85f1128fdf2e",
+    "bytes": 13698,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "primary-method-link.html",
+    "source_url": "https://app.theprimary.com/methodology (this address led to the home page, https://theprimary.com/)",
+    "sha256": "7ef28e1b4784d919b82a6fe33f48a7bfa51fbb1e3a5ac596b0603a185c8115e5",
+    "bytes": 240024,
+    "captured_at": "2026-12-30"
+  },
+  {
+    "file": "author-list.xml",
+    "source_url": "https://app.theprimary.com/sitemap-authors.xml",
+    "sha256": "d1d47a51b7587fc2467d90b3aa479f5d02241537a6e0f3370f786f18392d4c94",
+    "bytes": 5802686,
+    "captured_at": "2026-12-30"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "item_id": "rename-to-primary",
+  "title": "Objection becomes The Primary, July 2026",
+  "grade": "P1 for the release and the page; S1 for the rest",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://objection.ai/",
+    "https://finance.yahoo.com/technology/ai/articles/primary-launches-worlds-first-ai-160000461.html",
+    "https://www.hardresetmedia.com/p/an-interview-with-aron-dsouza-objection-primary-journalism",
+    "https://www.hollywoodreporter.com/business/digital/peter-thiel-ai-tribunal-pivots-to-scoreboard-model-1236648590/",
+    "https://www.cnn.com/newsletters/reliable-sources-07-19-26-152559"
+  ],
+  "sha256_transcript": "53fe5dac4d5f8e8eef7ea093730e7fd4a0045b5f97fd0cbd67de69fdae1b6b24",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

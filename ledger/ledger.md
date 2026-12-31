@@ -129,7 +129,7 @@ When this ledger documents the same class of actors who build and operate its fo
 
 ### CLUSTER 1 — OBJECTION.AI
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported. **Later the same day (v0.2):** the statement that adjudications would be held back was made to The Hollywood Reporter's writer after an interview in early May, not on launch day. "No adjudications were ever issued" is too strong: none is known to have been published.
+> **DATED NOTE, 2026-12-30.** Case file: `cases/objection-ai/`. Correction: the site was taken down in late May 2026, per The Intercept. The 23 April date is not supported. **Later the same day (v0.2):** the statement that adjudications would be held back was made to The Hollywood Reporter's writer after an interview in early May, not on launch day. "No adjudications were ever issued" is too strong: none is known to have been published. **2026-12-31 (v0.3):** that was wrong too. At least three verdicts were published in April 2026, on cases the company opened itself. No verdict against a named reporter was found. The same company, Objection Pte. Ltd., has scored and ranked journalists as The Primary since July 2026.
 
 **Cluster note:** 13 records captured. Primary sources: Business Wire press release, TechCrunch, Fortune, Straight Arrow News, LinkedIn (Kyle C Grant-Talbot, Natasha Loder, Aron D'Souza comment), OligarchWatch Substack, Fundable company profile. Three retrieval failures (official site, Hollywood Reporter, The Times). Capture date: 2026-06-15.
 

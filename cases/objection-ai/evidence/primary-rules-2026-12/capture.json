@@ -1,0 +1,21 @@
+{
+  "item_id": "primary-rules-2026-12",
+  "title": "The Primary's own rules and one scored story, December 2026",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-30",
+  "source_url": [
+    "https://theprimary.com/privacy",
+    "https://www.theprimary.com/terms-of-service",
+    "https://theprimary.com/impressum",
+    "https://theprimary.com/about",
+    "https://theprimary.com/data-retention",
+    "https://app.theprimary.com/ (page address withheld: it contains the reporter's name)",
+    "https://theprimary.com/methodology",
+    "https://app.theprimary.com/methodology (this address led to the home page, https://theprimary.com/)",
+    "https://app.theprimary.com/sitemap-authors.xml"
+  ],
+  "sha256_transcript": "281f70a2740bc0db2f7eace3cea8c7a45826f17d2605a2b5350cb38b17748ef7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

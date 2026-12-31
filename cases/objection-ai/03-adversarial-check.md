@@ -1,32 +1,43 @@
-# ADVERSARIAL CHECK: OBJECTION.AI
+# ADVERSARIAL CHECK: OBJECTION.AI AND THE PRIMARY
 
 ## The defenses, at their strongest
 
+**"This is criticism, and criticism is free speech."** Conceded.
+
+**"The press judges people without asking them, every day."** Conceded.
+
+**"Unnamed sources are weaker evidence."** Conceded, and this ledger grades the same way (C9).
+
+**"You can object, ask for a review, or correct us."** Conceded.
+
 **"Defamation suits cost millions. This is cheaper."** Conceded.
 
-**"Unnamed sources are weaker evidence."** Conceded, and this ledger grades the same way (C4). The difference is what the grade is for. Here it limits a claim. There it was to lower a named person's integrity score.
+**"We refunded the clients and dropped the tribunal."** Conceded, on the founder's word.
 
-**"The investigator's name was only withheld until the end."** Conceded, on the founder's word. The reason he gave was that a powerful person might bribe or press the investigator.
-
-**"It failed."** Conceded.
+**"The investigator's name was only withheld until the end."** Conceded, on the founder's word. The reason he gave was that a powerful person might bribe the investigator.
 
 **"Nobody was hurt."** None is known.
 
 ## What survives
 
-A paid public proceeding against reporters, with fear of retaliation respected on the paying side and marked down on the reporting side. No appeal or independent check on it was found in the reports.
+- A story that protected its sources proved right, and its sourcing score still stands at 182 out of 1,000.
+- The same company accepted secrecy from paying clients, for the reason sources give.
+- It judged people who had not agreed, twice, in two forms. The current policy lets it go on scoring someone who objects.
 
-**Weakest joint:** it may never have delivered a verdict. This is a case about a design, and about the few weeks when reporters' names were on its docket.
+**Weakest joint:** the link between unnamed sources and a lower score rests on one story and an interviewer's reading of it. The founder did not dispute that reading. The method that would settle it was not readable.
 
 ## Symmetry table
 
-| Question | Objection | This ledger |
+| Question | Objection / The Primary | This ledger |
 |---|---|---|
 | Grades unnamed sources low | Yes | Yes |
-| Attaches a public score to a named reporter | Yes | No |
-| Takes payment from the complaining party | Yes | No |
-| Publishes the conditions that would prove it wrong | None found | Yes, in every packet |
+| What the grade is attached to | A story, and then a named person's score | A claim |
+| Attaches a number to a named reporter | Yes | No |
+| Judges people who have not agreed | Yes | **Yes.** It names institutions and, at times, the officers who acted |
+| Lets the person answer | Yes | No formal route |
+| Takes payment from a complaining party | Objection did; The Primary is not known to | No |
+| Publishes its method | Says so; not readable on 31 December | Yes |
 
 ## Open
 
-Did any of the five AI companies agree to be on the jury? Was any score ever issued?
+Did any of the five AI companies agree to be on the jury? Which model scores articles for The Primary? Has anyone who objected been taken off?
