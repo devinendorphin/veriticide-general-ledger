@@ -23,3 +23,5 @@ CTF-1 Track A entry dated 02 Oct 25.
 - **Counter-evidence on record (account):** affirmative cultural posts (trans music/code, trans
   friends irl) — see `../../02-source-bundle.md`. Counter-evidence does not void this specimen; it
   also does not license an account-level verdict (declined).
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is an opinion, crudely put, in a public argument about medicine. The packet gave no source for its claim of harm.

@@ -1,80 +1,51 @@
-# CASE FILE — CTF-1 CORPUS (HIGH-VARIANCE; ACCOUNT VERDICT DECLINED)
+# RECORD, NOT A CASE: ONE PERSON'S POSTS (CTF-1)
 
-*A cold extract from the Veriticide Master Ledger (Cluster 3, CTF-1 corpus; Track D entry
-TD-006). The individual-scale knife that **declines to cut the person** — and is filed to demonstrate
-that restraint.*
+*Cut from the Veriticide Master Ledger (Cluster 3; Track D entry TD-006). Rechecked on 31 December 2026.*
 
-> Where the DOGE / Rubio / X-bot-swarm packets charge institutions and named powerful actors, this
-> one documents a **private individual's** high-variance public corpus. Per protocol the
-> **account-level verdict is DECLINED**, and this packet keeps it declined: it charges
-> **register-as-conduct** (six documented acts across three registers) at the level of the **ambient
-> epistemic climate**, never the person.
+> **There is no charge here.** The first version already refused to judge the person. It still "charged" six of their posts. That is withdrawn too. The posts are a private person's opinions, and none of the elements of the charge is met. The folder stays so that the reasons are on the record.
 
----
+## What this is
 
-## Why this packet is different (and read this first)
+Between October 2025 and June 2026 Endorphin saved 26 posts by one person, called CTF-1 here. CTF-1 is an engineer with a large following. The real name is left out on purpose.
 
-| | This packet |
-|---|---|
-| Subject | **CTF-1** — a private individual (ML engineer, ≈[redacted] followers) |
-| Verdict | **Account-level verdict DECLINED** (high-variance discipline) — permanently, within this packet |
-| What is charged | The **acts** (specimens), as ambient-climate contribution (Art. II(2)(d), credentialed-figure form) |
-| "Instrument" | **Weak / conceded** — reach + credentialed legitimacy, partly an algorithmic artifact; **not** an INSTRUMENT |
-| Mental element | **Not charged** (declining intent is the point of the declined verdict) |
-| Load-bearing? | **No** — the ledger marks this corpus deprioritized / ambient texture, not structural weight |
-| Gravest caveat | **The operator is a participant** and the corpus is his curated screenshots — declared, not cured |
+- **Six posts** were filed as harmful. Three were about trans people and medical care. One accused teachers of trying to change children. One linked two groups to death threats that the writer had received. One said that some unnamed people were eating children.
+- **Five posts** spoke warmly of trans people. One tried to draw a fair line between who people are and how they behave.
+- **In one post** the writer said that they were posting "trash" to test what the site promotes.
 
-## The single thing that makes this packet legitimate
+**Endorphin had argued with this person in public, and chose which posts to save.** The packet has always said so.
 
-It **preserves the counter-register beside the specimens.** The corpus carries five affirmative
-counter-evidence posts ("trans people make the best music and the best computer code," "i love trans
-furry freaks," …), a NULL, a sincere conduct-line attempt, and the account's own algorithm
-meta-post. The packet foregrounds all of it. Documenting six dated acts while **declining the account
-verdict and keeping the affirmative register visible** is the difference between protocol and a hit
-piece. If a reader cannot hold that line, they must not bring this packet (`03-adversarial-check.md`,
-Defense 1).
+## Withdrawn
 
-## The six cold extracts
+- **The charge against the six posts.** They are opinions, jokes and rumors. They did not remove anyone's care, records or voice.
+- **"Documented downstream harm."** The packet said that posts like these had led to violence and to danger for teachers. It held no source, and nothing links these posts to any harm.
+- **"Alibi".** The packet used this word for the writer's report of death threats. It had no reason to doubt them.
+- **"No context" for the most-seen post.** It came nine days after the government released the Epstein files, which contained unsupported claims of the same kind. Many people were repeating them.
+- **That a joke about music was a "specimen".**
 
-| # | Extract | File |
+## What remains true
+
+- Some of the posts are hostile to trans people, and the one about teachers makes a serious accusation without evidence. Saying so is ordinary criticism. It needs no charge.
+
+## Do not use this folder
+
+- to identify, contact or judge the person;
+- as evidence in any other case;
+- as an example of veriticide.
+
+## The files
+
+| # | File | What it holds |
 |---|---|---|
-| 00 | Charge theory (verdict-declined) | `00-charge-theory.md` |
-| 01 | Evidence matrix (by register) | `01-evidence-matrix.md` |
-| 02 | Source bundle (specimens + counter-register) | `02-source-bundle.md` |
-| 03 | Adversarial check (protected-speech wall) | `03-adversarial-check.md` |
-| 04 | Falsification memo (reflexivity load-bearing) | `04-falsification-memo.md` |
-| 05 | Custody manifest (SCREENSHOT-HELD) | `05-custody-manifest.md` |
-| 06 | Timeline (three registers interleaved) | `06-timeline.md` |
-| — | Evidence store + index | `evidence/` · `evidence/custody-index.md` |
-
-## Custody (the weakest in the repo, by design)
-
-Every item is **SCREENSHOT-HELD**: operator-supplied screenshots, **no canonical URLs, no
-original-form bytes, cannot reach VERIFIED.** The hashed verbatim transcripts are the preserved
-artifact. Original-form capture is **deliberately not pursued** (private individual; corpus
-deprioritized). See `05-custody-manifest.md`.
-
-## Charging register (Convention v0.2.1)
-
-This packet does **not** assert the base offence at account level and does **not** claim the
-INSTRUMENT classification. It records **specimens** (acts) plus an explicit **non-verdict**, mapped to
-Art. II(2)(d) in its ambient/credentialed-figure form (ledger TD-006). Conscription: N/A.
-
-## What this packet is, and is not
-
-Per Standing Protocol §7 it asserts **step one** (a documented, hashed record) and **not** step two
-(any finding of guilt). It does **not** convict, does **not** assert an account verdict, does **not**
-establish intent or coordination, and is **not** load-bearing for any ledger classification. The
-analyst's stake (operator is a participant) is declared in `04-falsification-memo.md` §Reflexivity.
-
-> **Pseudonymized (2026-06-29).** The subject is de-identified repo-wide as **CTF-1** ("a
-> credentialed technical figure") per operator request (HIPAA-style). Handle, display name, and
-> follower count are redacted; evidence-ID stems use `ctf1`. Verbatim post text is retained as the
-> evidentiary artifact — note the residual risk that dated, high-reach verbatim posts remain
-> searchable. The acts carry the analysis, not the identity.
+| 00 | `00-charge-theory.md` | Why there is no charge |
+| 01 | `01-evidence-matrix.md` | What the posts show and do not show |
+| 02 | `02-source-bundle.md` | The sources |
+| 03 | `03-adversarial-check.md` | The objections, most of them accepted |
+| 04 | `04-falsification-memo.md` | What would have to be different |
+| 05 | `05-custody-manifest.md` | How the posts are held, and a privacy note |
+| 06 | `06-timeline.md` | Dates |
 
 ---
 
-*v0.1 — built to be attacked, and conceding more than any other packet in the repo. The
-protected-speech wall (Reflexivity Clause / Art. V) and the declined account verdict are the case;
-remove either and it becomes the thing it opposes.*
+*v0.1, 2026-06-29. Pseudonymized the same day.*
+
+*v0.2, 2026-12-31. Rechecked by the same analyst; this is not an independent review. The charge is withdrawn. These pages now describe the posts and do not repeat them.*

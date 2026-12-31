@@ -1,0 +1,14 @@
+{
+  "item": "february-2026-context",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "snopes-via-yahoo-2026-02.html": {
+      "source_url": "https://www.yahoo.com/news/articles/fact-check-breaking-down-mentions-140000640.html",
+      "description": "Snopes, February 2026, carried by Yahoo News",
+      "http_status": 200,
+      "sha256": "432ef747d03a1c4fbea0d51b746dcfe18d0cb6f4a703897850ece6c06044dda6",
+      "bytes": 562515
+    }
+  }
+}

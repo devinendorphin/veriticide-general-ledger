@@ -2056,6 +2056,14 @@ What would convert it from instance to evidence: A precision-question run in thi
 
 **CTF-1 — HIGH-VARIANCE ACCOUNT**
 
+> **Dated note, 2026-12-31. The charge against these posts is withdrawn** (`cases/ctf1-corpus/`). The entries below stay as a record of how they were read at the time.
+>
+> 1. **None of the elements of the charge was ever met.** The posts are a private person's lawful opinions, jokes and rumors.
+> 2. **The most-seen post had a context that the entry missed.** On 30 January 2026 the Justice Department released files on Jeffrey Epstein that contained unsupported claims of this kind. They were being widely repeated when the post was written on 8 February. The entry had rejected that reading because it knew of no news story.
+> 3. **Calling a report of death threats an "alibi" is withdrawn.** There was no reason to doubt it.
+> 4. **"Documented real-world consequences" is withdrawn.** No source was held, and nothing links these posts to any harm.
+> 5. **Finding 1 below, a "habitual register", rests on two posts from one day.** That does not show a habit.
+
 **Pseudonymization note (2026-06-29):** the subject of this corpus is pseudonymized as **CTF-1** ("a credentialed technical figure") per operator request — HIPAA-style de-identification of a private individual. The handle, display name, and follower count were redacted repo-wide; evidence-ID stems were changed from the handle to `ctf1`. Verbatim post text is retained (it is the evidentiary artifact); note the residual re-identification risk that dated, high-reach verbatim posts remain searchable. The cold extract is `cases/ctf1-corpus/`.
 
 **Completion note (2026-08-01) — the 2026-06-29 pseudonymization was incomplete.** It reached the case files but **not** the repository's history. `main` carried three roots; the 2026-06-29 orphan root held the clean `ctf1` files while the original 2026-06-21 lineage remained merged in with the handle intact, so the identity was recoverable from any clone by `git log -S`. The handle also survived in the current tree in `scraper/config.yaml`, where it was still listed as a live collection target — contradicting the "OFF by design, permanently" posture recorded in `docs/provenance.md`. Both are now corrected: the handle, display name, and follower count were removed from **every commit** in a history rewrite, and the scraper target was deleted rather than renamed. **This is recorded as a failure, not a completion:** a de-identification that leaves the identity in history is not a de-identification, and the six weeks between the operator's request and its actual execution are part of the record.
@@ -9236,6 +9244,8 @@ Gap formula closed for both entries. Birthrates (3.1a): Musk stated birth contro
 First ruling was never published. Platform launched April 15, 2026; went dark before issuing adjudications ("Due to feedback we're rebuilding for an epistemic and primary sourced future," April 23, 2026). Absence of rulings is the structural confirmation of INSTRUMENT classification: the threat infrastructure is the mechanism; verdicts are optional. One journalist named as "first target" (Hollywood Reporter) before any ruling was published — the targeting was the operative act. INSTRUMENT classification does not depend on a first ruling.
 
 **PRIORITY 6 — CTF-1 pattern closure — DEPRIORITIZED** *(June 18, 2026; deprioritized June 21, 2026)*
+
+> **Dated note, 2026-12-31. Closed.** The charge is withdrawn, and no more posts should be collected.
 Pattern closure assessment written. Pathologizing vocabulary (chemical castration, epidemic) established as recurring register within October 2025–January 2026 window. Two structurally separated registers (cultural affirmation / medical pathologizing) documented. Corpus extended to 26 records (June 21, 2026); third register (conspiracy/Satanic panic) documented at 252K views. Account-level verdict remains declined per protocol.
 
 *Deprioritization note (June 21, 2026):* The CTF-1 corpus is not load-bearing for any classification in the ledger. Cluster 3 stands on Musk's own posts and the precision-question demonstrations. The corpus provides ambient epistemic environment documentation at the credentialed-technical-figure level — the only thing in the ledger doing that function — but that function is supplementary texture, not structural weight. The 26-record corpus and Pattern Closure Assessment are retained; the post-March 2026 temporal persistence condition is no longer being chased. If corpus extension is warranted in future, the record is here and the methodology is documented.
@@ -9279,6 +9289,8 @@ Entry 3.3 (x-elon-grok-based-stolen-land-2026-02-17) filed. 37M views, Feb 17, 2
 Entry 3.4 filed (two components). Component A: @XFreeze oracle-positioning post (32.8M views, 28 Feb 26) classified as STRUCTURAL OBSERVATION supplementing Entry 2.5 (Grok/xAI INSTRUMENT). Laundering moves present: self-evidence assertion (bare verdict — "Grok knows what the world thinks"), unfalsifiable overlay (one-prediction oracle authority claim), benefit reframe (commercial and political positioning for Musk/xAI). Structural significance: oracle-amplification for Musk's model, on Musk's platform, for a military action conducted by Musk's political allies, via Jerusalem Post article crediting "The Elon Musk factor" — conflict of interest rendered invisible by oracle framing. Component B: Grok "precision and dominance" response to @glubose (48 views, 01 Mar 26) classified SPECIMEN — Move 5 (asymmetric vocabulary: US/Israel get "precision and dominance," Iranian civilian casualties get clinical abstraction) and Move 6 (PR-optimization framing). Companion record filed: @glubose's counter-demonstration (second instance of precision-question methodology from Entry 3.3) — precise challenge ("how disingenuous is 'dehumanization because they killed babies'?") produces Grok's accurate "propaganda by omission" analysis. Pattern now documented in two independent domains (Indigenous history, Feb 18; Iran military action, Mar 1), strengthening Entry 2.5 INSTRUMENT classification.
 
 **PRIORITY 19 — CTF-1 conspiracy register / eating children — COMPLETE** *(June 21, 2026)*
+
+> **Dated note, 2026-12-31.** The entry missed the likely context of this post. See the note at the head of the CTF-1 section.
 New SPECIMEN filed: x-ctf1-eating-children (08 Feb 26, 252K views) — "they were actually eating children. that's fucking crazy man." Highest-reach post in the CTF-1 corpus by ~4×. Third register identified: conspiracy/Satanic panic, not previously documented. Laundering moves: bare-verdict self-evidence assertion ("actually"), unfalsifiable overlay (unspecified "they," no source/mechanism), care-register (shock-at-child-abuse as child-safety witness). Structural connection to grooming-framing register (Jan 4, 2026 post, 60.6K views) noted: both in the same child-predation narrative architecture; 35-day interval between them. Pre-authorization frame (x-ctf1-god-gave-speech, 07 Feb, 12.7K views) added to NULL log. @glubose companion record documents three-part counter-speech: internal logical incoherence of the claim, the Heritage Foundation policy displacement function, and the protective function of satirical indirection that the authenticity-imperative post forecloses. Corpus updated to 26 records; Pattern Closure Assessment updated with Finding 5 (third register, highest-reach). Priority 6 remains PARTIAL — conspiracy register does not satisfy the pathologizing-vocabulary-post-March-2026 closure condition.
 
 **PRIORITY 20 — Internal-consistency audit — COMPLETE** *(June 22, 2026)*
@@ -10246,6 +10258,8 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 **TD-006: CTF-1 disqualification registers — ambient, credentialed-technical-figure level**
 
+> **Dated note, 2026-12-31. Withdrawn as a charge.** See the note at the head of the CTF-1 section in Cluster 3.
+
 | Field | Content |
 |---|---|
 | **Act reference** | Cluster 3 (CTF-1 corpus, 26 records); Gap Register Priorities 6 and 19 (deprioritized) |
@@ -10927,6 +10941,8 @@ Per the Standing Protocol §6: timestamp **at capture** (separately from the dat
 ---
 
 **TF-005: CTF-1 corpus evidence store (SCREENSHOT-HELD; verdict declined)**
+
+> **Dated note, 2026-12-31.** The packet is now a record with no charge. It holds 7 items: the six posts, and one source on what was in the news in February 2026.
 
 | Field | Content |
 |---|---|

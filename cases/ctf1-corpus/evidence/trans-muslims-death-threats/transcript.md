@@ -23,3 +23,5 @@ Track A entry dated 26 Jan 26.
   antagonists; the operator is an interested party in the surrounding exchanges. The selection-effect
   and operator-as-party caveats (`04-falsification-memo.md` §Reflexivity) bear most heavily on this
   low-reach, personal-grievance specimen.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** **The packet called the death threats an "alibi". That is withdrawn.** It had no evidence that the threats were invented. A person who says that they were threatened should not be treated as making it up. The post does blame two groups for what some people did.

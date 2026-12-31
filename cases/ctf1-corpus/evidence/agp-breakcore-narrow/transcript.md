@@ -21,3 +21,5 @@ ledger Cluster 3 (CTF-1 corpus); `01-evidence-matrix.md` (Register A), `06-timel
   only **partially fails on the vocabulary**. This is the corpus's clearest illustration of why the
   account verdict is declined: the same post is affirmative in structure and pathologizing in
   lexicon. It is included precisely to keep the packet honest, not to inflate the charge.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is a friendly joke about music. It should not have been called a specimen of anything.

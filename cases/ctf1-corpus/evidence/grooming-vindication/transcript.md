@@ -25,3 +25,5 @@ Track A entry dated 04 Jan 26.
   defense of *marked* satire as a protective device — see `../../03-adversarial-check.md`.)
 - **Register link:** structurally upstream-adjacent to the "eating children" Satanic-panic specimen
   (08 Feb 26); both sit in the child-predation narrative architecture, 35 days apart.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post makes a sweeping accusation against teachers and gives no evidence. The packet said that such posts had caused documented harm to teachers, and held no source for that.

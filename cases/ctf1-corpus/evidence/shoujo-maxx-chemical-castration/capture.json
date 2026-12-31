@@ -13,10 +13,11 @@
   "track": "II(2)(d) ambient/credentialed-figure form (register-as-conduct; account verdict DECLINED)",
   "custody_state": "SCREENSHOT-HELD",
   "account_level_verdict": "DECLINED (high-variance account)",
-  "sha256_transcript": "2cf81ab0126f940f149da1f2353f36f63d1f3abb5c02ed25d24b2ca39cd929f2",
+  "sha256_transcript": "3f0a73b43f20bf3f04701519397499bbcd9c062ac407577faaaa67076b4c4b0e",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
-  "original_form_capture": "NOT HELD \u2014 no canonical URL. Upgrade would require locating the canonical tweet URL, then capture.sh; deliberately not pursued (private individual; corpus deprioritized/not load-bearing).",
-  "notes": "CTF-1 high-variance corpus. Records the act, not the account. See ../00-charge-theory.md (verdict declined) and ../03-adversarial-check.md (protected-speech wall)."
+  "original_form_capture": "NOT HELD — no canonical URL. Upgrade would require locating the canonical tweet URL, then capture.sh; deliberately not pursued (private individual; corpus deprioritized/not load-bearing).",
+  "notes": "CTF-1 high-variance corpus. Records the act, not the account. See ../00-charge-theory.md (verdict declined) and ../03-adversarial-check.md (protected-speech wall).",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 2cf81ab0126f940f149da1f2353f36f63d1f3abb5c02ed25d24b2ca39cd929f2"
 }

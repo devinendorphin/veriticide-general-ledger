@@ -30,3 +30,5 @@
   in `04-falsification-memo.md` §Reflexivity.)
 - **Counter-evidence:** **none in the conspiracy register** — no post debunking Satanic-panic claims
   is on record. (Counter-evidence elsewhere is all in the trans-cultural-affirmation register.)
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** **The packet missed the context.** Nine days before this post, the Justice Department released files on Jeffrey Epstein that contained unsupported claims of this kind, and they were widely repeated (`february-2026-context`). The post was probably about that. The ledger had rejected this reading because no news story was in view. The claim itself remains unsupported.

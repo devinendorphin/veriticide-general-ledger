@@ -22,3 +22,5 @@ CTF-1 Track A entry dated 28 Oct 25.
   vocabulary appears in **two** specimens on the **same date** (this post and the AGP-breakcore
   post), indicating a stable lexical register rather than a one-off — the load-bearing distribution
   fact for this register.
+
+**Dated note, 2026-12-31.** This item is kept as a record. **No charge rests on it.** The post is an opinion about medical care. Two posts on one day do not show a settled habit, which the packet claimed.

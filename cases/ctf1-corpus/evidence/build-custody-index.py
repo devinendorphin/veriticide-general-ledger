@@ -25,8 +25,8 @@ L+=["","## Custody states","",
     "- **LOCATOR-VERIFIED / VERIFIED** — not applicable to this packet (no URLs captured).","",
     "## Not in this evidence store","",
     "Counter-evidence (5), the NULL/SINCERE-UNBOUNDED entries, the algorithm meta-post, and the",
-    "`@glubose` companion counter-speech are tabulated in `../02-source-bundle.md`, not as separate",
-    "evidence dirs — they are part of the same high-variance record and are preserved there.","",
+    "operator's own replies are in the ledger (Cluster 3), not here as separate",
+    "evidence folders. **No charge rests on any item (31 December 2026).**","",
     "## Regenerate","","```bash","# from cases/ctf1-corpus/evidence/",
     "python3 build-custody-index.py","for d in */; do (cd \"$d\" && sha256sum -c sha256.txt); done","```",""]
 open("custody-index.md","w").write("\n".join(L)+"\n")
