@@ -26,7 +26,7 @@
 
 **2. Naming.** None of the descriptions held here tells readers that LibGen was used. How far that was deliberate differs by company:
 
-- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote of removing "all mentions of LibGen" from a paper, being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". The published paper says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
+- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote of removing "all mentions of LibGen" from a paper, being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". A draft of the scaling laws paper named Library Genesis. The published version says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
 - **Anthropic: moderate, by circumstance.** Its 2021 paper uses the same phrase, "internet books". Both people just quoted are among its authors, and so is Dr. Amodei. Mr. Mann had downloaded LibGen for Anthropic six months before. The amount is too large to be Books3 alone. **No message about the choice of words at Anthropic is held.**
 - **Meta: plausible and incomplete.** A memo quoted by its opponents says "we would not disclose use of Libgen datasets used to train". The two public descriptions are of different generations of Llama, so the change between them proves little by itself.
 

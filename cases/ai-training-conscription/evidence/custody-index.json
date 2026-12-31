@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-30",
-  "item_count": 8,
+  "generated": "2026-12-31",
+  "item_count": 12,
   "custody_states": {
-    "VERIFIED": 8
+    "VERIFIED": 8,
+    "HASHED-PENDING-BACKUP": 4
   },
   "items": [
     {
@@ -41,6 +42,13 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "mann-amended-answer-2026",
+      "path": "mann-amended-answer-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "meta-2026-filings",
       "path": "meta-2026-filings",
       "held": "this packet",
@@ -53,6 +61,27 @@
       "held": "this packet",
       "grade": "P1 for what each filed and what the judge ordered. The authors' statement is one side's account, citing exhibits not held",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "openai-response-2026",
+      "path": "openai-response-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "pile-paper-2021",
+      "path": "pile-paper-2021",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
+      "item_id": "settlement-payments-2026",
+      "path": "settlement-payments-2026",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "what-the-papers-said",

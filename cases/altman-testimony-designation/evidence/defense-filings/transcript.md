@@ -11,6 +11,8 @@ Doc. 170, 13 November 2026. <https://storage.courtlistener.com/recap/gov.uscourt
 - scope: "designated only the portions of the deposition that relate to"
 - publicity: "publicity is not a proper use of discovery"
 - the judge at the 2 October hearing, as quoted: "adjustments . . . to the protective order"
+- what the defense says the marked passages contain: "deeply personal, sensitive"
+- on the video: "can be excerpted into out-of-context clips and spread online"
 - the ground on timing: "any objections to confidentiality designations must be made"
 - what "Producing Party" means, by the defense's reading: "refers to document discovery, not depositions"
 - the harm claimed: "Defendant faces concrete reputational risk from unrestricted disclosure"

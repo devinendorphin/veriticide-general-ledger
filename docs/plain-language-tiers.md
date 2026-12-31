@@ -76,7 +76,7 @@ That is false. **Every rung is evidence-bearing.** Every rung can be shown. What
 
 **Nearest lever — and the most mature on the whole ladder:** copyright and fair-use lawsuits. Real courts are already deciding and settling cases about tools built from taken work, right now. This rung is not theory. It is being litigated.
 
-**Named example:** an AI trained on the writing of authors and artists who never agreed and were never paid, then sold to businesses to replace those same authors and artists — while the company frames the training as inevitable progress and the model's outputs as neutral, expert, objective.
+**Named example:** an AI trained on the writing of authors and artists who never agreed and were never paid, then sold to businesses to replace those same authors and artists — while the company frames the training as inevitable progress and the model's outputs as neutral, expert, objective. *(Dated note, 2026-12-31: this is an example of the kind. The case file on pirated books, `cases/ai-training-conscription/`, does not claim this rung. The taking is shown there. Use against the same authors is not.)*
 
 ---
 

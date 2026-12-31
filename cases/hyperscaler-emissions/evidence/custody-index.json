@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-31",
-  "item_count": 9,
+  "item_count": 11,
   "custody_states": {
-    "VERIFIED": 9
+    "VERIFIED": 9,
+    "HASHED-PENDING-BACKUP": 2
   },
   "items": [
     {
@@ -62,11 +63,25 @@
       "custody_state": "VERIFIED"
     },
     {
+      "item_id": "proxy-statements-2026",
+      "path": "proxy-statements-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
+    },
+    {
       "item_id": "shareholder-votes-2026",
       "path": "shareholder-votes-2026",
       "held": "this packet",
       "grade": "P1 for the Alphabet filing; P2 for Trillium; S2 for the rest",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "texas-day-count-rule",
+      "path": "texas-day-count-rule",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     }
   ]
 }

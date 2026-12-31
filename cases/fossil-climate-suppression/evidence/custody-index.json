@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-31",
-  "item_count": 9,
+  "item_count": 10,
   "custody_states": {
-    "VERIFIED": 9
+    "VERIFIED": 9,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -39,6 +40,13 @@
       "held": "this packet",
       "grade": "S1",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "exxonmobil-study-addendum-2020",
+      "path": "exxonmobil-study-addendum-2020",
+      "held": "this packet",
+      "grade": "S1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "frontline-2022",

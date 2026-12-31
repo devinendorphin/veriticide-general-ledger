@@ -8,7 +8,7 @@ In this kind of filing one side lists facts, and the other says of each whether 
 
 **The naming of the data. The words are confirmed; the reason is disputed.**
 
-- **Paragraph 275, "it’s deliberately vague since it’s libgen":** "Undisputed that Books Ex. 228 contains the quoted"
+- **Paragraph 275, "it’s deliberately vague since it’s libgen":** "Undisputed that Books Ex. 228 contains the quoted text"
 - What OpenAI disputes: "Clark posed a general editorial question, and Mann’s response solicited further input"
 - And: "suggest that the description was deliberately vague because of copyright concerns"
 - Paragraph 276, Dr. Amodei's question: "Undisputed that Books Ex. 371 contains the quoted text"
@@ -16,7 +16,9 @@ In this kind of filing one side lists facts, and the other says of each whether 
 - **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
 - **His reason, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
 - OpenAI's answer to paragraph 341: "Undisputed that the cited exhibit contains the quoted statements. However, disputed that Plaintiffs’ characterization of and inferences drawn from those statements are corroborated by the cited evidence."
-- **Paragraph 343, what that paper then said:** "OpenAI described the LibGen data as “Internet Books” rather than LibGen"
+- Paragraph 342, a draft of the scaling laws paper: "also test[ed] on similarly-prepared samples of Library Genesis"
+- A comment on that draft: "Is LibGen legit?" OpenAI confirms the words and disputes who wrote them.
+- **Paragraph 343, what the published scaling laws paper said:** "OpenAI described the LibGen data as “Internet Books” rather than LibGen"
 - OpenAI's answer to paragraph 343: "343. Undisputed."
 - Paragraph 282, Mr. Mann, asked why the names were chosen. He declined, because the answer would reveal: "the substance of conversations between myself and attorneys"
 - Counter: paragraph 274. The comment about saying only "a large corpus of books" was made on another document: "an internal planning document, rather than “Language Models Are Few-Shot Learners,” the paper that publicly announced GPT-3"

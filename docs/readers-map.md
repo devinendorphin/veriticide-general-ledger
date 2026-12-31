@@ -22,7 +22,7 @@ files it points to. It adds no new claim.*
   (DOGE, redistricting) held no `VERIFIED` items as of 2026-10-05. As of 2026-12-31, DOGE holds seven and redistricting nine.
   **A `VERIFIED` item can still have been misread.** The mark covers the saved copy only.
 
-**Rechecked on 2026-12-31:** ten of the eleven older packets were corrected or rebuilt against their sources. CTF-1 is now one page of correction, with no charge, and the prediction-markets charge is withdrawn; an open question replaces it. The Flock and Primary (Objection.ai) cases were rebuilt the same day after an outside read. Read each case's README for what changed.
+**Rechecked on 2026-12-31:** ten of the eleven older packets were corrected or rebuilt against their sources. CTF-1 is now one page of correction, with no charge, and the prediction-markets charge is withdrawn; an open question replaces it. The Flock and Primary (Objection.ai) cases were rebuilt the same day after an outside read. After the same read, the fossil fuel case no longer charges Tier 4, and the AI training case no longer charges Tier 2. Read each case's README for what changed.
 
 **New on 2026-12-30:** 17 first-version packets, listed with their bands in the README. `cases/TRIAGE-2026-12-30.md` says what was left uncut and why.
 

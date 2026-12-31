@@ -6,15 +6,19 @@
 
 **"He is accused of something grave, and nothing has been proven. He is entitled to protection."** This is a real interest, and the strongest answer. The appeals court that has her case ruled in 1999 for a man who faced publicity about sexual accusations, and said that spreading one woman's declaration about him served only to "harass and embarrass". That man was also the person being asked to testify, and he was not a party. The same ruling says that embarrassment must be "particularly serious". A court can weigh that passage by passage. No ruling found here has.
 
-**"A video can be cut into misleading clips."** A real risk, and courts have accepted it. It applies equally to any deposition, and she asked for the whole recording, with the defense's own questions in it. It does not explain why the written transcript is held back too. In one of the defense's own cited cases, *Caine*, the judge closed the video for this reason and left the transcripts open.
+**"A video can be cut into misleading clips."** A real risk, and courts have accepted it. It applies equally to any deposition, and she asked for the whole recording, with the defense's own questions in it. It does not explain why the written transcript is held back too. In one of the defense's own cited cases, *Caine*, the judge closed the video for this reason and left the transcripts open. Those transcripts were outside the order in that case, so *Caine* does not show that these must be open.
 
-**"She waited until the case was over."** By the defense's account she never challenged particular passages before dismissal. The order allows challenges "during the pendency" of the case. The judge has left the question open. In *Elswick*, which the defense also cites, the judge said a challenge could be made after the case ends.
+**"Discovery that was never filed is private."** That is the general rule, and *Bond v. Utreras* says it in those words. The person asking in *Bond* was a journalist. The party herself "agreed to the protective order and did not ask that it be modified". Here the witness is asking. *Bond* does not decide that.
+
+**"She could not be trusted to keep to the order once the case ended."** The judge did find that she broke several orders. She then asked for permission before publishing. The judge refused destruction for now.
+
+**"She waited until the case was over."** By the defense's account she never challenged particular passages before dismissal. The order allows challenges "during the pendency" of the case. The judge has left the question open. In *Elswick*, which the defense also cites, the judge said that the question could be looked at again after the case ended. That is not a right to release.
 
 **"The sentence added in December is ordinary."** Conceded.
 
 **"She did not oppose that sentence."** Conceded.
 
-**"Other people's privacy is in the testimony."** Possible. Those passages can be redacted by themselves. Her brief asks for that.
+**"Other people's privacy is in the testimony."** Possible. Her brief asks that such passages be cut out. Whether they can be separated from the rest cannot be known without the log.
 
 **"She lost because she would not follow the rules."** The court so found. It does not bear on who controls her words.
 
@@ -39,6 +43,14 @@ Two rulings that the defense does not cite in Docs. 155 or 170 point the same wa
 ## What survives
 
 A question the court itself has left open, on which neither side has pointed to a ruling that fits, and a form worth recording.
+
+## After notice
+
+| When | What the defense or the court did | What it shows |
+|---|---|---|
+| After she objected, October 2026 | The defense kept the designations and asked for early destruction | It pressed its position. It gave a reason |
+| 30 October and 13 November | She asked for release, or a log with reasons. The defense opposed both | No passage-by-passage reasons are known |
+| 29 December | The court refused destruction and release for now | The disputed material is kept until the appeal ends |
 
 **Weakest joint:** the judge has already ruled that the defense may do this, and she remains free to tell her story in every other form.
 

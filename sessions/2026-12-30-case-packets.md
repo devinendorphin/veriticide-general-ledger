@@ -53,6 +53,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Myes please" (to marking the three new evidence sets from Round 4 as verified, and to deleting the six post records in Case 13 with the quotes from them)
 - "Yes please, delete those quotes too" (the quotes from the same person's other posts)
 - "Leave it as it is" (the other user's reply and Endorphin's two replies stay in the ledger)
+- Pasted Round 5 of the outside read (Cases 17–20)
 
 ## What did not work
 
@@ -100,6 +101,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The reader was working from the first packet.** Cases 5, 6 and 7 had been rewritten since. The disposition says which findings were already fixed.
 - **Round 3 found 29 errors in four cases that Claude had already rechecked or reread.** Fourteen favored the charge, and twelve favored the other side. A quotation had been attached to the wrong act (10). A law had been cut at its exceptions (10). Two survey answers had been run together (12). A report was called undated when a footnote dated it (12). In Case 9, a sentence in a source already held contradicted the charge. **Case 10 had been held to a looser standard than the others.**
 - **Round 4 found 36 errors, and 21 of them favored the charge.** Case 15 rested on a comparison that does not hold, between a secret payer and a secret source. Case 13 still showed a private person's posts to outside readers after its charge was withdrawn. Checking found one more that no one had seen: in Case 16 the county had told the lawyers about EPA's review, and a letter already held said so.
+- **Round 5 found 30 errors, and 21 of them favored the charge.** Two favored Anthropic: its chief executive's approval of the LibGen download was graded too low, and a settlement still being paid was called "paid". Checking found a stronger message than the one that the case led with. In 2019 an OpenAI researcher gave "optics" as the reason for taking LibGen's name out of a paper. That researcher is also an author of Anthropic's 2021 paper, which uses the same phrase, "internet books".
 - **The Round 3 evidence sets had short quotations too.** Claude reread them before promoting them. The Virginia law's exception had been quoted without its end: it stops when an investigation closes without charges. That cut favored the charge. The CFTC chairman's answer had been cut before the word "insulting". Both are restored.
 
 ## Next
