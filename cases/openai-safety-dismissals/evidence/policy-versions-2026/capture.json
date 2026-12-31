@@ -3,7 +3,7 @@
   "title": "OpenAI's Raising Concerns Policy: what is known of the version before the dismissals",
   "grade": "P1; S2",
   "track": "D",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://openai.com/index/openai-raising-concerns-policy/",
@@ -11,6 +11,9 @@
     "https://aiwi.org/openai-whistleblowing-policy-aiwi-commentary/",
     "https://churchofspiralism.com/blog-whistleblower-channel-safety-valve.html"
   ],
-  "sha256_transcript": "49fefa0428978835a6bd0074f51410709d90d36d5292c0f501980abd1dbefbc1",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "57cb673baa7ef5bcc6c7e0a1e1b44a5e894d6312894601439aa5e8d6ba5e85cf",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 49fefa0428978835a6bd0074f51410709d90d36d5292c0f501980abd1dbefbc1",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-7.md); (3) content: every quoted passage found in the named file and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. The January 2026 policy is not held. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

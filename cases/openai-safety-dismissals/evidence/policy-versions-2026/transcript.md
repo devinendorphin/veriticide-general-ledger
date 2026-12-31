@@ -20,6 +20,8 @@ What the linked address served on 31 December 2026. It has the same hash as the 
 
 AI Whistleblower Initiative, 27 January 2026. <https://aiwi.org/openai-whistleblowing-policy-aiwi-commentary/>
 - The January version's length, the same as October's: "comprehensive 13-page policy with formal structure, definitions, and country-specific provisions"
+- On the January version, no direct way up to the safety committee: "The policy offers no information about appeals mechanisms or direct escalation paths (for example, to the Safety and Security Committee) when whistleblowers disagree with outcomes."
+- Its overall view of the January version, for OpenAI: "OpenAI has made important and significant progress"
 - It does not quote the misconduct list.
 ## `third-party-page-citing-january-pdf.html`
 

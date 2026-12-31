@@ -58,6 +58,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - The outside reader's Round 6 on Cases 21–24, pasted with no words of their own
 - "Yes please, mark them verified." (the three new evidence sets from Round 6)
 - The outside reader's Round 7 on Cases 25–28, pasted with no words of their own
+- "Yes please, mark them verified" (the two new evidence sets from Round 7)
 
 ## What did not work
 

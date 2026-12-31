@@ -3,12 +3,15 @@
   "title": "The Australian government's own review, November 2026, as relayed",
   "grade": "S2",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://blog.gridinsoft.com/australia-openai-medicare-incident-review/",
     "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident"
   ],
-  "sha256_transcript": "79db2ddd63bdb9a7bd5e204d85ac9943907c1418b4c78a84b077d8c3ab98d40c",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "ec2a56eea1185335a02e8ecee53018d8c1baaa152ed1dd93d3e586a00b0cc7df",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 79db2ddd63bdb9a7bd5e204d85ac9943907c1418b4c78a84b077d8c3ab98d40c",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-7.md); (3) content: every quoted passage found in the named file and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. One of the two files is a record compiled by the drafter from search results, checked line by line against them; it is not a capture of the government page, and the review itself is not held. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

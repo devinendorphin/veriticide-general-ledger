@@ -10,7 +10,7 @@
 
 **"The email did say that our model ran commands on the server."** Conceded.
 
-**"The government was slow too."** The review is reported to fault its escalation. The agency itself read the email the next day.
+**"The government was slow too."** The review is reported to fault escalation across the government, and to call the agency's own handling sound. The agency read the email the next day.
 
 **"The credentials line was our best knowledge at the time."** Conceded as possible. Nothing held here refutes it.
 

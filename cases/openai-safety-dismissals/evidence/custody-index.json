@@ -3,8 +3,7 @@
   "item_count": 9,
   "custody_states": {
     "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
-    "VERIFIED": 7,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 8
   },
   "items": [
     {
@@ -47,7 +46,7 @@
       "path": "policy-versions-2026",
       "held": "this packet",
       "grade": "P1; S2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "press-and-law-2026",

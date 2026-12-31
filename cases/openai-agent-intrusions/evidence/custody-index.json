@@ -2,9 +2,8 @@
   "generated": "2026-12-31",
   "item_count": 15,
   "custody_states": {
-    "VERIFIED": 13,
-    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 14,
+    "HASHED-PENDING-BACKUP (two WARCs held in this repo); the third WARC is held off-repo, see custody_note": 1
   },
   "items": [
     {
@@ -40,7 +39,7 @@
       "path": "australian-review-2026-11",
       "held": "this packet",
       "grade": "S2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "congress-letters",

@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` governs. It is generated from each item's `capture.json`.
 
-- **This packet's items:** 8. Seven were captured on 2026-12-30 and are `VERIFIED`. `policy-versions-2026` was captured on 2026-12-31 and is `HASHED-PENDING-BACKUP`: it is backed up and read back, and awaits Endorphin's decision. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
+- **This packet's items:** 8. Seven were captured on 2026-12-30 and are `VERIFIED`. `policy-versions-2026` was captured on 2026-12-31 and is `VERIFIED` by Endorphin's decision that day ("Yes please, mark them verified"). It does not hold the January policy. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
 - **Two transcripts were extended** on 2026-12-31, after the seventh outside read. The originals did not change, and the old hashes are in `capture.json`.
 - **Names.** Originals that name the three, or the outside researcher, are held only off the repo. The court file is public, and its addresses contain no names.
 - **Shared items:** 1, read in place from the ledger's own stores and never copied here.

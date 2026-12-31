@@ -12,4 +12,4 @@ This covers `australian-review-2026-11`: two relays of the Australian government
 
 Match files by hash to `original/manifest.json`. The archive also holds the originals of one other item of this round.
 
-**Not promoted.** The item is `HASHED-PENDING-BACKUP` until Endorphin decides.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Yes please, mark them verified"). The mark covers the saved copy. It does not say that the content is true.
