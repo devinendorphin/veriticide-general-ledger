@@ -36,7 +36,8 @@ Grades are defined in `02-source-bundle.md`. Where OpenAI answered "undisputed t
 | O4a | In July 2019 Sam McCandlish wrote of "removing all mentions of LibGen" from another paper, being "worried about optics" over "copyrighted data from sketchy russian website" | Paragraph 341, with the words confirmed in the same way | P1 for the words. The inferences are disputed |
 | O4b | That paper then said "Internet Books" for LibGen data | Paragraph 343, "Undisputed" | P1 |
 | O5 | Dr. Amodei, then at OpenAI, asked whether the name was "sketchy" | Paragraph 276, with the words confirmed | P1 for the words |
-| O5a | Mr. Mann declined to say why the names were chosen, because that would reveal talks with lawyers | Paragraph 282, testimony undisputed | P1 |
+| O5a | Mr. Mann declined to say why the names were chosen, because that would reveal talks with lawyers. OpenAI says that Mr. Mann also gave a reason that is not privileged. That reason is blacked out | Paragraph 282, testimony undisputed | P1 |
+| O5b | In the July 2019 exchange Dr. Amodei called LibGen "a bit sketchier" as a training set. Dr. Amodei later testified to not remembering why the names were changed to Books1 and Books2 | Paragraphs 341 and 282, words undisputed | P1 for the words |
 | O6 | It told the authors in 2024 that the files were deleted "due to their non-use", then withdrew that statement in 2025 | Judge Stein | P1 |
 | O7 | The data was still in use when it was deleted | Authors' statement, paragraph 268. OpenAI disputes it: the messages come from the channel set up to remove LibGen | One side; **disputed** |
 | O8 | Mr. Altman sent Bill Gates a document in April 2019 that named LibGen | Paragraph 336. Defendants "do not dispute" it | P1 |

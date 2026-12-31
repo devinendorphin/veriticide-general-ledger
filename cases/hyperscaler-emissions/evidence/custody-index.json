@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 11,
   "custody_states": {
-    "VERIFIED": 9,
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 11
   },
   "items": [
     {
@@ -67,7 +66,7 @@
       "path": "proxy-statements-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "shareholder-votes-2026",
@@ -81,7 +80,7 @@
       "path": "texas-day-count-rule",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

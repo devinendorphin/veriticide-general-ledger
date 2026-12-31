@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 7,
   "custody_states": {
-    "VERIFIED": 6,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 7
   },
   "items": [
     {
@@ -53,7 +52,7 @@
       "path": "unfiled-discovery-rules",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

@@ -23,7 +23,7 @@
 - **1982.** Exxon gave its managers a primer that spoke of "potentially catastrophic events". It was not for handing out. The same letter said that it could be used "as a basis for discussing the issue with outsiders".
 - **Exxon's internal papers.** Of 32 studied, 20 took a position on human-caused warming, and 16 of those acknowledged it. That is half of all 32.
 - **The paid newspaper columns were not Exxon's.** They were Mobil's, and after the two merged in 1999, ExxonMobil's. Of 39 columns from 1989 to 2004 that took a position, 28 expressed doubt and 8 acknowledged.
-- **One company, the same years.** In 2002 ExxonMobil's chief executive said: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated". A peer-reviewed ExxonMobil paper of 2004 stated the effect of human carbon dioxide on climate as a fact.
+- **One company, the same years.** In 2002 ExxonMobil's chief executive said: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated—and many scientists agree". A peer-reviewed ExxonMobil paper of 2004 stated the effect of human carbon dioxide on climate as a fact.
 
 **In the courts.** On 5 October 2026 the Supreme Court heard *Suncor v. Boulder County*. It asks whether federal law blocks state-law claims over harm from greenhouse-gas emissions, and whether the Court has the power to hear the case. It has not ruled.
 

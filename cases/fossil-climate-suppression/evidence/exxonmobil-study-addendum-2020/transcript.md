@@ -18,7 +18,7 @@ The same authors enlarged their first count and answered the company's criticism
 
 - What Mobil knew: "Mobil, like Exxon, was engaged in mainstream climate science research prior to their 1999 merger, even as Mobil ran advertorials challenging that science"
 - The chief executive, in a company report of 2000: "science is not now able to confirm that fossil fuel use has led to any significant global warming"
-- The chief executive, in a speech in 2002: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated"
+- The chief executive, in a speech in 2002: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated—and many scientists agree"
 - One of the company's own peer-reviewed papers, 2004: "refers to ‘the fraction of anthropogenic CO 2 emissions that remains in the atmosphere, and contributes to the radiative forcing of climate’"
 
 **The criticism it answers.**

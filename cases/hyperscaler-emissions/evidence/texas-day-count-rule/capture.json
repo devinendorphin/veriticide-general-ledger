@@ -3,12 +3,15 @@
   "title": "How Texas counts the days for a rehearing motion",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-1-7",
     "https://www.law.cornell.edu/regulations/texas/30-Tex-Admin-Code-SS-80-272"
   ],
-  "sha256_transcript": "009428f6782a47ce6ac8a1ffeefc5ca12781ff074b4024e6a76ac9135a0337e2",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "2d549a0770ea487caad07973b0c345b0f05d63b9ff3b5a6938fd3981e8deee8c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 009428f6782a47ce6ac8a1ffeefc5ca12781ff074b4024e6a76ac9135a0337e2",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-5.md); (3) content: quoted passages found in the named files, by machine or by eye where two columns run together, and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

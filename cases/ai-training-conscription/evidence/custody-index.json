@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 12,
   "custody_states": {
-    "VERIFIED": 8,
-    "HASHED-PENDING-BACKUP": 4
+    "VERIFIED": 12
   },
   "items": [
     {
@@ -46,7 +45,7 @@
       "path": "mann-amended-answer-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "meta-2026-filings",
@@ -67,21 +66,21 @@
       "path": "openai-response-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "pile-paper-2021",
       "path": "pile-paper-2021",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "settlement-payments-2026",
       "path": "settlement-payments-2026",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "what-the-papers-said",

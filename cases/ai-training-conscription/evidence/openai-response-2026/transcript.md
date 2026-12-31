@@ -14,19 +14,23 @@ In this kind of filing one side lists facts, and the other says of each whether 
 - Paragraph 276, Dr. Amodei's question: "Undisputed that Books Ex. 371 contains the quoted text"
 - What OpenAI says of it: "not that the naming decision was motivated by copyright concerns or an effort to conceal LibGen"
 - **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
-- **His reason, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
+- **Dr. Amodei's reply, as quoted there** (then OpenAI's research director): "as a training set [LibGen is] a bit sketchier"
+- **The reason McCandlish gave, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
 - OpenAI's answer to paragraph 341: "Undisputed that the cited exhibit contains the quoted statements. However, disputed that Plaintiffs’ characterization of and inferences drawn from those statements are corroborated by the cited evidence."
 - Paragraph 342, a draft of the scaling laws paper: "also test[ed] on similarly-prepared samples of Library Genesis"
 - A comment on that draft: "Is LibGen legit?" OpenAI confirms the words and disputes who wrote them.
 - **Paragraph 343, what the published scaling laws paper said:** "OpenAI described the LibGen data as “Internet Books” rather than LibGen"
 - OpenAI's answer to paragraph 343: "343. Undisputed."
 - Paragraph 282, Mr. Mann, asked why the names were chosen. He declined, because the answer would reveal: "the substance of conversations between myself and attorneys"
+- **Counter: OpenAI disputes that this was the whole answer.** It disputes the suggestion that: "Mann did not provide a nonprivileged explanation for why the names “Books1” and “Books2” were used" That explanation is blacked out.
+- Paragraph 282, Dr. Amodei's testimony was that Dr. Amodei did not "remember" why the names were changed.
 - Counter: paragraph 274. The comment about saying only "a large corpus of books" was made on another document: "an internal planning document, rather than “Language Models Are Few-Shot Learners,” the paper that publicly announced GPT-3"
 
 **How much was taken.**
 
 - Counter: paragraph 149, the first download: "110,000–120,000 files (not books)"
 - Paragraph 145: "it is undisputed that OpenAI did not [...] purchase books in 2018"
+- Counter: paragraph 145. OpenAI disputes that: "a functioning market for licensing trade books, including the Asserted Works, for LLM training existed in 2018"
 
 **The document sent to Bill Gates, April 2019.**
 

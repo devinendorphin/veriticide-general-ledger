@@ -12454,7 +12454,7 @@ The analyst is an AI made by Anthropic, a competitor of xAI that also uses very 
 
 # CASE 17: fossil-climate-suppression
 
-**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 9
+**Custody states:** VERIFIED 10
 
 ## Case 17, Part 1: the case
 
@@ -12485,7 +12485,7 @@ The analyst is an AI made by Anthropic, a competitor of xAI that also uses very 
 - **1982.** Exxon gave its managers a primer that spoke of "potentially catastrophic events". It was not for handing out. The same letter said that it could be used "as a basis for discussing the issue with outsiders".
 - **Exxon's internal papers.** Of 32 studied, 20 took a position on human-caused warming, and 16 of those acknowledged it. That is half of all 32.
 - **The paid newspaper columns were not Exxon's.** They were Mobil's, and after the two merged in 1999, ExxonMobil's. Of 39 columns from 1989 to 2004 that took a position, 28 expressed doubt and 8 acknowledged.
-- **One company, the same years.** In 2002 ExxonMobil's chief executive said: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated". A peer-reviewed ExxonMobil paper of 2004 stated the effect of human carbon dioxide on climate as a fact.
+- **One company, the same years.** In 2002 ExxonMobil's chief executive said: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated—and many scientists agree". A peer-reviewed ExxonMobil paper of 2004 stated the effect of human carbon dioxide on climate as a fact.
 
 **In the courts.** On 5 October 2026 the Supreme Court heard *Suncor v. Boulder County*. It asks whether federal law blocks state-law claims over harm from greenhouse-gas emissions, and whether the Court has the power to hear the case. It has not ruled.
 
@@ -12778,7 +12778,7 @@ The same authors enlarged their first count and answered the company's criticism
 
 - What Mobil knew: "Mobil, like Exxon, was engaged in mainstream climate science research prior to their 1999 merger, even as Mobil ran advertorials challenging that science"
 - The chief executive, in a company report of 2000: "science is not now able to confirm that fossil fuel use has led to any significant global warming"
-- The chief executive, in a speech in 2002: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated"
+- The chief executive, in a speech in 2002: "We in ExxonMobil do not believe that the science required to establish this linkage between fossil fuels and warming has been demonstrated—and many scientists agree"
 - One of the company's own peer-reviewed papers, 2004: "refers to ‘the fraction of anthropogenic CO 2 emissions that remains in the atmosphere, and contributes to the radiative forcing of climate’"
 
 **The criticism it answers.**
@@ -12983,7 +12983,7 @@ A ruling that federal law blocks the state suits, or that the Court cannot hear 
 
 # CASE 18: hyperscaler-emissions
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 9
+**Custody states:** VERIFIED 11
 
 ## Case 18, Part 1: the case
 
@@ -13529,6 +13529,7 @@ Yahoo Finance, on the 8 December 2026 meeting. <https://finance.yahoo.com/techno
 
 - If the last day is a Saturday, a Sunday or a holiday, 1.7: "the period runs until the end of the next day that is neither a Saturday, Sunday, nor a legal holiday on which the office of the chief clerk is closed"
 - The period, 80.272: "not later than 25 days after the date that the decision or order is signed"
+- Counter: the time can be extended: "unless the time for filing the motion for rehearing has been extended"
 
 **What follows.** If the order was signed on 16 December 2026, the 25th day is Sunday, 10 January 2027. The last day is then **Monday, 11 January 2027**. The day of signing was not found.
 
@@ -13650,7 +13651,7 @@ If the 2030 goals and the buildout cannot both be met, which one gives way?
 
 # CASE 19: ai-training-conscription
 
-**Custody states:** HASHED-PENDING-BACKUP 4, VERIFIED 8
+**Custody states:** VERIFIED 12
 
 ## Case 19, Part 1: the case
 
@@ -13684,7 +13685,7 @@ If the 2030 goals and the buildout cannot both be met, which one gives way?
 
 **2. Naming.** None of the descriptions held here tells readers that LibGen was used. How far that was deliberate differs by company:
 
-- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote of removing "all mentions of LibGen" from a paper, being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". A draft of the scaling laws paper named Library Genesis. The published version says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
+- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote of removing "all mentions of LibGen" from a paper, being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". Dr. Amodei, then OpenAI's research director, had replied that LibGen was "a bit sketchier" as a training set. A draft of the scaling laws paper named Library Genesis. The published version says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
 - **Anthropic: moderate, by circumstance.** Its 2021 paper uses the same phrase, "internet books". Both people just quoted are among its authors, and so is Dr. Amodei. Mr. Mann had downloaded LibGen for Anthropic six months before. The amount is too large to be Books3 alone. **No message about the choice of words at Anthropic is held.**
 - **Meta: plausible and incomplete.** A memo quoted by its opponents says "we would not disclose use of Libgen datasets used to train". The two public descriptions are of different generations of Llama, so the change between them proves little by itself.
 
@@ -13739,8 +13740,8 @@ The rule here is Endorphin's: "Intent can be inferred through one's actions. Cro
 
 | Respondent and possible purpose | Evidence | Strongest innocent reading | Rating |
 |---|---|---|---|
-| **OpenAI:** to get books without clearing the rights | It bought none in 2018, undisputed | A belief that research use was lawful | **Strong** |
-| **OpenAI:** to keep readers from learning the source | "removing all mentions of LibGen"; "worried about optics"; "deliberately vague since it's libgen" | Papers often compress data descriptions. OpenAI says that these were editorial questions, and that they do not show concern about copyright | **Strong.** The 2019 message gives copyright as part of the worry |
+| **OpenAI:** to get books without clearing the rights | It bought none in 2018, undisputed | A belief that research use was lawful. OpenAI also says that no working market for such licenses existed then | **Strong** |
+| **OpenAI:** to keep readers from learning the source | "removing all mentions of LibGen"; "worried about optics"; "deliberately vague since it's libgen" | Papers often compress data descriptions. OpenAI says that these were editorial questions, and that they do not show concern about copyright. It says that Mr. Mann gave a reason, which is blacked out | **Strong.** The 2019 message gives copyright as part of the worry |
 | **OpenAI:** to destroy evidence | A channel first named "excise-libgen", and an account of the reasons given and withdrawn | A researcher wrote "we don't really need the datasets anymore". The authors had not yet sued. Some of it was recovered and handed over | **Cannot be determined** |
 | **Meta:** to avoid paying for licenses | It stopped licensing talks once it had LibGen | A legal view that training was permitted, which a judge partly bore out | **Strong for a conscious change of course** |
 | **Meta:** to hide the source | The December 2023 memo, as quoted | A model card is a short document. The memo itself is not held | **Plausible, incomplete** |
@@ -13816,7 +13817,8 @@ Grades are defined in `02-source-bundle.md`. Where OpenAI answered "undisputed t
 | O4a | In July 2019 Sam McCandlish wrote of "removing all mentions of LibGen" from another paper, being "worried about optics" over "copyrighted data from sketchy russian website" | Paragraph 341, with the words confirmed in the same way | P1 for the words. The inferences are disputed |
 | O4b | That paper then said "Internet Books" for LibGen data | Paragraph 343, "Undisputed" | P1 |
 | O5 | Dr. Amodei, then at OpenAI, asked whether the name was "sketchy" | Paragraph 276, with the words confirmed | P1 for the words |
-| O5a | Mr. Mann declined to say why the names were chosen, because that would reveal talks with lawyers | Paragraph 282, testimony undisputed | P1 |
+| O5a | Mr. Mann declined to say why the names were chosen, because that would reveal talks with lawyers. OpenAI says that Mr. Mann also gave a reason that is not privileged. That reason is blacked out | Paragraph 282, testimony undisputed | P1 |
+| O5b | In the July 2019 exchange Dr. Amodei called LibGen "a bit sketchier" as a training set. Dr. Amodei later testified to not remembering why the names were changed to Books1 and Books2 | Paragraphs 341 and 282, words undisputed | P1 for the words |
 | O6 | It told the authors in 2024 that the files were deleted "due to their non-use", then withdrew that statement in 2025 | Judge Stein | P1 |
 | O7 | The data was still in use when it was deleted | Authors' statement, paragraph 268. OpenAI disputes it: the messages come from the channel set up to remove LibGen | One side; **disputed** |
 | O8 | Mr. Altman sent Bill Gates a document in April 2019 that named LibGen | Paragraph 336. Defendants "do not dispute" it | P1 |
@@ -14132,19 +14134,23 @@ In this kind of filing one side lists facts, and the other says of each whether 
 - Paragraph 276, Dr. Amodei's question: "Undisputed that Books Ex. 371 contains the quoted text"
 - What OpenAI says of it: "not that the naming decision was motivated by copyright concerns or an effort to conceal LibGen"
 - **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
-- **His reason, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
+- **Dr. Amodei's reply, as quoted there** (then OpenAI's research director): "as a training set [LibGen is] a bit sketchier"
+- **The reason McCandlish gave, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
 - OpenAI's answer to paragraph 341: "Undisputed that the cited exhibit contains the quoted statements. However, disputed that Plaintiffs’ characterization of and inferences drawn from those statements are corroborated by the cited evidence."
 - Paragraph 342, a draft of the scaling laws paper: "also test[ed] on similarly-prepared samples of Library Genesis"
 - A comment on that draft: "Is LibGen legit?" OpenAI confirms the words and disputes who wrote them.
 - **Paragraph 343, what the published scaling laws paper said:** "OpenAI described the LibGen data as “Internet Books” rather than LibGen"
 - OpenAI's answer to paragraph 343: "343. Undisputed."
 - Paragraph 282, Mr. Mann, asked why the names were chosen. He declined, because the answer would reveal: "the substance of conversations between myself and attorneys"
+- **Counter: OpenAI disputes that this was the whole answer.** It disputes the suggestion that: "Mann did not provide a nonprivileged explanation for why the names “Books1” and “Books2” were used" That explanation is blacked out.
+- Paragraph 282, Dr. Amodei's testimony was that Dr. Amodei did not "remember" why the names were changed.
 - Counter: paragraph 274. The comment about saying only "a large corpus of books" was made on another document: "an internal planning document, rather than “Language Models Are Few-Shot Learners,” the paper that publicly announced GPT-3"
 
 **How much was taken.**
 
 - Counter: paragraph 149, the first download: "110,000–120,000 files (not books)"
 - Paragraph 145: "it is undisputed that OpenAI did not [...] purchase books in 2018"
+- Counter: paragraph 145. OpenAI disputes that: "a functioning market for licensing trade books, including the Asserted Works, for LLM training existed in 2018"
 
 **The document sent to Bill Gates, April 2019.**
 
@@ -14366,7 +14372,7 @@ The settlement pays only for works on its list. A work had to have an ISBN or AS
 
 # CASE 20: altman-testimony-designation
 
-**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 6
+**Custody states:** VERIFIED 7
 
 ## Case 20, Part 1: the case
 

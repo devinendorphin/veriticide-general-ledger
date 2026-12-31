@@ -2,7 +2,7 @@
 
 `evidence/custody-index.md` governs. It is generated from each item's `capture.json`.
 
-- **This packet's items:** 10. The nine captured on 2026-12-30 are `VERIFIED`. `exxonmobil-study-addendum-2020` was captured on 2026-12-31 and is `HASHED-PENDING-BACKUP`. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
+- **This packet's items:** 10. The nine captured on 2026-12-30 are `VERIFIED`. `exxonmobil-study-addendum-2020` was captured on 2026-12-31 and is `VERIFIED`, by Endorphin's decision that day. The repo holds the passages relied on, the source addresses, and each original's hash and size. The original bytes are third-party content and stay out of the public repo.
 - **Promoted** on 2026-12-31 (UTC) by Endorphin's decision ("Yes please"). `VERIFIED` is a custody state. It does not say the content is true. The passages from `api-1998-plan` and `exxon-1982-primer` were read by eye from page images, and nothing is quoted from `california-ag-suit`.
 - **Corrected on 2026-12-31, after the outside read:** the transcripts of `api-1998-plan`, `exxon-1982-primer` and `suncor-v-boulder` gained passages. Their originals did not change.
 - **Second custodian for the new item:** `evidence/custody-receipt-drive-2026-12-31-outside-read-5.md`.

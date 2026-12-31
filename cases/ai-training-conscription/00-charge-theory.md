@@ -43,8 +43,8 @@ The rule here is Endorphin's: "Intent can be inferred through one's actions. Cro
 
 | Respondent and possible purpose | Evidence | Strongest innocent reading | Rating |
 |---|---|---|---|
-| **OpenAI:** to get books without clearing the rights | It bought none in 2018, undisputed | A belief that research use was lawful | **Strong** |
-| **OpenAI:** to keep readers from learning the source | "removing all mentions of LibGen"; "worried about optics"; "deliberately vague since it's libgen" | Papers often compress data descriptions. OpenAI says that these were editorial questions, and that they do not show concern about copyright | **Strong.** The 2019 message gives copyright as part of the worry |
+| **OpenAI:** to get books without clearing the rights | It bought none in 2018, undisputed | A belief that research use was lawful. OpenAI also says that no working market for such licenses existed then | **Strong** |
+| **OpenAI:** to keep readers from learning the source | "removing all mentions of LibGen"; "worried about optics"; "deliberately vague since it's libgen" | Papers often compress data descriptions. OpenAI says that these were editorial questions, and that they do not show concern about copyright. It says that Mr. Mann gave a reason, which is blacked out | **Strong.** The 2019 message gives copyright as part of the worry |
 | **OpenAI:** to destroy evidence | A channel first named "excise-libgen", and an account of the reasons given and withdrawn | A researcher wrote "we don't really need the datasets anymore". The authors had not yet sued. Some of it was recovered and handed over | **Cannot be determined** |
 | **Meta:** to avoid paying for licenses | It stopped licensing talks once it had LibGen | A legal view that training was permitted, which a judge partly bore out | **Strong for a conscious change of course** |
 | **Meta:** to hide the source | The December 2023 memo, as quoted | A model card is a short document. The memo itself is not held | **Plausible, incomplete** |

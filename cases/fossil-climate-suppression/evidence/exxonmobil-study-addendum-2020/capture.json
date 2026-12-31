@@ -3,12 +3,15 @@
   "title": "Addendum to the 2017 study of ExxonMobil's climate communications, 2020",
   "grade": "S1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5",
     "https://iopscience.iop.org/article/10.1088/1748-9326/ab89d5/pdf"
   ],
-  "sha256_transcript": "36fe61097516dc7c33a879eb4555ba31330e72ed4755567a83e557136a40b7db",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "sha256_transcript": "dcd3fc0f4e6e20c95a260f9f6d43c33a7ca7875c6ddc3007e04a838e29907443",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 36fe61097516dc7c33a879eb4555ba31330e72ed4755567a83e557136a40b7db",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-5.md); (3) content: quoted passages found in the named files, by machine or by eye where two columns run together, and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
