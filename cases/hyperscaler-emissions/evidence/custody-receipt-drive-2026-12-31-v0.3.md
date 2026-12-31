@@ -23,4 +23,4 @@
 
 - **Read back:** yes, all eleven files. Every archive hash matched, the nine parts rebuilt the first archive exactly, and all 26 originals matched their own hashes.
 
-This receipt does not promote anything. The 5 items stay `HASHED-PENDING-BACKUP` until Endorphin decides.
+**All 5 were promoted to `VERIFIED`** on 2026-12-31 (UTC) by Endorphin's decision ("Yes please").

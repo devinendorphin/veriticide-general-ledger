@@ -3,7 +3,7 @@
   "title": "What Anthropic and OpenAI disclose about emissions, late 2026",
   "grade": "S1 for Grist and Fortune; S2 for the rest",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://grist.org/accountability/anthropic-alignment-ai-fossil-fuels-climate-change/",
@@ -14,5 +14,7 @@
     "https://openbutterfly.com/research/ai-environmental-disclosure"
   ],
   "sha256_transcript": "299bafbe6d3f0df09f1dccedbfaba3cd7c98fa65fadecc822ccc7a3cd942ffee",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 6 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 12 quoted passage(s) matched in the named file. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

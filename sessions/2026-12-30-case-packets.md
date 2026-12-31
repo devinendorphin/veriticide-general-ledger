@@ -35,6 +35,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (the 4 Anthropic internal-dissent evidence sets, then the Grok owner-steering case)
 - "Yes please" (the 5 Grok owner-steering evidence sets, then the Objection AI case)
 - "Yes please" (the 3 Objection AI evidence sets, then the Google and Microsoft emissions case)
+- "Yes please" (the 6 Google and Microsoft evidence sets, then the Sam Altman testimony case)
 
 ## What did not work
 

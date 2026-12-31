@@ -3,7 +3,7 @@
   "title": "Shareholders asked both companies about their climate goals in 2026",
   "grade": "P1 for the Alphabet filing; P2 for Trillium; S2 for the rest",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/5b3a11ad-7679-4e18-b910-97cdd89a98c6.pdf",
@@ -15,5 +15,7 @@
     "https://finance.yahoo.com/technology/ai/articles/microsoft-defends-ai-spending-revenue-191241332.html"
   ],
   "sha256_transcript": "7f4d2fef99770628ae52b2fdc02900f7759a4140fa58272288ec9b4d46759ded",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 6 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 12 quoted passage(s) matched in the named file. Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
