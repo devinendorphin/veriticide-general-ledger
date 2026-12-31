@@ -25,7 +25,7 @@
 
 ## What is still in the repo
 
-**On 31 December 2026 Endorphin decided to delete the six post records.** Their words were also removed from the ledger and from four October 2026 documents. The ledger still has the old analysis of them, marked as withdrawn. It also still quotes some other posts by the same person, which were never charged. Old versions of everything remain in this public repo's history. See `05-custody-manifest.md`.
+**On 31 December 2026 Endorphin decided to delete the six post records.** Their words were also removed from the ledger and from four October 2026 documents. The ledger still has the old analysis of them, marked as withdrawn. Later that day the words of the same person's other posts, which were never charged, were removed too. Dates and view counts are still in the ledger. Old versions of everything remain in this public repo's history. See `05-custody-manifest.md`.
 
 ---
 

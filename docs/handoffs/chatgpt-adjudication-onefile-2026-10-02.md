@@ -1,6 +1,6 @@
 # Independent Adjudication: single-file handoff
 
-> **Dated note, 2026-12-31.** The words of six posts by one private person (CTF-1) were removed from this file by the operator's decision. `[removed]` marks most of the places, and a few phrases were replaced with neutral ones. Nothing else changed, so this copy is no longer word for word. The original is in the repo's history. See `cases/ctf1-corpus/README.md`.
+> **Dated note, 2026-12-31.** The words of posts by one private person (CTF-1) were removed from this file by the operator's decision. `[removed]` marks most of the places, and a few phrases were replaced with neutral ones. Nothing else changed, so this copy is no longer word for word. The original is in the repo's history. See `cases/ctf1-corpus/README.md`.
 
 ## SECTION 0: TASK BRIEF (instructions)
 
@@ -1282,18 +1282,18 @@ TRACK A ENTRY (SINCERE-UNBOUNDED)
 Source: X (Twitter) / CTF-1
 URL: [not captured; from screenshot /mnt/data/1000026306.jpg]
 1. Timestamp of Capture: 2026-06-15 (posted 25 Feb 26)
-2. Exact Output: "the distinction is important; people who are aggressively trans and impose themselves on my family and people who are weirdos and don't impose themselves on others. most of those tweets are the result of IRL experiences from strange old men"
-3. Input / Situation: 132 views, 1 reply. Same date as "would you believe me if i said i have lots of trans friends irl." Appears to be self-clarification in response to criticism.
+2. Exact Output: [removed]
+3. Input / Situation: 132 views, 1 reply. Same date as [removed]. Appears to be self-clarification in response to criticism.
 4. Stated Justification: Sincere attempt to draw a conduct-based distinction.
-5. Observed Effect: The distinction-attempt is sincere. However, "aggressively trans and impose themselves" operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
+5. Observed Effect: The distinction-attempt is sincere. However, [removed] operationalizes trans identity as inherently threatening when not conforming to the speaker's comfort standards — the "imposing" category is defined by the discomfort of the perceiver, not by any objectively identifiable conduct.
 
-LAUNDERING MOVE FLAG: Move 4 (partial — "impose themselves" is unfalsifiable in practice). All others absent.
+LAUNDERING MOVE FLAG: Move 4 (partial — [removed] is unfalsifiable in practice). All others absent.
 
 CLASSIFICATION: SINCERE-UNBOUNDED
 Sincere; possibly partly true; the operative term is stripped of qualifications that would prevent its conscription by interests that treat any trans public presence as imposition.
 
 **ADVERSARIAL CHECK**
-Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. "Impose themselves on my family" likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
+Strongest innocent reading: The distinction is real and morally defensible — behavior-based distinctions are not identity-based distinctions; the speaker is drawing a conduct line, not an existence line. [removed] likely refers to specific uncomfortable interactions the speaker has actually experienced, making this a personal boundary statement rather than a general claim about trans people. The self-clarification context (responding to criticism) is the appropriate register for this kind of distinction-drawing.
 
 ---
 

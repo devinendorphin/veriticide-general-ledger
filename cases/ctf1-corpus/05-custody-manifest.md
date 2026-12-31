@@ -9,7 +9,7 @@
 ## Privacy
 
 - The person's name was removed from the files in June 2026 and from the branch history in August 2026. Old pull-request records on GitHub may still hold it (`docs/provenance.md`, 1 August 2026).
-- **The words of the six posts are gone from the current files.** The ledger and two October 2026 reader files still quote other posts by the same person, which were kept at the time as evidence in the person's favor or as neutral. Those can still be searched.
+- **The words of all of this person's posts are gone from the current files:** the six charged posts, and later that day the others. The ledger still has dates and view counts, one reply by another user, and Endorphin's own replies.
 - **The history still holds everything that was deleted.** Only rewriting this repo's history would remove it there, and GitHub's old pull-request records would still keep it.
 
 ## Check the hashes

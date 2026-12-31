@@ -51,6 +51,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (to marking the eight new evidence sets from Round 3 as verified)
 - Pasted Round 4 of the outside read (Cases 13–16)
 - "Myes please" (to marking the three new evidence sets from Round 4 as verified, and to deleting the six post records in Case 13 with the quotes from them)
+- "Yes please, delete those quotes too" (the quotes from the same person's other posts)
 
 ## What did not work
 
