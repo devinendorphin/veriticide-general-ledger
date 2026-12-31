@@ -1,0 +1,13 @@
+{
+  "item_id": "share-sale-filing-2026",
+  "title": "Anthropic's share-sale filing, November 2026",
+  "grade": "P1",
+  "track": "A",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/fc74bbe5-3795-4e9a-84b0-c1a6da5e9e0a.html"
+  ],
+  "sha256_transcript": "99b57f518fecf7160de7338b7d90c31d391ce61a76d8b01bcaab28c40ede2651",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

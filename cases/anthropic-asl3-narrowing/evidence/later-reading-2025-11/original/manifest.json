@@ -1,0 +1,14 @@
+{
+  "item": "later-reading-2025-11",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "lesswrong-rsp-security-2025-11.html": {
+      "source_url": "https://www.lesswrong.com/posts/zumPKp3zPDGsppFcF/anthropic-is-probably-not-meeting-its-rsp-security",
+      "description": "Public post of 18 November 2025 and its comments",
+      "http_status": 200,
+      "sha256": "d1ad7cb8e0760042210819a991f38b2890fe5d9da48576cdbffa5e73c4a228ac",
+      "bytes": 465782
+    }
+  }
+}

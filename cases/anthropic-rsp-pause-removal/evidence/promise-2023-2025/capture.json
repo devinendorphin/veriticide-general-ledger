@@ -13,8 +13,9 @@
     "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy",
     "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf"
   ],
-  "sha256_transcript": "385f22025d3898e378919224bb666379c41a71303da19fb171452b0de84abadc",
+  "sha256_transcript": "201d583611ba7b19bd0952f161cf70c476243062cf44f6b9745232df91caa055",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
-  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 14 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 14 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: Anthropic's own rules on logging changes were added. They were in documents already held, and had been missed. The originals did not change. Previous transcript hash: 385f22025d3898e378919224bb666379c41a71303da19fb171452b0de84abadc"
 }

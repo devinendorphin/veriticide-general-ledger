@@ -9,9 +9,10 @@
     "https://www.anthropic.com/news/responsible-scaling-policy-v3",
     "https://www.anthropic.com/rsp-updates"
   ],
-  "sha256_transcript": "fea70b937a3d7970819995f881dabb5f53d276b37b9152cf4542e979b3785bf3",
+  "sha256_transcript": "810bd6bc620a06241d0e2c54e942f3a8e165dc4b10f59f6e705d42cf080b2a46",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Mark as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30.json); (3) content: every file in the read-back copy opens as the named document, and 3 quoted passage(s) were matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change."
+  "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: The page's list of versions was added. It shows which versions have a published redline. The originals did not change. Previous transcript hash: fea70b937a3d7970819995f881dabb5f53d276b37b9152cf4542e979b3785bf3"
 }

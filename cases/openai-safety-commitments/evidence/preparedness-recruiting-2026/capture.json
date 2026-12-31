@@ -1,0 +1,13 @@
+{
+  "item_id": "preparedness-recruiting-2026",
+  "title": "OpenAI's recruiting page for the Preparedness team",
+  "grade": "P1",
+  "track": "A",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://openai.com/careers/data-scientist-preparedness-san-francisco/"
+  ],
+  "sha256_transcript": "fed79c2dfd97a432d759410f97e657a33aba6c205d05010eb9bdc92ac90212dc",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

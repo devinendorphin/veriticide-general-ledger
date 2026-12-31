@@ -10,6 +10,7 @@
 | ASL-3 Deployment Safeguards Report (May 2025) | The weight-theft threat variants, and the held-out jailbreak question | Respondent | P1 |
 | Declaration of Mrinank Sharma, Doc. 4-14 (executed 2026-11-12) | Compelled by a Kentucky civil investigative demand; under penalty of perjury | He led deployment safeguards, not weight security. Critical of Anthropic, and has said publicly that it is not trustworthy. By his own account he was paid in equity worth millions (¶41) and was "complicit" in the deployment decision (¶22) | P1 as filed; P2 for content |
 | Ryan Greenblatt, public post (23 May 2025) | Same-week outside reading of the change | A critic; a competing-interest search was not run | P1 as a dated post; S2 for content |
+| Public post of 18 November 2025, and comments to January 2026 | A critic's claim that Anthropic was probably not meeting the standard, and replies by two Anthropic staff members | The critic opposes the company's approach. The staff spoke for themselves in a forum | P2 for what each person wrote. The email that one is said to have sent is S2 |
 | Reuters, 28 Dec 2026 (via The Star) | Carries Anthropic's response | Independent press | S1 |
 | Captain Compliance page | Exhibit list and docket dates only | A vendor's news page; weak | S1 |
 

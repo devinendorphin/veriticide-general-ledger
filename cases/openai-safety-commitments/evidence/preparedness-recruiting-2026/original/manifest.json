@@ -1,0 +1,14 @@
+{
+  "item": "preparedness-recruiting-2026",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "openai-data-scientist-preparedness.html": {
+      "source_url": "https://openai.com/careers/data-scientist-preparedness-san-francisco/",
+      "description": "OpenAI careers page, Data Scientist, Preparedness, read 31 December 2026",
+      "http_status": 200,
+      "sha256": "4cb25f095de77a95cc64ca7260756c8d0331f52caf8a3e30b02a7a5f502bad1c",
+      "bytes": 296548
+    }
+  }
+}

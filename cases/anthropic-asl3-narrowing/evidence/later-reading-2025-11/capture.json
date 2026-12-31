@@ -1,0 +1,13 @@
+{
+  "item_id": "later-reading-2025-11",
+  "title": "Anthropic staff on the May 2025 change, November 2025 to January 2026",
+  "grade": "P2",
+  "track": "A",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.lesswrong.com/posts/zumPKp3zPDGsppFcF/anthropic-is-probably-not-meeting-its-rsp-security"
+  ],
+  "sha256_transcript": "777f292bce4452064296575f2ff98b43e7406563d65d099a2d6eeb216511f2ac",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

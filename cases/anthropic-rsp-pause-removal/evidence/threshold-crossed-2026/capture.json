@@ -16,8 +16,9 @@
     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
     "https://www.anthropic.com/dec-2026-aird-risk-update"
   ],
-  "sha256_transcript": "9eee0b047791ada193ce0957e88c19ea5a8eea13160303d1c46402cae2a637a5",
+  "sha256_transcript": "502d259f953f3d39d4dcdaf47dd65e81b62e84af04cceb037889767d492d8e85",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-30",
-  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 26 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 4 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 26 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round6": "2026-12-31, after outside-read round 6: The approval rule and the staged roll-out were added, with METR's note on its own figure. The originals did not change. Previous transcript hash: 9eee0b047791ada193ce0957e88c19ea5a8eea13160303d1c46402cae2a637a5"
 }
