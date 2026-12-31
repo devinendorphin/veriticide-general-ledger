@@ -8,11 +8,12 @@
   "grade": "S1 (independent fact-check)",
   "track": "D / II(2)(d)",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "93cc853e9ad2e4c4d532e33d88465a913953485def543e80382c0d3c0eb0334a",
+  "sha256_transcript": "f0b4d52ffb81ad99db31c7348c163be093a7c938ace9308e2c235b8ba187facb",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 3 artifact(s) in original/ (manifest.json). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
   "notes": "Rubio-denial sibling case. Verbatim quoted text reproduced from sanctioned-search; confirm against source at original-form capture.",
-  "promoted_at": "2026-07-02T08:57:59.880352Z"
+  "promoted_at": "2026-07-02T08:57:59.880352Z",
+  "transcript_corrected": "2026-12-31: analysis corrected after an outside read, checked against the official hearing records. The originals did not change. Previous transcript hash: 93cc853e9ad2e4c4d532e33d88465a913953485def543e80382c0d3c0eb0334a"
 }

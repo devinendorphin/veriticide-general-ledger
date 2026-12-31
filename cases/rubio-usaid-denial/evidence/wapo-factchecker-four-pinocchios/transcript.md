@@ -17,24 +17,12 @@
 
 - The Fact Checker awarded Rubio **four Pinocchios** — its **most severe** rating — for the
   denial.
-- The escalation the headline captures: Rubio did not merely deny deaths; he characterized the
-  claim that people died as **"a lie."** "Rubio rejected convincing evidence documented in news
+- In the same exchange as the denial, Rubio called the claim that people had died **"a lie."** "Rubio rejected convincing evidence documented in news
   reports and by disease modelers regarding deaths from foreign-aid cuts."
 
-## Why this is the sharpest single act in the case
+## Correction, 2026-12-31
 
-The Convention's Art. II(2)(d) names "the systematic rendering inadmissible, pathological, or
-conspiratorial of testimony that names the conduct." There is an **escalation ladder** in the
-denial, and this item is its apex:
-
-1. *"No one has died because of USAID cuts."* — bare verdict (May 21).
-2. *"No children are dying on my watch."* — bare verdict, possessive form.
-3. Of the Boston University modeling: *"false, that's fake."* — branding the foreseeability
-   evidence fake.
-4. **Branding the truthful testimony itself "a lie."** — this is no longer denial; it is the
-   **inversion** that recodes the witnesses (reporters, modelers, the bereaved) as the liars.
-   That is the purest form of the Art. II(2)(d) act: rendering the testimony not merely
-   inadmissible but *dishonest*.
+This section used to describe an "escalation ladder" ending in "a lie" on 28 May 2025. That was wrong. The printed record of the hearing of **21 May** (`../hearing-record-2025/`, p. 20) shows "That is a lie" said seconds after "No one has died because of USAID". 28 May is the date of the fact-check. The remark about the Boston University estimate was made in the Senate on 20 May, with a reason given. The transcript does not show Rubio calling reporters, modelers or families liars.
 
 ## Independent adjudication (defeats the "credibility dispute" framing)
 
@@ -56,4 +44,8 @@ them as exculpatory of the denial.
 
 Falls if the four-Pinocchios rating is withdrawn or materially revised, or if Rubio is shown to
 have engaged the evidence substantively (a factual rebuttal) rather than branding it "a lie."
-Neither is on record as of capture.
+The second happened: see the correction above. The rating has not been withdrawn, as far as is known here.
+
+## Reading copy
+
+The *Post's* site refuses this environment. The fact-check was read on 2026-12-31 in a full reprint: <https://dianeravitch.net/2025/06/06/glenn-kessler-fact-checks-marco-rubios-claim-that-no-one-died-when-foreign-aid-stopped/>. It reports that Reuters covered the death of Pe Kha Lau on 7 February 2025 and that *The New York Times* covered the death of Evan Anzoo in March. It also says that "it's difficult to come up with a precise death toll that can be tied directly to Trump administration policies".

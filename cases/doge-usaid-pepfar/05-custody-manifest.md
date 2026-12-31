@@ -1,5 +1,9 @@
 # 05 — CUSTODY MANIFEST
 
+> **Custody update (2026-12-31).** Added `enrich-statement` and `gao-wall-of-receipts`, both `HASHED-PENDING-BACKUP`. Eight older transcripts had their analysis corrected after an outside read.
+> Their originals did not change, and each `capture.json` records the previous transcript hash. State: **5 VERIFIED · 11 HASHED-PENDING-BACKUP · 1 LOCATOR-VERIFIED**. The narrative below is historical, and
+> some of it repeats claims now corrected in the packet.
+
 > **✅ Custody update (2026-11-18, operator-authorized).** Re-captured with the hardened `capture.sh`; the originals are held
 > off-platform in the operator's Google Drive (`the veriticide suite/case-evidence/doge-usaid-pepfar/capture-2026-11-18/`,
 > md5-verified on upload; receipt `evidence/custody-receipt-drive-2026-11-18.md`). Five items whose every URL is confirmed

@@ -1,125 +1,60 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: RUBIO / "NO ONE HAS DIED"
 
-*One page. The discernment-defeat case, in a breath, then the elements walk.*
+## The charge
 
----
+**A program can be open on paper while its patients go without.** Rubio told three hearings that 85% of PEPFAR's patients were receiving care. The written answer describes what open programs could have delivered at full capacity eight weeks before. Those are different things, and the gap between them is where a patient would be missed. In the same two days Rubio told Congress that no one had died, and named no assessment when asked for one.
 
-## The charge, in one sentence
+## The two statements
 
-**As Secretary of State and Acting Administrator of USAID, Marco Rubio deployed the
-authoritative denial of the State Department — "no one has died because of USAID cuts," escalating
-to branding the truthful testimony itself "a lie" — to render inadmissible, against a closed
-documentary record generated inside his own agency, the death at scale of a population the United
-States had been sustaining, thereby defeating the shared capacity to recognize that reduction as
-harm while intervention remained possible.**
-
-This is **instrumental veriticide** in its purest form: the Article II(2)(d) act — the rendering
-of testimony inadmissible, pathological, or a lie — performed by the actor with the greatest
-power over the evidentiary field.
-
-## The spine (order of proof)
-
-> Prove the closed record · prove the denial · prove the instrument · prove the escalation ·
-> prove the role · prove the knowledge · prove the non-response · preserve the chain.
-
-## Why this case sidesteps the DOGE case's hardest joint
-
-The DOGE packet's weak joint was **causation** — tracing a death to a specific actor. This case
-**does not charge Rubio with causing the deaths.** It charges him with the **Tier 4 harm**: the
-corruption of the discernment commons (Art. II(1), second limb), which Art. IV(4) makes
-cognizable *in itself* — "a reduction … established at the level of distribution … is a
-cognizable harm notwithstanding the absence of an identifiable lethal instance." The deaths are
-the **predicate**, established by the mortality record and the DOGE packet; Rubio's act is the
-**defeat of their recognition.** But-for-causation-of-death is therefore not an element here.
-
-## The protected interest (Art. II(1), second limb)
-
-The **discernment commons** — society's shared capacity to recognize, contemporaneously, that a
-population's viability is being reduced while intervention is still possible. The affected
-population (PEPFAR-sustained, pediatric-weighted, without exit) is incorporated by reference from
-the mortality record; what *this* case vindicates is the public's defeated capacity to *see* that
-reduction, which the denial attacked.
-
-## The act (Art. II(2)(d)) — an escalation ladder
-
-| # | The act | Source |
+| | Said to Congress, 20–21 May 2025 | Written afterward |
 |---|---|---|
-| 1 | "No one has died because of USAID cuts" (bare verdict) | `rubio-hfac-testimony` (shared) |
-| 2 | "No children are dying on my watch" | `rubio-hfac-testimony` (shared) |
-| 3 | Of the BU modeling: "false, that's fake" | `rubio-hfac-testimony` (shared) |
-| 4 | **Branding the truthful testimony itself "a lie"** — the inversion (witnesses recoded as liars) | `wapo-factchecker-four-pinocchios` |
-| 5 | Non-response to two formal congressional demands (Jun, Oct) — terminal node | `meeks-demands` (shared) |
+| **Care** | "are receiving their care right now" (Senate); "currently still receiving their assistance" (House Foreign Affairs); "now receiving PEPFAR services" (House Appropriations) | "an estimated 85 percent of beneficiaries who **could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24" |
+| **Deaths** | "No one has died because of USAID." "No children are dying on my watch." | No assessment identified, then or since. Asked on 15 July, the deputy secretary said "I would stand by Secretary Rubio's statement" |
 
-Step 4 is the apex: it is no longer denial but **inversion**, the Tier 4 signature.
+Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
 
-## The instrument (Art. II(3)(a)) — *the contested beam, marked honestly*
+## Why it matters who decided
 
-The instrument is **the authoritative denial apparatus of the State Department**: the office of
-the Secretary, its presumptive credibility (a Cabinet officer is presumed to speak from briefed
-knowledge), the sworn congressional platform, and the institutional/media reach that carries
-"no one has died" at a **scale and speed no private speaker commands** and that is **locally
-defensible** to a reasonable listener. This is the case's *contested* element — an adversary will
-say one official's testimony is not a "fluent justificatory instrument." The rebuttal: the
-instrument is the **office and its megaphone**, not Rubio's voice alone (see
-`03-adversarial-check.md`, Defense 2). Marked contested, not firm.
+Rubio told the Senate: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions. I went through contracts, literally spreadsheets line by line." A person who says they chose each program to end is the right person to ask what became of the patients. This also bears on `cases/doge-usaid-pepfar/` and `cases/doge-unconfirmed-authority/`: USAID's head of global health described DOGE staff doing the work Rubio says they did not do.
 
-## The elements (Art. II(3), base offence under v0.2.1)
+## How intent is read here
 
-| Element | Status |
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** It follows ordinary court practice. The Supreme Court has said that circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954). Each thing a person might have intended is taken separately:
+
+| Did Rubio… | What the conduct supports |
 |---|---|
-| (a) **Instrument** | **Met but contested** — the State Dept denial apparatus (see above). |
-| (b) **Conscription** | **N/A** — base offence; administrative instrument, not AI. |
-| (c) **Legibility** | **Met (strong)** — the closed record: named deaths (Feb 2025+), the Tamlyn cable, the ProPublica internal memos, the Feb 27 modeling, two congressional letters — all before/around the denial. |
-| (d) **Mental element** | **Met — the strongest element.** Rubio was **Acting Administrator of USAID**; the warnings were his own agency's. Engineered ignorance = constructive knowledge (II(3)(d)). |
+| intend to end USAID's programs? | **Very strong.** "I did it." |
+| know that people relying on them could die? | **Strong.** Two letters to Rubio said so, on 24 January and 10 February. Memos inside USAID and an ambassador's cable said the same |
+| know that "receiving" and "could be receiving" were different? | **Substantial.** The written answer draws the line exactly, and the oral claim was made at least six times in two days, across three hearings |
+| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng goes to the second. The briefing papers would settle it |
+| mean to keep the public from seeing the deaths? | **Credible, from circumstance.** The assurance was repeated, put in writing in softer words, and then endorsed unchanged two months later |
+| mean for anyone to die? | **Not shown, and not charged** |
 
-## Tier placement
+**The strongest innocent reading:** Rubio was given one briefing line, "85 percent", repeated it loosely, and believed it. The written answer corrected it. That reading would be complete if the department had also corrected the statement about deaths. It stood by it.
 
-- **Tier 4 — Veriticide proper.** The attack on the discernment commons: producing an
-  authoritative verdict faster than recognition can form, and rendering the testimony that names
-  the conduct inadmissible / a lie. The DOGE packet's Tier 3 reduction is the predicate, left in
-  its own knife and in the cathedral.
+## What the tests removed
 
-## Named respondent
+| v0.1 claim | Result | Why |
+|---|---|---|
+| The denial escalated over a week to "a lie" | **REMOVED** | "That is a lie" came seconds after "No one has died", on 21 May. 28 May is the date of the fact-check |
+| Rubio gave a "bare verdict" and never engaged | **REMOVED** | On 20 May Rubio gave a reason: the study assumed programs were cancelled for good. NPR reports the model did start from the assumption that all were cut |
+| Witnesses were called liars | **REMOVED** | The transcript shows Rubio rejecting a claim about cause, across an interruption. It does not name a witness |
+| The June letter went unanswered | **REMOVED** | The department replied on 9 July. Meeks says the reply missed the questions |
+| The cable reported a measured rise in deaths | **REMOVED** | A cable of April cannot report January to June. The figures (219 against 164) are preliminary Congolese data, given to *The Washington Post* |
 
-**Marco Rubio** — Secretary of State; **Acting Administrator of USAID, Feb 3 – Aug 2025**. Tight
-single-respondent attribution: he personally made every statement charged. (Contrast the DOGE
-packet's multi-actor structure — this case does not have a named-respondent problem.)
+## Elements (Art. II(3))
 
-## What this charge theory does NOT establish
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Contested | An official figure, given to Congress by the office that holds the data |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | Two named deaths, two letters, the memos and the cable all came first |
+| (d) Mental element | See the table above | As cited |
 
-- That Rubio **caused** any death (not charged — the harm is discernment-defeat, not homicide).
-- **Specific intent** to deceive (not required; the mental element is knowledge / engineered
-  ignorance, Art. II(3)(d)).
-- That a court will accept the **instrument** characterization — flagged as the contested beam.
-- That honest political disagreement is criminal — it is **not**, and the protected-activity wall
-  (Reflexivity Clause / Art. V) is what keeps this case from becoming the thing it opposes.
+**Protected interest:** the public's ability to learn, in time, whether patients are being reached. **Respondent:** Marco Rubio, as Secretary of State and acting head of USAID.
 
+## Forum now
 
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation demand** to State/USAID for the internal mortality and program-impact records — the
-  closed documentary record generated *inside Rubio's own agency* that the denial contradicts.
-- **FOIA** to the State Department for the factual basis of the "no one has died" statement and the
-  underlying USAID impact data.
-- **Congressional oversight** — a request to **correct the record** / questions-for-the-record through
-  HFAC (the very forum of the charged testimony), building on the Meeks/Schatz record.
-- **State OIG / GAO** (the *State* IG and GAO remain, whatever happened to USAID's).
-- **Fact-check + journalism-with-custody** — the WaPo four-Pinocchios finding and the state.gov P1 capture.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **False-official-statement / congressional-testimony referral.** *Preconditions to flip:* a demonstrable
-  **knowing** falsity (the mental element this packet keeps OPEN) and a committee willing to act. *Register
-  shift:* from "demand correction" to "assert a knowing false official statement."
-- **This case is deliberately soft-heavy.** Its harm is discernment-defeat, not homicide, and the charged
-  statements sit near protected political speech — so the protected-activity wall (Reflexivity Clause /
-  Art. V) gates every hard vehicle: the target is the *official denial against a closed internal record*,
-  never political disagreement. No tribunal vehicle is asserted.
-
----
-
-*Cross-reference: `ledger/ledger.md` Cluster 4 → "Supplementary Entry — Rubio Congressional
-Testimony, May 21, 2025." This page is the cold extract; the ledger is the source of record.*
+- **ACTIVE:** Congress. The new House sits from 3 January 2027, and both May committees have the transcripts.
+- **ACTIVE:** the State Department's inspector general and the Government Accountability Office.
+- **NOT ASSERTED:** a false-statement referral. That needs proof that Rubio knew, and this packet does not have it.

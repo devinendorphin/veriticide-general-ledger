@@ -1,80 +1,45 @@
-# CASE FILE — RUBIO / USAID DENIAL
+# CASE FILE: MARCO RUBIO / "NO ONE HAS DIED", 2025
 
-*A cold extract from the Veriticide Master Ledger (Cluster 4, Rubio Supplementary Entry). The
-sibling knife to `cases/doge-usaid-pepfar/`.*
+*A cold extract from the Veriticide Master Ledger (Cluster 4, Rubio supplementary entry). Rebuilt on 31 December 2026 after an outside reader found that v0.1 did not hold as written.*
 
-> The DOGE case charges the **withdrawal and its laundering instrument** (Tier 3 — subgraph
-> erasure). This case charges the **attack on the discernment commons itself** (Tier 4 —
-> veriticide proper): the official denial that rendered the deaths inadmissible *as* deaths
-> while intervention remained possible.
+## What happened
 
----
+- **3 February 2025.** Rubio, the Secretary of State, also became acting head of USAID, and held both posts until August.
+- **7 February and March 2025.** Reuters reported the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed. *The New York Times* reported the death of Evan Anzoo, 5, after HIV medicine stopped.
+- **21 April 2025.** The U.S. ambassador in the Democratic Republic of Congo warned the State Department that ending HIV programs abruptly would bring the disease back, and that supplies were stranded.
+- **20 May 2025, the Senate.** Of the cuts to USAID, Rubio said: "the DOGE team didn't do anything. I did it." Told of an estimate that hundreds of thousands of children had died, Rubio called it false, said it assumed a near-total freeze, and answered: "85 percent of PEPFAR recipients are receiving their care right now." PEPFAR is the U.S. program that pays for HIV treatment abroad.
+- **21 May 2025, the House.** "No one has died because of USAID." Later that day a member asked whether the department had made any assessment of how many people had died. Rubio called the question unfair and spoke about other countries' aid. No assessment was mentioned.
+- **Afterward, in writing.** Asked how the 85% was reached, Rubio answered that it was the share who "**could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24".
+- **15 July 2025.** Asked whether the department stood by the statement that no one had died, the deputy secretary said yes.
+- **October 2025.** Representative Meeks wrote that the department's July reply had "ignored the central questions".
 
-## Why a separate packet
+## The charge
 
-The DOGE/USAID–PEPFAR packet scoped its named respondents to **Musk / DOGE** and flagged that
-"a Rubio-centered denial packet is a separable sibling case." This is that packet. Splitting
-them is deliberate and makes each a cleaner knife:
+**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What those two statements rested on is owed.**
 
-| | DOGE packet | **This packet** |
-|---|---|---|
-| Named respondent | Musk / DOGE | **Marco Rubio** |
-| Tier | 3 — subgraph erasure | **4 — veriticide proper** |
-| Core act | II(2)(a)+(c): withdraw life-sustaining support, frame as efficiency/care | **II(2)(d): render the testimony of death inadmissible / "a lie"** |
-| Instrument | DOGE savings apparatus + "waste/fraud" frame | **The authoritative State Dept denial apparatus** |
-| Protected interest | Continued viability of the population (Art. II(1) first limb) | **The shared capacity to discern the reduction (Art. II(1) second limb)** |
-| Causation posture | foreseeable population reduction by a directed instrument | **defeat of recognition — sidesteps but-for-causation-of-death entirely** |
+**Tier 4 (Veriticide), correction-environment form:** an assurance stood where a count should have been, while people could still have been reached.
 
-Together the two packets are the full veriticide: DOGE does the reduction and its laundering;
-Rubio defeats society's capacity to recognize it. Apart, each survives on its own narrower spine.
+Not charged: that Rubio caused any death, that Rubio knew the statements were false, or that disputing a death estimate is wrong. Rubio's argument about the Boston University model is protected, and part of it was right.
 
-## The single fact that makes this case sharper than the DOGE case
-
-**Rubio was Acting Administrator of USAID** (Feb 3 – Aug 2025) *at the same time* he told
-Congress "no one has died." The denier ran the agency. The Tamlyn cable was from **his
-ambassador**; the ProPublica internal memos were from **his agency's leadership**. The mental
-element (Art. II(3)(d)) is therefore the **strongest** element of this case — the inverse of the
-DOGE case, where causation was the hardest joint.
-
-## The six cold extracts
+## The cold extracts
 
 | # | Extract | File |
 |---|---|---|
-| 00 | One-page charge theory | `00-charge-theory.md` |
+| 00 | Charge theory + Forum-Now | `00-charge-theory.md` |
 | 01 | Evidence matrix | `01-evidence-matrix.md` |
 | 02 | Graded source bundle | `02-source-bundle.md` |
 | 03 | Adversarial check | `03-adversarial-check.md` |
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Denial-vs-record timeline | `06-timeline.md` |
-| — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
+| 06 | Timeline | `06-timeline.md` |
+| — | Evidence and canonical index | `evidence/` · shared items in `../doge-usaid-pepfar/evidence/` |
 
-## Charging register (Convention v0.2.1)
+## What this packet is
 
-This packet charges the **base offence — instrumental veriticide** (elements (a) instrument,
-(c) legibility, (d) mental element). Conscription (Art. II(3)(b)) is **N/A** — this is an
-administrative/institutional instrument, not an AI model. The base/aggravated split (Convention
-v0.2.1) is what makes a pure-denial, non-AI case chargeable as veriticide.
-
-## Shared evidence
-
-Many items are **shared with the DOGE packet** and are not duplicated here; this packet
-references them at `../doge-usaid-pepfar/evidence/<id>/` (the rubio testimony, the Meeks demands,
-the Tamlyn cable, the ProPublica memos, the named deaths, the congressional letters, Schatz,
-Gawande, the waiver-nonfunction record). This packet's own `evidence/` holds the **two new
-Rubio-specific items**: `rubio-acting-administrator` and `wapo-factchecker-four-pinocchios`.
-Custody for all items is governed by the canonical indexes (`evidence/custody-index.md` here;
-`../doge-usaid-pepfar/evidence/custody-index.md` for shared items).
-
-## What this packet is, and is not
-
-Per the Standing Protocol §7 it asserts **step one** (a basis to demand preservation, disclosure,
-inquiry, correction-to-Congress, and reporting) and **not step two** (a finding of guilt, which
-is for a tribunal with full procedural rights for the accused). It does not convict; it makes a
-pattern visible, sourced, and preserved.
+**Step one:** a basis to demand preservation, disclosure and audit. No finding of guilt.
 
 ---
 
-*v0.1 — built to be attacked. The protected-activity wall (Reflexivity Clause / Art. V) is
-load-bearing here: a politician's honest, factual rebuttal must remain absolutely outside this
-offence. See `03-adversarial-check.md`, Defense 1.*
+*v0.1, 2026-06. Charged an escalating denial.*
+
+*v0.2, 2026-12-31. Rebuilt around delivery and capacity. v0.1 was wrong on these points: "That is a lie" was said on 21 May, not a week later; "That's fake" was said in the Senate on 20 May; the argument that followed it was left out; the June letter was answered; two of the deaths cited were not reported until after 21 May; and the quotation "because of USAID cuts" added a word. An outside reader found all but the last (`docs/external-review-2026-12-31-all-cases-round-1.md`).*

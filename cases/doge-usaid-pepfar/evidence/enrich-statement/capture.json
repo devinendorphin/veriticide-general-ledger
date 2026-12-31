@@ -1,0 +1,15 @@
+{
+  "item_id": "enrich-statement",
+  "title": "Nicholas Enrich, former head of global health at USAID: statement to the Senate, 1 April 2025",
+  "grade": "P2 (first-hand account)",
+  "track": "C",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.foreign.senate.gov/download/nick-enrich-testimony-at-sfrc-global-health-roundtable",
+    "https://www.foreign.senate.gov/download/sfrc-global-health-roundtable-transcript",
+    "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-implementing-the-presidents-department-government"
+  ],
+  "sha256_transcript": "f9b25089acf53696d1325ee3f5391161b496ba1ec7e30ffd9d656f63095cb08b",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

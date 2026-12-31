@@ -1,11 +1,25 @@
 {
-  "generated": "2026-07-02",
+  "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 2,
+  "item_count": 3,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 2
+    "HASHED-PENDING-BACKUP": 3
   },
   "items": [
+    {
+      "item_id": "hearing-record-2025",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "D",
+      "source_url": [
+        "https://www.govinfo.gov/content/pkg/CHRG-119shrg60279/pdf/CHRG-119shrg60279.pdf",
+        "https://www.govinfo.gov/content/pkg/CHRG-119hhrg61366/pdf/CHRG-119hhrg61366.pdf",
+        "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63272/pdf/CHRG-119hhrg63272.pdf",
+        "https://www.congress.gov/119/chrg/CHRG-119hhrg63758/CHRG-119hhrg63758.pdf",
+        "https://democrats-foreignaffairs.house.gov/2025/10/meeks-again-demands-answers-from-secretary-rubio-over-false-claim-that-his-foreign-aid-cuts-caused-no-deaths"
+      ],
+      "sha256_transcript": "1feab07cf110eaffd7016533702a137f8e5be89d6266da5ae7a1b78bd2ccc3af"
+    },
     {
       "item_id": "rubio-acting-administrator",
       "grade": "P1 (State Dept official) + S1",
@@ -20,7 +34,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "D / II(2)(d)",
       "source_url": "https://www.washingtonpost.com/politics/2025/05/28/rubio-aid-cuts-deaths-fact-checker/",
-      "sha256_transcript": "93cc853e9ad2e4c4d532e33d88465a913953485def543e80382c0d3c0eb0334a"
+      "sha256_transcript": "f0b4d52ffb81ad99db31c7348c163be093a7c938ace9308e2c235b8ba187facb"
     }
   ]
 }

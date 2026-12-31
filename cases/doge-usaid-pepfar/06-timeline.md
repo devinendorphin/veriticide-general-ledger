@@ -1,67 +1,31 @@
-# 06 — DECISION / WARNING / CONTINUATION / HARM TIMELINE
+# TIMELINE: DOGE / USAID AND PEPFAR
 
-*The cold chronology Lemkin asked for: a dated record showing that warnings and harm were
-**contemporaneous with**, not subsequent to, the decisions and their continuation. The
-foreseeability case (Art. II(3)(c)) and the mental element (Art. II(3)(d)) live in the
-**ordering** — warnings and deaths interleaved with, and preceding, continuation.*
+| Date (2025) | Event | Source |
+|---|---|---|
+| 20–24 Jan | The President freezes foreign aid for 90 days. Members of Congress warn Rubio of loss of life | hfac-letter-jan24 |
+| 28 Jan, 1 Feb | Waivers for lifesaving aid and for many PEPFAR activities | rubio-waivers-nonfunctional |
+| 2 Feb | Babagana Bukar Mohammed, 7, dies in Nigeria after a clinic closes. Reported on 28 May | named-deaths |
+| 3 Feb | Musk: "We spent the weekend feeding USAID into the wood chipper" | musk-woodchipper-posts |
+| 6 Feb | Enrich to USAID's leaders: "tantamount to condemning lives" | enrich-statement |
+| 7 Feb | Reuters reports the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed | named-deaths |
+| 8 Feb | Enrich asks the leaders to stop cancelling health awards and to turn payments back on | enrich-statement |
+| 10 Feb | Leaders are told that the lack of payments is stopping the waiver work. More than 100 House Democrats write to Rubio. The inspector general reports on unspent aid | enrich-statement; hfac-letter-jan24; secondary-doge-savings-witnesses |
+| 11 Feb | A DOGE staff member tells bureaus not to review awards before cancelling them. Musk says Ebola and HIV prevention funding is on | enrich-statement |
+| 12 Feb | Enrich writes that for USAID's Ebola work this "hasn't actually happened" | enrich-statement |
+| 14 Feb | New rules move approval of lifesaving work to USAID's front office. None is approved for the health bureau after this, by Enrich's account | enrich-statement |
+| 17 Feb | DOGE's savings site begins posting | gao-wall-of-receipts |
+| 18 Feb | The health bureau begins sending up what becomes a list of 72 lifesaving activities | enrich-statement |
+| 19 Feb | Suza Kenyaba, 5, dies of malaria in the Democratic Republic of Congo while medicine is stranded. Reported later in 2025 | named-deaths |
+| 23 and 26 Feb | Cancellation lists arrive without the instruction to check for waivers | enrich-statement |
+| 24 Feb | *The Washington Post* publishes the account of vetoed PEPFAR payments | rubio-waivers-nonfunctional |
+| 26 Feb | A rule excluding all health money except PEPFAR is issued. All or nearly all remaining health awards are cancelled | enrich-statement |
+| 2 Mar | Enrich is put on leave | enrich-statement |
+| 3 Mar | A preprint models deaths if PEPFAR support ends | secondary-mortality-modeling |
+| March | *The New York Times* reports the death of Evan Anzoo, 5 | named-deaths |
+| 21 Apr | The ambassador's cable from the Democratic Republic of Congo | tamlyn-cable |
+| 20 May | Rubio to the Senate: "the DOGE team didn't do anything. I did it" | hearing-record-2025 |
+| July | Peter Lokoyen, 4, dies in Kenya | named-deaths |
+| All of 2025 | A hospital in Turkana counts at least 54 children dead of complications of malnutrition, with a surge in the spring | named-deaths |
+| 6 Aug 2026 | GAO reports on the savings site. DOGE did not respond to its questions | gao-wall-of-receipts |
 
-**Event types:** **DEC** decision/authorization · **MIT** mitigation claimed (waiver) ·
-**WARN** warning/foreseeability · **CONT** continuation despite warning / suppression ·
-**HARM** realized harm · **DENY** denial/dismissal · **LEGAL** court intervention.
-
-Custody of each cited item is governed by `evidence/custody-index.md`. Dates surfaced via
-sanctioned search; confirm exact days at original-form capture (a few are approximate, marked ~).
-
-| Date (2025) | Type | Event | Actor | Evidence item |
-|---|---|---|---|---|
-| ~Jan 20–24 | **DEC** | Executive order freezes nearly all foreign assistance for 90-day review; freeze effective Jan 24 | President / State | (context) |
-| **Jan 24** | **WARN** | Meeks/Frankel letter to Rubio: freeze will cause "damage and loss of life"; flags PEPFAR (20.6M on treatment) | House Foreign Affairs | `hfac-letter-jan24` |
-| Jan 28 | **MIT** | Rubio "humanitarian waiver" for lifesaving care announced | State / Rubio | `rubio-waivers-nonfunctional` |
-| Feb 1 | **MIT** | Second waiver, exempting many (not all) PEPFAR activities | State / Rubio | `rubio-waivers-nonfunctional` |
-| **Feb 2** | **HARM** | Babagana (7) dies — USAID clinic shuttered by stop-work order, Nigeria | — | `named-deaths` |
-| **Feb 3** | **DEC** | Musk: "USAID is a criminal organization… time for it to die" / "fed USAID into the wood chipper" | **Musk / DOGE** | `musk-woodchipper-posts` |
-| Feb 6 | **WARN** | The Intercept: "Rubio's humanitarian waiver **fails** for lifesaving programs" | press | `rubio-waivers-nonfunctional` |
-| ~Feb (early) | **CONT** | USAID security chiefs (Voorhees + deputy) placed on leave for blocking unclassified-clearance access; DOGE gains access after threatening U.S. Marshals | **DOGE** | `secondary-accountability-removal` |
-| ~Feb | **CONT** | DOGE staff embedded at State **veto prepared PEPFAR payments box-by-box** despite USAID + White House sign-off | **DOGE** | `rubio-waivers-nonfunctional` |
-| **Feb 10** | **WARN** | Kelly/Pocan + 109 House Democrats letter: freeze "threatens millions of lives" | House Democrats | `hfac-letter-jan24` (reconciliation) |
-| Feb 10 | **WARN** | HRW: "Lifesaving programs remain suspended **despite waivers**" | HRW | `rubio-waivers-nonfunctional` |
-| Feb 10–11 | **WARN** | USAID OIG watchdog: $8.2B in aid now untrackable; oversight "largely nonoperational" | USAID OIG | `secondary-doge-savings-witnesses` |
-| Feb 13 | **WARN** | Congressional PEPFAR hearing; mortality consequences in the record | Congress | (congressional record) |
-| **Feb 19** | **HARM** | Suza Kenyaba (5) dies of malaria, DRC — purchased medication stranded | — | `named-deaths` |
-| Feb 25 | **LEGAL** | Judge Nichols temporarily blocks USAID staff-recall/leave order | court | `secondary-doge-savings-witnesses` |
-| **Feb 27** | **WARN** | medRxiv preprint: 4.2M AIDS deaths 2025–2029 from PEPFAR disruption — available during active dismantlement | researchers | `secondary-mortality-modeling` |
-| ~early 2025 | **WARN** | ProPublica: internal USAID memos warn appointees of "hundreds of thousands of deaths" | USAID leadership | `propublica-internal-memos` |
-| Mar 14 | **CONT** | USIP President George Moose fired at DOGE direction | **DOGE** | `secondary-accountability-removal` |
-| Mar 17 | **CONT** | DOGE enters USIP HQ with police/FBI; evicts officials | **DOGE** | `secondary-accountability-removal` |
-| Mar 28 | **LEGAL** | Federal judge prevents dismantling of CFPB | court | `secondary-accountability-removal` |
-| **Apr 21** | **WARN** | Ambassador Tamlyn cable: "abrupt elimination" of PEPFAR → HIV resurgence; $50M "stranded" — inside the actors' chain | State (internal) | `tamlyn-cable` |
-| Jan–Jun | **HARM** | ≥219 HIV-positive deaths in Lualaba province vs 164 prior-year (Congolese health officials) | — | `tamlyn-cable` |
-| **May 21** | **DENY** | Rubio to House Foreign Affairs: "No one has died because of USAID cuts"; BU modeling "false, that's fake" | State / Rubio | `rubio-hfac-testimony` |
-| Spring | **HARM** | ≥54 children die of malnutrition complications, Turkana, Kenya; RUTF stockout | — | `named-deaths` |
-| Jun | **CONT/ACCT** | Meeks formally demands answers from Rubio | House Foreign Affairs | `meeks-demands` |
-| Jul | **HARM** | Peter Lokoyen (4) dies — relapse when facility ran out of RUTF | — | `named-deaths` |
-| Oct 31 | **DENY** | Meeks "again" demands answers (deadline Oct 31) — establishes non-response to June (terminal node) | House Foreign Affairs | `meeks-demands` |
-| Nov 13 | **HARM** | Gawande (former USAID global-health head): "hundreds of thousands have **already** died" | — | `gawande-democracynow` |
-| Dec | **WARN** | Cato: federal spending **up $248B**; no DOGE structural break — the stated metric failed | Cato | `secondary-doge-savings-witnesses` |
-
-## What the ordering establishes
-
-1. **Warning precedes and accompanies continuation.** The Jan 24 letter, the Feb 6/10
-   waiver-failure reporting, the Feb 27 modeling, the early-2025 internal memos, and the Apr 21
-   Tamlyn cable all **predate** the May 21 denial — and most predate the bulk of the
-   continuation (USIP takeover, payment vetoes sustained through spring). Legibility at the
-   decision point (Art. II(3)(c)) is shown by sequence, not assertion.
-2. **Harm is interleaved, not post-hoc.** Babagana (Feb 2) and Suza Kenyaba (Feb 19) die **before**
-   the waivers could have functioned and months before the denial. The deaths are not a late
-   projection; they are contemporaneous with the decisions.
-3. **Continuation despite knowledge is the mental element.** Between the warnings (left) and the
-   denial (bottom), the named respondent **continued and defended** the conduct — the box-by-box
-   payment vetoes, the eviction of evaluators — which is where Art. II(3)(d) (knowledge /
-   engineered ignorance) is carried.
-
-## What this timeline does NOT establish
-
-Exact-day precision for the rows marked ~ (confirm at original-form capture); personal receipt
-of any internal warning by a specific named individual (the timeline shows the *channel and
-sequence*, not the eyeball); and single-instance but-for causation (the case is built on
-sequence + pattern + foreseeable distribution, per Art. IV).
+**What the order shows:** the warnings came before the email of 11 February, the change of rules and the final cancellations. **What it does not show:** that Musk had read them, or that any one death followed from any one act.

@@ -1,7 +1,7 @@
 # TRANSCRIPT — Meeks demands to Rubio (June & October 2025)
 
 **Item ID:** `meeks-demands`
-**Track:** D (terminal-node condition — formal accountability demand met by non-response)
+**Track:** D (formal accountability demand; answered on July 9, 2025, inadequately in the view of its author)
 **Custody state:** LOCATOR-VERIFIED (original-form capture pending; see `../README.md`)
 **Captured:** 2026-06-24, via sanctioned web search. Direct WebFetch to house.gov denied by
 org egress policy (403).
@@ -35,13 +35,12 @@ org egress policy (403).
 
 ## What it establishes
 
-- **Terminal-node condition (Art. II(2)(d)):** the fact that an **October** demand was needed
-  to follow up a **June** demand establishes that the June demand went **unanswered** — a formal
-  congressional accountability channel met with non-response. The denial survived challenge not
-  by rebuttal but by silence.
+- **Corrected 2026-12-31.** The June letter was answered. The October letter says: "The Department's July 9, 2025, response
+  ignored the central questions raised in my June 16 letter." The reply is not held here. What is shown is that Meeks found it
+  inadequate, and that no correction of the May testimony had been made by October.
 
 ## Falsification hooks
 
 Falls if a written Rubio response to the June or October demand is produced that corrects or
-substantiates the "no one has died" claim. None on record as of capture; the existence of the
-October "again" demand is the affirmative evidence of non-response.
+substantiates the "no one has died" claim. A response of July 9, 2025 exists and is
+not held, so this condition is open.

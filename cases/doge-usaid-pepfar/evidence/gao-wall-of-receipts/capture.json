@@ -1,0 +1,13 @@
+{
+  "item_id": "gao-wall-of-receipts",
+  "title": "Government Accountability Office: audit of DOGE's \"Wall of Receipts\", 6 August 2026",
+  "grade": "P1",
+  "track": "A",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://files.gao.gov/reports/GAO-26-108615/index.html"
+  ],
+  "sha256_transcript": "4e10887b994e0245e0d38016eaa825b56a00f7f327477fd7043267bf17dabd8f",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}
