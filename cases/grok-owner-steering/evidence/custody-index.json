@@ -1,8 +1,9 @@
 {
   "generated": "2026-12-31",
-  "item_count": 7,
+  "item_count": 8,
   "custody_states": {
-    "VERIFIED": 7
+    "VERIFIED": 7,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -11,6 +12,13 @@
       "held": "this packet",
       "grade": "P1 as a court filing; its content is allegation, P2",
       "custody_state": "VERIFIED"
+    },
+    {
+      "item_id": "grok-4-20-card-2026",
+      "path": "grok-4-20-card-2026",
+      "held": "this packet",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP"
     },
     {
       "item_id": "july-2025",

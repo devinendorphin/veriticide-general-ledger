@@ -4,7 +4,7 @@
 
 The post is dated 8 February 2026. It says that some unnamed people were eating children. The packet said that it had no context and called it a "Satanic panic" claim.
 
-Nine days earlier the Justice Department had released millions of files on Jeffrey Epstein.
+Nine days earlier the Justice Department had released more than 3 million more *pages* on Jeffrey Epstein. *(Corrected 2026-12-31. This said "millions of files".)*
 
 - "Snopes verified that the DOJ's trove of documents released on Jan. 30, 2026, contain such allegations and references."
 - "a claim (archived) circulated online that the files referenced cannibalism and accused Epstein or his inner social circle of engaging in "ritualistic sacrifice.""

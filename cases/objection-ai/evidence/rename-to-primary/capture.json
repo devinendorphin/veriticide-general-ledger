@@ -12,8 +12,9 @@
     "https://www.hollywoodreporter.com/business/digital/peter-thiel-ai-tribunal-pivots-to-scoreboard-model-1236648590/",
     "https://www.cnn.com/newsletters/reliable-sources-07-19-26-152559"
   ],
-  "sha256_transcript": "53fe5dac4d5f8e8eef7ea093730e7fd4a0045b5f97fd0cbd67de69fdae1b6b24",
+  "sha256_transcript": "feb2b12c175e7f2dcacb31fc6da65b738bd3f116891e572365bd607d338fb002",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 3 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 23 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 3 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 23 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the rest of the founder's answer about the correct story, and his answer on refunds, added. The originals did not change. Previous transcript hash: 53fe5dac4d5f8e8eef7ea093730e7fd4a0045b5f97fd0cbd67de69fdae1b6b24"
 }

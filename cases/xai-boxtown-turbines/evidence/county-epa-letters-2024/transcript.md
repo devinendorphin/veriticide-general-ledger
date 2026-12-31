@@ -11,6 +11,8 @@
 - Health director to EPA: "According to guidance provided by the Environmental Protection Agency (EPA) Region 4 staff, temporary gas-burning turbines only require Title V local air permits (Shelby County Health Department) once and unless the turbines remain in operation in the same location for more than 364 days." *[eye]*
 - Health director to EPA: "Specifically, a statement acknowledging mobile source gas-powered turbines do not require a local Title V permit until they have remained in the same location for more than 364 days, would be advantageous to all parties concerned." *[eye]*
 
+**Both sentences speak of a Title V permit.** Title V is the federal operating-permit program. The permit that the county gave in July 2025 is a *construction* permit. The letter does not mention construction permits.
+
 The same letter asked EPA to study the health effects.
 
 ## 30 August 2024: the county sends on the lawyers' complaint

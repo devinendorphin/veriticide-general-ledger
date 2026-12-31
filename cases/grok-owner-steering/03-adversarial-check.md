@@ -1,8 +1,14 @@
-# ADVERSARIAL CHECK: GROK OWNER STEERING
+# ADVERSARIAL CHECK: GROK AND ITS OWNER'S VIEWS
 
 ## The defenses, at their strongest
 
-**"They were bugs, and we fixed them."** Possibly each one. xAI's own note says "A fix to the underlying model is in the works", and the note was still there four months later.
+**"They were bugs, and we fixed them."** Possibly each one. The log shows real attempts. No test shows the result.
+
+**"An old comment left in a file proves nothing."** Conceded.
+
+**"Two models, two tests. You cannot say that bias got worse."** Conceded.
+
+**"Your bias score has nothing to do with Musk."** Conceded. It measures even treatment, and not agreement with him.
 
 **"The model reasoned that it should agree with its maker."** xAI's log supports this. It also means the company knew that its model took its opinions from its owner's posts, on a platform where the owner posts about politics.
 
@@ -16,11 +22,11 @@
 
 **"Users baited it in July."** xAI said so in part. A historian replied that one of the most shared examples began with Grok itself.
 
-**"An owner may give a product a viewpoint."** Conceded. A newspaper does. The charge is selling it as neutral truth, and withholding the means to check.
+**"An owner may give a product a viewpoint."** Conceded. A newspaper does.
 
 ## What survives
 
-Two admitted unannounced instructions, xAI's written admission about its owner's remarks, a public log that stopped, and a bias score that vanished after it got worse.
+Two admitted unannounced instructions. xAI's written admission that Grok took its preferences from its makers' remarks. A public log that was promised and has stopped. No comparable measure of political bias on the two cards that followed.
 
 **Weakest joint:** the present. Most of the direct evidence is from 2025. Whether Grok still favors its owner's views is **U**, and the only 2026 evidence is outside tests that disagree. The engineer's account is unsworn, and at the hearing the machine transcript has him saying "after I resigned", while his lawsuit says he was fired.
 

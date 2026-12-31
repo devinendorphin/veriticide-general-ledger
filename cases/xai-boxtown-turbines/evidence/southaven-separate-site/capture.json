@@ -11,8 +11,9 @@
     "https://www.localmemphis.com/article/news/local/judge-denies-xais-motion-to-dismiss-naacps-lawsuit-against-use-of-temporary-gas-turbines-at-southaven-plant/522-ce936e55-ca33-4743-a725-b95c7ea27422",
     "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.0.pdf"
   ],
-  "sha256_transcript": "a80b9abc10bb365682ed56d7b8c0fd196bf5e33b04cf47b20221cf629d3e6bf8",
+  "sha256_transcript": "4f9fe26785f7c72036d3c947f15248fa9e1459ac7ba5a03b9df1d1bcfd58ebac",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 9 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Mark the new evidence sets as verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-recheck.md); (3) content: 9 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: xAI's use of the county's sentence added. The originals did not change. Previous transcript hash: a80b9abc10bb365682ed56d7b8c0fd196bf5e33b04cf47b20221cf629d3e6bf8"
 }

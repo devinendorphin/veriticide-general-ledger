@@ -11,8 +11,9 @@
     "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf",
     "https://media.x.ai/v1/website/4p5-5184fdf9.pdf"
   ],
-  "sha256_transcript": "11426172aa0a02706dc5ba790b66877f076f2a00d9c97452d2c18b5e73e5aeb3",
+  "sha256_transcript": "ed6e5e15851c1ae7adbf94f9c164828f11238aad799811014d163fe57b5a1de2",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 11 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 11 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the Grok 4.20 card has been found; the limits on comparing the two scores added. The originals did not change. Previous transcript hash: 11426172aa0a02706dc5ba790b66877f076f2a00d9c97452d2c18b5e73e5aeb3"
 }

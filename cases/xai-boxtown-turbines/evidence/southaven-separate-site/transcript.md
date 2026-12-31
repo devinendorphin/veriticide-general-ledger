@@ -15,6 +15,8 @@
 ## xAI's defense there, which also bears on Memphis
 
 - xAI's brief: "Given state regulators' shared view that no permit was required, and the EPA's apparent acquiescence, Defendants reasonably relied on MDEQ's determination."
+- **xAI's brief of July 2026 used the county's sentence:** "The Tennessee regulators observed that EPA “is aware of and has not objected to the determination that the temporary turbines are not subject to stationary source air permitting requirements.”"
+- Its footnote told the court what the county's letter of June 2025 had left out, that EPA had said its informal contacts would "trigger a formal review process"
 - xAI's brief, on the answer EPA had promised: "no such Interpretation has issued."
 
 ## BOUNDARY

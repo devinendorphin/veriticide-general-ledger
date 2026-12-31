@@ -87,8 +87,14 @@ def shared(d):
         s += "".join(f"\n- {t}: <{a}>" if " " not in a else f"\n- {t}: {a}" for t, a in u) or "\n- A public court filing, on the docket named in the title."
     return s
 
+# Case 13 is a correction about a private person's posts. Its evidence repeats them, so readers get the page only.
+PAGE_ONLY = {"ctf1-corpus"}
+
 def case(n, slug):
     d = R / "cases" / slug
+    if slug in PAGE_ONLY:
+        return (f"\n\n---\n\n# CASE {n}: {slug}\n\n**A correction, with no charge and no evidence section.** The person's posts are left out on purpose.\n\n"
+                + demote(clean(f"{slug}/README.md", (d / "README.md").read_text())) + f"\n\n**END OF CASE {n}**")
     f = lambda p: f"\n\n#### [{p.relative_to(d)}]\n\n" + demote(clean(f"{slug}/{p.relative_to(d)}", p.read_text()))
     top = lambda k: sorted(d.glob(f"0{k}-*.md"))
     idx = (d / "evidence/custody-index.md").read_text()

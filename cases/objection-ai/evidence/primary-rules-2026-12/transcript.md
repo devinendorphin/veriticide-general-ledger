@@ -10,16 +10,20 @@ Privacy policy, version 3.1, effective 7 December 2026. <https://theprimary.com/
 - Who runs it: "Objection Pte. Ltd. (company number 202551418M), trading as The Primary"
 - People who never joined: "Profiles of people who have not signed up."
 - What it scores: "The Primary Index scores people and the claims they make."
+- **What the scores are for:** "Scores are shown on profiles and used to rank experts, to decide whom we invite, and to grade the contributions we license."
+- What a score rests on, by the policy: "whether later evidence corroborated or contested it"
 - Where the method is: "The method is published at https://app.theprimary.com/methodology."
 - Refusing a score: "You can object to scoring at any time. If you do, we will stop scoring you unless we have compelling legitimate grounds"
 - The example it gives of such grounds: "such as the public interest in an accurate record of claims made on the record"
 - Being told: "We tell profile subjects about their profile when we first contact them, and in any case within one month of creating it."
 - Counter: review: "You can also ask us to review a score you think rests on an error."
-- Counter: effect: "they do not produce legal effects for you"
+- **Counter: effect, in full:** "they do not produce legal effects for you, and we do not use them to make decisions about you that significantly affect you"
+- Who buys contributions: "research organisations, AI developers, investment firms and data partners"
 ## `primary-terms.html`
 
 Terms, version 3.1, effective 7 December 2026. <https://www.theprimary.com/terms-of-service>
 - Counter: what a score is: "They are not statements of fact about anyone's character or competence"
+- Counter: a contributor is not paid: "We do not pay for Contributions."
 ## `primary-impressum.html`
 
 Company details. <https://theprimary.com/impressum>

@@ -6,6 +6,7 @@
 | `county-answers-2025-06` | The county's letter to the lawyers and its email to EPA | P1 |
 | `permit-01156-01pc` | The permit, the review, and a 2021 order by the same office | P1 |
 | `epa-rule-january-2026` | EPA's final rule and the turbine industry's petition | P1 |
+| `federal-turbine-rules` | The federal rules on turbines and nonroad engines, as of 1 June 2025 | P1 |
 | `selc-letter-2024-08`, `selc-letter-2025-04` | The lawyers' letters to the county | P1 |
 | `permit-appeal-p1` | The appeal | P1 |
 | `turbine-counts-and-claims` | What was counted, and what officials and xAI said | S1 |

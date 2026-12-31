@@ -22,6 +22,7 @@
 
 - The mailer: "in full compliance with all applicable federal, state, and local regulations and oversight."
 - **What it rested on.** It carried the logos of nine agencies. ProPublica found that the utility, MLGW, and the state environment department said that they had no authority over the site.
+- White, who wrote the mailer, told the reporters that he had used the word "regulatory" in it "loosely."
 - The Chamber's Bobby White: "It has been my intent to make sure people have understood that the company has essentially abided by rules and law"
 
 ## After the permit

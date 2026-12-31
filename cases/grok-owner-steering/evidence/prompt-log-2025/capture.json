@@ -9,8 +9,9 @@
     "https://github.com/xai-org/grok-prompts",
     "https://github.com/xai-org/grok-prompts"
   ],
-  "sha256_transcript": "7db384e513119214ae694ace7a89d67f8f57cdfbebf34a2ed05585c254e485fe",
+  "sha256_transcript": "3f131f918303addd145d4ba538c2b92bc80631f3375e0c39b4f4db7027653c51",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 8 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 8 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected_round4": "2026-12-31, after outside-read round 4: the first entry dated both ways; the instruction meant to correct the problem added. The originals did not change. Previous transcript hash: 7db384e513119214ae694ace7a89d67f8f57cdfbebf34a2ed05585c254e485fe"
 }

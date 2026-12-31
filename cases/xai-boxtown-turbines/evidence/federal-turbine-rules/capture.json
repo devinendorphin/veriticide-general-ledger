@@ -1,0 +1,15 @@
+{
+  "item_id": "federal-turbine-rules",
+  "title": "The federal rules on turbines and nonroad engines, as they stood on 1 June 2025",
+  "grade": "P1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=KKKK",
+    "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=A",
+    "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=1068&subpart=A"
+  ],
+  "sha256_transcript": "eb099c8d8e0cf557d0856467040dd9293640e3f7c068681b9f63819bb93b6391",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

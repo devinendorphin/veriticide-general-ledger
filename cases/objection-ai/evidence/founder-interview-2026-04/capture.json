@@ -1,0 +1,13 @@
+{
+  "item_id": "founder-interview-2026-04",
+  "title": "TechCrunch's transcript of its interview with the founder, April 2026",
+  "grade": "S1",
+  "track": "F",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://techcrunch.com/2026/04/15/full-transcript-conversation-with-aron-dsouza-on-objection-and-ai-in-journalism/"
+  ],
+  "sha256_transcript": "1346def2819539e88c5bb1af45c34276e800d9c71678034dea6525c5b993a97a",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -31,4 +31,4 @@ The team's emissions table is for the 15 permitted turbines with controls, 87.14
 
 ## BOUNDARY
 
-No study held here shows how much pollution the unpermitted turbines put into Boxtown's air, or that anyone was made ill. No permit meant no required monitoring, so the best evidence was never collected.
+No study held here shows how much pollution the unpermitted turbines put into Boxtown's air, or that anyone was made ill. No test of the unpermitted turbines is held here. *(Corrected 2026-12-31. This said "No permit meant no required monitoring". Federal rules may have required tests in any case: `federal-turbine-rules`.)*

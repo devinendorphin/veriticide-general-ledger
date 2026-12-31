@@ -16,7 +16,9 @@
 |---|---|
 | A record that EPA told the county, after reviewing the rule, that these turbines needed no permit | The county's part fails, and xAI's reliance becomes close to complete |
 | A ruling that the exemption was correct at the time | The first part fails |
-| Records showing that the county told the lawyers or the public about the missing exception and EPA's pending review | The county's part narrows |
+| Records showing that the county told the lawyers or the public about EPA's pending review | **Met in part, 31 December 2026.** It had sent the lawyers EPA's letter. The county's part is narrowed |
+| Records showing that it told them about the missing exception | The county's part fails |
+| Records that xAI tested the temporary turbines, or that the county or EPA checked them against federal limits | The point about oversight narrows |
 
 ## What would strengthen it
 

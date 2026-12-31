@@ -28,7 +28,9 @@ Hard Reset, 21 July 2026. An interview with the founder. <https://www.hardresetm
 - What some offered: "I’d pay $100,000, $200,000 to have this article analyzed."
 - A story with one named and two unnamed sources: "she seems to have been dinged on sourcing—a 182 [score] out of 1000"
 - The reporter was right: "Two days after it was published, the FDA commissioner was fired, or left. So she was correct."
-- The founder: "She was correct, and that’s actually really powerful."
+- The founder: "She was correct, and that’s actually really powerful. You’re anticipating a version-two feature: predicting the future."
+- **What he said would come:** "her rating in a future version would dramatically increase once it’s proven true. That’s a very powerful indicator of quality journalism."
+- **On checking a source privately, still not built:** "It’s a cryptographically complex problem. It’s actually what my engineering team and I spend most of our time on."
 - The founder on unnamed sources: "I think that’s a major structural gap"
 ## `thr-2026-07.html`
 

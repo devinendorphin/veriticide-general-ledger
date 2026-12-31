@@ -3,11 +3,12 @@
 | Date | What happened | Item |
 |---|---|---|
 | 20 Dec 2021 | The county orders a cotton gin in the same ZIP code to stop for lack of a permit | `permit-01156-01pc` |
-| Jun 2024 | Turbines begin to arrive. No permit | `permit-appeal-p1` |
+| Early Jun 2024 | Turbines begin to arrive. No permit | `permit-appeal-p1` |
+| Jun and Jul 2024 | Up to 18 are running, by the lawyers' account | `selc-letter-2025-04` |
 | 16 Aug 2024 | The county asks EPA for a statement on the 364-day rule | `county-epa-letters-2024` |
 | 26 Aug 2024 | SELC sends the county the exception, and counts at least 18 turbines | `selc-letter-2024-08` |
 | 30 Aug 2024 | The county passes SELC's letter to EPA | `county-epa-letters-2024` |
-| 1 Nov 2024 | EPA says that it will do a formal review, and needs facts | `county-epa-letters-2024` |
+| 1 Nov 2024 | EPA says that it will do a formal review, and needs facts. The county sends the letter to the lawyers | `county-epa-letters-2024`, `selc-letter-2025-04` |
 | 12 and 13 Nov 2024 | The county says that it will get the list from the company | `county-epa-letters-2024` |
 | 3 Jan 2025 | The county receives xAI's application for 15 turbines | `permit-01156-01pc` |
 | Jan to Mar 2025 | EPA staff and lawyers comment on a draft answer | `county-epa-letters-2024` |
@@ -24,6 +25,7 @@
 | 8 Dec 2025 | The industry asks EPA to make portable turbines nonroad engines | `epa-rule-january-2026` |
 | 15 Dec 2025 | The board dismisses the appeal as moot, six to one | `board-hearing-december-2025` |
 | 15 Jan 2026 | EPA's final rule is published | `epa-rule-january-2026` |
+| 13 Jul 2026 | xAI quotes the county's sentence about EPA to a federal court in Mississippi | `southaven-separate-site` |
 | 15 Sep 2026 | The University of Memphis reports no significant worsening | `air-studies-both-ways` |
 | 2 Jan 2027 | The construction permit runs out | `permit-01156-01pc` |
 

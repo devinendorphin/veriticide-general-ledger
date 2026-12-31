@@ -14,7 +14,7 @@ json.dump(idx,open("custody-index.json","w"),indent=2)
 L=["# CANONICAL CUSTODY INDEX — CTF-1 corpus packet","",
    "*Mechanically derived from `evidence/*/capture.json` by `build-custody-index.py` — regenerate, do not hand-edit.*","",
    "> **This index governs** custody state. **ACCOUNT-LEVEL VERDICT: DECLINED** (high-variance account).",
-   "> This packet records *acts* (specimens), not the account. See `../00-charge-theory.md`.","",
+   "> This packet records *acts* (specimens), not the account. **The charge is withdrawn.** See `../README.md`.","",
    f"**Generated:** {GEN} · **Items:** {len(rows)} · **States:** "+", ".join(f"{k} {v}" for k,v in states.items()),"",
    "| Item | Class | Register | Reach | Custody | sha256(transcript) |","|---|---|---|---|---|---|"]
 for r in rows:

@@ -1,0 +1,14 @@
+{
+  "item": "founder-interview-2026-04",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "techcrunch-transcript.html": {
+      "source_url": "https://techcrunch.com/2026/04/15/full-transcript-conversation-with-aron-dsouza-on-objection-and-ai-in-journalism/",
+      "description": "TechCrunch, 15 April 2026. Interview of 14 April, lightly edited",
+      "http_status": 200,
+      "sha256": "dd1fbc079315e3b2f9fd67aea28df0ed3881c9c9ef9ca9b2a709de281cb8c71a",
+      "bytes": 305617
+    }
+  }
+}

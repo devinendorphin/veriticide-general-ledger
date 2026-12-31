@@ -1,10 +1,10 @@
 {
   "generated": "2026-12-31",
   "generator": "evidence/build-custody-index.py",
-  "item_count": 19,
+  "item_count": 20,
   "custody_states": {
     "VERIFIED": 17,
-    "HASHED-PENDING-BACKUP": 2
+    "HASHED-PENDING-BACKUP": 3
   },
   "items": [
     {
@@ -20,7 +20,7 @@
         "https://techcrunch.com/2025/06/25/air-quality-tests-around-xais-memphis-data-center-raise-questions/",
         "https://mlk50.com/2026/06/09/southwest-memphis-air-monitors-reveal-no-relief-from-elevated-pollution-researchers-find/"
       ],
-      "sha256_transcript": "99b70835f0648b668e4974066f36224320d1da7dce5bdd6e269773c9f581325b"
+      "sha256_transcript": "7a1a96174971b19d4ab88549d1c61cca991c3c4d369e4a8bd20d3d7356fe752e"
     },
     {
       "item_id": "appeal-challenge",
@@ -81,7 +81,7 @@
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-and-shelby-county-emails-generator-list-2024-11.pdf",
         "https://rachelandthecity.com/the-xai-files/records/county-and-epa/epa-draft-response-comment-notifications-2025-01-to-03.pdf"
       ],
-      "sha256_transcript": "d513032c8a4cd76bd961659de8d37cafe149fa88ca7602ab0daa41d4ab7a33cb"
+      "sha256_transcript": "621284cb571b2cef857b8f494c58d1f75bc7af9b559f4f655b2feffe7be723a6"
     },
     {
       "item_id": "ej-harm",
@@ -111,6 +111,18 @@
       "sha256_transcript": "ee0bc9b4cb9a3209cb09a86d459aa7a01c43e46f73b078956691fe7a9d8c2222"
     },
     {
+      "item_id": "federal-turbine-rules",
+      "grade": "P1",
+      "custody_state": "HASHED-PENDING-BACKUP",
+      "track": "F",
+      "source_url": [
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=KKKK",
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=60&subpart=A",
+        "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2025-06-01/title-40?part=1068&subpart=A"
+      ],
+      "sha256_transcript": "eb099c8d8e0cf557d0856467040dd9293640e3f7c068681b9f63819bb93b6391"
+    },
+    {
       "item_id": "permit-01156-01pc",
       "grade": "P1",
       "custody_state": "VERIFIED",
@@ -128,7 +140,7 @@
       "custody_state": "VERIFIED",
       "track": "authorization/recognition \u2014 the P1 appeal document",
       "source_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/NAACP-and-YGGs-xAI-Air-Permit-Appeal-7-15-2025.pdf",
-      "sha256_transcript": "2d32a75e021a97ffb01b81018d3135a71ac0eead552b0270292586f37bf17225"
+      "sha256_transcript": "c1224e8afe08f6a238d2d6e8dfbcc51c869358bf8d5ad65b7e2d6ad21e212018"
     },
     {
       "item_id": "permit-grant",
@@ -152,7 +164,7 @@
       "custody_state": "HASHED-PENDING-BACKUP",
       "track": "foreseeability \u2014 SELC et al. to SCHD (2025-04-09)",
       "source_url": "https://interactive.localmemphis.com/pdfs/2025-04-09_Letter_from_SELC_et_al._to_SCHD_re_xAI's_New_Turbines.pdf",
-      "sha256_transcript": "d6ff85ce287ac08a5b1bed248d6d7d8728170ca555a73e7679175d033f762404"
+      "sha256_transcript": "27281de802d6aee55569e56944e45ceed0ac08937cbcc0ec2c1941c61207f2db"
     },
     {
       "item_id": "southaven-separate-site",
@@ -165,7 +177,7 @@
         "https://www.localmemphis.com/article/news/local/judge-denies-xais-motion-to-dismiss-naacps-lawsuit-against-use-of-temporary-gas-turbines-at-southaven-plant/522-ce936e55-ca33-4743-a725-b95c7ea27422",
         "https://storage.courtlistener.com/recap/gov.uscourts.msnd.52261/gov.uscourts.msnd.52261.94.0.pdf"
       ],
-      "sha256_transcript": "a80b9abc10bb365682ed56d7b8c0fd196bf5e33b04cf47b20221cf629d3e6bf8"
+      "sha256_transcript": "4f9fe26785f7c72036d3c947f15248fa9e1459ac7ba5a03b9df1d1bcfd58ebac"
     },
     {
       "item_id": "turbine-counts-and-claims",
@@ -179,7 +191,7 @@
         "https://www.memphisflyer.com/xai-responds-to-selcs-permit-appeal/",
         "https://www.nbcnews.com/news/us-news/musk-xai-colossus-supercomputer-boxtown-memphis-tennessee-rcna206242"
       ],
-      "sha256_transcript": "f9c1d8fbfc2827376a622f1f43e77a383b9c0b54e71025c12e2872068597bdf4"
+      "sha256_transcript": "36a94a9d262ce118082162d599997560e0b14a1a163dbcc9da6459c70ea622f7"
     },
     {
       "item_id": "turbine-survey",

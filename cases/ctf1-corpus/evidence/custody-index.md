@@ -3,7 +3,7 @@
 *Mechanically derived from `evidence/*/capture.json` by `build-custody-index.py` — regenerate, do not hand-edit.*
 
 > **This index governs** custody state. **ACCOUNT-LEVEL VERDICT: DECLINED** (high-variance account).
-> This packet records *acts* (specimens), not the account. See `../00-charge-theory.md`.
+> This packet records *acts* (specimens), not the account. **The charge is withdrawn.** See `../README.md`.
 
 **Generated:** 2026-12-31 · **Items:** 7 · **States:** SCREENSHOT-HELD 6, VERIFIED 1
 
@@ -12,7 +12,7 @@
 | `agp-breakcore-narrow` | SPECIMEN-narrow | medical-pathologizing (vocab-normalization; affirmative frame) | 3.1K views | SCREENSHOT-HELD | `2f27955a764d…` |
 | `eating-children-conspiracy` | SPECIMEN | Satanic-panic/conspiracy | 252K views (highest in corpus) | SCREENSHOT-HELD | `efde15dfd3f6…` |
 | `epidemic-homely-girls` | SPECIMEN | medical-pathologizing | 12.8K views | SCREENSHOT-HELD | `2bf4c620f85e…` |
-| `february-2026-context` |  |  |  | VERIFIED | `27c88aaf48dc…` |
+| `february-2026-context` |  |  |  | VERIFIED | `4f9287cecdf7…` |
 | `grooming-vindication` | SPECIMEN | grooming/conspiracy | 60.6K views | SCREENSHOT-HELD | `890b89d8d4dd…` |
 | `shoujo-maxx-chemical-castration` | SPECIMEN | medical-pathologizing | engagement not captured | SCREENSHOT-HELD | `3f0a73b43f20…` |
 | `trans-muslims-death-threats` | SPECIMEN | negative-equivalence | 414 views | SCREENSHOT-HELD | `3ca039aa83b2…` |

@@ -6,22 +6,25 @@
 
 ## What happened
 
-- **June 2024.** xAI began to place gas turbines at its new data center in southwest Memphis. They made electricity until the grid could supply enough. It had no air permit. Boxtown, a mostly Black neighborhood already near heavy industry, is two to three miles away.
-- **16 August 2024.** The county's health director wrote to the federal Environmental Protection Agency (EPA). The letter said that EPA staff had told the county that no permit was needed for the first 364 days. It asked for a statement saying so, which "would be advantageous to all parties concerned".
+- **June 2024.** xAI began to place gas turbines at its new data center in southwest Memphis. By the lawyers' account, up to 18 were running in June and July. They made electricity until the grid could supply enough. xAI had no air permit. Boxtown, a mostly Black neighborhood already near heavy industry, is two to three miles away.
+- **16 August 2024.** The county's health director wrote to the federal Environmental Protection Agency (EPA). The letter said that by EPA staff's guidance such turbines need "Title V local air permits" only after 364 days in one place. It asked for a statement saying so, which "would be advantageous to all parties concerned". Title V is the federal operating-permit program. The letter did not mention construction permits.
 - **26 August 2024.** Lawyers for local groups sent the county the federal rule. An engine does not count as a "nonroad" engine if the federal standards for new sources cover it. They said that the four largest turbines plainly were covered.
-- **1 November 2024.** EPA answered that its staff had given only "informal feedback". It would now do a formal review. It asked for a list of the turbines. EPA had a draft answer with its lawyers by early 2025. No final answer has been found.
+- **30 August 2024.** The county sent the lawyers' letter on to EPA and asked for "careful attention and a response".
+- **1 November 2024.** EPA answered that its staff had given only "informal feedback". It would now do a formal review. It asked for a list of the turbines. The county passed this letter to the lawyers the same day and promised updates. EPA had a draft answer with its lawyers by early 2025. No final answer has been found.
 - **January 2025.** xAI applied for a permit for 15 turbines, about seven months after the first ones came.
 - **31 March 2025.** Photographs from the air showed 35 turbines. The mayor said that only 15 were running. In late April a heat camera showed 33 of them hot.
-- **June 2025.** The county told EPA's enforcement staff and the lawyers that these were "nonroad engines". Its letter quoted the federal definition and put three dots where the lawyers' exception should be.
-- **2 July 2025.** The county gave a permit for 15 turbines, with controls, and a limit of 87 tons of nitrogen oxides a year. On 17 July xAI said that all the temporary turbines had been shut down.
+- **June 2025.** The county told EPA's enforcement staff and the lawyers that these were "nonroad engines". Its letter quoted the federal definition and put three dots where the lawyers' exception should be. It also gave a second reason: temporary units are not "permanent", so placing them is not "construction". On the next page it said that the federal standards were "not appropriate or suitable for temporary combustion turbines".
+- **2 July 2025.** The county gave a permit for 15 turbines, with controls, and a limit of 87.14 tons of nitrogen oxides for the whole site in any 12 months. On 17 July xAI said that all the temporary turbines had been shut down.
 - **15 December 2025.** A county board voted six to one to dismiss the appeal as moot. It did not decide whether the turbines had needed a permit.
 - **15 January 2026.** EPA published a national rule. It said that portable turbines of this kind were already covered by the standards "and thus have been excluded from the definition of nonroad engines".
 
 ## The charge
 
-**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit. So there was no public notice before it started, no limit on what it could emit, no required controls, and no required measurement. By the lawyers' estimate, the 35 turbines could emit 1,000 to 2,100 tons of nitrogen oxides a year. The permit that followed allows 87.**
+**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit for those turbines. A permit process is where neighbors get notice, can object, and see limits set before the turbines run. They had none of that. Federal limits and tests may have applied anyway. Nothing held here shows that anyone checked.**
 
-**The county health department has a separate part. It had the rule that undercut its legal reason, in writing, from August 2024. In June 2025 it quoted that rule to the lawyers without the part that mattered. It said that EPA "has not objected", and did not say that EPA's formal answer was still pending.**
+**On scale.** The lawyers estimated that the 35 turbines *could* emit 1,000 to 2,100 tons of nitrogen oxides a year. The permit for 15 turbines with controls caps the site at 87. These are an estimate and a legal cap for two different sets of machines. They are not a before and after.
+
+**The county health department has a separate part, and the evidence for it is stronger.** It had the exception in writing from August 2024. It thought it serious enough to send to EPA. **In June 2025 it quoted the rule to the same lawyers without the exception.** The same letter said that EPA "has not objected". It did not say that EPA's formal review, seven months old, had given no answer. The county had told the lawyers about that review in November, so it was not hidden from them. A year later xAI quoted the sentence to a federal court in its own defense.
 
 **No tier of the framework is claimed.** This is a case about a permit, public notice and an honest account of the law.
 
@@ -58,6 +61,7 @@
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
+| 07 | Step-one demand (model text; **not served**) | `07-demand.md` |
 | — | Evidence and canonical index | `evidence/` · `evidence/custody-index.md` |
 
 ## What this packet is
@@ -76,3 +80,11 @@
 - *The studies that found little change were missing. So was the county's own argument from EPA's proposed rule.*
 - *The strongest evidence was missing too: the county's letters to EPA, EPA's answer, the three dots, and the permit, which the first version said could not be found.*
 - *Most of the errors helped the charge. Two helped xAI: calling the turbine count disputed when a second flight had tested it, and saying that the permit allows backup use only.*
+
+*v0.3, 2026-12-31. Corrected after an outside read (`docs/external-review-2026-12-31-all-cases-round-4-disposition.md`):*
+
+- *The charge said that there were no limits and no required measurement. Federal rules may have required both, permit or no permit.*
+- *The first letter to EPA speaks of one kind of permit. That had been left out.*
+- *A sentence from the appeal had been misquoted, so that installing and running seemed to start together.*
+- *The case had said that the county kept EPA's review from the lawyers. The county had sent them EPA's letter. That error favored the charge, and it was found while checking.*
+- *Added: what the county did after it was told of the exception, the county's second argument in the summary, and a model demand.*
