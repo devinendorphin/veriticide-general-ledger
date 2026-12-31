@@ -5,4 +5,4 @@
 - **Held in:** Google Drive, `the veriticide suite/docs-evidence/capture-2026-12-30-case-packets/`, private to the owner. File id `1TnZ0AAjWuevJ-cPZaWkscWw1veA6JUpk`.
 - **Read back:** yes. The downloaded copy matched the hash above.
 
-**Custody state is unchanged.** The item remains `HASHED-PENDING-BACKUP`. Promotion to `VERIFIED` is a separate decision by Endorphin.
+**Promoted to `VERIFIED`** on 2026-12-31 (UTC) by Endorphin's decision ("Yes please").

@@ -34,7 +34,7 @@ Not charged: that Flock ordered or knew the purpose of the search, that it knew 
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
 | 07 | Step-one demand (model text; **not served**) | `07-demand.md` |
-| 08 | Records requests, drafts (**not sent**) | `08-records-requests.md` |
+| 08 | Records requests, model text (**not sent**) | `08-records-requests.md` |
 | — | Evidence and canonical index | `evidence/` |
 
 ## What this packet is

@@ -32,7 +32,7 @@ Not charged: that the President lacked power to remove them, that each removal t
 | 05 | Custody manifest | `05-custody-manifest.md` |
 | 06 | Timeline | `06-timeline.md` |
 | 07 | Step-one demand (model text; **not served**) | `07-demand.md` |
-| 08 | Letter to the Senate Judiciary Committee (draft; **not sent**) | `08-letter-to-congress.md` |
+| 08 | Letter to the Senate Judiciary Committee (model text; **not sent**) | `08-letter-to-congress.md` |
 | — | Evidence and canonical index | `evidence/` |
 
 ## What this packet is

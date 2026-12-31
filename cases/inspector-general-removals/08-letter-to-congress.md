@@ -1,6 +1,6 @@
 # LETTER TO CONGRESS: THE REASONS FOR THE 2025 INSPECTOR GENERAL REMOVALS
 
-*A draft for Endorphin to review. **NOT SENT.** Drafted by a Claude model, 2026-12-30. Fill in the brackets.*
+*Model text for whoever has standing to use it. **NOT SENT,** and not planned to be. Drafted by a Claude model, 2026-12-30.*
 
 | | |
 |---|---|

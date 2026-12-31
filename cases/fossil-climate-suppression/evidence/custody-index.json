@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "item_count": 9,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 9
+    "VERIFIED": 9
   },
   "items": [
     {
@@ -10,63 +10,63 @@
       "path": "api-1998-plan",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "california-ag-suit",
       "path": "california-ag-suit",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "congress-2024-report",
       "path": "congress-2024-report",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "exxon-1982-primer",
       "path": "exxon-1982-primer",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "exxon-communications-studies",
       "path": "exxon-communications-studies",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "frontline-2022",
       "path": "frontline-2022",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "gcc-1995-primer",
       "path": "gcc-1995-primer",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "gcc-1996-minutes-reports",
       "path": "gcc-1996-minutes-reports",
       "held": "this packet",
       "grade": "S1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "suncor-v-boulder",
       "path": "suncor-v-boulder",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

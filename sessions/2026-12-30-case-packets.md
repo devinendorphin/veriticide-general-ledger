@@ -37,6 +37,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (the 3 Objection AI evidence sets, then the Google and Microsoft emissions case)
 - "Yes please" (the 6 Google and Microsoft evidence sets, then the Sam Altman testimony case)
 - "Yes please" (the 3 Altman testimony evidence sets)
+- "Yes please" (back up the fossil fuel and DOGE files in parts, then promote those ten sets and the Flock one). The operator also instructed that no requests or letters will be sent, and that Claude stop offering.
 
 ## What did not work
 

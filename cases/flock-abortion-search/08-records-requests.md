@@ -1,6 +1,6 @@
 # RECORDS REQUESTS: FLOCK ABORTION SEARCH
 
-*Two drafts for Endorphin to review. **NOT SENT.** Drafted by a Claude model, 2026-12-30. This is not legal advice. Fill in the brackets.*
+*Model text for whoever has standing to use it. **NOT SENT,** and not planned to be. Drafted by a Claude model, 2026-12-30. This is not legal advice.*
 
 **Before sending.** Records requests are often public records themselves. The name and contact details on them may be released or listed in a log.
 

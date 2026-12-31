@@ -3,11 +3,13 @@
   "title": "Global Climate Coalition primer, approval draft, December 1995",
   "grade": "P1",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://www.ucsusa.org/sites/default/files/attach/2015/07/Climate-Deception-Dossier-7_GCC-Climate-Primer.pdf"
   ],
   "sha256_transcript": "806d1a092a7489452400ca6d0b92edcc16199a3f8014ab9f419b2040f3ddd111",
-  "note": "Surfaced in litigation; published by the Union of Concerned Scientists. Industry Bates numbers are on the pages."
+  "note": "Surfaced in litigation; published by the Union of Concerned Scientists. Industry Bates numbers are on the pages.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (custody-receipt-drive-2026-12-31-split-archives.md); (3) content: 8 quoted passage(s) matched in the named file(s). Limits: live copies of the capture date; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
