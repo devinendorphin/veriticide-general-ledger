@@ -1,0 +1,16 @@
+{
+  "item_id": "cftc-rules",
+  "title": "What the regulator proposed and adopted, 2024 to 2026",
+  "grade": "P1",
+  "track": "the central claim, tested",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-06-12/pdf/2026-11854.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2026-02-06/pdf/2026-02454.pdf",
+    "https://www.govinfo.gov/content/pkg/FR-2024-06-10/pdf/2024-12125.pdf"
+  ],
+  "sha256_transcript": "2dec48c98c46c14048f41f47663a7aaa4208b8ec084b5610e7d654cfff8444c2",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

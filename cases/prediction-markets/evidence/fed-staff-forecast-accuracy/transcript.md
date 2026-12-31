@@ -43,3 +43,5 @@ anything the charge depends on.
 Sources (confirm verbatim at original-form capture; PRIMARY PENDING):
 - TS Imagine, "Global Regulation of Prediction / Event Markets" (carried from source brainstorm) — https://tsimagine.com/insights/global-regulation-prediction-event-markets/
 - PRIMARY PENDING: the underlying Federal Reserve staff finding / working paper (to be located and captured).
+
+**Dated note, 2026-12-31.** The paper has been found and read (`fed-paper`). It is a staff paper of February 2026. Kalshi did better than the Bloomberg consensus on headline inflation, about the same on core inflation and jobs, and never significantly worse. The authors say that the views are their own.

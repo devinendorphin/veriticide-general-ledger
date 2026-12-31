@@ -1,0 +1,17 @@
+{
+  "item_id": "regulator-staff",
+  "title": "What happened inside the regulator, 2025 to 2026",
+  "grade": "S1 (one newspaper's investigation, as reported by others) + P1 letter",
+  "track": "the open question",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.banking.senate.gov/imo/media/doc/2026.06.05%20Letter%20to%20CFTC%20re%20Prediction%20Markets%20Crypto%20Industry%20Influence.pdf",
+    "https://cointelegraph.com/news/cftc-officials-who-questioned-prediction-markets-were-suspended-nyt",
+    "https://coingeek.com/cftc-purged-staff-who-raised-crypto-prediction-market-concerns/",
+    "https://kesq.com/money/cnn-business-consumer/2026/04/16/trumps-top-regulator-for-prediction-markets-pledges-crackdown-on-insider-trading/",
+    "https://www.ingame.com/selig-house-ag-committee-hearing-041626/"
+  ],
+  "sha256_transcript": "49f26fc782280d7fa493e00bd6556457ce5a9643481f00d52bc3a613943f9b8c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

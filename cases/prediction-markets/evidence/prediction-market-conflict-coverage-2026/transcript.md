@@ -40,3 +40,5 @@ Sources (confirm verbatim at original-form capture):
 - Slate, "Polymarket, Kalshi: This insider-trading scandal defines Trump's America" — https://slate.com/technology/2026/04/polymarket-kalshi-trump-prediction-markets-maduro.html
 - NPR, "Trump supporting prediction market companies in fights with state gambling regulators" — https://www.npr.org/2026/05/27/g-s1-124463/trump-supporting-prediction-market-companies-in-fights-with-state-gambling-regulators
 - CNBC, "Prediction markets regulation proposal by CFTC eyed by White House" — https://www.cnbc.com/2026/05/27/prediction-markets-white-house-cftc-kalshi-polmarket-gensler.html
+
+**Dated note, 2026-12-31.** News coverage that a conflict has been *reported* does not show that the public was kept from seeing it. This item was used for that, and it points the other way.

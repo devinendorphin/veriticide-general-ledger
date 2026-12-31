@@ -8,10 +8,11 @@
   "grade": "S1 (multiple independent outlets)",
   "track": "II(2)(c) — the operator node of the vertical stack",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "bd9a1da029bd3c65196d343c82f6d87237cf92594fbbd1c629065958b08a2582",
+  "sha256_transcript": "d0434dfc75d3a8fb12391f087466b4b908372e063eeead1c4ec3fae83206b59b",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment).",
-  "notes": "Don Jr. paid Kalshi strategic advisor (since Jan 2026; ~$300K equity per single-outlet report) AND Polymarket advisory board via 1789 Capital (double-digit-millions). Advises both dominant platforms. Filed as convergence fact, NOT as proof of any trade ('he doesn't trade' is a category error, not a defense)."
+  "notes": "Don Jr. paid Kalshi strategic advisor (since Jan 2026; ~$300K equity per single-outlet report) AND Polymarket advisory board via 1789 Capital (double-digit-millions). Advises both dominant platforms. Filed as convergence fact, NOT as proof of any trade ('he doesn't trade' is a category error, not a defense).",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: bd9a1da029bd3c65196d343c82f6d87237cf92594fbbd1c629065958b08a2582"
 }

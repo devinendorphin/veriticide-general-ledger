@@ -8,10 +8,11 @@
   "grade": "S1 (multiple independent outlets)",
   "track": "II(2)(c) corroboration — declaration-mode + convergence (context)",
   "custody_state": "LOCATOR-VERIFIED",
-  "sha256_transcript": "6337a8a5c23b4686bc8f487f51c72bf87b52f0ed4d1d4ad8b91e206e07cdb523",
+  "sha256_transcript": "bad82083d54cab7edc0c09e336bb7c42786260a2056559de5f934aea16a57f81",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "PENDING: requires open-egress capture.sh --promote (source hosts return 403 in this environment).",
-  "notes": "CNN/Slate/NPR/CNBC coverage establishing the convergence is reported openly (declaration-mode, Entry 16 sibling) and is not an artifact of one source's framing. Context/corroboration only; not a primary on any single contested fact."
+  "notes": "CNN/Slate/NPR/CNBC coverage establishing the convergence is reported openly (declaration-mode, Entry 16 sibling) and is not an artifact of one source's framing. Context/corroboration only; not a primary on any single contested fact.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: 6337a8a5c23b4686bc8f487f51c72bf87b52f0ed4d1d4ad8b91e206e07cdb523"
 }

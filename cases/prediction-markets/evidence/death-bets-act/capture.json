@@ -1,0 +1,14 @@
+{
+  "item_id": "death-bets-act",
+  "title": "The DEATH BETS Act, signed in the last days of December 2026",
+  "grade": "P1 (sponsor) + S1",
+  "track": "the packet's own test",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+    "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+  ],
+  "sha256_transcript": "8e188c1c29b8a1b64ae30b4823d6f2809b8a2fff3d0ca05c36e3618d8900a215",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

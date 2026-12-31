@@ -46,3 +46,9 @@ Sources (confirm verbatim at original-form capture):
 - CFTC, proposed rule 2026-05105 — https://www.cftc.gov/LawRegulation/FederalRegister/proposedrules/2026-05105.html
 - Federal Register, "Prediction Markets" (2026-05105) — https://www.federalregister.gov/documents/2026/03/16/2026-05105/prediction-markets
 - CNBC, "CFTC scraps proposed ban on sports contracts, says new rules coming" (Jan 29 2026) — https://www.cnbc.com/2026/01/29/cftc-scraps-proposed-ban-on-sports-contracts-says-new-rules-coming.html
+
+**Dated note, 2026-12-31.** Checked against the Federal Register (`cftc-rules`). **The reading in section B is withdrawn.**
+
+- The 2024 proposal was never in force, so nothing in force was "stood down". The rule of 2011 already barred contracts on war, terrorism and assassination, and it stayed.
+- The June 2026 proposal said that contracts on terrorism, assassination and war "are highly likely to be against the public interest". This item called the proposal "permissive" over those categories and did not report that sentence.
+- The final rule of 9 December 2026 says the same. A law signed at the end of December bans such contracts on registered markets (`death-bets-act`).

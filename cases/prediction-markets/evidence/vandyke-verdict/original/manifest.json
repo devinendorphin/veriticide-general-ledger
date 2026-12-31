@@ -1,0 +1,21 @@
+{
+  "item": "vandyke-verdict",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "abc-2026-12-18.html": {
+      "source_url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+      "description": "ABC News",
+      "http_status": 200,
+      "sha256": "913dc5596b572cc520b88c24cdbf858abfdd7fe570f0253e3069cc3c60c61416",
+      "bytes": 184729
+    },
+    "doj-2026-04-23.html": {
+      "source_url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+      "description": "Justice Department on the charges",
+      "http_status": 200,
+      "sha256": "61345bd90eaaf86c660b17521ffbe9fb56168cfc2ad733407a6595cc952b6337",
+      "bytes": 97853
+    }
+  }
+}

@@ -1,100 +1,63 @@
-# CASE FILE — PREDICTION MARKETS / THE REALITY-PRICING ENGINE
+# CASE FILE: PREDICTION MARKETS AND THE REGULATOR
 
-*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 20). The reality-pricing-layer knife.*
+*A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 20). Rechecked against the original records on 31 December 2026.*
 
-> **Numbering note (merge, 2026-11-18).** This packet was filed on 2026-06-29 on an unmerged branch
-> (`claude/innovation-mapping-575ewy`) as Pattern Registry **Entry 17**, Track F **TF-007**, Gap
-> Register **Priority 28**, with a planned **Cluster 11**. Main assigned those numbers to other
-> material first (Entry 17 / TF-007 / Priority 28 to the redistricting packet; Cluster 11 to the ICC
-> campaign). At merge they became **Entry 20 / TF-008 / Priority 36 / Cluster 12**. The narrative
-> files here are renumbered. The eight `evidence/*/transcript.md` files are **not**: they are
-> sha256-pinned, so their internal citations of "Entry 17", "TF-007" and "Priority 28" stand as
-> filed and are to be read as Entry 20, TF-008 and Priority 36.
+> **The charge this packet was built on is withdrawn.** It said that the federal regulator took down the protection against betting on war and assassination, after a soldier's bets on the raid in Venezuela showed the danger. The rules say otherwise. The packet also named, in advance, what would defeat it. That has now happened. One narrower question stays open.
 
-> The X bot-swarm case charges the corruption of the discernment commons **at the consensus layer**
-> (a habitat that manufactures the *appearance* of public opinion). This case charges the corruption
-> of the discernment commons **at the reality-pricing layer**: an architecture that converts belief
-> about the future into an institutionally-deferred-to price, then collapses the distinction between
-> a *forecast* outcome and a *caused* one — while the protective wall that would screen its
-> destruction-skewed contract menu is stood down by a conflicted regulator.
+## What happened
 
----
+- **Since 2011** a federal rule has barred registered markets from listing contracts on war, terrorism or assassination.
+- **January 2025.** Kalshi, a registered market, hired Donald Trump Jr. as an adviser. In **August 2025** his investment firm put money into its rival Polymarket and he joined its advisory board.
+- **Late 2025.** The New York Times later reported that two senior officials at the regulator (the Commodity Futures Trading Commission, CFTC) had questioned Polymarket's protections against fraud. One was put on leave and investigated. The other's job was cut. Polymarket got its approval.
+- **Late December 2025 to early January 2026.** A soldier bet about $33,000 on Polymarket's foreign platform on events tied to the raid that captured Nicolás Maduro, and made about $410,000.
+- **February 2026.** The CFTC withdrew a 2024 proposal that had never taken effect. The 2011 rule stayed.
+- **16 April 2026.** The CFTC's chairman, its only commissioner, was asked in Congress whether the President's family has a stake in how these markets are regulated. He called the question "a political exercise".
+- **June and December 2026.** The CFTC proposed, then adopted, a new rule. It replaces the flat bar with a review of each contract. It says that contracts on war, assassination and terrorism are "highly likely" to fail that review.
+- **18 December 2026.** A jury found the soldier guilty of wire fraud and not guilty on four other counts, including misuse of classified information.
+- **The last days of December 2026.** The President signed a law, passed without opposition, that bans contracts on war, assassination, terrorism, military operations and death on registered markets.
 
-## Why a separate packet
+## The question left open
 
-The operator's question — *what happens when the people who **price** reality and the people who
-**cause** reality begin to overlap?* — is a distinct Tier 4 harm with a distinct hardest joint. The
-DOGE/Rubio packets turn on **causation of death**; the bot-swarm packet turns on **attribution**;
-this one turns on the **forecast/cause collapse** (the self-sealing unfalsifiability that is the
-price engine's signature) and concedes a different beam: **intent**. It earns its own knife because
-the charge had to be built to **concede the deliberate-atrocity-for-profit reading and charge
-around it** — exactly the restraint the source material itself insisted on.
+**Were the regulator's own checks weakened in favor of companies in which the President's family has a stake, and was the public told?** One newspaper reported that staff who raised concerns were removed. The chairman did not answer Congress directly about the family's stake. The final rule does not mention it.
 
-| | This packet |
-|---|---|
-| Named respondents | **The reality-pricing architecture** (Kalshi / Polymarket et al., as INSTRUMENT) **+ the CFTC permissive-rulemaking posture** (Chairman Selig), with the **Trump-family vertical stack** (operator · competitor · regulator · outcome-lever) as the convergence that defeats the "neutral pricing" defense |
-| Tier | **4 — veriticide proper (reality-pricing layer)**; reaches *toward* Tier 5 (Mundicide) at the outcome channel — named, not charged at current depth |
-| Core act | **II(2)(c)+(d): reframe betting on war/assassination/elections as truth-seeking "event contracts"; defeat discernment via the forecast/cause collapse; stand down the protective wall after the grave-risk record** |
-| Instrument | **The reality-pricing engine** — a continuously-quoted, institutionally-deferred-to price system at scale (a genuine system, like the bot-swarm recommender — *not* a contested beam) |
-| Hardest joint | **Intent** (deliberate causation-for-payout) — **conceded and charged around** |
-| Protected interest | **The shared capacity to distinguish a forecast outcome from a manufactured/caused one** (Art. II(1), second limb), plus the populations subject to single-actor-causable bettable harms |
+**Tier: not assigned.** If records confirm the report, it would be a Tier 4 candidate, correction-environment form. Today it rests on one newspaper's investigation, which this packet has read only through others.
 
-## The single fact that makes this case sharper than it looks
+## Withdrawn
 
-**The protective wall is being stood down *after* the harm is already on the record.** A U.S. soldier
-won ~$410K on Polymarket betting on a military operation he helped plan
-(`vandyke-venezuela-insider-bet-2026`), and Kalshi had to fine and suspend candidates for trading
-their own races (`kalshi-candidate-enforcement-2026`) — and *then* the CFTC, under a single
-commissioner the President publicly praised, withdrew the proposed ban on political/sports contracts
-and moved to permissive rules over the very contract categories the statute flags (war, terrorism,
-assassination) (`cftc-withdraws-political-sports-ban-2026`, `trump-cftc-thrive-post-2026`). A
-permissive posture maintained *after* the grave-risk record is the Art. II(2)(d) act, performed by
-the network that prices reality while the executive branch produces it.
+- **That the protection over war and assassination contracts was "stood down".** The June proposal said that such contracts are "highly likely to be against the public interest". The packet quoted the proposal's list of categories and left that sentence out.
+- **That the family's roles came together within weeks in spring 2026.** They date from January, August and October 2025.
+- **That the soldier's case was the proven example of an insider betting on what he controls.** The jury did not find a misuse of classified information.
+- **That the price system "destroys" the difference between a forecast and a caused event.** That is an argument about markets. Nothing held shows that it has happened.
+- **Tier 4 as "met".**
 
-## The six cold extracts
+## Where it stands
+
+- The new law covers registered markets. It does not reach Polymarket's foreign platform, where the war bets were made. In late December, accounts there made well-timed bets before a United States strike on Cuba.
+- The final rule takes effect on 8 February 2027.
+- A Republican and Democratic senators have asked for an inquiry into the family's stakes. None was found to have begun.
+
+## The cold extracts
 
 | # | Extract | File |
 |---|---|---|
-| 00 | One-page charge theory | `00-charge-theory.md` |
+| 00 | Charge theory + Forum-Now | `00-charge-theory.md` |
 | 01 | Evidence matrix | `01-evidence-matrix.md` |
 | 02 | Graded source bundle | `02-source-bundle.md` |
 | 03 | Adversarial check | `03-adversarial-check.md` |
 | 04 | Falsification memo | `04-falsification-memo.md` |
 | 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Promise-vs-record timeline | `06-timeline.md` |
-| — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
+| 06 | Timeline | `06-timeline.md` |
+| — | Evidence and canonical index | `evidence/` · `evidence/custody-index.md` |
 
-## Charging register (Convention v0.2.1)
+## What this packet is
 
-This packet charges the **base offence — instrumental veriticide** (elements (a) instrument,
-(c) legibility, (d) mental element). It does **not** charge **specific intent** to cause wars or
-atrocities for payout — that reading is **conceded and not advanced** (the source's restraint; see
-`03-adversarial-check.md`, Defense 1, and `04-falsification-memo.md` §A). The charged, already-
-operating mechanisms are **perception-manufacture** and **free-riding on decisions already being
-made**.
-
-## Custody (LOCATOR-VERIFIED, like the DOGE/Rubio packets)
-
-This packet was built in a **Trusted/Custom-egress** environment: the agent proxy returns **403** on
-source hosts and **throttles** archive.org (**429**), so original-form bytes are not held. Sanctioned
-**web search** confirmed every anchor this session **except** the Fed-accuracy item (held
-PENDING-PRIMARY). All eight items are **LOCATOR-VERIFIED** (canonical URL + verbatim text + hashed
-transcript); an open-egress `capture.sh --promote` run promotes to HASHED-PENDING-BACKUP, and VERIFIED additionally needs an off-platform second custodian (see
-`evidence/CAPTURE-RUNBOOK.md`, allowlist included). See `05-custody-manifest.md`.
-
-## What this packet is, and is not
-
-Per the Standing Protocol §7 it asserts **step one** (a basis to demand preservation, disclosure,
-an enforced exclusion wall, and reporting) and **not step two** (a finding of guilt, which is for a
-tribunal). It does **not** allege that any operator or official intends to cause wars or atrocities
-for profit; it does **not** allege that any specific quoted price caused any election or military
-decision; and it does **not** allege that Donald Trump Jr. placed any trade (that point is a category
-error, not a refutation — see `03-adversarial-check.md`, Defense 3).
+**Step one:** a basis to ask for records. No finding of guilt.
 
 ---
 
-*v0.1 — built to be attacked. The good-faith case (prediction markets genuinely aggregate
-knowledge) is granted first and on the record (`fed-staff-forecast-accuracy`); the
-protected-activity wall (Reflexivity Clause / Art. V) is load-bearing, and the analyst's stake (an
-AI system charging an AI-adjacent oracle instrument, and charging the sitting executive) is declared
-in `04-falsification-memo.md` §F.*
+*v0.1, 2026-06-29. Filed on another branch as Entry 17 / TF-007 / Priority 28; renumbered Entry 20 / TF-008 / Priority 36 at merge on 2026-11-18. The first eight transcripts keep the old numbers.*
+
+*v0.2, 2026-12-31. Rechecked by the same analyst; this is not an independent review. Corrected:*
+
+- *The central charge failed when it was checked against the rules themselves, and the June proposal had been public for two weeks when the packet was written. Every error above favored the charge.*
+- *The Federal Reserve staff paper that the packet held as unconfirmed was found. It supports the markets' accuracy more strongly than the packet said.*

@@ -1,0 +1,21 @@
+{
+  "item": "death-bets-act",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "schiff-release-signed.html": {
+      "source_url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+      "description": "Release from the bill's sponsor",
+      "http_status": 200,
+      "sha256": "6b6ba591b68b6371bdc1260a9fbe55b78224ce69b1ca798bd3d6019be3fda1e1",
+      "bytes": 195350
+    },
+    "the-block-2026-12-30.html": {
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "description": "The Block",
+      "http_status": 200,
+      "sha256": "08a2c517d9c4e6d43dc40dc744cb7cedb293c3ea378c28ad9d16f7f01f2c9e20",
+      "bytes": 389614
+    }
+  }
+}

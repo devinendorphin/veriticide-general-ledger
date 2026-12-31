@@ -1,0 +1,15 @@
+{
+  "item_id": "family-stakes",
+  "title": "The Trump family's stakes, with the right dates",
+  "grade": "S1",
+  "track": "correction",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.bookmakersreview.com/industry/donald-trump-jr-exits-kalshi-amid-polymarket-investment/",
+    "https://frontofficesports.com/donald-trump-jr-kalshi-polymarket/",
+    "https://www.yahoo.com/news/politics/articles/republican-senator-wants-trump-jr-084715326.html"
+  ],
+  "sha256_transcript": "a0bc8471ee3b54deceaf5349eb942a87e1a2cfb68c50d3b49965da99c91b3000",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

@@ -40,3 +40,5 @@ Sources (confirm verbatim at original-form capture):
 - NBC News, "Trump pledges to protect the crypto industry and ensure prediction markets 'thrive'" — https://www.nbcnews.com/business/markets/trump-crypto-prediction-markets-thrive-rcna347014
 - CNBC, "Prediction markets regulation proposal by CFTC eyed by White House" (May 27 2026) — https://www.cnbc.com/2026/05/27/prediction-markets-white-house-cftc-kalshi-polmarket-gensler.html
 - CoinDesk, "White House reviews CFTC prediction-market rule as Trump backs federal control" (May 28 2026) — https://www.coindesk.com/policy/2026/05/28/white-house-reviews-cftc-prediction-market-rule-as-trump-backs-federal-control
+
+**Dated note, 2026-12-31.** The quotes are confirmed by NBC News. The President posted them on 26 May 2026, two days after The New York Times reported on the regulator's treatment of its own staff (`regulator-staff`). At the end of December 2026 the President signed the ban on war and assassination contracts (`death-bets-act`).

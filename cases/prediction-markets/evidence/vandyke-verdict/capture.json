@@ -1,0 +1,14 @@
+{
+  "item_id": "vandyke-verdict",
+  "title": "United States v. Van Dyke: the verdict of 18 December 2026",
+  "grade": "S1 + P1",
+  "track": "correction",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+    "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets"
+  ],
+  "sha256_transcript": "0d6f36d1a9a1ca17c83a3e133044714abaaef95bd306b962ccb1544adc696839",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

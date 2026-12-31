@@ -36,3 +36,5 @@ Sources (confirm verbatim at original-form capture):
 - The Block, "Donald Trump Jr. invests in Polymarket and joins advisory board" — https://www.theblock.co/post/368292/donald-trump-jr-invests-in-polymarket-and-joins-advisory-board
 - Crypto Briefing, "Kalshi grants Donald Trump Jr. equity stake, sets up potential windfall ahead of IPO" — https://cryptobriefing.com/kalshi-trump-jr-equity-stake-ipo/
 - AOL/Benzinga, "Kalshi granted Donald Trump Jr. $300K in shares for senior adviser role: report" — https://www.aol.com/articles/kalshi-granted-donald-trump-jr-171756771.html
+
+**Dated note, 2026-12-31.** **The dates were wrong.** The Kalshi role began on 13 January 2025, not 2026. The Polymarket role began in August 2025, not May 2026. The Kalshi role ended in November 2026. See `family-stakes`.

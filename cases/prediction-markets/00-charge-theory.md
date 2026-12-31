@@ -1,125 +1,56 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: PREDICTION MARKETS AND THE REGULATOR
 
-*One page. The reality-pricing case, in a breath, then the elements walk.*
+## The charge as filed, and why it is withdrawn
 
----
+The packet had four steps. Each was checked.
 
-## The charge, in one sentence
-
-**The prediction-market architecture — a reality-pricing engine that converts belief about future
-events into an institutionally-deferred-to price — is operated and regulated so as to collapse the
-distinction between a *forecast* outcome and a *caused* one, and to keep open a destruction-skewed,
-single-actor-causable contract menu (war, assassination, regime change) by standing down the
-protective wall after the outcome-channel harm is already on the record — thereby corrupting the
-shared capacity to distinguish what the world *is* from what an interested party *priced and then
-delivered*.**
-
-This is **instrumental veriticide at the reality-pricing layer**: the Article II(2)(d) act —
-rendering the harm undiscernible — performed not by a false statement but by an **architecture, a
-self-sealing resolution rule, and a permissive regulatory posture**, by a network in which the
-entity that prices reality and the entity that produces reality are merging.
-
-## The spine (order of proof)
-
-> Grant the virtue · prove the engine · prove the two channels · prove the bettability asymmetry ·
-> prove the forecast/cause collapse · prove the foreseeable harm on the record · prove the wall stood
-> down after that record · prove the convergence · preserve the chain.
-
-## What this case charges — and the joint it deliberately sidesteps
-
-The hardest joint here is **intent**: did anyone *deliberately* cause a war or atrocity to win a bet?
-At current market depth that reading **overshoots**, and advancing it would hand the comfortable
-reader permission to file the whole structure under paranoia. So this case **does not charge
-deliberate-atrocity-for-profit.** It charges the **two affordable, already-operating mechanisms**:
-
-1. **The perception channel** — moving the *displayed number* (cheap in thin markets) and letting
-   institutional deference convert it into reality's official record ("the market knows" replaces
-   "I checked").
-2. **The outcome channel** — the insider who already holds the lever, for whom the marginal cost of
-   betting on his own decision is ~zero and depth is irrelevant because the public pays for the
-   outcome (`vandyke-venezuela-insider-bet-2026`).
-
-This mirrors the bot-swarm packet's concession of **attribution** and the Rubio packet's concession
-of general causation: the Tier 4 harm (defeat of the forecast/cause distinction) is cognizable *in
-itself* without proving anyone intended an atrocity.
-
-## The good-faith case, granted first (or the analysis is just disqualification reversed)
-
-Prediction markets genuinely aggregate dispersed knowledge and on some questions match or beat
-survey/expert forecasts (`fed-staff-forecast-accuracy`, held PENDING-PRIMARY). The price is **not**
-meaningless. The thesis is that **the virtue and the vulnerability are one organ**: the price is
-valuable *because* people believe it, which is exactly what turns moving the price into moving the
-record. Refusing to grant the virtue would itself be the disqualification-of-dissent move pointed the
-other way (Reflexivity Clause / Art. V).
-
-## The protected interest (Art. II(1), second limb)
-
-The **discernment commons at the reality-pricing layer** — society's shared capacity to recognize
-what is true or about-to-be-true, as distinct from what an interested party priced and then
-delivered. The **forecast/cause collapse** is the defining Tier 4 injury (Entry 20): the market is
-always right in retrospect because it resolves to whatever happened, dissolving the category one
-would need to tell manufacture from forecast. At the outcome channel the protected interest extends
-to the **populations subject to single-actor-causable bettable harms** (the Venezuela operation as
-the documented instance).
-
-## The act (Art. II(2)(c)+(d)) — reframe + collapse + foreclosure
-
-| # | The act | Item |
+| Step | Result | Why |
 |---|---|---|
-| 1 | The benefit/care reframe: betting on war/assassination/elections recast as "event contracts," "information aggregation," financial innovation that must "thrive" | `trump-cftc-thrive-post-2026`, `truth-predict-competitor-2026` |
-| 2 | The outcome channel, documented: an insider with the lever wins ~$410K on the operation he helped plan | `vandyke-venezuela-insider-bet-2026` |
-| 3 | Foreseeability on the record: operators already had to enforce against candidates betting their own races | `kalshi-candidate-enforcement-2026` |
-| 4 | **The foreclosure** — the protective wall stood down: the proposed ban on political/sports contracts withdrawn; permissive rules drafted over war/assassination-flagged categories, by a sole commissioner, **after** Steps 2–3 | `cftc-withdraws-political-sports-ban-2026` |
-| 5 | **The convergence** — operator (Don Jr., both platforms), competitor (Truth Predict), regulator (praised by the President), outcome-lever (the executive that causes the priced events) merging in one network | `trumpjr-dual-platform-roles-2026`, `trump-cftc-thrive-post-2026`, `prediction-market-conflict-coverage-2026` |
+| The regulator took down the protection over war and assassination contracts | **FAILS** | The 2024 proposal was never in force. The 2011 bar stayed. The new rule leans strongly against these contracts, and a new law bans them on registered markets |
+| It did so after the harm was known | **FAILS** | The soldier's bets were on a foreign platform that no version of these rules covered |
+| The family that prices events and the government that causes them merged within weeks | **FAILS as dated** | The roles began in January, August and October 2025. The stakes are real |
+| The public lost the ability to tell a forecast from a caused event | **NOT SHOWN** | An argument, with no measured effect. The soldier's bets were noticed within days, charged within four months and tried within the year |
 
-Step 4 is the apex: a permissive posture toward war- and assassination-adjacent contracts maintained
-*after* the grave-risk record is what converts an ordinary financial-innovation story into the
-II(2)(d) act with the II(3)(d) mental element.
+**What is true in it.** The final rule does loosen the form. A flat bar became a review of each contract. One factor in that review favors allowing a contract if banning it would send bettors abroad. Critics raised this, and the rule records their objections. An open change with a stated reason is a policy choice. It is not the hiding of a harm.
 
-## The instrument (Art. II(3)(a)) — *a genuine system (like the bot-swarm recommender)*
+## The question left open
 
-The instrument is the **reality-pricing engine itself**: a continuously-quoted price that
-institutions and publics consult as the authoritative reading of the world — a fluent justificatory
-system operating at a scale and speed beyond unaided human agency, plus the permissive regulatory
-rule that keeps the destruction-skewed menu open. The contested beam here is **not** the instrument;
-it is **intent** (conceded).
+**Protected interest:** a regulator whose staff can object, and whose reasons the public can see. **Respondent, if the report is confirmed:** the leadership of the CFTC, for 2025. No individual is charged.
 
-## The elements (Art. II(3), base offence under v0.2.1)
+| # | Fact | Strength |
+|---|---|---|
+| 1 | The President's son advised both leading companies in 2025 and 2026, and his firm invested in one | Undisputed |
+| 2 | Officials who questioned Polymarket's protections were put on leave, investigated or had their jobs cut. None was told why | One newspaper, from current and former staff |
+| 3 | The CFTC lost about a quarter of its staff, and has one commissioner in five seats | Undisputed |
+| 4 | Asked in Congress about the family's stake, the chairman called it a hypothetical and a "political exercise" | On the record |
+| 5 | The final rule runs to well over a hundred pages of reasons and does not mention the stake | A text search |
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong).** The reality-pricing engine — a deferred-to price system at scale + the permissive rule. |
-| (b) **Conscription** | **Not advanced here.** (Where AI/LLM oracles feed the price, conscription could arise; logged as a forward question, not charged — see `04-falsification-memo.md` §F.) |
-| (c) **Legibility** | **Met.** The outcome-channel harm (`vandyke…`) and the operators' own enforcement (`kalshi…`) were on the record before the permissive rule. |
-| (d) **Mental element** | **Met (constructive).** The permissive posture was adopted/maintained *after* the grave-risk record; the executive endorsed it by name; intent to suppress is not required (engineered/accepted foreseeable consequence suffices). |
+## How intent is read here
 
-## Tier placement
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."*
 
-- **Tier 4 — Veriticide proper.** The forecast/cause collapse: a manufactured outcome and a forecast
-  outcome become indistinguishable in the record. The perception channel sits squarely here.
-- **Toward Tier 5 (Mundicide) — named, not charged.** The outcome channel + the bettability
-  asymmetry put a standing bounty on the bettable-and-broken slice of the future; the reach toward
-  war/peace is named as a gradient, **not** charged at current depth (the intent concession).
+| Intended or known? | What points to it | What points away | Reading |
+|---|---|---|---|
+| **The CFTC's leaders knew of the family's stakes** | They were public. The chairman said that he knew | — | **Shown** |
+| **Staff were removed because they objected** | The reported order of events; no reason given to them | The agency was shrinking everywhere. No record of the reasons is held | **Plausible, not shown** |
+| **The aim was to help the family** | The companies helped, by the report, had ties to it | No instruction is reported. The White House says that there are no conflicts. The family's gain is indirect | **Open** |
+| **The President meant to allow betting on war** | — | He signed the ban | **Contradicted** |
 
-## Named respondents
+**The strongest innocent reading.** A shrinking agency under new leaders changed its priorities, as the voters' choice of President allows. It favored a new industry openly. Staff who disagreed lost influence. Its own rule then came down against the worst contracts, prosecutors charged the soldier, and Congress and the President finished the job. **What that leaves unexplained:** why the officials who asked about fraud were investigated, and why nobody will say.
 
-The **architecture** (Kalshi / Polymarket et al.) as INSTRUMENT; the **CFTC permissive-rulemaking
-posture** (Chairman **Michael Selig**, acting as sole commissioner) as the foreclosure node; and the
-**Trump-family vertical stack** as the convergence (Donald Trump Jr. — operator; Trump Media /
-Truth Predict — competitor; the President's endorsement — authorization; the executive branch — the
-outcome-lever). The case charges the **structure**, not any individual's trade ticket.
+## Elements (Art. II(3)), for the open question
 
-## What this charge theory does NOT establish
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | No | A personnel decision, as reported |
+| (b) Conscription | No | — |
+| (c) Legibility | Partly | A senator asked for the reasons in June 2026. No reply was found |
+| (d) Mental element | Rated above | Not shown |
 
-- That any operator or official **intends** to cause wars/atrocities for payout (conceded; not charged).
-- That any specific quoted **price caused** any election result or military decision.
-- That **Donald Trump Jr. placed any trade** (a category error; the conflict is the merging of pricer
-  and producer, not one man's ticket — `03-adversarial-check.md`, Defense 3).
-- That honest financial innovation or good-faith forecasting is wrongful — the good-faith case is
-  **granted** (`fed-staff-forecast-accuracy`); the protected-activity wall (Art. V) is load-bearing.
+The elements are not met. That is why no tier is assigned.
 
----
+## Forum now
 
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 20 (The Reality-Pricing Engine —
-Prediction Markets as Veriticide Infrastructure) and Gap Register Priority 36. This page is the cold
-extract; the ledger is the source of record.*
+- **OPEN:** requests in the Senate for an inquiry; the court cases over who may regulate these markets.
+- **AVAILABLE:** the CFTC's inspector general; the committees that oversee it.
+- **NOT ASSERTED:** any crime or breach of ethics rules by anyone named.
