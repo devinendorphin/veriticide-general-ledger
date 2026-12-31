@@ -17,7 +17,7 @@
 
 ## The charge
 
-**X kept the look and the word of its old identity check after greatly weakening what they proved about an account. Its own risk report saw that people would be misled. The European Commission also found that X shut out researchers who qualified, including four whose cases it examined one by one.** This took away tools that people used to judge who is speaking to them.
+**X kept the look and the word of its old identity check after greatly weakening what they proved about an account. Its own risk report said that some users "may mistakenly interpret" the mark. The European Commission also found that X shut out researchers who qualified, including four whose cases it examined one by one.** This took away tools that people used to judge who is speaking to them.
 
 **Tier 4 (Veriticide proper), correction-environment form, for the European Union since 28 August 2023.** The basis is a regulator's decision that is under appeal. If the court annuls it, this case must be looked at again.
 
@@ -73,3 +73,5 @@
 - *Corrected against X: its risk report is dated August 2023. The case had called it undated. A June item said that the free tier allowed 1,500 reads a month, when it allowed no reading at all.*
 - *X's grounds of appeal are now set out from the official notice.*
 - *Seven items written for the withdrawn "bots defeated" charge are now marked at the top as withdrawn readings.*
+
+*v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** the summary said that X's risk report saw that people "would be misled". The report said that users "may mistakenly interpret" the mark. The four applicants are examples chosen by the Commission, and they do not show how often good applications were refused*

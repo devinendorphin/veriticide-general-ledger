@@ -51,14 +51,16 @@ A goal to cut by about half by 2030, a rise of more than half by 2025, and no ex
 | Question | Google | Microsoft | Anthropic | OpenAI |
 |---|---|---|---|---|
 | Publishes total yearly emissions | Yes | Yes | **None found** | **None found** |
-| Has a dated climate goal | Yes | Yes | **None found** | Not checked |
-| New gas power | Possible. No contract, it says | Yes, a 20-year contract | **Yes.** $3.4 billion for 1.7 gigawatts of gas generators, reported in November 2026. It says "Much of that new power is natural gas" | Not checked |
-| What it has promised to publish | Yearly reports | Yearly reports | Emissions for each new site, checked by an outside party, as a reviewer describes its page. None had appeared by 21 November 2026 | Not checked |
-| Public promise on data-center costs | It says it covers all the costs of the power it uses | Not checked | Yes, to cover price increases from its own data centers. For capacity it leases, it is "exploring further ways" | Not checked |
+| Has a dated climate goal | Yes | Yes | **None found** | **None found** |
+| New gas power | Possible. No contract, it says | Yes, a 20-year contract | **Yes.** $3.4 billion for 1.7 gigawatts of gas generators, reported in November 2026. It says "Much of that new power is natural gas" | **Yes, at sites that others build for it.** Gas turbines supply part of the power at its site in Abilene, Texas, as reported |
+| What it has promised to publish | Yearly reports | Yearly reports | Emissions for each new site, checked by an outside party, as a reviewer describes its page. None had appeared by 21 November 2026 | Nothing found on yearly totals. In December 2026 it published electricity, water and carbon figures per question asked. **Anthropic has published nothing like that, as far as was found** |
+| Public promise on data-center costs | It says it covers all the costs of the power it uses | Not checked | Yes, to cover price increases from its own data centers. For capacity it leases, it is "exploring further ways" | Yes. In January 2026 it promised "paying our own way on energy" at its Stargate sites |
 
 **On disclosure, Anthropic is behind the two respondents.** One analysis compared it with 14 other companies in AI supply. All of them except Anthropic and SpaceX report their direct emissions. Its share prospectus, a reviewer says, has no emissions figure of any kind. A company that publishes nothing cannot be charged with missing its number. That is a reason to ask it for one.
 
-California law set a first deadline of 10 November 2026 for large companies to report direct and electricity emissions. Whether Anthropic or OpenAI filed was not established.
+California law set a first deadline of 10 November 2026 for large companies to report direct and electricity emissions. A news report of 9 December 2026 says that OpenAI did file its figures for 2025, that they are not public, and that it would not give them when asked. It says that Anthropic left the same questions unanswered. Whether Anthropic filed was not established.
+
+**The OpenAI column was filled in on 31 December 2026,** after an outside reader pointed out that "Not checked" made the table look like a ranking. The two companies got the same kind of search, which was a short one. Sources, read and not stored: Keystone-SDA in [blue News, 9 December 2026](https://www.bluewin.ch/en/news/ai-giants-keep-investors-in-the-dark-about-co2-emissions-li.3704495); [Bloomberg in Fortune, 12 August 2026](https://fortune.com/2026/08/12/ai-giants-are-quiet-on-climate-in-sign-of-post-esg-wall-street/); [Watershed, 9 December 2026](https://watershed.com/blog/openai-emissions); and, from search results only, OpenAI's Stargate Community page and Epoch AI on Abilene.
 
 ## Open
 

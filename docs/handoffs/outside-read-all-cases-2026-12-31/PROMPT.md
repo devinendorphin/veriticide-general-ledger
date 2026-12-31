@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 

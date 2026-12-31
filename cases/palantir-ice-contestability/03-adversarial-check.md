@@ -8,7 +8,7 @@
 
 ## Defense 2 (ICE): "We said 'ICE holdings'. Palantir is not ICE."
 
-**The words allow it, and that is the problem.** The government later told the same court that it had "always treated" the order as covering its contractors, and pointed to the February chat as proof. If contractors were always covered, a full account in April would have included them.
+**The words allow it, and that is the problem.** The government later told the same court that it had "always treated" the order as covering its contractors, and pointed to the February chat as proof. An order can cover contractors without making every copy they hold an "ICE holding", so the April words may be literally true. They still left out a place the file had gone. What would settle it is one list, by holder, of every transfer and deletion, set beside the order and each sworn statement.
 
 ## Defense 3 (DHS): "The list is about AI. The AI in ELITE reads addresses out of documents. That is what the entry says."
 

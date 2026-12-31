@@ -10,8 +10,9 @@
     "https://www.foreign.senate.gov/download/sfrc-global-health-roundtable-transcript",
     "https://www.presidency.ucsb.edu/documents/remarks-signing-executive-order-implementing-the-presidents-department-government"
   ],
-  "sha256_transcript": "f9b25089acf53696d1325ee3f5391161b496ba1ec7e30ffd9d656f63095cb08b",
+  "sha256_transcript": "0602974a4fbac76627d5560b252c1f9c32e555a7851bf5a733fbb0e42c67a8ec",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "verified_at": "2026-12-31",
-  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes, upload the hearings and mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-outside-read.md); (3) content: 21 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes, upload the hearings and mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching hashes (../custody-receipt-drive-2026-12-31-outside-read.md); (3) content: 21 quoted passage(s) matched by machine in the named file(s). Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
+  "transcript_corrected": "2026-12-31: the answer Enrich gave to the 11 February email, the 26 February cancellations and the January staff cuts were added after an outside read. The originals did not change. Previous transcript hash: f9b25089acf53696d1325ee3f5391161b496ba1ec7e30ffd9d656f63095cb08b"
 }

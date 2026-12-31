@@ -13,7 +13,7 @@
 
 ## What has already failed
 
-The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files was a victim's or an official's. The claim is withdrawn.
+The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files (one read in a similar copy) was a victim's or an official's. The claim is withdrawn.
 
 **What could bring it back:** a court or the Inspector General finding that names were hidden to spare powerful people embarrassment, which the law forbids.
 

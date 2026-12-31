@@ -23,8 +23,13 @@ Review of what was about to be cancelled:
 - 11 February 2025, email from Jeremy Lewin, whom Enrich calls "a DOGE staff member", p. 13: "This is delaying the timely processing of these termination notices and is unacceptable."
 - the same email, p. 13: "bureaus should not be conducting their own policy and program reviews before acting on these termination instructions."
 - Enrich's account of the review, p. 13: "GH was flagging awards that were slated for termination that had been approved to implement lifesaving activities under the LHA waiver"
+- Enrich's answer to that email, p. 13: "I said that I would stop, if told to. Lewin never responded."
 - later lists of awards to cancel, p. 13: "did not include the caveat for AOs to check to see if any of the waivers applied before terminating the awards"
 - an award already approved as lifesaving, p. 13: "at least one GH award was terminated that had already been approved under the LHA waiver"
+
+- 26 February 2025, p. 13: "all – or nearly all – remaining GH awards needed to implement the LHA waiver were terminated without advanced notice."
+- the same day, p. 9: "all, or nearly all, of our awards for global health assistance were terminated."
+- staff cuts before the February warnings, p. 14: "the abrupt loss of 374 ISCs on January 25, 2025"
 
 Approvals:
 

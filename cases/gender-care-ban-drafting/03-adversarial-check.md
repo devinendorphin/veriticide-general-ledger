@@ -26,7 +26,7 @@
 
 The matching text, the sponsor's answer to the committee, the sworn drafting and witness preparation, the State's answer to the judge, the papers never produced, and the 2025 statements.
 
-**Weakest joint:** what was already public. The federal government's "several public statements" have not been found, and neither has the public hearing a week before the recorded meeting. If the drafters or the earlier text were named there, or in print before then, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point: if it is the sponsor's voice, he claimed the text as his own.
+**Weakest joint:** what was already public. The federal government's "several public statements" have not been found, and neither has the public hearing a week before the recorded meeting. If the drafters or the earlier text were named there, or in print before then, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point. Whose voice it is has not been settled, and nothing here rests on it.
 
 ## Symmetry
 

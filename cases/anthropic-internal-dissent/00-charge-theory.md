@@ -21,7 +21,7 @@ So the clearest question is about the third row. Either there is a record that t
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "No answer came" (v0.3) | **WITHDRAWN** | Sharma swears to not recalling a response, and to not knowing what was done. That is a limit on their knowledge |
+| "No answer came" (v0.3) | **WITHDRAWN** | Sharma swears to not recalling a response. On the October 2025 memo, Sharma swears to not knowing what was done, which is a limit on their knowledge. On the concerns after the May launch, Sharma swears that "[A]ction was not taken", which is a statement of fact by one witness |
 | "The concerns show the promise was broken" | **REMOVED** | The first came before the promise. The merits are the sibling packet's question |
 | "It never told the public anything about internal reports" | **NARROWED** | METR published one statement, on one kind of risk |
 | "Sharma was retaliated against" | **NOT CHARGED** | Sharma is "not certain". A promotion in 2025 is some evidence against it. It came before the October memo, so it says nothing about what followed the memo |

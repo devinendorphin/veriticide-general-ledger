@@ -5,7 +5,7 @@
 **Three records, each with its own speaker.**
 
 1. **The coalition.** Its committee held a draft that called the contrarian theories unconvincing, and dropped that section.
-2. **The 1998 team.** It drafted a plan whose measure of victory was public recognition of uncertainty. The plan reports that the message had been tested, and that it moved people against the Kyoto treaty.
+2. **The 1998 team.** It drafted a plan whose measure of victory was public recognition of uncertainty. The plan reports a survey in which 58% of those told of the doubt "said they were more likely" to oppose the Kyoto treaty.
 3. **Mobil and ExxonMobil.** They paid for newspaper columns, most of which expressed doubt where they took a position. Their own scientists' papers, and Exxon's before them, mostly acknowledged human-caused warming.
 
 One person links the first and second. Mobil had a person in the first, and Exxon in the second. That is a reason to ask for the records of all three. It does not make them one act.
@@ -33,7 +33,7 @@ One person links the first and second. Mobil had a person in the first, and Exxo
 | 1 | — | The 1989 API briefing to chief executives. It stated a consensus that the atmosphere is changing, and gave "uncertainty" as the message for policymakers | Yosie, reading it on FRONTLINE [S1] |
 | 2 | Coalition | Dropping the section that rebutted the contrarian theories, January 1996 | Minutes, quoted in one report and described in another [S1] |
 | 3 | 1998 team | Defining victory as recognized "uncertainties" | Plan, page 1 [P1] |
-| 4 | 1998 team | Resting the choice of message on a survey of what turned people against the treaty | Plan, page 2 [P1] |
+| 4 | 1998 team | Resting the choice of message on a survey of what people said would make them oppose the treaty | Plan, page 2 [P1] |
 | 5 | 1998 team | Proposing scientists who "do not have a long history of visibility" | Plan, page 4 [P1] |
 | 6 | 1998 team | Making those who promote Kyoto "appear to be out of touch with reality" | Plan, page 1 [P1] |
 | 7 | Mobil, ExxonMobil | Paid columns, 28 of 39 expressing doubt, 1989 to 2004 | Supran & Oreskes 2020 [S1] |
@@ -52,7 +52,7 @@ The rule here is Endorphin's: "Intent can be inferred through one's actions. Cro
 | To print doubt that the company's own scientists did not share (ExxonMobil, 1999 to 2004) | The same company's papers and statements, in the same years | Different departments. The executive may not have read the papers | **Moderate. Who knew what is not shown** |
 | To damage the public's ability to recognize the danger | It would follow if the plan worked | The plan is reported as never carried out | **Not shown** |
 
-**What makes the second "strong" rating sound.** The plan gives its reason for changing the argument. Opposing the treaty on economic grounds was not working, and the survey showed what did. That is a choice by effect, in the authors' own words. It does not show that they thought the message false. The same page says that most "true climate scientists" believe the science does not support the treaty.
+**What makes the second "strong" rating sound.** The plan gives its reason for changing the argument. Opposing the treaty on economic grounds was not working, and the survey reported what people said would change their minds. That is a choice by effect, in the authors' own words. It does not show that they thought the message false. The same page says that most "true climate scientists" believe the science does not support the treaty.
 
 ## Authorization chain
 

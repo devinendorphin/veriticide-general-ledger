@@ -2,14 +2,14 @@
 
 ## The charge
 
-**A government may argue that a court has no authority over its people. Punishing the judge for the ruling, and the witness for speaking, is a different act.** Rubio had the argument and made it. Rubio also used a second tool: frozen accounts, blocked travel and a ban on doing business, applied to people one by one, with the ruling or the speech given as the reason.
+**A government may argue that a court has no authority over its people. Punishing the judge for the ruling is a different act.** Rubio had the argument and made it. Rubio also used a second tool: frozen accounts, blocked travel and a ban on doing business, applied to people one by one, with the ruling, or for Albanese the recommendation and the letters, given as the reason.
 
 ## Three acts
 
 | # | Act | In the government's own words |
 |---|---|---|
 | 1 | **Penalty for ruling.** Eight of nine judges were sanctioned with a named ruling or vote as the ground | "Prost is being designated **for ruling** to authorize the ICC’s investigation"; two others "including **voting with the majority**" |
-| 2 | **Penalty for speaking to the Court.** Albanese, and three Palestinian human-rights groups | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit". **The groups' ground is an inference.** The Department did not name the act |
+| 2 | **Penalty for recommendations and letters.** Albanese. *Three Palestinian human-rights groups are an open question, and are not charged* | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit". **The Department did not name what the groups did.** That it was their filings is a hypothesis |
 | 3 | **Disabling the Court** | "cutting off their resources and **crippling its ability to operate**"; "Either the ICC will end its threats, or we will **end the ICC**" |
 
 The first act is the strongest. The ground is stated, it is a judicial act, and the statements name no other act by those eight judges.
@@ -23,7 +23,7 @@ Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's 
 | mean to stop the Court from working as it does now? | **Stated.** "crippling its ability to operate"; "dismantle the ICC, brick by brick" |
 | mean the judges to pay a price for their rulings? | **Stated, for eight of them.** The 2024 letter promised it before there was a ruling: sanctions on "you and your institution" if warrants came |
 | mean to deter the next ruling? | **Very strong.** An appeals judge who sided with the government described the purpose that way: the sanctions "seek to deter the criminal prosecution" of the two Israeli leaders. "You have been warned" says the same |
-| mean to punish people for giving the Court information and argument? | **Strong for Albanese:** the recommendations are the ground, and the government has called it expression. **Reasonable inference for the groups:** "punish", with no act named, and two written filings on record. The designation records would settle it |
+| mean to punish people for giving the Court information and argument? | **Strong for Albanese:** the recommendations are the ground, and the government has called it expression. **Not settled for the groups:** "punish", with no act named, and two written filings on record. A filing is one possible reason among others. The designation records would settle it |
 | know that other victims' cases would be caught? | **Substantial.** The Court's docket is public. The Associated Press had reported effects on the Sudan work in May 2025. The government wrote a licence for the Court's detainees |
 | intend harm to those victims? | **Not shown, and not charged** |
 | act to protect Americans, as the October 2026 statement says? | **In part.** Three judges were sanctioned over an investigation of U.S. personnel. Five judges and both deputy prosecutors were sanctioned over Israel, and so were the three groups. The October statement does not mention Israel. The President's order does, openly |

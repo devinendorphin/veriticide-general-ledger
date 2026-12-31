@@ -24,7 +24,7 @@ But the government's winning argument was that this was speech *abroad*. It did 
 
 ## Defense 5: "The groups were not neutral witnesses."
 
-**Correct.** They asked for the arrest of named Israeli leaders, and they said in public that Israel was committing genocide. They are advocates. Bringing accusations and evidence to a court is what advocates do, and the court decides. If they had done something else, such as pass on false evidence, the State Department could have said so. It named no act.
+**Correct.** They asked for the arrest of named Israeli leaders, and they said in public that Israel was committing genocide. They are advocates. Bringing accusations and evidence to a court is what advocates do, and the court decides. The State Department named no act, and that leaves the reason unknown. It does not show that the filings were the reason. **The claim that it was is withdrawn from the charge and kept as a question.**
 
 ## Defense 6: "The Court is corrupt. Its own Prosecutor was removed."
 
@@ -32,7 +32,7 @@ But the government's winning argument was that this was speech *abroad*. It did 
 
 ## Defense 7: "Nothing has been crippled. This is leverage."
 
-**On effect, that is right so far.** The licences keep the Court running until 7 April 2027, and the member states have agreed to talk. No case is known to have stopped because of the October step. For the individuals there is no such grace period. They have been sanctioned since 2025.
+**On effect, that is right so far.** The licences keep the Court running until 7 April 2027, and the member states have agreed to talk. No case is known to have stopped because of the October step. For the individuals there is no such grace period. Most were sanctioned in 2025, and the Court's President and a trial lawyer in August 2026.
 
 On aim, it does not help. The statement says what will happen if the Court does not change: "we will end the ICC."
 

@@ -8,10 +8,11 @@
   "source_url": [
     "https://drive.google.com/file/d/1AI7pCaa_s6cb_jRBHVonGa50OjUyBqkQ/view?usp=drive_link"
   ],
-  "sha256_transcript": "3f108a677412c62824223682fe893c60a57daee46f37ad3b16471733843d4c7b",
+  "sha256_transcript": "cdb522e33e9d9230d6bd473384fd08d64558296f86b147934d3c38969f76ae02",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
   "transcript_extended": "2026-12-30: passages added on a full reread; each matched against the original already hashed here. The originals did not change.",
   "verified_at": "2026-12-30",
   "verified_basis": "2026-12-30, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these four sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-30-v0.3.md); (3) content: 12 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP.",
-  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the passage on who had answered its notices was added. The originals did not change. Previous transcript hash: e79a88174a88884411893e8b2469f3e050a1eae7b4b9684e701fda862e1a45e9"
+  "transcript_corrected_round7": "2026-12-31, after outside-read round 7: the passage on who had answered its notices was added. The originals did not change. Previous transcript hash: e79a88174a88884411893e8b2469f3e050a1eae7b4b9684e701fda862e1a45e9",
+  "transcript_corrected": "2026-12-31: Counts and the title field of the file added after the Round 8 outside read The originals did not change. Previous transcript hash: 3f108a677412c62824223682fe893c60a57daee46f37ad3b16471733843d4c7b"
 }

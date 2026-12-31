@@ -15,7 +15,9 @@
 
 ## The charge
 
-**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What those two statements rested on is owed.**
+**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What each of those two statements rested on is owed.**
+
+**These are two separate histories.** The figure on care was restated in writing as capacity. The statement on deaths was never changed in writing, and the deputy secretary stood by it in July. The deputy did not repeat the figure on care.
 
 **Tier 4 (Veriticide), correction-environment form:** an assurance stood where a count should have been, while people could still have been reached.
 
@@ -43,3 +45,5 @@ Not charged: that Rubio caused any death, that Rubio knew the statements were fa
 *v0.1, 2026-06. Charged an escalating denial.*
 
 *v0.2, 2026-12-31. Rebuilt around delivery and capacity. v0.1 was wrong on these points: "That is a lie" was said on 21 May, not a week later; "That's fake" was said in the Senate on 20 May; the argument that followed it was left out; the June letter was answered; two of the deaths cited were not reported until after 21 May; and the quotation "because of USAID cuts" added a word. An outside reader found all but the last (`docs/external-review-2026-12-31-all-cases-round-1.md`).*
+
+*v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** the packet said that an assurance was softened in writing and then "endorsed unchanged". It joined two histories. The written softening was about care, and the July endorsement was about deaths. The rating for a purpose of keeping deaths from view falls from credible to weak*

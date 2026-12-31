@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 
@@ -179,17 +181,21 @@ PEPFAR is the U.S. program that pays for HIV treatment abroad. USAID was the age
 - **January–February 2025.** Foreign aid was frozen. Secretary Rubio then issued waivers meant to keep lifesaving aid going.
 - **6–8 February.** Nicholas Enrich, USAID's acting head of global health, wrote to the agency's leaders that cutting staff to such levels was "tantamount to condemning lives". Two days later Enrich asked them to stop cancelling awards and turn payments back on, or the cost in "lives lost" would grow.
 - **10 February.** They were told that the work could not go on because DOGE had turned off USAID's payment system, by Enrich's account.
-- **11 February.** Enrich's bureau was checking lists of awards about to be cancelled, and flagging lifesaving ones. A DOGE staff member wrote that this was "unacceptable" and that bureaus "should not be conducting their own policy and program reviews before acting on these termination instructions." Later lists dropped the instruction to check for waivers.
+- **11 February.** Enrich's bureau was checking lists of awards about to be cancelled, and flagging lifesaving ones. A DOGE staff member wrote that this was "unacceptable" and that bureaus "should not be conducting their own policy and program reviews before acting on these termination instructions." Enrich explained that the flagged awards had been approved as lifesaving, and offered to stop if told to. "Lewin never responded." **Later lists dropped the instruction to check for waivers.**
 - **The same day,** in the Oval Office, Musk said "we have … turned on funding for Ebola prevention and for HIV". Enrich wrote the next day that for USAID's Ebola work this "hasn't actually happened".
 - **24 February.** *The Washington Post* reported that two DOGE employees had vetoed approved PEPFAR payments by checking boxes "one at a time".
-- **26 February.** All or nearly all of USAID's remaining health awards were cancelled. Of 72 lifesaving activities put forward again and again, none had been approved.
+- **26 February.** All or nearly all of the bureau's remaining awards were cancelled, by Enrich's account. Of 72 lifesaving activities put forward again and again, none had been approved.
 - **February 2025 onward.** DOGE's website reported savings from cancelled contracts. In August 2026 the Government Accountability Office found that most of the contract savings had not been worked out by DOGE's own stated method, and that no USAID contract on the site could be identified. DOGE and USAID did not answer its questions.
 
 ##### The charge
 
-**USAID's leaders were warned in writing that people would die. DOGE staff, by the account of the official in charge, turned off the payment system and told the health staff to stop checking what was about to be cancelled. Musk told the public that funding was back on when, by the same account, it was not. DOGE then published savings that the government's auditor could not reconstruct. The payment logs, the cancellation lists and the emails would show who did this, what they knew and what happened to the patients. They must be kept and audited.**
+**USAID's leaders were warned in writing that people would die. By the account of the official in charge of its health work, DOGE turned off the payment system. The instruction to check for lifesaving waivers then left the cancellation lists, days after a DOGE staff member told the health bureaus not to run their own reviews first. Musk told the public that Ebola funding was back on when, by the same account, USAID's Ebola partners still could not get paid. The payment logs, the cancellation lists and the emails would show who did this and what they knew. They must be kept and audited.**
 
 **Tier 3 (Subgraph Erasure):** support that a population depended on was withdrawn, while the public was told that it was waste, or that it was still running.
+
+**A separate question, about money and not about patients:** DOGE published savings that the government's auditor could not reconstruct, and the auditor's questions were not answered.
+
+Payment logs cannot by themselves show what happened to any patient. That would take clinic records.
 
 Not charged: that Musk or DOGE caused any one death, that anyone wanted people to die, or that cutting foreign aid is wrong in itself.
 
@@ -199,7 +205,7 @@ Not charged: that Musk or DOGE caused any one death, that anyone wanted people t
 
 ##### The charge
 
-**Harm can be stopped when someone is able to see it coming, check it and pay to prevent it. At USAID in February 2025 each of those was cut off after a written warning.** Staff were removed. The payment system was turned off. The bureau that was catching lifesaving awards on the cancellation lists was told to stop reviewing them. In public, the work was described as savings, and as still running.
+**Harm can be stopped when someone is able to see it coming, check it and pay to prevent it. At USAID in early 2025 all three were cut back.** Staff were removed, beginning on 25 January, before the written warnings of February. The payment system was turned off, and stayed off after written warnings. The waiver check left the cancellation lists. It went after the bureau that was catching lifesaving awards had been told not to run its own reviews before acting. In public, Musk said that Ebola and HIV prevention funding had been turned on.
 
 ##### The four steps, each with its own proof
 
@@ -209,8 +215,8 @@ An outside reader pointed out that v0.1 moved between these as if one proved the
 |---|---|---|
 | 1. People were harmed | Reported deaths after services stopped. Estimates of far more | How many deaths the cuts caused |
 | 2. The people responsible were warned | Enrich's emails of 6 and 8 February; two letters to Rubio; memos | Proof that Musk received any of them |
-| 3. Something misleading was said | Musk on 11 February, against Enrich's email of 12 February; the savings figures, against the 2026 audit | What Musk had been told |
-| 4. It made the harm harder to see or stop | The review of cancellation lists was told to stop, and the waiver check left the later lists | Whether Congress or anyone else held back because of the public statements |
+| 3. Something misleading was said | Musk on 11 February, against Enrich's email of 12 February, **which is about Ebola only**. The savings figures and the 2026 audit are a separate matter | What Musk had been told, and what was true of HIV prevention that day |
+| 4. It made the harm harder to see or stop | The waiver check left the later lists. Before that, bureaus were told not to run their own reviews first | Whether Congress or anyone else held back because of the public statements |
 
 ##### The acts
 
@@ -218,7 +224,7 @@ An outside reader pointed out that v0.1 moved between these as if one proved the
 |---|---|---|---|
 | 1 | Turning off USAID's payment system, so that approved lifesaving work could not be paid for | DOGE | Enrich, p. 10 [P2] |
 | 2 | Vetoing approved PEPFAR payments by hand | Two DOGE employees | *Washington Post* opinion column, 24 February 2025 [S1] |
-| 3 | Telling health staff to stop reviewing awards before cancelling them | Jeremy Lewin, whom Enrich calls a DOGE staff member | Enrich, p. 13, quoting the email [P2] |
+| 3 | Telling health bureaus not to run their own reviews before cancelling awards. Enrich answered that they would stop "if told to", and had no reply | Jeremy Lewin, whom Enrich calls a DOGE staff member | Enrich, p. 13, quoting the email [P2] |
 | 4 | Dropping the waiver check from later cancellation lists | State and DOGE leadership, by Enrich's account | Enrich, p. 13 [P2] |
 | 5 | Saying in public that Ebola and HIV prevention funding was back on | Musk | Transcript, 11 February 2025 [P1]; Enrich, p. 19 [P2] |
 | 6 | Publishing savings that mostly do not follow the stated method, with no USAID contract identified, and not answering the auditor | DOGE | GAO-26-108615 [P1] |
@@ -227,7 +233,7 @@ Musk's post, "We spent the weekend feeding USAID into the wood chipper", shows i
 
 ##### Who decided is contested
 
-Rubio told the Senate on 20 May 2025: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions." If that is right, acts 3 and 4 carried out Rubio's decisions. The email in act 3 does say the cancellations were Rubio's and Marocco's. It is still an email from DOGE's staff telling others not to look. The logs would settle who did what.
+Rubio told the Senate on 20 May 2025: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions." If that is right, acts 3 and 4 carried out Rubio's decisions. The email in act 3 does say the cancellations were Rubio's and Marocco's. It is still an email from DOGE's staff telling health bureaus not to run their own reviews first. The logs would settle who did what.
 
 ##### How intent is read here
 
@@ -238,10 +244,10 @@ Endorphin set the standard on 31 December 2026: **"Intent can be inferred throug
 | To take USAID apart | **Very strong.** Musk said so, in public, more than once |
 | To stop its payments and operations | **Strong.** The system was turned off and stayed off for weeks after its effect was reported |
 | Knowing that lifesaving work was being stopped | **Strong for the agency's leaders,** who were told in writing. For DOGE's staff, substantial: Enrich answered the 11 February email by saying that the reviews were catching approved lifesaving awards. For Musk, **not shown** |
-| To stop the checks that were catching it | **Substantial.** The email says so. The later lists followed it |
+| To stop the checks that were catching it | **Substantial.** The email objects to them, and the later lists left the waiver check out. Enrich's offer to stop went unanswered, so no final order to stop is shown |
 | Knowing that deaths would follow | **Substantial for the leaders.** The emails say it. For Musk, inferred only |
 | Avoiding knowledge of the result | **A credible question.** The law asks for a belief that the fact is probably true and deliberate steps not to learn it (*Global-Tech v. SEB*, 2011) |
-| To keep the public from seeing the harm | **Credible, from circumstance.** Assurances continued after they were contradicted inside the agency |
+| To keep the public from seeing the harm | **Credible, from circumstance.** Assurances continued after the one about Ebola was contradicted inside the agency |
 | To cause deaths | **Not shown, and not charged** |
 
 **The strongest innocent reading:** a fast, chaotic, ideological restructuring by people who did not know the systems they were changing. That explains a great deal. USAID's own chief of staff wrote that DOGE was "turning people off … without mission critical analysis. Then we come in and do the repairs." Musk said: "we will make mistakes, but we will also fix the mistakes very quickly." It explains less with each week after a specific warning, with the fix requested, in which the system stayed off and the check was removed.
@@ -263,7 +269,7 @@ People who depended on this aid and had nothing to replace it with: patients on 
 
 ##### Forum now
 
-- **DONE:** the audit that v0.1 asked for. GAO reported in August 2026. DOGE did not respond to it.
+- **DONE:** the audit that v0.1 asked for. GAO reported in August 2026. Its questions to DOGE were not answered. The audit is about savings figures, and it says nothing about payments to health partners.
 - **ACTIVE:** Congress. The new House sits from 3 January 2027 and can ask for the payment logs and the cancellation lists.
 - **ACTIVE:** *Does 1–26 v. Musk* and the Supreme Court case on DOGE's records. See `cases/doge-unconfirmed-authority/`.
 - **NOT ASSERTED:** any criminal or tribunal route.
@@ -281,10 +287,10 @@ Grades are defined in `02-source-bundle.md`. Items are in `evidence/`. "Enrich" 
 | 1 | DOGE turned off USAID's payment systems, and approved lifesaving work could not be paid for | Enrich, p. 10 | P2 |
 | 2 | None of the health bureau's partners ever got access to funds afterward | Enrich, p. 20 | P2 |
 | 3 | Two DOGE employees vetoed PEPFAR payments that USAID's interim leaders had approved | *Washington Post* opinion column, 24 February 2025, as repeated elsewhere: `rubio-waivers-nonfunctional` | S1 |
-| 4 | A DOGE staff member told bureaus not to review awards before cancelling them | Enrich, p. 13, quoting the email of 11 February 2025 | P2 |
+| 4 | A DOGE staff member told bureaus not to run their own reviews before cancelling awards. Enrich offered to stop if told to, and says no reply came | Enrich, p. 13, quoting the email of 11 February 2025 | P2 |
 | 5 | Later cancellation lists left out the instruction to check for waivers | Enrich, p. 13 | P2 |
 | 6 | 72 lifesaving activities were submitted from 18 February and none was approved | Enrich, p. 7 | P2 |
-| 7 | All or nearly all remaining health awards were cancelled on 26 February 2025 | Enrich, pp. 9, 13 | P2 |
+| 7 | All or nearly all of the health bureau's remaining awards were cancelled on 26 February 2025 | Enrich, pp. 9, 13 | P2 |
 | 8 | Musk posted that "we" fed USAID into the wood chipper | `musk-woodchipper-posts` | P1 |
 
 ##### What was known
@@ -379,7 +385,7 @@ Grades are defined in `02-source-bundle.md`. Items are in `evidence/`. "Enrich" 
 | 7 Feb | Reuters reports the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed | named-deaths |
 | 8 Feb | Enrich asks the leaders to stop cancelling health awards and to turn payments back on | enrich-statement |
 | 10 Feb | Leaders are told that the lack of payments is stopping the waiver work. More than 100 House Democrats write to Rubio. The inspector general reports on unspent aid | enrich-statement; hfac-letter-jan24; secondary-doge-savings-witnesses |
-| 11 Feb | A DOGE staff member tells bureaus not to review awards before cancelling them. Musk says Ebola and HIV prevention funding is on | enrich-statement |
+| 11 Feb | A DOGE staff member tells bureaus not to run their own reviews before cancelling awards. Enrich offers to stop if told to, and gets no reply. Musk says Ebola and HIV prevention funding is on | enrich-statement |
 | 12 Feb | Enrich writes that for USAID's Ebola work this "hasn't actually happened" | enrich-statement |
 | 14 Feb | New rules move approval of lifesaving work to USAID's front office. None is approved for the health bureau after this, by Enrich's account | enrich-statement |
 | 17 Feb | DOGE's savings site begins posting | gao-wall-of-receipts |
@@ -492,8 +498,13 @@ Review of what was about to be cancelled:
 - 11 February 2025, email from Jeremy Lewin, whom Enrich calls "a DOGE staff member", p. 13: "This is delaying the timely processing of these termination notices and is unacceptable."
 - the same email, p. 13: "bureaus should not be conducting their own policy and program reviews before acting on these termination instructions."
 - Enrich's account of the review, p. 13: "GH was flagging awards that were slated for termination that had been approved to implement lifesaving activities under the LHA waiver"
+- Enrich's answer to that email, p. 13: "I said that I would stop, if told to. Lewin never responded."
 - later lists of awards to cancel, p. 13: "did not include the caveat for AOs to check to see if any of the waivers applied before terminating the awards"
 - an award already approved as lifesaving, p. 13: "at least one GH award was terminated that had already been approved under the LHA waiver"
+
+- 26 February 2025, p. 13: "all – or nearly all – remaining GH awards needed to implement the LHA waiver were terminated without advanced notice."
+- the same day, p. 9: "all, or nearly all, of our awards for global health assistance were terminated."
+- staff cuts before the February warnings, p. 14: "the abrupt loss of 374 ISCs on January 25, 2025"
 
 Approvals:
 
@@ -1404,7 +1415,7 @@ the cable establishes the channel, not the individual eyeball.
 
 ##### Defense 2: "DOGE advised. Rubio decided. Rubio said so under questioning in the Senate."
 
-**This is the strongest defense, and it is partly right.** The email of 11 February says that Rubio and Marocco had ordered the cancellations. If Rubio went line by line, then responsibility for the choices is Rubio's. DOGE would still have to answer for the payment system and for telling health staff not to look. If Rubio did not, the Senate was told something wrong. The logs decide it.
+**This is the strongest defense, and it is partly right.** The email of 11 February says that Rubio and Marocco had ordered the cancellations. If Rubio went line by line, then responsibility for the choices is Rubio's. DOGE would still have to answer for the payment system and for telling health bureaus not to run their own reviews first. If Rubio did not, the Senate was told something wrong. The logs decide it.
 
 ##### Defense 3: "The main evidence is one aggrieved former official."
 
@@ -1416,7 +1427,7 @@ the cable establishes the channel, not the individual eyeball.
 
 ##### Defense 5: "The savings site had a method, and errors were fixed."
 
-**It states a method. v0.1 said it had none, and that was wrong.** Some errors were corrected, including one that began as a typo in the government's own data. The federal audit then found that most contract savings do not follow the stated method, and that no USAID contract on the site can be identified. An error that is fixed is ordinary. A figure that cannot be traced, defended by silence to the auditor, is a fair subject for a demand.
+**It states a method. v0.1 said it had none, and that was wrong.** Some errors were corrected, including one that began as a typo in the government's own data. The federal audit then found that most contract savings do not follow the stated method, and that no USAID contract on the site can be identified. An error that is fixed is ordinary. A figure that cannot be traced is a fair subject for a demand. DOGE did not answer the auditor's questions, and its reason is not known. This is a question about money. It is kept apart from the payments to health partners.
 
 ##### Defense 6: "No death can be traced to DOGE."
 
@@ -1491,7 +1502,9 @@ It must not treat a model as a count, a post as an order, or silence as an admis
 
 ##### The charge
 
-**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What those two statements rested on is owed.**
+**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What each of those two statements rested on is owed.**
+
+**These are two separate histories.** The figure on care was restated in writing as capacity. The statement on deaths was never changed in writing, and the deputy secretary stood by it in July. The deputy did not repeat the figure on care.
 
 **Tier 4 (Veriticide), correction-environment form:** an assurance stood where a count should have been, while people could still have been reached.
 
@@ -1512,7 +1525,7 @@ Not charged: that Rubio caused any death, that Rubio knew the statements were fa
 | **Care** | "are receiving their care right now" (Senate); "currently still receiving their assistance" (House Foreign Affairs); "now receiving PEPFAR services" (House Appropriations) | "an estimated 85 percent of beneficiaries who **could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24" |
 | **Deaths** | "No one has died because of USAID." "No children are dying on my watch." | No assessment identified, then or since. Asked on 15 July, the deputy secretary said "I would stand by Secretary Rubio's statement" |
 
-Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
+Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. The records to ask for are the number itself, the group it is a share of, the services it counts, its date, and the briefing Rubio was given, with any warning in it about what the figure meant. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
 
 ##### Why it matters who decided
 
@@ -1527,8 +1540,8 @@ Endorphin set the standard on 31 December 2026: **"Intent can be inferred throug
 | intend to end USAID's programs? | **Very strong.** "I did it." |
 | know that people relying on them could die? | **Strong.** Two letters to Rubio said so, on 24 January and 10 February. Memos inside USAID and an ambassador's cable said the same |
 | know that "receiving" and "could be receiving" were different? | **Substantial.** The written answer draws the line exactly, and the oral claim was made at least six times in two days, across three hearings |
-| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng goes to the second. The briefing papers would settle it |
-| mean to keep the public from seeing the deaths? | **Credible, from circumstance.** The assurance was repeated, put in writing in softer words, and then endorsed unchanged two months later |
+| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng bears on the second, and only weakly. The briefing papers would settle it |
+| mean to keep the public from seeing the deaths? | **Weak, from circumstance.** The statement on deaths was repeated, and the deputy secretary stood by it two months later. Failing to name an assessment is weak evidence of avoiding one. The softer wording in the written answer was about care, and it is not evidence on this point |
 | mean for anyone to die? | **Not shown, and not charged** |
 
 **The strongest innocent reading:** Rubio was given one briefing line, "85 percent", repeated it loosely, and believed it. The written answer corrected it. That reading would be complete if the department had also corrected the statement about deaths. It stood by it.
@@ -1937,14 +1950,14 @@ It must keep three things apart: a program that is open, a patient who is treate
 - **25 February 2025.** The White House named Amy Gleason as DOGE's acting administrator. In court, the government could not say who had held the post for the five weeks before. DOGE's own representative later testified that it had no formal acting administrator from 5 to 18 February, and that Gleason started on 18 February. Who held the post before 5 February is still not shown. Gleason later swore: "Elon Musk does not work at USDS", the DOGE office. A judge said that "is contradicted by President Trump's and Musk's own statements".
 - **18 March 2025.** A federal judge in Maryland had asked for the signed orders behind a list of USAID decisions. The government produced them for most, "but not for these two": closing the headquarters for good, and taking down the website. On that early record, the judge found that Musk had made both.
 - **28 March 2025.** An appeals court suspended that ruling. Two of three judges thought Musk likely an adviser, and noted that Secretary Rubio and Peter Marocco were already running USAID by then.
-- **4 February 2026.** The Maryland judge wrote that the answers were still missing. The government had "effectively acknowledged that these orders were given orally, with no documentary record". The judge allowed Musk to be questioned under oath. A month later the appeals court blocked that, for now.
+- **4 February 2026.** The Maryland judge wrote that the answers were still missing. "Assuming that Defendants complied with the Court’s Order in good faith, they have effectively acknowledged that these orders were given orally, with no documentary record". That is the judge's inference, on that condition. The judge allowed Musk to be questioned under oath. A month later the appeals court blocked that, for now.
 - **2 March 2027.** The Supreme Court will hear a separate case on how far DOGE can be questioned about its power.
 
 ##### The charge
 
-**Two decisions began the end of USAID: closing its headquarters and taking down its website. Musk said in public that he was shutting the agency down. The government swore that Musk had no authority to make government decisions himself, and could only pass on the President's. A judge asked who gave the orders, and the government produced none. On the public record held here, it still has not said.**
+**Two decisions began the end of USAID: closing its headquarters for good and taking down its website. (Shutting the building for a day, as the staff notice of 3 February did, is a smaller thing. Who turned that into a permanent closing is the question.) Musk said in public that he was shutting the agency down. The government swore that Musk had no authority to make government decisions himself, and could only pass on the President's. A judge asked who gave the orders, and the government produced none. On the public record held here, which stops at 31 December 2026, it still has not said. Testimony taken in 2026 may have answered it. None that does was found.**
 
-**Tier 4 (Veriticide), correction-environment form:** the holder of power could not be identified while the power was used. The deaths charged in `cases/doge-usaid-pepfar/` are not charged again here.
+**Tier 4 (Veriticide), correction-environment form:** the holder of power could not be identified while the power was used. No death is charged here, and none is charged in `cases/doge-usaid-pepfar/`.
 
 Not charged: that the Appointments Clause was violated, that the sworn statements were false, that anyone hid the answer on purpose, or that Musk alone closed USAID.
 
@@ -2474,7 +2487,7 @@ It also says where the duty can be enforced. The law "creates an obligation to C
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Concealment of reasons from the body owed them | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
+| 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Reasons not delivered to the body owed them. The word used before was "concealment", which adds a purpose that is not shown | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
 | 2 | The reason in the emails, "changing priorities" | Move 5: a generic phrase where the statute asks for case-specific reasons | Doc. 66-1, ¶¶ 31–45, undisputed [P1] |
 | 3 | The reason given to the press: "a very common thing to do", and unnamed people thought unnamed inspectors general "were unfair" or "were not doing the job" | An accusation made in public, and never put in the written form that would let Congress test it | Doc. 14-5, p. 3 [P1] |
 | 4 | For the eight plaintiffs, no reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |

@@ -20,7 +20,7 @@
 | `hofeller-files` | S1 on P1 (the files) | HASHED-PENDING-BACKUP | II(3)(d) — effect computed in private / disavowed (operator intent) [charge withdrawn 2026-12-31; background only] | `50bf77b95386…` |
 | `mapmaking-instrument` | S1 + P1 (Hofeller files exemplify the method) | HASHED-PENDING-BACKUP | II(3)(a) — the instrument that computes the effect at scale [charge withdrawn 2026-12-31; background only] | `499c1b3c6022…` |
 | `milligan-control` | P1 (Supreme Court opinion) | HASHED-PENDING-BACKUP | CONTROL — dilution recognized and remedied (direction opposite) | `261080dd165d…` |
-| `nc-court-findings` | P1 | VERIFIED | the finding | `4d77bbab49cc…` |
+| `nc-court-findings` | P1 | VERIFIED | the finding | `cd5f8617e349…` |
 | `nc-leaders-answer` | P1 (a party's own filing) | VERIFIED | the defense | `c2d4f367224d…` |
 | `nc-statements-2017` | P1 | VERIFIED | the statements | `89aae5af3ae6…` |
 | `nc-supreme-court-2023` | P1 | VERIFIED | the law now | `4e7baf8fad1f…` |

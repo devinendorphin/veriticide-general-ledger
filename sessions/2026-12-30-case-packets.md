@@ -59,6 +59,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please, mark them verified." (the three new evidence sets from Round 6)
 - The outside reader's Round 7 on Cases 25–28, pasted with no words of their own
 - "Yes please, mark them verified" (the two new evidence sets from Round 7)
+- The outside reader's Round 8 on the whole set, sent as a file with no words of their own
 
 ## What did not work
 
@@ -109,6 +110,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **Round 5 found 30 errors, and 21 of them favored the charge.** Two favored Anthropic: its chief executive's approval of the LibGen download was graded too low, and a settlement still being paid was called "paid". Checking found a stronger message than the one that the case led with. In 2019 an OpenAI researcher gave "optics" as the reason for taking LibGen's name out of a paper. That researcher is also an author of Anthropic's 2021 paper, which uses the same phrase, "internet books". Rereading the new sets before marking them verified found three cuts, now restored: two favored the charge, and one favored Anthropic.
 - **Round 6 found 28 errors, and 20 of them favored the charge.** Five favored Anthropic. The worst was a double standard: the same kind of unlisted change was called "mild" for Anthropic and "withholding" for OpenAI, and Anthropic is the one that had promised to list every change. In Case 23 the packet held OpenAI's post on its safeguards, quoted one line, and said that no document existed. Checking found that Anthropic staff had relied in public on the change that Case 22 is about. Rereading the new sets before marking them verified found two passages left out. Both favored Anthropic, and both are restored.
 - **Round 7 found 36 errors.** 23 favored the charge, 6 favored OpenAI and 5 favored Anthropic. The commonest fault was an opening charge that kept words the packet's own check had already ruled out. Case 27 said that OpenAI had made no matching promise, when the document was in the next case's folder. Case 26 held a sworn account of a failed pause and had not used it. Checking found that this account conflicts with OpenAI's report, and that it is more serious than the reader had seen.
+- **Round 8, on the whole set, found 56 errors.** 42 favored the charge and 5 favored Anthropic. Claims withdrawn in the middle of a file were still standing in its headline. The two worst cuts were in pages Claude already held: Mr. Enrich's offer to stop "if told to" (Case 1), and the state court's footnote on its remedy (Case 7). While correcting Case 7, Claude wrote that one of its mistakes had come from the reviewer's earlier advice. Nothing showed that, and the line was removed before it was committed.
 - **The Round 3 evidence sets had short quotations too.** Claude reread them before promoting them. The Virginia law's exception had been quoted without its end: it stops when an investigation closes without charges. That cut favored the charge. The CFTC chairman's answer had been cut before the word "insulting". Both are restored.
 
 ## Next

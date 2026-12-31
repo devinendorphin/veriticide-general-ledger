@@ -10,7 +10,7 @@
 | 7 Feb | Reuters reports the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed | named-deaths |
 | 8 Feb | Enrich asks the leaders to stop cancelling health awards and to turn payments back on | enrich-statement |
 | 10 Feb | Leaders are told that the lack of payments is stopping the waiver work. More than 100 House Democrats write to Rubio. The inspector general reports on unspent aid | enrich-statement; hfac-letter-jan24; secondary-doge-savings-witnesses |
-| 11 Feb | A DOGE staff member tells bureaus not to review awards before cancelling them. Musk says Ebola and HIV prevention funding is on | enrich-statement |
+| 11 Feb | A DOGE staff member tells bureaus not to run their own reviews before cancelling awards. Enrich offers to stop if told to, and gets no reply. Musk says Ebola and HIV prevention funding is on | enrich-statement |
 | 12 Feb | Enrich writes that for USAID's Ebola work this "hasn't actually happened" | enrich-statement |
 | 14 Feb | New rules move approval of lifesaving work to USAID's front office. None is approved for the health bureau after this, by Enrich's account | enrich-statement |
 | 17 Feb | DOGE's savings site begins posting | gao-wall-of-receipts |

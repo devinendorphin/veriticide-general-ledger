@@ -8,7 +8,7 @@
 
 ## Defense 2: "The court was not misled. It said so."
 
-**Partly right.** The July 2017 order says that the leaders had not offered "any evidence that they have not begun to evaluate what the revised districts might look like." So the court was doubtful. It still did not know, and it did not have the drafts. The state court that did have them said it was "troubled".
+**Partly right.** The July 2017 order says that the leaders had not offered "any evidence that they have not begun to evaluate what the revised districts might look like." So the court was doubtful. It still did not know, and it did not have the drafts. The state court that did have them said it was "troubled". It found it "unnecessary to delve further" for deciding who had won, and it took the finding into account when it ordered the next maps to be drawn in public.
 
 ## Defense 3: "A consultant tinkering on a computer is not the legislature."
 

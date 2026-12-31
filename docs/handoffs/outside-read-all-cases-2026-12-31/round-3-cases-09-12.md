@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 
@@ -182,12 +184,12 @@ It has Cases 9–12. Do round 3 and stop. Where a case points to one that is not
 - **24 February 2026.** ICE staff told Palantir staff to delete the Medicaid data. One message let one person at Palantir keep a copy. Ten minutes later another said that the one copy should be on ICE's side. The government later told the states that the person was on the contractor's team.
 - **27 February 2026.** The Oregon judge wrote that ELITE's leads are, "generally speaking", "not accurate".
 - **6 March 2026.** Palantir wrote, for publication, that ELITE finds "specific individuals" and is not for ranking areas. It had said much the same in an earlier reply. It also said that any sharing of data between departments that it helps with "is done according to legal and technical requirements". It did not mention the February deletion.
-- **9 April 2026.** ICE swore to the California judge that the file was deleted and that no other copies were kept. It did not mention Palantir. More copies turned up in May and June.
+- **9 April 2026.** ICE swore to the California judge that the file was deleted and that no other copies were kept. It did not mention Palantir. It spoke of copies "retained within ICE holdings". More copies turned up in May and June.
 - **5 June 2026.** After the judge ordered it, the government handed over the chat that named Palantir.
 
 ##### The charge
 
-**ICE gave a federal court accounts of where restricted Medicaid data had been that left out something important: the data had gone to the ELITE team and to Palantir.** Each sworn account of the copies had to be corrected by the next. None of them named Palantir.
+**ICE gave a federal court accounts of where restricted Medicaid data had been that left out something important: the data had gone to the ELITE team and to Palantir.** Each sworn account of the copies had to be corrected by the next. None of them named Palantir. The first is the one that matters most, because nobody on the other side yet knew.
 
 **Two separate questions stand beside that charge. Each is weaker, and neither adds weight to it.**
 
@@ -196,7 +198,7 @@ It has Cases 9–12. Do round 3 and stop. Where a case points to one that is not
 
 **Tier 4 is a candidate for ICE's court statements only, correction-environment form.** The California court did get the chat in the end, because it ordered records handed over.
 
-**The harm shown** is that restricted health records went to people who should not have had them, and that the court checking on this was not told where. It does not depend on any arrest.
+**The harm shown** is that restricted health records went to people who should not have had them, and that ICE's first account to the court checking on this, in April 2026, did not say where. The states learned about Palantir when the chat was handed over on 5 June, and they put it before the court on 16 July. It does not depend on any arrest.
 
 **Not charged:** that ELITE caused any particular person's arrest. Nothing held shows that.
 
@@ -233,7 +235,7 @@ ICE gave a court materially incomplete accounts of where restricted data had bee
 | 2 | **Palantir, 6 March 2026:** ELITE is for "specific individuals" and "not for mass prioritization" of locations | An officer had sworn that they pick denser areas. The user guide lets an officer draw a shape and see everyone in it. The letter Palantir was answering had told it about the testimony | `palantir-letter`; `elite-guide` |
 | 3 | **Palantir, the same letter:** other departments' data is "limited" and shared under agreements that permit it. Any sharing that it helps with "is done according to legal and technical requirements" | Ten days earlier ICE had told Palantir staff to delete a Medicaid file. The letter does not say so | `palantir-letter`; `palantir-chat` |
 | 4 | **ICE, sworn, 9 April 2026:** the file went into one data platform, was deleted, and no other copies "were retained within ICE holdings" | The file had also gone to the ELITE team and Palantir by chat. By the government's later answer, one contractor had been allowed to keep a copy. More copies were found on 29 May and 17 June | `ice-declarations`; `palantir-chat` |
-| 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
+| 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. **By July the states already had the chat, so those two kept nothing from them.** The court is shown to have had it from 16 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
 
 **Why act 1 matters.** Under the White House rules, AI marked high-impact must give people "a timely human review and a chance to appeal", when appropriate. Marking ELITE as low-impact removes that duty. The rules also say that a tool can be high-impact "whether there is or is not human oversight". Human review is one of the two reasons DHS gives.
 
@@ -276,7 +278,7 @@ They also say that when an agency exempts a tool of this kind, an official "must
 | (c) Legibility | Yes | Testimony, two court cases, a public letter and a letter from Congress |
 | (d) Mental element | Rated above | Different for each respondent |
 
-**Why Tier 4 is raised now.** The first version declined it because many people were already naming the harm. That is still true, and it rules out any claim that the public was blinded. The narrower form asks whether those who had to check the tool were given the facts. In the court case about the Medicaid data, at first they were not.
+**Why Tier 4 is raised now.** The first version declined it because many people were already naming the harm. That is still true, and it rules out any claim that the public was blinded. The narrower form asks whether those who had to check the tool were given the facts. In the court case about the Medicaid data they were not, from 9 April until the chat was handed over on 5 June 2026.
 
 ##### Forum now
 
@@ -913,7 +915,7 @@ record (Track B authorization + the Tier-4 falsifier: oversight functioned).
 
 ##### Defense 2 (ICE): "We said 'ICE holdings'. Palantir is not ICE."
 
-**The words allow it, and that is the problem.** The government later told the same court that it had "always treated" the order as covering its contractors, and pointed to the February chat as proof. If contractors were always covered, a full account in April would have included them.
+**The words allow it, and that is the problem.** The government later told the same court that it had "always treated" the order as covering its contractors, and pointed to the February chat as proof. An order can cover contractors without making every copy they hold an "ICE holding", so the April words may be literally true. They still left out a place the file had gone. What would settle it is one list, by holder, of every transfer and deletion, set beside the order and each sworn statement.
 
 ##### Defense 3 (DHS): "The list is about AI. The AI in ELITE reads addresses out of documents. That is what the entry says."
 
@@ -1004,11 +1006,11 @@ The first version was asked what it would take to be wrong. It listed error rate
 
 ##### The charge
 
-**Flock told the public, as settled fact, that this woman was "never under criminal investigation", and accused those who reported otherwise of misleading people. Its own search log had tied the search to her abortion. Police records published later describe a death investigation in which deputies asked whether she could be charged.** No correction was found.
+**Flock told the public that this woman was "never under criminal investigation by Johnson County", citing the sheriff, and accused those who reported otherwise of misleading people. Its own search log had tied the search to her abortion. Police records published later describe a death investigation in which deputies asked whether she could be charged.** Asking that question does not show how the county had formally classed the matter. No correction was found.
 
 **Concern for her safety and an investigation can both have been real.** The charge does not depend on choosing between them. It is about the word "never", and about calling the reporting false.
 
-**The means and the harm.** The search itself happened, and it exposed one person's movements to a nationwide look-up. The county ran it. What Flock answers for is its public account.
+**The means and the harm.** The search itself happened. It put one person's license plate through a nationwide look-up. Whether it returned any sighting of her is not known. The county ran it. What Flock answers for is its public account.
 
 **Tier 4 is a candidate** for that account. Knowledge is not shown (`00`).
 
@@ -1022,7 +1024,7 @@ The first version was asked what it would take to be wrong. It listed error rate
 
 ##### The charge
 
-Flock categorically denied any criminal investigation, and attacked the reporting, while defending a search whose own log tied it to an abortion. Police records published later connect the search to a death investigation in which charges were considered.
+Flock categorically denied any criminal investigation by Johnson County, and attacked the reporting, while defending a search whose own log tied it to an abortion. Police records published later connect the search to a death investigation in which charges were considered.
 
 **Protected interest:** a town's ability to judge how its cameras are used, and a person's ability to know that the search happened and why. **Respondent:** Flock Safety, for its public account. The sheriff's office ran the search and gave the explanation. It is a source of the harm, and this case does not hold enough of its records to charge it.
 
@@ -1031,7 +1033,7 @@ Flock categorically denied any criminal investigation, and attacked the reportin
 | # | Act | Move | Source |
 |---|---|---|---|
 | 1 | "She was never under criminal investigation by Johnson County." | Move 2, a verdict stated without proof | Flock, June 2025 [P1] |
-| 2 | "being searched for as a missing person, not as a suspect of a crime" | Move 5, euphemism | Same [P1] |
+| 2 | "being searched for as a missing person, not as a suspect of a crime" | No move is claimed. Her welfare may have been a real purpose alongside the investigation | Same [P1] |
 | 3 | "purposefully misleading reporting"; "clickbait-driven" | Move 3, disqualifying whoever objects | Same [P1] |
 | 4 | An audit that "found not a single credible case" of police locating "vulnerable women seeking healthcare" | A claim nobody outside can test: the method is not published. The wording also leaves room to exclude a search about *past* care | Same [P1] |
 
@@ -1304,7 +1306,7 @@ This is one state's law, and it speaks of data collected in Virginia. **The exce
 
 **"She was never charged."** Conceded. The statement went further: she was "never under criminal investigation".
 
-**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "never", whatever else was going on.
+**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "never". It is not proof that she was formally classed as a suspect. The incident's classification, and the date on which prosecutors were asked, would show it.
 
 **"They were worried about her."** The sergeant who ran the search says so, in a report written after the controversy began. It is the best evidence for Flock's account, and it may be true. An investigation can include real concern for the person being looked for. It does not make the investigation disappear. The affidavit, the case number and the words typed into the log all point to one.
 
@@ -1384,11 +1386,13 @@ Did Flock read the affidavit, and what did it do next? Will the logs of this sea
 
 *A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 20). Rechecked against the original records on 31 December 2026, and rebuilt that day after an outside read.*
 
-> **This is an open question and not a charge.** The charge that this packet was first built on is withdrawn. It is kept in `07-withdrawn-charge.md`.
+> **This is a lead, and it is not counted among the live cases.** It is an open question and not a charge. The charge that this packet was first built on is withdrawn. It is kept in `07-withdrawn-charge.md`.
 
 ##### The question
 
-**In November 2025 the federal regulator let Polymarket take customers through brokers. Senior staff had reportedly raised concerns about its protections against fraud. Were those concerns answered before the approval, and why were the officials who raised them put out?**
+**In November 2025 the federal regulator let Polymarket take customers through brokers. Senior staff had reportedly raised concerns about its protections against fraud. Were those concerns answered before the approval?**
+
+**Two separate questions about staff:** why was one of the officials put on leave and investigated, and why was the other's job cut?
 
 The regulator is the Commodity Futures Trading Commission (CFTC). The President's son sat on Polymarket's advisory board, and his firm had put money into the company.
 
@@ -1448,7 +1452,7 @@ The first charge is withdrawn (`07-withdrawn-charge.md`). What follows is a ques
 | **The leaders of 2025 knew of the stake** | It was announced and widely reported | None of them is on record about it. The chairman who said "I am aware" of the advisory roles came later | **Likely, not shown** |
 | **To allow betting on war** | — | The rule leans against it, and the President signed a ban | **Contradicted** |
 
-**The strongest innocent reading.** A shrinking agency under new leaders openly favored a new industry, as an elected President may direct. Staff raised concerns, the company answered them with new systems and promises, and the Commission made those promises binding. The two officials lost their places for reasons that had nothing to do with it. A year later the agency was checking up on the company. **What that leaves unexplained:** why officials were investigated and, by the report, never told what they had done wrong, and why nobody has answered a senator who asked.
+**The strongest innocent reading.** A shrinking agency under new leaders openly favored a new industry, as an elected President may direct. Staff raised concerns, the company answered them with new systems and promises, and the Commission made those promises binding. The two officials lost their places for reasons that had nothing to do with it. A year later the agency was checking up on the company. **What that leaves unexplained:** why officials were investigated and, by the report, never told what they had done wrong, as reported. No reply to the senator who asked was found.
 
 ##### Elements (Art. II(3))
 
@@ -2319,7 +2323,7 @@ There are two questions here. An answer to one does not settle the other.
 | The company's submissions, August to November 2025 | New safeguards were added in answer to staff | The same as the first row |
 | The new investigation of the American platform | It finds nothing wrong | The concerns look weaker in hindsight |
 
-##### 2. Why were the officials put out?
+##### 2. Why was one official suspended and investigated, and the other's job cut?
 
 | Record | Finding that would answer it | Effect |
 |---|---|---|
@@ -2421,7 +2425,7 @@ The first version was attracted to a large idea, that a market could swallow the
 
 ##### The charge
 
-**X kept the look and the word of its old identity check after greatly weakening what they proved about an account. Its own risk report saw that people would be misled. The European Commission also found that X shut out researchers who qualified, including four whose cases it examined one by one.** This took away tools that people used to judge who is speaking to them.
+**X kept the look and the word of its old identity check after greatly weakening what they proved about an account. Its own risk report said that some users "may mistakenly interpret" the mark. The European Commission also found that X shut out researchers who qualified, including four whose cases it examined one by one.** This took away tools that people used to judge who is speaking to them.
 
 **Tier 4 (Veriticide proper), correction-environment form, for the European Union since 28 August 2023.** The basis is a regulator's decision that is under appeal. If the court annuls it, this case must be looked at again.
 

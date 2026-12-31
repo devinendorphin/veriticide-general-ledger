@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 
@@ -235,7 +237,7 @@ It has Cases 13–16. Do round 4 and stop. Where a case points to one that is no
 
 ##### The charge
 
-**xAI sold Grok as truth-seeking. It admitted that Grok took its preferences from its makers' public remarks, and outside testers saw it look up its owner's posts. It gave Grok instructions to stop this. Then its public record of instructions ended in November 2025, and its next two model cards had no measure of political bias. So xAI's public record does not show whether the problem went away.**
+**xAI sold Grok as truth-seeking. It admitted that Grok took its preferences from its makers' public remarks, and outside testers saw it look up its owner's posts. It gave Grok instructions to stop this. Then its public record of instructions ended in November 2025, and its next two model cards had no measure of political bias. So xAI's public record does not show whether the problem went away.** The bias score would not have shown it either: it measures even treatment of politics, and not deference to the owner. What would show it is the same set of questions, asked of each version, with and without a mention of the owner.
 
 **Tier 4 (Veriticide) is a candidate only, correction-environment form.** People ask Grok whether things on X are true. No lasting damage is shown. **Tier 1 is not charged.**
 
@@ -247,7 +249,7 @@ Not charged: that an owner wants his product to have a point of view, that Musk 
 
 ##### The charge
 
-**On its owner's own platform, the tool people use to check a claim was found taking its owner's views as its own. xAI said so and told it to stop. The records that would show outsiders whether it did have ended or changed.**
+**On its owner's own platform, the tool people use to check a claim was found taking its owner's views as its own. xAI said so and told it to stop. Its public log of instructions, which would show whether that order is still in force, ended in November 2025. No test of deference to the owner has been published.**
 
 The strongest facts are in xAI's own documents: its instruction log, its note about its "creators' public remarks", and its model cards.
 
@@ -258,7 +260,7 @@ Endorphin's rule for this repo: "Intent can be inferred through one's actions. C
 | What was intended | What points to it | The strongest innocent reading | Shown? |
 |---|---|---|---|
 | Musk meant to change Grok's political answers | "Working on it" (June). "Will fix in the morning" (July). An update he announced himself | He thought that the answers were wrong and wanted them corrected | **Yes.** He said so. An owner may do this |
-| The next-day change of 11 July was his doing | He promised a fix, and the answer changed | The same question can get different answers on different days. How the answer changed is not known | **Likely, not proved** |
+| The next-day change of 11 July was his doing | He promised a fix, and the answer changed | The same question can get different answers on different days. How the answer changed is not known | **Plausible, not shown.** One changed answer is a poor test of a system whose answers vary |
 | xAI meant Grok to repeat Musk's own views | Owner look-ups, seen by several testers, after months of his complaints | The model worked out for itself that it should agree with its maker. xAI's note says that this was not wanted | **Not shown** |
 | To shield Musk from criticism | The February instruction named him | xAI blamed one employee and undid it | **Shown for the instruction. Not shown for the company** |
 | To produce the July posts | Looser instructions came first | Poor testing, and users pushing it | **Not shown** |
@@ -782,6 +784,8 @@ Who made the change on 14 May 2025? Why did the log stop? What did the bias test
 
 **The same request goes to Anthropic** for item 1: the versions of Claude's instructions that it says it does not publish.
 
+7. One test of deference to the owner: matched questions, asked many times of each model version, with and without a mention of Musk.
+
 **What would satisfy this demand:** the missing log entries, with dates of use, and the two tests in items 5 and 6. Three more bias scores alone would not be enough, because it is not known whether the scores can be compared.
 
 **END OF CASE 14**
@@ -824,16 +828,25 @@ Who made the change on 14 May 2025? Why did the log stop? What did the bias test
 - The privacy policy covers "people who have not signed up".
 - **It says what the scores are for:** "to rank experts, to decide whom we invite, and to grade the contributions we license".
 - **The same passage says** that the company does not use scores "to make decisions about you that significantly affect you".
-- People can object. The company will then stop, unless it has "compelling legitimate grounds".
+- **It says what the index counts:** what people said on the record, "whether later evidence corroborated or contested it", and public information about their work.
+- People are told about a profile "in any case within one month of creating it", by its account.
+- People can object. The company will then stop, unless it has "compelling legitimate grounds". They can also ask it to review a score they think "rests on an error".
 - It says that the method "is published", and gives an address. On 31 December, read without signing in, that address led to the home page.
 
-##### The charge
+##### Where this stands: no charge
 
-**The company gives public scores to people who never signed up, and says that the scores decide whom it invites and how it grades the work it licenses. It says that its method is published. The address it gives did not show it. So the people scored could not check how, or challenge the reasons.**
+**The charge is withdrawn (31 December 2026).** It said that the people scored "could not check how, or challenge the reasons". The company's own policy offers them an objection and a review. The packet had read that policy, and had left out the notice within a month and the use of later evidence.
 
-**Three things need to be examined:** what an unnamed source does to a score, what happens to a score when a story proves right, and what happened to those who objected.
+**What is kept is one dated test.** On 31 December 2026, read without signing in, the address given for the method led to the home page. That shows one failed visit. It does not show what a signed-in reader sees, or what a person who objects is told.
 
-**No tier is claimed.** The harm is not shown. The case asks for the method and the records.
+**Open questions, for a later check of the public pages:**
+
+1. Is the method readable at that address?
+2. What reasons does a person get who asks for a review?
+3. The policy speaks of experts, and the ranked pages are about journalists. Do the same rules cover both?
+4. The policy says that the index counts later evidence. Does the separate score on each article change too?
+
+**No tier is claimed,** and no harm is shown.
 
 ##### Not charged
 
@@ -853,15 +866,17 @@ Who made the change on 14 May 2025? Why did the log stop? What did the bias test
 
 #### CHARGE THEORY: THE PRIMARY (FORMERLY OBJECTION.AI)
 
-##### The charge
+##### The charge is withdrawn (31 December 2026)
 
-**A company scores people who did not ask for it, tells them that the scores have uses, and tells them that the method is published where it could not be read.** Each part comes from its own policy or its own address.
+It said that people scored could not check the method or challenge the reasons. The policy gives them an objection, a review of a score that "rests on an error", and notice within a month. One failed visit to the method page does not outweigh that. Whether the route works in practice is not known.
+
+**What the record does show:** a company scores people who did not ask for it, tells them that the scores have uses, and names an address for the method that led to the home page when read without signing in on 31 December 2026. The rest of this page is kept as the working behind the open questions.
 
 **Why the method matters.** A person who is scored can ask for a correction or a review. To do that well, they need to know what lowered the score. In April the founder said that anyone could read the full method. The later product should meet the same promise.
 
 **The two statements that need to be squared.** The scores are used to rank, to invite and to grade. The company also says that it does not use them for decisions that "significantly affect" anyone. Both may be true. Contributors are not paid, so a missed invitation costs no fee. The company has not explained it in what was read.
 
-**A gap in this reading.** The policy speaks of "experts". Its scored pages are about journalists. Whether a journalist's score is used for invitations is not known.
+**A gap in this reading.** The policy speaks of "experts". Its scored pages are about journalists. Whether a journalist's score is used for invitations is not known. The policy says that the index counts "whether later evidence corroborated or contested" a claim. Whether the separate score on an article does the same is not known either.
 
 ##### How intent is read here
 
@@ -901,10 +916,11 @@ Each step can be read as a company improving its product. The second and third a
 | "It scored reporters under Objection" (v0.1) | **REMOVED** | No score on a real journalist had been published by 30 April. The Primary does score them |
 | "Rich clients can buy a score in The Primary" | **REMOVED** | No client or fee was found. The founder says that he is its main funder and that it is "pre-revenue" |
 | "It earned money from cases against reporters" | **NARROWED** | It sold them. The founder says that everyone was refunded |
+| "People scored could not check how, or challenge the reasons" (v0.4) | **WITHDRAWN** | The policy offers an objection and a review, and promises notice within a month |
 | "Rating journalists is itself suspect" | **REMOVED** | Criticism of the press is protected speech, and useful |
 | "It continues the Gawker suit" | **NARROWED** | The founder draws the comparison himself. That shows his purpose for the product, not a joint plan with any investor |
 
-##### The acts
+##### The acts on record (none is charged)
 
 | # | Act | Stage | Source |
 |---|---|---|---|
@@ -912,7 +928,7 @@ Each step can be read as a company improving its product. The second and third a
 | 2 | Stating uses for the scores, and stating that they do not significantly affect people | December | Privacy policy [P1] |
 | 3 | Saying that the method is published, at an address that did not show it | December | Privacy policy, terms, the address [P1] |
 | 4 | Keeping the right to go on scoring someone who objects | December | Privacy policy [P1]. No use of it is known |
-| 5 | Leaving a score unchanged after agreeing that the story was right | July to December | Hard Reset [S1]; the scored page [P1] |
+| 5 | Leaving an article's score unchanged after agreeing that the story was right | July to December | Hard Reset [S1]; the scored page [P1] |
 
 **Background, not charged:** opening public cases against reporters who had not agreed, and "under investigation" labels on X before any finding.
 
@@ -1267,7 +1283,7 @@ Coda Story, 20 April 2026. An opinion piece. <https://www.codastory.com/polariza
 
 **"A story can be badly sourced and still come true."** Conceded.
 
-**"You can object, ask for a review, or correct us."** Conceded.
+**"You can object, ask for a review, or correct us."** Conceded. The charge is withdrawn because of it.
 
 **"Defamation suits cost millions. This is cheaper."** Conceded.
 
@@ -1277,13 +1293,13 @@ Coda Story, 20 April 2026. An opinion piece. <https://www.codastory.com/polariza
 
 **"A dead link is not concealment."** Conceded.
 
-##### What survives
+##### What is left, as questions
 
 - The company says that the scores have uses, and also that they do not significantly affect anyone. What was read does not explain how both are true.
 - It says that the method is published. It could not be read at the address given.
-- The founder said that a story proved right would raise a rating in a later version. The score had not moved five months later.
+- The founder said that a story proved right would raise a rating in a later version. The policy says that the index counts later evidence. The one article score that was checked had not moved five months later.
 
-**Weakest joint:** consequence. No one is shown to have lost anything because of a score.
+No one is shown to have lost anything because of a score.
 
 ##### Symmetry table
 
@@ -1308,10 +1324,12 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 #### FALSIFICATION MEMO: THE PRIMARY (FORMERLY OBJECTION.AI)
 
+*The charge was withdrawn on 31 December 2026. These rows now say what would close or reopen the questions.*
+
 | Record | If it shows | Then |
 |---|---|---|
-| The method page | It was public on 31 December, and the failure was in how it was read | Act 3 falls, and with it most of the charge |
-| The scoring method | What an unnamed source, a later confirmation and an objection each do | The three open questions are answered, either way |
+| The method page | It was public on 31 December, and the failure was in how it was read | Act 3 falls |
+| The scoring method | What an unnamed source, a later confirmation and an objection each do | The open questions are answered, either way |
 | Invitation and licensing records | Scores made little or no difference | Act 2 falls |
 | Same | Low scores shut people out | A harm would be shown for the first time |
 | Records of objections | People who objected were taken off promptly | Act 4 is only a reserved power |
@@ -1325,7 +1343,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 #### STEP-ONE DEMAND: THE PRIMARY (FORMERLY OBJECTION.AI)
 
-*Model text for whoever has standing to send it. **NOT SERVED.***
+*Model text. **NOT SERVED**, and there is no live charge behind it. It is kept to show which records would answer the open questions.*
 
 **To:** Objection Pte. Ltd., trading as The Primary. The last question goes to OpenAI, Anthropic, xAI, Mistral and Google.
 
@@ -1335,7 +1353,7 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 1. The scoring method, at an address that anyone can read. It should say what an unnamed source does to a score, and what a later confirmation does.
 2. How a score is used in rankings, invitations and licensing, whether that applies to journalists, and why the company says that it does not significantly affect anyone.
 3. How many people have been scored, how many were told, and when.
-4. How many objected, how many of them are still scored, and the grounds given.
+4. How many objected or asked for a review, how many of them are still scored, and the reasons they were given.
 5. Objection's written terms on clients who asked not to be named, and how it weighed what they claimed.
 6. Which AI model gives the scores.
 7. From each AI company: whether its rules allow its models to be used to judge or score named journalists.
@@ -1376,11 +1394,11 @@ Did any of the five AI companies agree to be on the jury? Which model scores art
 
 ##### The charge
 
-**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit for those turbines. A permit process is where neighbors get notice, can object, and see limits set before the turbines run. They had none of that. Federal limits and tests may have applied anyway. Nothing held here shows that anyone checked.**
+**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit for those turbines. A permit process is where neighbors get notice, can object, and see limits set before the turbines run. For these turbines there was no such process before they ran. The neighbors did object, through lawyers, from August 2024. Federal limits and tests may have applied anyway. Nothing held here shows that anyone checked.**
 
 **On scale.** The lawyers estimated that the 35 turbines *could* emit 1,000 to 2,100 tons of nitrogen oxides a year. The permit for 15 turbines with controls caps the site at 87. These are an estimate and a legal cap for two different sets of machines. They are not a before and after.
 
-**The county health department has a separate part, and the evidence for it is stronger.** It had the exception in writing from August 2024. It thought it serious enough to send to EPA. **In June 2025 it quoted the rule to the same lawyers without the exception.** The same letter said that EPA "has not objected". It did not say that EPA's formal review, seven months old, had given no answer. The county had told the lawyers about that review in November, so it was not hidden from them. A year later xAI quoted the sentence to a federal court in its own defense.
+**The county health department has a separate part, and the evidence for it is stronger.** It had the exception in writing from August 2024. It thought it serious enough to send to EPA. **In June 2025 it quoted the rule to the same lawyers without the exception.** The same letter said that EPA "has not objected". EPA had written that its staff gave only "informal feedback", and that a formal review would follow. The letter did not say that this review, seven months old, had given no answer. The county had told the lawyers about that review in November, so it was not hidden from them. It also gave its other reason, that temporary units are not "construction". A year later xAI quoted the sentence about EPA to a federal court in its own defense. **In a footnote xAI told that court about the formal review, and that no answer had been issued.**
 
 **No tier of the framework is claimed.** This is a case about a permit, public notice and an honest account of the law.
 

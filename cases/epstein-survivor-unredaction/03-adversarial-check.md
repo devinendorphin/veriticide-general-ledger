@@ -8,17 +8,20 @@
 **2. "We were given new names afterwards."** The Department says about 7,000 flagged documents turned on names or nicknames it did not have.
 *Answer:* this is accepted for those documents. It does not cover names on the list. The New York suit says 180 of those were exposed.
 
-**3. "It was a tiny share."** Even 9,500 documents is a small part of 3.5 million pages.
-*Answer:* true as a share. A share is the wrong measure, because one page is enough to expose someone. A court order required the U.S. Attorney to certify that no victim's information would go out unredacted.
+**3. "It was a tiny share."** The Department told the Senate that failures were "0.001%".
+*Answer:* it has not said what was counted. Documents cannot be divided by pages, in either side's favor. And a share is the wrong measure for each woman, because one page is enough to expose someone. A court order required the U.S. Attorney to certify that no victim's information would go out unredacted.
 
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
 **5. "We did search for the names."** The letter to Congress says so for the files under a New York court order. Prosecutors there also read the most sensitive kinds of document and a random sample of the rest. And reviewers had been told in writing not to rely on the highlighting.
-*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
+*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names. Reading by a person was the stated safeguard. Whether every such file got one is the question.
 
 **6. "A judge looked, and the hidden names were victims."**
 *Answer:* conceded. The packet's claim to the contrary is withdrawn.
+
+**6a. "More failures in a release many times larger may still be a better rate."**
+*Answer:* possible, and it cannot be tested until someone counts the same thing in both releases: different people exposed, repeat exposures, and confirmed errors.
 
 **7. "Some women had already gone public."**
 *Answer:* true of some. Others had never been named. Going public with a name does not make a home address public.

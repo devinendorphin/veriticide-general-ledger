@@ -10,9 +10,9 @@
     "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2312.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640396/gov.uscourts.nysd.640396.2580.0.pdf"
   ],
-  "sha256_transcript": "84caf41226c016ea3855089d5a61eb7a49436982453e2307193675f3470337ed",
+  "sha256_transcript": "03039ad9dd11b90febb8c3690095353d8c33385d02d1865c3719a7aeb96be7c8",
   "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
-  "transcript_corrected": "2026-12-31: passages added on rereading, before promotion. The originals did not change. Previous transcript hash: 754362afd44888569347e1ce81bc846bb93678dff50519e8f382a7f430f9ac3a",
+  "transcript_corrected": "2026-12-31: The opening of the 19 July 2019 message was restored after the Round 8 outside read. The cut had favored the charge. The originals did not change. Previous transcript hash: 84caf41226c016ea3855089d5a61eb7a49436982453e2307193675f3470337ed",
   "verified_at": "2026-12-31",
   "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please, mark them verified\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with a matching archive hash (../custody-receipt-drive-2026-12-31-outside-read-5.md); (3) content: quoted passages found in the named files, by machine or by eye where two columns run together, and reread in context. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

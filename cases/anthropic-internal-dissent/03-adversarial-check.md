@@ -8,7 +8,7 @@
 
 **"We never promised a reply to every memo."** Conceded.
 
-**"Sharma does not know what we did."** Conceded.
+**"Sharma does not know what we did."** Conceded for the memo of October 2025. For the concerns after the May launch Sharma swears that "[A]ction was not taken".
 
 **"The first document was written before the promise existed."** Conceded.
 

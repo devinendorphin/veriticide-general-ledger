@@ -15,14 +15,14 @@
   - The director of Eagle Forum of Alabama: "we developed proposed legislation". "We arranged for witnesses who could testify at legislative committee hearings."
   - Its general counsel: she proposed drafts and amendments, sent legal memos to legislators, and "interviewed and helped prepare numerous expert and fact witnesses".
   - The president of the Southeast Law Institute: Eagle Forum "and the Senate and House legislative sponsors contacted me to assist in the legal research and drafting of a bill".
-- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoenas as too broad and of little relevance, and left room for a much narrower one. In 2024 the families' lawyers withdrew theirs and agreed to pay the two groups that received them $30,000 in legal fees. The court ordered it paid.
-- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. The families' lawyers put the total at 101,726 pages.
+- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoenas as too broad and of little relevance to whether the law was constitutional, and left room for a much narrower one. In 2024 the families' lawyers withdrew theirs and agreed to pay the two groups that received them $30,000 in legal fees. The court ordered it paid.
+- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. The families had offered that guideline as the standard for the court to use, so the two requests were not alike. The families' lawyers put the total at 101,726 pages.
 - **May 2025.** The families dropped the case and the law stands. The ban's House sponsor, Wes Allen, by then Secretary of State, attacked the medical guideline: it "was drafted with input from liberal activists. That's not science".
 
 ## The charge
 
 Alabama's law says that "The Legislature finds and declares" 16 medical findings. Nearly all of that text had already been filed in another state. An advocacy group and a volunteer lawyer helped to draft the bill, and the group prepared witnesses for it. Two people asked on the record who wrote it: a legislator, before the vote, and a federal judge, after it. Neither answer, in the records held here, named the outside drafters or the earlier text. The drafting lawyer has sworn that the bill's sponsors were among those who asked for help. **So it is reasonable to infer that the sponsor knew outsiders had helped.** Whether the sponsor knew who wrote the findings is not known. The sponsor later faulted the other side's guideline for being "drafted with input from liberal activists".
-**The question is who wrote Alabama's medical findings, and why the answers did not say.**
+**The question is where Alabama's medical findings came from. The record that would answer it is the draft that first brought in the 16 findings, with its source notes.**
 
 ## The wider pattern
 
@@ -65,3 +65,5 @@ Not charged: that drafting help is wrong, that the sponsor or the State's lawyer
 *v0.2, 2026-12-30. Both reports and the relevant parts of the HHS review reread. Added: the Georgia example, the shared witness list, the money and paper requests, ADF's answer, and the enacted Alabama and South Dakota versions. The strongest matching example from the other side is now set out. The claim that this group wrote Idaho's law is removed.*
 
 *v0.3, 2026-12-30. Rebuilt on Alabama records that v0.2 did not have: the committee recording, the matching bills from other states, the judge's question, three sworn answers, and the orders on the papers. The national groups move from the charge to the background. The Georgia concealment claim is withdrawn, because the drafting lawyer had described her group's role to the press in March 2020.*
+
+*v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, all having favored the charge:** "partial conscription" is withdrawn, because preparing witnesses is not using them without consent. An unidentified voice saying "I did" is no longer held against the sponsor as a wrong answer. The two rulings on papers now stand beside their reasons. The question is now where the text came from*

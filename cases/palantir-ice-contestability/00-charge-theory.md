@@ -14,7 +14,7 @@ ICE gave a court materially incomplete accounts of where restricted data had bee
 | 2 | **Palantir, 6 March 2026:** ELITE is for "specific individuals" and "not for mass prioritization" of locations | An officer had sworn that they pick denser areas. The user guide lets an officer draw a shape and see everyone in it. The letter Palantir was answering had told it about the testimony | `palantir-letter`; `elite-guide` |
 | 3 | **Palantir, the same letter:** other departments' data is "limited" and shared under agreements that permit it. Any sharing that it helps with "is done according to legal and technical requirements" | Ten days earlier ICE had told Palantir staff to delete a Medicaid file. The letter does not say so | `palantir-letter`; `palantir-chat` |
 | 4 | **ICE, sworn, 9 April 2026:** the file went into one data platform, was deleted, and no other copies "were retained within ICE holdings" | The file had also gone to the ELITE team and Palantir by chat. By the government's later answer, one contractor had been allowed to keep a copy. More copies were found on 29 May and 17 June | `ice-declarations`; `palantir-chat` |
-| 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
+| 5 | **ICE, sworn, 4 June and 8 July 2026:** corrected accounts of the copies | Neither mentions Palantir. Nor does the one of 7 July. **By July the states already had the chat, so those two kept nothing from them.** The court is shown to have had it from 16 July. The chat was handed over on 5 June because the judge had ordered it. The states asked for a sworn answer on how Palantir used the file. The government offered only a lawyer's email, and the states took it | `ice-declarations`; `palantir-chat` |
 
 **Why act 1 matters.** Under the White House rules, AI marked high-impact must give people "a timely human review and a chance to appeal", when appropriate. Marking ELITE as low-impact removes that duty. The rules also say that a tool can be high-impact "whether there is or is not human oversight". Human review is one of the two reasons DHS gives.
 
@@ -57,7 +57,7 @@ They also say that when an agency exempts a tool of this kind, an official "must
 | (c) Legibility | Yes | Testimony, two court cases, a public letter and a letter from Congress |
 | (d) Mental element | Rated above | Different for each respondent |
 
-**Why Tier 4 is raised now.** The first version declined it because many people were already naming the harm. That is still true, and it rules out any claim that the public was blinded. The narrower form asks whether those who had to check the tool were given the facts. In the court case about the Medicaid data, at first they were not.
+**Why Tier 4 is raised now.** The first version declined it because many people were already naming the harm. That is still true, and it rules out any claim that the public was blinded. The narrower form asks whether those who had to check the tool were given the facts. In the court case about the Medicaid data they were not, from 9 April until the chat was handed over on 5 June 2026.
 
 ## Forum now
 

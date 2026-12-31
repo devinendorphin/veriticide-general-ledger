@@ -8,7 +8,7 @@
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. *Kadrey* left the question open |
+| "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. In *Kadrey*, Meta won on that record, against those authors. The judge wrote that the ruling does not mean that Meta's use was lawful |
 | Tier 2, conscription | **WITHDRAWN (v0.4)** | It needs the product to be turned on the people whose work built it. Taking is one part of that |
 | "One practice, three companies" | **SEPARATED (v0.4)** | Different collections, dates, models and papers |
 | "Books by the hundred thousand" at OpenAI | **CORRECTED (v0.4)** | OpenAI says "110,000–120,000 files (not books)" |
@@ -27,7 +27,7 @@
 | # | Respondent | Act | Source |
 |---|---|---|---|
 | 1 | OpenAI | Downloading from LibGen from 2018, and training GPT-3 and GPT-3.5 on it | Judge's order; OpenAI's briefs [P1] |
-| 2 | OpenAI | Writing "Internet Books" (2020), after a message on taking out LibGen's name for "optics" (2019) | Scaling laws paper [P1]; message, its words confirmed by OpenAI [P1] |
+| 2 | OpenAI | Writing "Internet Books" (2020), after a message about taking out LibGen's name for "optics", if the paper was published at all (2019) | Scaling laws paper [P1]; message, its words confirmed by OpenAI [P1] |
 | 3 | OpenAI | Writing "Books1 and Books2" (2020), called "deliberately vague" by one of the authors | GPT-3 paper [P1]; message, its words confirmed by OpenAI [P1] |
 | 4 | Meta | Using LibGen after licensing talks, on escalation to the chief executive | *Kadrey* [P1] |
 | 5 | Meta | "we would not disclose use of Libgen datasets used to train" | Memo, as quoted in a complaint |

@@ -12,7 +12,10 @@ A unanimous three-judge state trial court, after a trial. Dr. Thomas Hofeller dr
 - Finding 703, on the leaders' claim that they did not know: "The Court finds this argument unpersuasive. Dr. Hofeller was retained by the General Assembly on June 27, 2017, for the purposes of drawing the 2017 House and Senate maps."
 - Finding 703, continued: "The Court finds it highly improbable that in the days leading up to his engagement, or in the nearly six weeks following, Dr. Hofeller never mentioned his draft maps to anyone connected with Legislative Defendants until after he received the Adopted Criteria on August 11, 2017"
 - Finding 704: "The Court is troubled by representations made by Legislative Defendants, or attorneys working on their behalf, in briefs and arguments to the Covington Court and to General Assembly colleagues at committee meetings that affirmatively stated that no draft"
-- Finding 704, its limit: "the Court finds it unnecessary to delve further into these concerns"
+- Finding 704, its limit, in full: "For the purposes of determining liability for the claims asserted in this litigation,14 the Court finds it unnecessary to delve further into these concerns, other than to note that the Court, as previously stated, is persuaded, and specifically finds, that Dr. Hofeller’s intent and actions, as evidenced throughout his map-drawing process from at least early June 2017, are attributable in full to Legislative Defendants."
+- Its footnote 14: "In considering the appropriate remedy, the Court does take this finding into account, among others, when mandating that the remedial process be more transparent to the Court, the public, and the entire General Assembly."
+- Paragraph 174, the remedy: "The Court will require Legislative Defendants and their agents to conduct the entire remedial process in full public view."
+- Paragraph 174, continued: "Given what transpired in 2017, the Court will prohibit Legislative Defendants and their agents from undertaking any steps to draw or revise the new districts outside of public view."
 
 **The effect was scored in private (findings 57 to 70)**
 
@@ -35,4 +38,4 @@ A unanimous three-judge state trial court, after a trial. Dr. Thomas Hofeller dr
 
 ## BOUNDARY
 
-The court found the drafts, their dates and the partisan aim as facts. It did not find that anyone lied to the federal court. It said it was "troubled", and stopped there. It made no finding that Hofeller used racial data. Its ruling that partisan maps break the state constitution was rejected by the state's highest court in 2023 (`nc-supreme-court-2023`).
+The court found the drafts, their dates and the partisan aim as facts. It did not find that anyone lied to the federal court. It said it was "troubled". It did not need to go further to decide who had won, and it did rely on the finding when it ordered new maps to be drawn in public. It made no finding that Hofeller used racial data. Its ruling that partisan maps break the state constitution was rejected by the state's highest court in 2023 (`nc-supreme-court-2023`).

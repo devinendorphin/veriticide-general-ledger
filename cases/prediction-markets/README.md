@@ -2,11 +2,13 @@
 
 *A cold extract from the Veriticide Master Ledger (Pattern Registry Entry 20). Rechecked against the original records on 31 December 2026, and rebuilt that day after an outside read.*
 
-> **This is an open question and not a charge.** The charge that this packet was first built on is withdrawn. It is kept in `07-withdrawn-charge.md`.
+> **This is a lead, and it is not counted among the live cases.** It is an open question and not a charge. The charge that this packet was first built on is withdrawn. It is kept in `07-withdrawn-charge.md`.
 
 ## The question
 
-**In November 2025 the federal regulator let Polymarket take customers through brokers. Senior staff had reportedly raised concerns about its protections against fraud. Were those concerns answered before the approval, and why were the officials who raised them put out?**
+**In November 2025 the federal regulator let Polymarket take customers through brokers. Senior staff had reportedly raised concerns about its protections against fraud. Were those concerns answered before the approval?**
+
+**Two separate questions about staff:** why was one of the officials put on leave and investigated, and why was the other's job cut?
 
 The regulator is the Commodity Futures Trading Commission (CFTC). The President's son sat on Polymarket's advisory board, and his firm had put money into the company.
 
@@ -65,3 +67,5 @@ The regulator is the Commodity Futures Trading Commission (CFTC). The President'
 - *Corrected, having favored the question: the packet said it was "shown" that the regulator's leaders knew of the family's stakes. What is on record is that a later chairman knew of the advisory roles.*
 - *Corrected, having favored the regulator: the packet said that the new rule "reviews each contract". A market can still list a contract on its own word, and the CFTC steps in when it chooses.*
 - *Corrected: the new law on death is narrower than the packet said. Jurors said that doubts about the place of trial drove at least some acquittals, so the verdict does not settle what the soldier knew.*
+
+*v0.4, 2026-12-31. Moved to the leads after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the question:** "put out" ran together a suspension with an investigation and a job cut, which need separate explanations. "Nobody has answered a senator" went further than "no reply was found"*

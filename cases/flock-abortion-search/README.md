@@ -16,11 +16,11 @@
 
 ## The charge
 
-**Flock told the public, as settled fact, that this woman was "never under criminal investigation", and accused those who reported otherwise of misleading people. Its own search log had tied the search to her abortion. Police records published later describe a death investigation in which deputies asked whether she could be charged.** No correction was found.
+**Flock told the public that this woman was "never under criminal investigation by Johnson County", citing the sheriff, and accused those who reported otherwise of misleading people. Its own search log had tied the search to her abortion. Police records published later describe a death investigation in which deputies asked whether she could be charged.** Asking that question does not show how the county had formally classed the matter. No correction was found.
 
 **Concern for her safety and an investigation can both have been real.** The charge does not depend on choosing between them. It is about the word "never", and about calling the reporting false.
 
-**The means and the harm.** The search itself happened, and it exposed one person's movements to a nationwide look-up. The county ran it. What Flock answers for is its public account.
+**The means and the harm.** The search itself happened. It put one person's license plate through a nationwide look-up. Whether it returned any sighting of her is not known. The county ran it. What Flock answers for is its public account.
 
 **Tier 4 is a candidate** for that account. Knowledge is not shown (`00`).
 
@@ -62,3 +62,5 @@
 - *Tier 1 and the "conscription" element are withdrawn. Failing to find a correction is recorded as a failed search, and no longer as an act of withholding.*
 - *Corrected in Flock's favor: its second reason for the deletion and the sergeant's stated fear for her were missing.*
 - *Corrected against Flock: the words "to check their welfare" were about an address look-up that came before the camera search, and the Illinois check of 2024 was only a promise to tick. The Virginia law that Flock cites has exceptions, and the case had cut them.*
+
+*v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, all having favored the charge:** the short charge had cut "by Johnson County" and the sheriff from Flock's sentence; the welfare account was coded as a "euphemism" after the packet had accepted that it may be true; and a search was described as exposing her movements, when no result is held*

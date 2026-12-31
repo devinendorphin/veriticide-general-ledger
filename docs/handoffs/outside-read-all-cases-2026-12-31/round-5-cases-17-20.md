@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 
@@ -199,7 +201,7 @@ It has Cases 17–20. Do round 5 and stop. Where a case points to one that is no
 
 ##### The charge
 
-The coalition removed a scientific rebuttal from its draft. A later industry team, with one documented shared member, proposed making public recognition of uncertainty the measure of success, after a survey showed that the message moved people against a treaty. Separate studies found a gap between what Exxon, Mobil and their successor wrote in scientific papers and what Mobil and the successor paid to print. The records warrant examination of who approved each act, and of what was carried out.
+The coalition removed a scientific rebuttal from its draft. A later industry team, with one documented shared member, proposed making public recognition of uncertainty the measure of success, after a survey in which 58% of those told of that doubt "said they were more likely to oppose" a treaty. The plan is a proposal. Whether it was carried out is a separate question. Separate studies found a gap between what Exxon, Mobil and their successor wrote in scientific papers and what Mobil and the successor paid to print. The records warrant examination of who approved each act, and of what was carried out.
 
 **No tier is charged. Tier 4 is a candidate for one respondent, ExxonMobil Corp, from 1999 to 2004.** There the speaker, the period and the subject are the same on both sides. Two things are missing: who approved the columns and speeches knowing what the papers said, and what effect they had on the public.
 
@@ -214,7 +216,7 @@ Not charged: that Exxon hid its science (it published much of it, and allowed th
 **Three records, each with its own speaker.**
 
 1. **The coalition.** Its committee held a draft that called the contrarian theories unconvincing, and dropped that section.
-2. **The 1998 team.** It drafted a plan whose measure of victory was public recognition of uncertainty. The plan reports that the message had been tested, and that it moved people against the Kyoto treaty.
+2. **The 1998 team.** It drafted a plan whose measure of victory was public recognition of uncertainty. The plan reports a survey in which 58% of those told of the doubt "said they were more likely" to oppose the Kyoto treaty.
 3. **Mobil and ExxonMobil.** They paid for newspaper columns, most of which expressed doubt where they took a position. Their own scientists' papers, and Exxon's before them, mostly acknowledged human-caused warming.
 
 One person links the first and second. Mobil had a person in the first, and Exxon in the second. That is a reason to ask for the records of all three. It does not make them one act.
@@ -242,7 +244,7 @@ One person links the first and second. Mobil had a person in the first, and Exxo
 | 1 | — | The 1989 API briefing to chief executives. It stated a consensus that the atmosphere is changing, and gave "uncertainty" as the message for policymakers | Yosie, reading it on FRONTLINE [S1] |
 | 2 | Coalition | Dropping the section that rebutted the contrarian theories, January 1996 | Minutes, quoted in one report and described in another [S1] |
 | 3 | 1998 team | Defining victory as recognized "uncertainties" | Plan, page 1 [P1] |
-| 4 | 1998 team | Resting the choice of message on a survey of what turned people against the treaty | Plan, page 2 [P1] |
+| 4 | 1998 team | Resting the choice of message on a survey of what people said would make them oppose the treaty | Plan, page 2 [P1] |
 | 5 | 1998 team | Proposing scientists who "do not have a long history of visibility" | Plan, page 4 [P1] |
 | 6 | 1998 team | Making those who promote Kyoto "appear to be out of touch with reality" | Plan, page 1 [P1] |
 | 7 | Mobil, ExxonMobil | Paid columns, 28 of 39 expressing doubt, 1989 to 2004 | Supran & Oreskes 2020 [S1] |
@@ -261,7 +263,7 @@ The rule here is Endorphin's: "Intent can be inferred through one's actions. Cro
 | To print doubt that the company's own scientists did not share (ExxonMobil, 1999 to 2004) | The same company's papers and statements, in the same years | Different departments. The executive may not have read the papers | **Moderate. Who knew what is not shown** |
 | To damage the public's ability to recognize the danger | It would follow if the plan worked | The plan is reported as never carried out | **Not shown** |
 
-**What makes the second "strong" rating sound.** The plan gives its reason for changing the argument. Opposing the treaty on economic grounds was not working, and the survey showed what did. That is a choice by effect, in the authors' own words. It does not show that they thought the message false. The same page says that most "true climate scientists" believe the science does not support the treaty.
+**What makes the second "strong" rating sound.** The plan gives its reason for changing the argument. Opposing the treaty on economic grounds was not working, and the survey reported what people said would change their minds. That is a choice by effect, in the authors' own words. It does not show that they thought the message false. The same page says that most "true climate scientists" believe the science does not support the treaty.
 
 ##### Authorization chain
 
@@ -714,11 +716,13 @@ A ruling that federal law blocks the state suits, or that the Court cannot hear 
 
 **The numbers, by each company's own measure.**
 
-| | At the start | Fiscal or calendar 2025 | Change |
-|---|---|---|---|
-| Microsoft, total, by the method it manages to | 12.9 million tons (2020) | 20.3 million | **about +58%** |
-| Google, "ambition-based" total, which leaves some supply-chain activities out | 2019 | 14.5 million | **+81%** |
-| Google, its own operations and electricity | 2019 | 2.9 million | **+240%** |
+| What is counted | Starting year | Tons at the start | Tons in 2025 (Microsoft's fiscal year; Google's calendar year) | Change |
+|---|---|---|---|---|
+| Microsoft, total, by the method it manages to | 2020 | 12.9 million | 20.3 million | **about +58%** |
+| Google, "ambition-based" total, which leaves some supply-chain activities out | 2019 | about 8.0 million, worked out here from the change | 14.5 million | **+81%** |
+| Google, its own operations and electricity | 2019 | about 0.85 million, worked out here from the change | 2.9 million | **+240%** |
+
+**The rows count different things from different years, so the two companies' percentages cannot be ranked against each other.**
 
 **What Microsoft has told readers, year by year.**
 
@@ -736,7 +740,9 @@ A ruling that federal law blocks the state suits, or that the Court cannot hear 
 
 ##### The charge
 
-**Both companies report emissions well above their baselines while keeping their 2030 commitments. Microsoft has stopped giving an explicit assessment of its progress on indirect emissions, and has taken the 2030 marker off its emissions chart. Neither 2026 report was found to say what the company expects its emissions to be in 2030. The public record does not establish whether either company's internal projections support its goal.**
+*This is a record of what two companies tell their readers. It is kept as a comparison, and it is not counted among the live cases.*
+
+**Both companies report emissions well above their baselines while keeping their 2030 commitments. Microsoft's 2024 report gave an explicit assessment of its progress on indirect emissions. Its 2026 report was not found to give one, and the 2030 marker is no longer on its emissions chart. Microsoft says that it also reports progress to CDP and against a science-based target. Those filings have not been read. Neither 2026 report was found to say what the company expects its emissions to be in 2030. The public record does not establish whether either company's internal projections support its goal.**
 
 **No tier is charged. Tier 4 is declined.** Both publish the figures that make the case.
 
@@ -748,7 +754,7 @@ Not charged: that a promise has been broken, that the figures are false, that ei
 
 ##### The charge
 
-**A dated goal is restated each year as the numbers move the other way, and no expected result for 2030 was found in either company's 2026 report.** Microsoft once gave an explicit assessment for one part of its goal, the largest part. It no longer does.
+**A dated goal is restated each year as the numbers move the other way, and no expected result for 2030 was found in either company's 2026 report.** Microsoft once gave an explicit assessment for one part of its goal, the largest part. Its 2026 report was not found to give one. Its other filings have not been read.
 
 What is asked for is a forecast with its range, or a plain statement that there is none.
 
@@ -1298,14 +1304,16 @@ A goal to cut by about half by 2030, a rise of more than half by 2025, and no ex
 | Question | Google | Microsoft | Anthropic | OpenAI |
 |---|---|---|---|---|
 | Publishes total yearly emissions | Yes | Yes | **None found** | **None found** |
-| Has a dated climate goal | Yes | Yes | **None found** | Not checked |
-| New gas power | Possible. No contract, it says | Yes, a 20-year contract | **Yes.** $3.4 billion for 1.7 gigawatts of gas generators, reported in November 2026. It says "Much of that new power is natural gas" | Not checked |
-| What it has promised to publish | Yearly reports | Yearly reports | Emissions for each new site, checked by an outside party, as a reviewer describes its page. None had appeared by 21 November 2026 | Not checked |
-| Public promise on data-center costs | It says it covers all the costs of the power it uses | Not checked | Yes, to cover price increases from its own data centers. For capacity it leases, it is "exploring further ways" | Not checked |
+| Has a dated climate goal | Yes | Yes | **None found** | **None found** |
+| New gas power | Possible. No contract, it says | Yes, a 20-year contract | **Yes.** $3.4 billion for 1.7 gigawatts of gas generators, reported in November 2026. It says "Much of that new power is natural gas" | **Yes, at sites that others build for it.** Gas turbines supply part of the power at its site in Abilene, Texas, as reported |
+| What it has promised to publish | Yearly reports | Yearly reports | Emissions for each new site, checked by an outside party, as a reviewer describes its page. None had appeared by 21 November 2026 | Nothing found on yearly totals. In December 2026 it published electricity, water and carbon figures per question asked. **Anthropic has published nothing like that, as far as was found** |
+| Public promise on data-center costs | It says it covers all the costs of the power it uses | Not checked | Yes, to cover price increases from its own data centers. For capacity it leases, it is "exploring further ways" | Yes. In January 2026 it promised "paying our own way on energy" at its Stargate sites |
 
 **On disclosure, Anthropic is behind the two respondents.** One analysis compared it with 14 other companies in AI supply. All of them except Anthropic and SpaceX report their direct emissions. Its share prospectus, a reviewer says, has no emissions figure of any kind. A company that publishes nothing cannot be charged with missing its number. That is a reason to ask it for one.
 
-California law set a first deadline of 10 November 2026 for large companies to report direct and electricity emissions. Whether Anthropic or OpenAI filed was not established.
+California law set a first deadline of 10 November 2026 for large companies to report direct and electricity emissions. A news report of 9 December 2026 says that OpenAI did file its figures for 2025, that they are not public, and that it would not give them when asked. It says that Anthropic left the same questions unanswered. Whether Anthropic filed was not established.
+
+**The OpenAI column was filled in on 31 December 2026,** after an outside reader pointed out that "Not checked" made the table look like a ranking. The two companies got the same kind of search, which was a short one. Sources, read and not stored: Keystone-SDA in [blue News, 9 December 2026](https://www.bluewin.ch/en/news/ai-giants-keep-investors-in-the-dark-about-co2-emissions-li.3704495); [Bloomberg in Fortune, 12 August 2026](https://fortune.com/2026/08/12/ai-giants-are-quiet-on-climate-in-sign-of-post-esg-wall-street/); [Watershed, 9 December 2026](https://watershed.com/blog/openai-emissions); and, from search results only, OpenAI's Stargate Community page and Epoch AI on Abilene.
 
 ##### Open
 
@@ -1393,13 +1401,13 @@ If the 2030 goals and the buildout cannot both be met, which one gives way?
 
 **2. Naming.** None of the descriptions held here tells readers that LibGen was used. How far that was deliberate differs by company:
 
-- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote of removing "all mentions of LibGen" from a paper, being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". Dr. Amodei, then OpenAI's research director, had replied that LibGen was "a bit sketchier" as a training set. A draft of the scaling laws paper named Library Genesis. The published version says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
-- **Anthropic: moderate, by circumstance.** Its 2021 paper uses the same phrase, "internet books". Both people just quoted are among its authors, and so is Dr. Amodei. Mr. Mann had downloaded LibGen for Anthropic six months before. The amount is too large to be Books3 alone. **No message about the choice of words at Anthropic is held.**
-- **Meta: plausible and incomplete.** A memo quoted by its opponents says "we would not disclose use of Libgen datasets used to train". The two public descriptions are of different generations of Llama, so the change between them proves little by itself.
+- **OpenAI: strong evidence.** In July 2019 a researcher, Sam McCandlish, wrote that the company was not sure it would publish a certain paper, "but if we do we were thinking about removing all mentions of LibGen", being "worried about optics - i.e. 'openai uses copyrighted data from sketchy russian website'". Dr. Amodei, then OpenAI's research director, had replied that LibGen was "a bit sketchier" as a training set. A draft of the scaling laws paper named Library Genesis. The published version says "Internet Books". In 2020 Mr. Mann wrote of the next paper that "it's deliberately vague since it's libgen". OpenAI confirms that all of these words are in the documents. It disputes what they show.
+- **Anthropic: moderate, by circumstance.** Its 2021 paper uses the same phrase, "internet books". Both people just quoted are among its authors, and so is Dr. Amodei. Mr. Mann had downloaded LibGen for Anthropic six months before. The amount is too large to be Books3 alone. **No message about the choice of words at Anthropic is held.** People carrying a phrase from one job to the next does not show that a decision made at one company was made again at the other.
+- **Meta: plausible and incomplete.** The words are direct. The source is weaker: the memo itself is not held, only what its opponents quote from it. It says "we would not disclose use of Libgen datasets used to train". The two public descriptions are of different generations of Llama, so the change between them proves little by itself.
 
 **No tier is charged.** Tier 2 (conscription) needs more than taking. It needs the thing that was built to be turned on the people whose work built it. That is not shown.
 
-Not charged: that training on books is illegal (one court held it a fair use in Anthropic's case), that any released Claude model was trained on LibGen, that OpenAI deleted its files to destroy evidence, that the three companies agreed on any of this, or that Anthropic has broken its settlement.
+Not charged: that training on books is illegal (one court held it a fair use in Anthropic's case, and Meta won on the record in its own), that any released Claude model was trained on LibGen (Anthropic says none was; it has not said so for Books3), that OpenAI deleted its files to destroy evidence, that the three companies agreed on any of this, or that Anthropic has broken its settlement.
 
 #### [00-charge-theory.md]
 
@@ -1413,7 +1421,7 @@ Not charged: that training on books is illegal (one court held it a fair use in 
 
 | Candidate charge | Result | Why |
 |---|---|---|
-| "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. *Kadrey* left the question open |
+| "AI training is theft" | **REMOVED** | *Bartz* held training to be fair use. In *Kadrey*, Meta won on that record, against those authors. The judge wrote that the ruling does not mean that Meta's use was lawful |
 | Tier 2, conscription | **WITHDRAWN (v0.4)** | It needs the product to be turned on the people whose work built it. Taking is one part of that |
 | "One practice, three companies" | **SEPARATED (v0.4)** | Different collections, dates, models and papers |
 | "Books by the hundred thousand" at OpenAI | **CORRECTED (v0.4)** | OpenAI says "110,000–120,000 files (not books)" |
@@ -1432,7 +1440,7 @@ Not charged: that training on books is illegal (one court held it a fair use in 
 | # | Respondent | Act | Source |
 |---|---|---|---|
 | 1 | OpenAI | Downloading from LibGen from 2018, and training GPT-3 and GPT-3.5 on it | Judge's order; OpenAI's briefs [P1] |
-| 2 | OpenAI | Writing "Internet Books" (2020), after a message on taking out LibGen's name for "optics" (2019) | Scaling laws paper [P1]; message, its words confirmed by OpenAI [P1] |
+| 2 | OpenAI | Writing "Internet Books" (2020), after a message about taking out LibGen's name for "optics", if the paper was published at all (2019) | Scaling laws paper [P1]; message, its words confirmed by OpenAI [P1] |
 | 3 | OpenAI | Writing "Books1 and Books2" (2020), called "deliberately vague" by one of the authors | GPT-3 paper [P1]; message, its words confirmed by OpenAI [P1] |
 | 4 | Meta | Using LibGen after licensing talks, on escalation to the chief executive | *Kadrey* [P1] |
 | 5 | Meta | "we would not disclose use of Libgen datasets used to train" | Memo, as quoted in a complaint |
@@ -1841,7 +1849,7 @@ In this kind of filing one side lists facts, and the other says of each whether 
 - And: "suggest that the description was deliberately vague because of copyright concerns"
 - Paragraph 276, Dr. Amodei's question: "Undisputed that Books Ex. 371 contains the quoted text"
 - What OpenAI says of it: "not that the naming decision was motivated by copyright concerns or an effort to conceal LibGen"
-- **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
+- **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "We’re not sure if we’re going to release the Foresight LM Scaling paper publicly, but if we do we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
 - **Dr. Amodei's reply, as quoted there** (then OpenAI's research director): "as a training set [LibGen is] a bit sketchier"
 - **The reason McCandlish gave, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
 - OpenAI's answer to paragraph 341: "Undisputed that the cited exhibit contains the quoted statements. However, disputed that Plaintiffs’ characterization of and inferences drawn from those statements are corroborated by the cited evidence."
@@ -2111,7 +2119,7 @@ The settlement pays only for works on its list. A work had to have an ISBN or AS
 
 **The defendant used a first power to restrict parts of the witness's recorded testimony, and asked for early destruction of copies. The court keeps authority over those restrictions. The open question is whether each remaining restriction has a good enough reason of its own.** The witness wants the recording released. The case was dismissed without deciding whether what she says is true. No ruling found so far weighs the held passages one by one.
 
-**No tier is charged.** This is a record of procedure. The restriction is lawful, and a judge has upheld the power to make it. The order lets a designation be challenged, and puts the burden of defending it on the side that made it.
+**No tier is charged.** This is a record of procedure, kept apart from the main series. The restriction is lawful, and a judge has upheld the power to make it. The order lets a designation be challenged, and puts the burden of defending it on the side that made it.
 
 ##### Purpose, taken one at a time
 
@@ -2169,7 +2177,7 @@ Purposes are rated one by one in the README, under Endorphin's rule: "Intent can
 |---|---|---|---|
 | 1 | Designating the accusatory portions confidential over her objection | Withholding, by lawful procedure | Doc. 170; docket [P1] |
 | 2 | Describing them in the same filing as "false" while opposing their release | Discrediting testimony the public cannot read | Doc. 170 [P1] |
-| 3 | Asking that she certify destruction of her own deposition video and transcripts within three days of dismissal, when the order put this after the last appeal, on written request, with return as another choice | Burial (**requested, denied without prejudice**) | Doc. 155; Doc. 179 [P1; docket text] |
+| 3 | Asking that she certify destruction of her own deposition video and transcripts within three days of dismissal, when the order put this after the last appeal, on written request, with return as another choice | No move is claimed. A request for early destruction of copies (**denied without prejudice**) | Doc. 155; Doc. 179 [P1; docket text] |
 | 3a | Asking that the restrictions outlast the case, in the words of that court's model order | Withholding, by lawful procedure (**granted**, 29 December 2026) | Same |
 | 4 | Marking her written answers and first disclosures confidential (**her side's account**; no defense reply on this point was found) | Withholding. By the defense's own reading, written discovery is "produced" by the party who gives it, and the order lets the producing party decide | Docs. 105 and 163, read and not stored; Doc. 170 [P1] |
 

@@ -15,11 +15,13 @@
 
 **The numbers, by each company's own measure.**
 
-| | At the start | Fiscal or calendar 2025 | Change |
-|---|---|---|---|
-| Microsoft, total, by the method it manages to | 12.9 million tons (2020) | 20.3 million | **about +58%** |
-| Google, "ambition-based" total, which leaves some supply-chain activities out | 2019 | 14.5 million | **+81%** |
-| Google, its own operations and electricity | 2019 | 2.9 million | **+240%** |
+| What is counted | Starting year | Tons at the start | Tons in 2025 (Microsoft's fiscal year; Google's calendar year) | Change |
+|---|---|---|---|---|
+| Microsoft, total, by the method it manages to | 2020 | 12.9 million | 20.3 million | **about +58%** |
+| Google, "ambition-based" total, which leaves some supply-chain activities out | 2019 | about 8.0 million, worked out here from the change | 14.5 million | **+81%** |
+| Google, its own operations and electricity | 2019 | about 0.85 million, worked out here from the change | 2.9 million | **+240%** |
+
+**The rows count different things from different years, so the two companies' percentages cannot be ranked against each other.**
 
 **What Microsoft has told readers, year by year.**
 
@@ -37,7 +39,9 @@
 
 ## The charge
 
-**Both companies report emissions well above their baselines while keeping their 2030 commitments. Microsoft has stopped giving an explicit assessment of its progress on indirect emissions, and has taken the 2030 marker off its emissions chart. Neither 2026 report was found to say what the company expects its emissions to be in 2030. The public record does not establish whether either company's internal projections support its goal.**
+*This is a record of what two companies tell their readers. It is kept as a comparison, and it is not counted among the live cases.*
+
+**Both companies report emissions well above their baselines while keeping their 2030 commitments. Microsoft's 2024 report gave an explicit assessment of its progress on indirect emissions. Its 2026 report was not found to give one, and the 2030 marker is no longer on its emissions chart. Microsoft says that it also reports progress to CDP and against a science-based target. Those filings have not been read. Neither 2026 report was found to say what the company expects its emissions to be in 2030. The public record does not establish whether either company's internal projections support its goal.**
 
 **No tier is charged. Tier 4 is declined.** Both publish the figures that make the case.
 
@@ -70,3 +74,5 @@ Not charged: that a promise has been broken, that the figures are false, that ei
 *v0.3, 2026-12-31 (UTC). Microsoft's full 2024 and 2025 reports were read against its 2026 report. Added: the two shareholder votes, the gas contract and Google's 240% operational rise.*
 
 *v0.4, 2026-12-31. Corrected after an outside read (`docs/external-review-2026-12-31-all-cases-round-5.md`), with each point checked against its source. **Withdrawn:** "it used to say", as an answer about the whole goal: the 2024 statement was about indirect emissions only. "A rise shown as a saving": the label says that the number is an estimate. "When shareholders asked how it would be managed, both boards said no": they opposed a particular report. The gas contract as part of the record of emissions. **Corrected:** the Texas date, which falls on a Sunday and rolls to Monday, 11 January 2027. Act 6 had left out that Google's post gives its 25% supply-chain rise. **Added:** both companies' own proxy statements, and a table of intent.*
+
+*v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** "Microsoft has stopped giving" an assessment, when only its yearly report was read; and a table that set the two companies' percentages side by side on different measures. **Corrected, having favored OpenAI:** four of its five cells in the comparison said "Not checked". **Added, against Anthropic:** OpenAI has published figures per question and Anthropic has not, as far as was found. The packet is now kept as a comparison*

@@ -1,4 +1,4 @@
-# CASE FILE: OPENAI / THREE SAFETY RESEARCHERS DISMISSED, OCTOBER 2026
+# CASE FILE: OPENAI / THREE SAFETY STAFF DISMISSED, 30 SEPTEMBER 2026
 
 *A cold extract from the Veriticide Master Ledger (Track D, TD-012; Cluster 7, conduct-leg record row 9).*
 
@@ -41,7 +41,7 @@ This file holds three individual records with a shared timeline. The three were 
 
 ## The charge
 
-**OpenAI dismissed three safety employees and publicly called it misconduct, without naming the rules. Two of them dispute that their communications were unauthorized, or that the stated grounds match what they did. A third disputes how her access to an executive's inbox was read. General written limits on unapproved channels appear to have existed before then. How they applied, whether they were enforced evenly, and who decided with what knowledge are unresolved.**
+**OpenAI dismissed three safety employees. It said in public that they "violated clear policies", and spoke of a "pattern of misconduct", without naming the rules. Two of them dispute that their communications were unauthorized, or that the stated grounds match what they did. A third disputes how her access to an executive's inbox was read. General written limits on unapproved channels appear to have existed before then. How they applied, whether they were enforced evenly, and who decided with what knowledge are unresolved.**
 
 **No tier is charged.** Dismissing people who do safety work could weaken a company's ability to correct itself. Nothing held shows that it did.
 
@@ -74,3 +74,5 @@ This file holds three individual records with a shared timeline. The three were 
 *v0.3, 2026-12-30. Five evidence sets added, led by the sworn declarations of all three, filed on 16 December. **Version 0.2 was wrong on its evidence and unfair on one point.** It said no sworn evidence was held, two weeks after three declarations became public. That favored OpenAI. It also described the chats as messages with "the investigators". The sworn accounts show that the person was the suspected source of a press leak, which makes OpenAI's side stronger. That disfavored OpenAI. It gave the date of the dismissals as 1 October. They were told on 30 September.*
 
 *v0.4, 2026-12-31. Reshaped after an outside read (`docs/external-review-2026-12-31-all-cases-round-7.md`), with each point checked against its source. **Withdrawn, having favored the charge:** Tier 4; the claim that one dated document could settle most of the case; "those rules were still being written", which the letter does not say of these rules; "nobody put the reasons on paper"; the suggestion that the rule on channels may have been added in October; and one story told about three different disputes. **Not confirmed:** the reader's January text of the policy. The packet says so and treats it as probably right.*
+
+*v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). The title gave October. The dismissals were on 30 September. The charge now quotes what OpenAI said in place of describing it. The reader again reports the general rule on channels in an indexed copy of 12 January 2026. It has still not been confirmed here*

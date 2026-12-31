@@ -11,7 +11,7 @@ There are two questions here. An answer to one does not settle the other.
 | The company's submissions, August to November 2025 | New safeguards were added in answer to staff | The same as the first row |
 | The new investigation of the American platform | It finds nothing wrong | The concerns look weaker in hindsight |
 
-## 2. Why were the officials put out?
+## 2. Why was one official suspended and investigated, and the other's job cut?
 
 | Record | Finding that would answer it | Effect |
 |---|---|---|

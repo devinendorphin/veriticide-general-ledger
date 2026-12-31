@@ -31,7 +31,7 @@ The first charge is withdrawn (`07-withdrawn-charge.md`). What follows is a ques
 | **The leaders of 2025 knew of the stake** | It was announced and widely reported | None of them is on record about it. The chairman who said "I am aware" of the advisory roles came later | **Likely, not shown** |
 | **To allow betting on war** | — | The rule leans against it, and the President signed a ban | **Contradicted** |
 
-**The strongest innocent reading.** A shrinking agency under new leaders openly favored a new industry, as an elected President may direct. Staff raised concerns, the company answered them with new systems and promises, and the Commission made those promises binding. The two officials lost their places for reasons that had nothing to do with it. A year later the agency was checking up on the company. **What that leaves unexplained:** why officials were investigated and, by the report, never told what they had done wrong, and why nobody has answered a senator who asked.
+**The strongest innocent reading.** A shrinking agency under new leaders openly favored a new industry, as an elected President may direct. Staff raised concerns, the company answered them with new systems and promises, and the Commission made those promises binding. The two officials lost their places for reasons that had nothing to do with it. A year later the agency was checking up on the company. **What that leaves unexplained:** why officials were investigated and, by the report, never told what they had done wrong, as reported. No reply to the senator who asked was found.
 
 ## Elements (Art. II(3))
 

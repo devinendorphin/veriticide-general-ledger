@@ -23,7 +23,7 @@
 
 **The defendant used a first power to restrict parts of the witness's recorded testimony, and asked for early destruction of copies. The court keeps authority over those restrictions. The open question is whether each remaining restriction has a good enough reason of its own.** The witness wants the recording released. The case was dismissed without deciding whether what she says is true. No ruling found so far weighs the held passages one by one.
 
-**No tier is charged.** This is a record of procedure. The restriction is lawful, and a judge has upheld the power to make it. The order lets a designation be challenged, and puts the burden of defending it on the side that made it.
+**No tier is charged.** This is a record of procedure, kept apart from the main series. The restriction is lawful, and a judge has upheld the power to make it. The order lets a designation be challenged, and puts the burden of defending it on the side that made it.
 
 ## Purpose, taken one at a time
 
@@ -73,3 +73,5 @@ This cuts both ways. She has not pointed to a ruling that releases a witness's t
 *v0.3, 2026-12-31 (UTC). Her response to the defense, her full brief and nine court rulings were read. Corrected: v0.2 said that only portions of the deposition were marked, and left out her side's statement that her written answers were marked as well. The ledger already had that statement. Corrected the other way: v0.2 did not say that the sentence added on 29 December is standard wording in that court. New: she has no lawyer on appeal.*
 
 *v0.4, 2026-12-31. Corrected after an outside read by a model that OpenAI made (`docs/external-review-2026-12-31-all-cases-round-5.md`), with each point checked against its source. Corrected in the defendant's favor: the packet said that the accused party "decides" what the public may hear, when the order gives a first power that can be challenged. The demand that he withdraw designations at once is replaced. Corrected in hers: the packet left out that the signed order allowed destruction only on written request, and allowed return instead. The defense's reason for its request is now given. Two authorities are added, one of them cited by the defense.*
+
+*v0.5, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** the request for destruction was coded as "burial", when the court refused it and the order lets the lawyers keep transcripts*

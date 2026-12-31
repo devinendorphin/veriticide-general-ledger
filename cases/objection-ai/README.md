@@ -26,16 +26,25 @@
 - The privacy policy covers "people who have not signed up".
 - **It says what the scores are for:** "to rank experts, to decide whom we invite, and to grade the contributions we license".
 - **The same passage says** that the company does not use scores "to make decisions about you that significantly affect you".
-- People can object. The company will then stop, unless it has "compelling legitimate grounds".
+- **It says what the index counts:** what people said on the record, "whether later evidence corroborated or contested it", and public information about their work.
+- People are told about a profile "in any case within one month of creating it", by its account.
+- People can object. The company will then stop, unless it has "compelling legitimate grounds". They can also ask it to review a score they think "rests on an error".
 - It says that the method "is published", and gives an address. On 31 December, read without signing in, that address led to the home page.
 
-## The charge
+## Where this stands: no charge
 
-**The company gives public scores to people who never signed up, and says that the scores decide whom it invites and how it grades the work it licenses. It says that its method is published. The address it gives did not show it. So the people scored could not check how, or challenge the reasons.**
+**The charge is withdrawn (31 December 2026).** It said that the people scored "could not check how, or challenge the reasons". The company's own policy offers them an objection and a review. The packet had read that policy, and had left out the notice within a month and the use of later evidence.
 
-**Three things need to be examined:** what an unnamed source does to a score, what happens to a score when a story proves right, and what happened to those who objected.
+**What is kept is one dated test.** On 31 December 2026, read without signing in, the address given for the method led to the home page. That shows one failed visit. It does not show what a signed-in reader sees, or what a person who objects is told.
 
-**No tier is claimed.** The harm is not shown. The case asks for the method and the records.
+**Open questions, for a later check of the public pages:**
+
+1. Is the method readable at that address?
+2. What reasons does a person get who asks for a review?
+3. The policy speaks of experts, and the ranked pages are about journalists. Do the same rules cover both?
+4. The policy says that the index counts later evidence. Does the separate score on each article change too?
+
+**No tier is claimed,** and no harm is shown.
 
 ## Not charged
 
@@ -55,7 +64,7 @@
 
 | # | Extract | File |
 |---|---|---|
-| 00 | Charge theory + Forum-Now | `00-charge-theory.md` |
+| 00 | The withdrawn charge, and what is left | `00-charge-theory.md` |
 | 01 | Evidence matrix | `01-evidence-matrix.md` |
 | 02 | Graded source bundle | `02-source-bundle.md` |
 | 03 | Adversarial check, symmetry, countermeasures | `03-adversarial-check.md` |
@@ -78,3 +87,5 @@
 *v0.3, 2026-12-31 (UTC). Two corrections. Verdicts were published, and v0.2 said none was known. The company did not stop: it has scored journalists as The Primary since July 2026, and v0.2 said its site was down for rebuilding. Its current rules and one scored story are now held.*
 
 *v0.4, 2026-12-31. Rebuilt after an outside read (`docs/external-review-2026-12-31-all-cases-round-4-disposition.md`). The charge and both tiers are withdrawn and replaced. Added: the full interview of April 2026, the founder's whole answer about the story that proved right, and what the policy says the scores are for.*
+
+*v0.5, 2026-12-31. **The charge is withdrawn** after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). The company offers an objection and a review, so "could not challenge the reasons" was wrong. The packet now holds one dated access test and four open questions*

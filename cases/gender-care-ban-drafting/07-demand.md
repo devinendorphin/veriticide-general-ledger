@@ -7,8 +7,8 @@
 **Preserve** drafts, legal memos, witness lists and email about the Vulnerable Child Compassion and Protection Act and its earlier versions, 2019–2022. One drafter swore that he might "limit the number of documents I create and preserve" in future.
 
 **Disclose**
-1. Each draft given to a legislator, with its date and author. This asks for the drafts themselves. It does not ask for confidential legal advice.
-2. The document that first brought the 16 medical findings into Alabama's drafting, with the message it came with. Who wrote them, how they came to match Iowa's 2020 bill, and the studies they rest on.
+1. The draft that first brought the 16 medical findings into Alabama's drafting, with the message it came with and its source notes. Who wrote them, how they came to match Iowa's 2020 bill, and the studies they rest on.
+2. Each draft given to a legislator, with its date and author. This asks for the drafts themselves. It does not ask for confidential legal advice.
 3. Each witness that Eagle Forum arranged or prepared, and whether the committee was told.
 4. What the Attorney General's office knew about the drafters on 6 May 2022.
 

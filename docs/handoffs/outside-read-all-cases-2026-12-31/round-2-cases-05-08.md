@@ -29,11 +29,13 @@ It is ordinary court practice. Apply it to every respondent alike. Take each pos
 
 ## All 28 cases have changed
 
-An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
+**All eight rounds are back.** This file is kept for any later reader, and it holds the versions corrected after Round 8. After that round, 23 of the 28 were kept as live cases. Case 11 is a lead, Case 13 a correction, Case 15 a test of access with no charge, Case 18 a comparison and Case 20 a record of procedure. The notes below say what each earlier round did.
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **Use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. 
 
 **Cases 5, 6, 7, 9, 11, 12, 13 and 16 were also rewritten that day,** by the same writer, after checking the original sources. That was not an outside read. Case 11 keeps only an open question. Several of these still carry the writer's own notes on what was wrong before. Do not let those notes lead you: check whether the new version is right, and look for errors that the notes do not mention.
 
-**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so **nobody outside has read the rewritten 5, 6 and 7.** In Round 8, read those three in full.
+**Round 2 is also back,** and Cases 5, 6 and 8 were corrected after it. That reader had the first versions of 5, 6 and 7, so the rewritten 5, 6 and 7 were new to the reader of Round 8. They were read in full in Round 8.
 
 **Round 3 is also back.** That reader had the current versions of Cases 9–12, and all four were corrected after it. Case 10 was rebuilt. Case 11 now leads with its open question and keeps the withdrawn charge in a file of its own. Case 9 now charges ICE only, and asks separate questions of the other two.
 
@@ -177,19 +179,21 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 - **April 2021.** The previous administration ended an earlier round of sanctions on the Court's officials. It called them "inappropriate and ineffective", and kept the American objection to the Court's jurisdiction.
 - **April 2024.** Rubio, then a senator, was one of twelve who wrote to the Court's Prosecutor about possible warrants for Israeli leaders: "Target Israel and we will target you."
 - **21 November 2024.** Judges of the Court issued warrants for Benjamin Netanyahu and Yoav Gallant.
-- **6 February 2025.** The President ordered sanctions on anyone who takes part in the Court's cases against Americans, or against citizens and lawful residents of allied countries, without their country's consent.
+- **6 February 2025.** The President allowed sanctions on foreign persons whom the Secretary of State determines to have "directly engaged" in the Court's cases against Americans, or against citizens and lawful residents of allied countries, without their country's consent. It also covers those who gave such work, or a sanctioned person, material support.
 - **June 2025 to August 2026.** Rubio's State Department sanctioned nine judges, two deputy prosecutors and a trial lawyer. For eight of the nine judges it named the ruling or the vote that was the reason.
 - **July 2025.** It sanctioned Francesca Albanese, a UN human-rights investigator, for recommending warrants and for "writing threatening letters" to companies.
 - **September 2025.** It sanctioned three Palestinian human-rights groups. All three had asked the Court for warrants. The Department has not said which of their acts it was punishing.
 - **9 October 2026.** It sanctioned the Court itself: "cutting off their resources and crippling its ability to operate." Most dealings with the Court are allowed until 7 April 2027.
 
-A sanctioned person's U.S. property is frozen, and Americans may not do business with them. Three of the judges say their bank accounts were blocked and their credit cards stopped working.
+A sanctioned person's U.S. property is frozen, and Americans may not do business with them. In a lawsuit by three of the judges, one says that her U.S. bank account was frozen and her credit cards stopped working, and another says that an account she had held since 2003 was frozen.
 
 ##### The charge
 
-**Rubio punished judges for how they ruled, and punished people for what they told a court. Rubio then set out to stop that court from working unless it gives up certain cases. The first and the last are in the State Department's own words. On the second, the government told American judges that Albanese was sanctioned for "expression". For the three groups the reason is inferred: they are known to have supplied information to the Court, and the Department has not named another act.**
+**Rubio punished judges for how they ruled, and then set out to stop their court from working unless it gives up certain cases. Both are in the State Department's own words. Rubio also sanctioned a UN investigator, for recommending warrants and for letters to companies. The government told American judges that this was "expression".**
 
-**Tier 4 (Veriticide), correction-environment form.** A court is a place where a claim about killing gets tested. This case is about penalties for taking part in the test.
+**An open question, and not part of the charge:** what the three Palestinian groups were sanctioned for. They had asked the Court for warrants. The Department says only that they "directly engaged" in its efforts. The records behind each designation would answer it.
+
+**Tier 4 (Veriticide), correction-environment form.** A court is a place where a claim about killing gets tested. This case is about penalties on those who decide it.
 
 **Not charged:** saying that the Court has no authority over Americans or Israelis. That is a serious legal argument, both American parties have made it for decades, and it is protected.
 
@@ -207,14 +211,14 @@ Both directions, as of 31 December 2026:
 
 ##### The charge
 
-**A government may argue that a court has no authority over its people. Punishing the judge for the ruling, and the witness for speaking, is a different act.** Rubio had the argument and made it. Rubio also used a second tool: frozen accounts, blocked travel and a ban on doing business, applied to people one by one, with the ruling or the speech given as the reason.
+**A government may argue that a court has no authority over its people. Punishing the judge for the ruling is a different act.** Rubio had the argument and made it. Rubio also used a second tool: frozen accounts, blocked travel and a ban on doing business, applied to people one by one, with the ruling, or for Albanese the recommendation and the letters, given as the reason.
 
 ##### Three acts
 
 | # | Act | In the government's own words |
 |---|---|---|
 | 1 | **Penalty for ruling.** Eight of nine judges were sanctioned with a named ruling or vote as the ground | "Prost is being designated **for ruling** to authorize the ICC’s investigation"; two others "including **voting with the majority**" |
-| 2 | **Penalty for speaking to the Court.** Albanese, and three Palestinian human-rights groups | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit". **The groups' ground is an inference.** The Department did not name the act |
+| 2 | **Penalty for recommendations and letters.** Albanese. *Three Palestinian human-rights groups are an open question, and are not charged* | "recommending that the ICC … issue arrest warrants"; in court, "the **expression** for which [Albanese] was sanctioned occurred abroad"; of the groups, "**punish** entities that are complicit". **The Department did not name what the groups did.** That it was their filings is a hypothesis |
 | 3 | **Disabling the Court** | "cutting off their resources and **crippling its ability to operate**"; "Either the ICC will end its threats, or we will **end the ICC**" |
 
 The first act is the strongest. The ground is stated, it is a judicial act, and the statements name no other act by those eight judges.
@@ -228,7 +232,7 @@ Endorphin's standard, 31 December 2026: **"Intent can be inferred through one's 
 | mean to stop the Court from working as it does now? | **Stated.** "crippling its ability to operate"; "dismantle the ICC, brick by brick" |
 | mean the judges to pay a price for their rulings? | **Stated, for eight of them.** The 2024 letter promised it before there was a ruling: sanctions on "you and your institution" if warrants came |
 | mean to deter the next ruling? | **Very strong.** An appeals judge who sided with the government described the purpose that way: the sanctions "seek to deter the criminal prosecution" of the two Israeli leaders. "You have been warned" says the same |
-| mean to punish people for giving the Court information and argument? | **Strong for Albanese:** the recommendations are the ground, and the government has called it expression. **Reasonable inference for the groups:** "punish", with no act named, and two written filings on record. The designation records would settle it |
+| mean to punish people for giving the Court information and argument? | **Strong for Albanese:** the recommendations are the ground, and the government has called it expression. **Not settled for the groups:** "punish", with no act named, and two written filings on record. A filing is one possible reason among others. The designation records would settle it |
 | know that other victims' cases would be caught? | **Substantial.** The Court's docket is public. The Associated Press had reported effects on the Sudan work in May 2025. The government wrote a licence for the Court's detainees |
 | intend harm to those victims? | **Not shown, and not charged** |
 | act to protect Americans, as the October 2026 statement says? | **In part.** Three judges were sanctioned over an investigation of U.S. personnel. Five judges and both deputy prosecutors were sanctioned over Israel, and so were the three groups. The October statement does not mention Israel. The President's order does, openly |
@@ -287,7 +291,7 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | 11 | The campaign's stated aim was "to systematically disable the ICC’s ability to operate" | `state-icc-campaign-launch` | P1 (embassy copy) |
 | 12 | The Court was sanctioned on 9 October 2026: "crippling its ability to operate"; "we will end the ICC" | `state-icc-institution-designation` | P1 |
 | 13 | Ordinary dealings with the Court are licensed until 7 April 2027. The licence does not cover the individuals | `ofac-licences-2026-10-09` | P1 |
-| 14 | Three judges say accounts were blocked and credit cards stopped | `us-court-opinions` (*Prost* complaint, ¶¶132–134) | P1, pleaded |
+| 14 | In a suit by three judges, one says that an account was frozen and her credit cards stopped; another says that an account was frozen | `us-court-opinions` (*Prost* complaint, ¶¶132–134) | P1, pleaded |
 | 15 | By May 2025 the AP had reported lost email, a frozen account, groups that stopped working with the Court, and a claim that the Sudan investigation had halted | `ap-sanctions-operational-effects` | S1; the Sudan claim is from an interested lawyer |
 | 16 | Microsoft speaks of "the disconnection of its sanctioned official", and withdrew its claim that the Court alone did it | `microsoft-correction-2026` | S1, quoting Microsoft |
 | 17 | The Court has other work: a Darfur commander convicted in October 2025, with appeals and reparations pending | `icc-non-ally-docket` | P1, interested |
@@ -1967,7 +1971,7 @@ But the government's winning argument was that this was speech *abroad*. It did 
 
 ##### Defense 5: "The groups were not neutral witnesses."
 
-**Correct.** They asked for the arrest of named Israeli leaders, and they said in public that Israel was committing genocide. They are advocates. Bringing accusations and evidence to a court is what advocates do, and the court decides. If they had done something else, such as pass on false evidence, the State Department could have said so. It named no act.
+**Correct.** They asked for the arrest of named Israeli leaders, and they said in public that Israel was committing genocide. They are advocates. Bringing accusations and evidence to a court is what advocates do, and the court decides. The State Department named no act, and that leaves the reason unknown. It does not show that the filings were the reason. **The claim that it was is withdrawn from the charge and kept as a question.**
 
 ##### Defense 6: "The Court is corrupt. Its own Prosecutor was removed."
 
@@ -1975,7 +1979,7 @@ But the government's winning argument was that this was speech *abroad*. It did 
 
 ##### Defense 7: "Nothing has been crippled. This is leverage."
 
-**On effect, that is right so far.** The licences keep the Court running until 7 April 2027, and the member states have agreed to talk. No case is known to have stopped because of the October step. For the individuals there is no such grace period. They have been sanctioned since 2025.
+**On effect, that is right so far.** The licences keep the Court running until 7 April 2027, and the member states have agreed to talk. No case is known to have stopped because of the October step. For the individuals there is no such grace period. Most were sanctioned in 2025, and the Court's President and a trial lawyer in August 2026.
 
 On aim, it does not help. The statement says what will happen if the Court does not change: "we will end the ICC."
 
@@ -2074,16 +2078,20 @@ It charges a government with answering speakers by describing them. Every descri
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
 - **March to August 2026.** Some women's names appeared again in later releases, according to Reuters and to a lawsuit.
-- **19 May 2026.** Todd Blanche told the Senate the failures were "0.001%".
+- **19 May 2026.** Todd Blanche told the Senate the failures were "0.001%". What was counted is not known.
 - **24 November 2026.** A federal court let victims go ahead with a claim that the Department broke the Privacy Act willfully.
 
 ##### The charge
 
-**The Justice Department published the names of victims it had promised to protect, when it already had a list of those names. It was warned after the first release, and did it again on a far larger scale. Then it told the public things about its redactions that its own records contradict.**
+**The Justice Department published the names of victims it had promised to protect, when it already had a list of names to protect. It was warned after the first release, and did it again on a far larger scale. Then it told the public that it had hidden no man's name, which its own records contradict, and gave the Senate a failure rate that it has not explained.**
 
-**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
+How many of the exposed names were on the list is not confirmed. A lawsuit says 180 of 350. Some of the files taken down were taken down as a precaution.
 
-**Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
+**No tier is claimed.** Tier 3 is about support being taken from a group while the loss is described as a good. That is not what happened here, and "harm that happened" is not a definition of it. The label is withdrawn.
+
+**The harm.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
+
+**Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. (For one, the Department could not find a clean copy, and the judge read a "substantially similar" one.) Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
 
 **Not charged:** releasing the files. Publishing records about powerful people is what the law asked for.
 
@@ -2100,7 +2108,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 ##### The charge
 
-The Justice Department published victims' names it had promised to protect and already had on a list. It was warned, and it happened again on a larger scale. Afterwards it made public statements about its redactions that its own records contradict.
+The Justice Department published victims' names it had promised to protect and in many cases, by the victims' lawyers' account, already had on a list. It was warned, and it happened again on a larger scale. Afterwards it said that it had hidden no man's name, which its own records contradict, and it gave a failure rate that it has not explained.
 
 **Protected interest:** the safety and privacy of people who were trafficked, many of them as children. **Respondent:** the U.S. Department of Justice. Bondi testified that she had delegated the release to her deputy, Todd Blanche, who signed the letters to Congress. Neither is charged personally.
 
@@ -2111,7 +2119,7 @@ The Justice Department published victims' names it had promised to protect and a
 | 1 | **It published the names.** It took down "several thousands of documents and media" that may have identified victims. It accepts "human errors, technical errors", and quality checks that did not work | `doj-court-letters`; `victim-info-exposed` |
 | 2 | **It had the names, and had been warned.** Lawyers say they gave it a list by 4 December 2025. Its own instructions of 4 January attach a "list of victim names that must be redacted", and say that the highlighting can miss names and does not work on images or Excel files. They reported hundreds of failures on 20 December. The larger failure came on 30 January | `doj-letter-and-protocol-2026-01`; `victims-counsel-letter`; `sdny-class-action`; `doj-court-letters` |
 | 3 | **It said no man's name was hidden.** On 5 February an official told CNN: "We did not redact any names of men, only female victims." On 9 February the Department restored several men's names, among them Leslie Wexner's. Its instructions of 4 January had told reviewers that the list of names to hide included men, as relatives and partners of victims | `doj-letter-and-protocol-2026-01`; `doj-public-statements`; `mens-names-restored` |
-| 4 | **It gave the Senate a figure it has not explained.** Blanche said mistakes were "0.001%". Of six million pages that is 60. Counsel says a single email exposed 31 children, and the Department itself took down thousands of documents | `doj-public-statements`; `doj-court-letters`; `victims-counsel-letter` |
+| 4 | **It gave the Senate a figure it has not explained.** Blanche said mistakes were "0.001%". Pages, documents, names and people are different counts, and Blanche did not say which was meant, so the figure can be neither confirmed nor refuted. Counsel says a single email exposed 31 children, and the Department itself took down thousands of documents, some as a precaution | `doj-public-statements`; `doj-court-letters`; `victims-counsel-letter` |
 | 5 | **It did not publish its reasons when the law said to.** The Act says redactions "must be accompanied by a written justification" in the Federal Register. The only notice found is dated 27 August 2026, seven months after the main release | `transparency-act`; `phang-v-blanche` |
 
 Acts 1 and 2 are the case. Acts 3 to 5 are about what the public was told.
@@ -2130,7 +2138,7 @@ On act 5, a judge has left open whether that notice says enough. It is a reprint
 | **To shield powerful men** | Wexner's name was hidden in an FBI page that called him a co-conspirator | It was restored the same day; his name is elsewhere in the files about 200 times; no name hidden in the ten documents a judge tested was a powerful man's | **Not shown, and the best test so far went against it** |
 | **To mislead about whose names were hidden** | The statement was absolute, and wrong. The Department's own instructions, a month earlier, said that men were on the list | The official is not named, and may not have known the instructions. Some FBI pages arrived already redacted | **Open.** The statement was false. Whether it was a lie is not shown |
 
-**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. The letter to Congress adds that files under a New York court order were searched for known victims' names, that Florida's files were searched for "sensitive victim information", and that nearly all the reviewers' time went to protecting victims. **That reading leaves this open: the Department knew on 4 January that its highlighting missed names and could not read images. It does not say what was done about the files the searches did not cover, or why the failure was larger in January, after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
+**The strongest innocent reading.** Congress ordered millions of pages out in 30 days. The Department asked victims for their names, put more than 500 people on the work, blacked out far more than it had to, and still missed some, because names are misspelled, shortened, or written by hand. When told, it took pages down the same day. The packet accepts that nobody is shown to have wanted this. The letter to Congress adds that files under a New York court order were searched for known victims' names, that Florida's files were searched for "sensitive victim information", and that nearly all the reviewers' time went to protecting victims. **That reading leaves this open: the Department knew on 4 January that its highlighting missed names and could not read images. Its instructions put a person's careful reading in place of the software. It does not say whether every such file got that reading, what was done about the files the searches did not cover, or why the failure was larger in January, after the December warning.** The law's deadline had already been missed by six weeks when the large release came out.
 
 ##### What the tests removed
 
@@ -2138,6 +2146,8 @@ On act 5, a judge has left open whether that notice says enough. It is a reprint
 |---|---|---|
 | The Department hid powerful men while exposing victims | **REMOVED** | The judge's reading of ten documents in *Phang v. Blanche* |
 | The Department turned victims into conspirators in the public mind | **REMOVED** | Strangers did that. The Department did tell CNN that some who "were originally victims became participants and co-conspirators", and said this was a reason to hide their names, not to expose them |
+| "0.001%" of six million pages is 60 pages (v0.3) | **REMOVED** | Nobody has said what was counted |
+| Tier 3, "harm that happened" (v0.3) | **WITHDRAWN** | That phrase would fit any harm. Tier 3 means a group losing support while the loss is called a good |
 | 9,500 documents exposed victims | **NOT USED** | The Department says about 7,000 of them were flagged for names it had not been given, or for first names and initials |
 | The Department "conceded" that it broke the disclosure law | **QUALIFIED** | It argued only that the court had no power to hear the case. The judge treated the rest as conceded. It denies any violation and has appealed |
 
@@ -2150,12 +2160,12 @@ On act 5, a judge has left open whether that notice says enough. It is a reprint
 | (c) Legibility | Yes | The court orders, the list, and the December warning all came before 30 January |
 | (d) Mental element | See the table above | As cited |
 
-The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims Tier 3 harm and does not claim that the Convention's offence is made out.**
+The Convention's offence is about damage to people's shared ability to tell what is true. This harm is mainly to privacy and safety. **The packet claims no tier, and does not claim that the Convention's offence is made out.**
 
 ##### Forum now
 
 - **ACTIVE:** *Jane Doe 1 v. United States* (N.D. Cal.) and the New York class action. Both belong to the women who brought them.
-- **ACTIVE:** the Inspector General's audit. The questions for it: which files were searched for the listed names before 30 January, and which were not? What did the searches return? When did officials learn of each failure, and who approved going on? How many different women were exposed, once duplicate pages are taken out? This can be answered without publishing a name.
+- **ACTIVE:** the Inspector General's audit. The questions for it: did a person read every image and Excel file, as the instructions of 4 January required? Which files were searched for the listed names before 30 January, and which were not? What did the searches return? When did officials learn of each failure, and who approved going on? How many different women were exposed, once duplicate pages are taken out? The review should be protected, and only totals published. This can be answered without publishing a name.
 - **ACTIVE:** congressional oversight. One question for Blanche: what was counted to reach 0.001%?
 - **NOT ASSERTED:** any crime, or any claim against a named official.
 
@@ -2736,17 +2746,20 @@ No report from either office was found as of 31 December 2026.
 **2. "We were given new names afterwards."** The Department says about 7,000 flagged documents turned on names or nicknames it did not have.
 *Answer:* this is accepted for those documents. It does not cover names on the list. The New York suit says 180 of those were exposed.
 
-**3. "It was a tiny share."** Even 9,500 documents is a small part of 3.5 million pages.
-*Answer:* true as a share. A share is the wrong measure, because one page is enough to expose someone. A court order required the U.S. Attorney to certify that no victim's information would go out unredacted.
+**3. "It was a tiny share."** The Department told the Senate that failures were "0.001%".
+*Answer:* it has not said what was counted. Documents cannot be divided by pages, in either side's favor. And a share is the wrong measure for each woman, because one page is enough to expose someone. A court order required the U.S. Attorney to certify that no victim's information would go out unredacted.
 
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
 **5. "We did search for the names."** The letter to Congress says so for the files under a New York court order. Prosecutors there also read the most sensitive kinds of document and a random sample of the rest. And reviewers had been told in writing not to rely on the highlighting.
-*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
+*Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names. Reading by a person was the stated safeguard. Whether every such file got one is the question.
 
 **6. "A judge looked, and the hidden names were victims."**
 *Answer:* conceded. The packet's claim to the contrary is withdrawn.
+
+**6a. "More failures in a release many times larger may still be a better rate."**
+*Answer:* possible, and it cannot be tested until someone counts the same thing in both releases: different people exposed, repeat exposures, and confirmed errors.
 
 **7. "Some women had already gone public."**
 *Answer:* true of some. Others had never been named. Going public with a name does not make a home address public.
@@ -2784,7 +2797,7 @@ The same standard applies to any body that publishes victims' details after bein
 
 ##### What has already failed
 
-The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files was a victim's or an official's. The claim is withdrawn.
+The first version of this memo said that the "asymmetry" claim would fail if the hidden names turned out to be "lawful, narrow" redactions and not protection for the powerful. **For names, that is what the court found.** In September and October 2026 a judge found that every name hidden in ten disputed files (one read in a similar copy) was a victim's or an official's. The claim is withdrawn.
 
 **What could bring it back:** a court or the Inspector General finding that names were hidden to spare powerful people embarrassment, which the law forbids.
 
@@ -2816,18 +2829,18 @@ If this packet ever names a victim who was exposed, links to a file that did it,
 
 - **August 2016.** A federal court ruled that 28 of North Carolina's state legislative districts were racial gerrymanders. The Supreme Court agreed on 5 June 2017. New maps were needed.
 - **November 2016 to June 2017.** The Republican mapmaker, Thomas Hofeller, drew draft maps on a private computer and scored how Republican each district would be.
-- **24 June 2017.** The draft Senate map already had 95.6% of the state's people in their final districts. By 28 June the House map had 88.2%.
+- **24 June 2017.** The draft Senate map already had 95.6% of the state's people in their final districts. By 28 June the House map had 88.2%. (These are shares of people placed. They do not measure how much of the work was done.)
 - **27 June 2017.** The legislature hired Hofeller to draw the new maps.
 - **6 July 2017.** The legislature's leaders told the federal court there had been "no reason" to start redistricting earlier. They asked for time until 15 November to "prepare draft remedial plans". They did not mention any drafts.
 - **26 July and 4 August 2017.** Colleagues asked whether maps had already been drawn. The House redistricting chair, David Lewis, said: "Not that I know of", and later that no one working with the leadership had drawn any that Lewis was aware of.
 - **31 July 2017.** The court refused a special election and gave the legislature until September. It noted that the leaders had not offered any evidence that work had not begun.
 - **10 August 2017.** Lewis told colleagues that the leaders did not "have a goal of maintaining the current partisan advantage". At the same meeting Lewis opposed a rule that would have forbidden seeking one. Hofeller's spreadsheets had been counting it, district by district, since November.
 - **January 2018.** The federal court ruled that four of the new districts were still racial gerrymanders. The Supreme Court agreed in June. An outside expert redrew those before the 2018 election. The rest of the maps were used. Hofeller died that year, and Hofeller's daughter later handed over the computer files.
-- **3 September 2019.** A state trial court threw the maps out. It found that the drafts were largely finished in June 2017, and that it was "highly improbable" that nobody connected with the leaders had been told. It said it was "troubled" by what the federal court had been told.
+- **3 September 2019.** A state trial court threw the maps out. It found that the drafts were largely finished in June 2017, and that it was "highly improbable" that nobody connected with the leaders had been told. It said it was "troubled" by what the federal court had been told. It did not need to go further to decide who had won. **It did use that finding when it chose the remedy:** the new maps had to be drawn "in full public view", "[g]iven what transpired in 2017".
 
 ##### The charge
 
-**North Carolina's legislative leaders let a federal court and their own colleagues believe that the new maps had not been drawn. Their mapmaker had already drawn most of them and had measured whom they would favor. The court was deciding, at that moment, how much time the leaders needed. They also told colleagues that they had no goal of keeping their party's advantage, which a court later found was the point of the maps.**
+**North Carolina's legislative leaders asked a federal court for months to prepare new maps, and did not tell it that the mapmaker they had just hired already had draft maps, scored for whom they would favor. They told their own colleagues that they knew of no such maps. They also told colleagues that they had no goal of keeping their party's advantage, which a court later found was the point of the maps.**
 
 **Tier 4 is a candidate, correction-environment form.** A court can only fix a wrong with the facts it is given. **Tier 3 is withdrawn.**
 
@@ -2849,7 +2862,7 @@ If this packet ever names a victim who was exposed, links to a file that did it,
 
 ##### The charge
 
-In the summer of 2017 the leaders of North Carolina's legislature let a federal court and their own colleagues believe that new maps had not been drawn. Their mapmaker had largely finished them in June and had scored whom each district would favor.
+In the summer of 2017 the leaders of North Carolina's legislature asked a federal court for time to prepare new maps without telling it that their mapmaker already had drafts, and told their own colleagues that they knew of none. By late June those drafts already placed most of the state's people in their final districts, and each district had been scored for whom it would favor.
 
 **Protected interest:** the ability of a court, and of the public, to correct a proven wrong on true facts. The wrong here was a set of racial gerrymanders covering 83% of the state's people. **Respondent:** the "Legislative Defendants" in *Covington* and *Common Cause v. Lewis*, that is, the leaders of the House, the Senate and their redistricting committees, acting in office. The mapmaker has died and is not charged.
 
@@ -2862,7 +2875,7 @@ In the summer of 2017 the leaders of North Carolina's legislature let a federal 
 | 3 | **The court was told the work lay ahead.** The filing of 6 July 2017 speaks of time to "prepare draft remedial plans" and says there was "no reason" to start earlier. It does not mention any drafts | `nc-statements-2017` |
 | 4 | **Colleagues who asked were told no.** "Not that I know of, sir." "Nor am I aware of any other entity operating in conjunction with the leadership that has drawn maps" | `nc-statements-2017` |
 | 5 | **The aim was denied.** On 10 August 2017 Lewis said the leadership did not "have a goal of maintaining the current partisan advantage in the House and the Senate". At the same meeting a senator moved to forbid seeking a party advantage, and Lewis opposed it. The 2019 court found that the maps were drawn for that advantage | `covington-2018`; `nc-court-findings` |
-| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says "no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
+| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says, "To the best recollection of [Legislative] Defendants, no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
 
 Acts 1 and 2 are findings of a court. Acts 3 to 6 are the leaders' own words. **Whether the leaders knew is the question that joins them.** Act 5 needs it least: the 2019 court found that the partisan aim was the leaders' own.
 
@@ -2901,7 +2914,7 @@ In 2019 the Supreme Court said that the Commerce Secretary's only stated reason 
 |---|---|---|
 | (a) Instrument | Yes | Mapping software and scoring sheets that measured each draft district |
 | (b) Conscription | No | — |
-| (c) Legibility | Yes | The federal court asked in writing, on 31 July 2017, for the missing evidence |
+| (c) Legibility | Yes | On 31 July 2017 the federal court noted in writing that the leaders had offered no evidence that work had not begun |
 | (d) Mental element | Inferred; see the table above | The court's "highly improbable" finding |
 
 ##### Forum now
@@ -3267,7 +3280,10 @@ A unanimous three-judge state trial court, after a trial. Dr. Thomas Hofeller dr
 - Finding 703, on the leaders' claim that they did not know: "The Court finds this argument unpersuasive. Dr. Hofeller was retained by the General Assembly on June 27, 2017, for the purposes of drawing the 2017 House and Senate maps."
 - Finding 703, continued: "The Court finds it highly improbable that in the days leading up to his engagement, or in the nearly six weeks following, Dr. Hofeller never mentioned his draft maps to anyone connected with Legislative Defendants until after he received the Adopted Criteria on August 11, 2017"
 - Finding 704: "The Court is troubled by representations made by Legislative Defendants, or attorneys working on their behalf, in briefs and arguments to the Covington Court and to General Assembly colleagues at committee meetings that affirmatively stated that no draft"
-- Finding 704, its limit: "the Court finds it unnecessary to delve further into these concerns"
+- Finding 704, its limit, in full: "For the purposes of determining liability for the claims asserted in this litigation,14 the Court finds it unnecessary to delve further into these concerns, other than to note that the Court, as previously stated, is persuaded, and specifically finds, that Dr. Hofeller’s intent and actions, as evidenced throughout his map-drawing process from at least early June 2017, are attributable in full to Legislative Defendants."
+- Its footnote 14: "In considering the appropriate remedy, the Court does take this finding into account, among others, when mandating that the remedial process be more transparent to the Court, the public, and the entire General Assembly."
+- Paragraph 174, the remedy: "The Court will require Legislative Defendants and their agents to conduct the entire remedial process in full public view."
+- Paragraph 174, continued: "Given what transpired in 2017, the Court will prohibit Legislative Defendants and their agents from undertaking any steps to draw or revise the new districts outside of public view."
 
 **The effect was scored in private (findings 57 to 70)**
 
@@ -3290,7 +3306,7 @@ A unanimous three-judge state trial court, after a trial. Dr. Thomas Hofeller dr
 
 ##### BOUNDARY
 
-The court found the drafts, their dates and the partisan aim as facts. It did not find that anyone lied to the federal court. It said it was "troubled", and stopped there. It made no finding that Hofeller used racial data. Its ruling that partisan maps break the state constitution was rejected by the state's highest court in 2023 (`nc-supreme-court-2023`).
+The court found the drafts, their dates and the partisan aim as facts. It did not find that anyone lied to the federal court. It said it was "troubled". It did not need to go further to decide who had won, and it did rely on the finding when it ordered new maps to be drawn in public. It made no finding that Hofeller used racial data. Its ruling that partisan maps break the state constitution was rejected by the state's highest court in 2023 (`nc-supreme-court-2023`).
 
 #### [evidence/nc-leaders-answer/transcript.md]
 
@@ -3514,7 +3530,7 @@ rather than partisan.
 
 ##### Defense 2: "The court was not misled. It said so."
 
-**Partly right.** The July 2017 order says that the leaders had not offered "any evidence that they have not begun to evaluate what the revised districts might look like." So the court was doubtful. It still did not know, and it did not have the drafts. The state court that did have them said it was "troubled".
+**Partly right.** The July 2017 order says that the leaders had not offered "any evidence that they have not begun to evaluate what the revised districts might look like." So the court was doubtful. It still did not know, and it did not have the drafts. The state court that did have them said it was "troubled". It found it "unnecessary to delve further" for deciding who had won, and it took the finding into account when it ordered the next maps to be drawn in public.
 
 ##### Defense 3: "A consultant tinkering on a computer is not the legislature."
 
@@ -3585,14 +3601,16 @@ The leaders tell the court: we have retained a mapmaker who has worked on these 
 
 It would ask the North Carolina General Assembly, and anyone who holds the records of its 2017 redistricting, to keep:
 
-1. The contract with the mapmaker approved on 27 June 2017, and every message about it.
-2. Every message between the mapmaker and any legislator, aide or lawyer from November 2016 to September 2017.
-3. The request made by an aide in late June 2017 for the files of the demonstration maps, and who received those files.
-4. The files on the state-owned computer given to the mapmaker, with their dates.
-5. The July 2017 signed statement about what Representative Lewis knew, and its drafts.
-6. The full transcript of the federal hearing of 27 July 2017.
+1. The full transcript of the federal hearing of 27 July 2017.
+2. The contract with the mapmaker approved on 27 June 2017, and the messages about its terms and timing.
+3. The dated map and scoring files, on the state-owned computer given to the mapmaker, and any copies the legislature holds.
+4. Messages about the 2017 maps between the mapmaker and any legislator, aide or lawyer, from November 2016 to September 2017.
+5. The request made by an aide in late June 2017 for the files of the demonstration maps, and who received those files.
+6. The July 2017 signed statement about what Representative Lewis knew, and its drafts.
 
-Item 6 is the one most likely to help the leaders. If their lawyer told the judges that drafts might exist, the charge narrows.
+Nothing personal, and nothing about other work, is asked for.
+
+Item 1 comes first because it is the one most likely to help the leaders. If their lawyer told the judges that drafts might exist, the charge narrows.
 
 The same list would fit any legislature, of either party, that told a court or its own members that maps did not exist.
 
@@ -3627,14 +3645,14 @@ The same list would fit any legislature, of either party, that told a court or i
   - The director of Eagle Forum of Alabama: "we developed proposed legislation". "We arranged for witnesses who could testify at legislative committee hearings."
   - Its general counsel: she proposed drafts and amendments, sent legal memos to legislators, and "interviewed and helped prepare numerous expert and fact witnesses".
   - The president of the Southeast Law Institute: Eagle Forum "and the Senate and House legislative sponsors contacted me to assist in the legal research and drafting of a bill".
-- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoenas as too broad and of little relevance, and left room for a much narrower one. In 2024 the families' lawyers withdrew theirs and agreed to pay the two groups that received them $30,000 in legal fees. The court ordered it paid.
-- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. The families' lawyers put the total at 101,726 pages.
+- **The papers stayed closed.** The general counsel counted nearly 500 documents and over 2,000 emails that might bear on it. The State said it did not control the Legislature's records. The judge quashed the federal subpoenas as too broad and of little relevance to whether the law was constitutional, and left room for a much narrower one. In 2024 the families' lawyers withdrew theirs and agreed to pay the two groups that received them $30,000 in legal fees. The court ordered it paid.
+- **The other side's papers were opened.** The same judge made WPATH, which wrote the opposing medical guideline, hand over how that guideline was made. The families had offered that guideline as the standard for the court to use, so the two requests were not alike. The families' lawyers put the total at 101,726 pages.
 - **May 2025.** The families dropped the case and the law stands. The ban's House sponsor, Wes Allen, by then Secretary of State, attacked the medical guideline: it "was drafted with input from liberal activists. That's not science".
 
 ##### The charge
 
 Alabama's law says that "The Legislature finds and declares" 16 medical findings. Nearly all of that text had already been filed in another state. An advocacy group and a volunteer lawyer helped to draft the bill, and the group prepared witnesses for it. Two people asked on the record who wrote it: a legislator, before the vote, and a federal judge, after it. Neither answer, in the records held here, named the outside drafters or the earlier text. The drafting lawyer has sworn that the bill's sponsors were among those who asked for help. **So it is reasonable to infer that the sponsor knew outsiders had helped.** Whether the sponsor knew who wrote the findings is not known. The sponsor later faulted the other side's guideline for being "drafted with input from liberal activists".
-**The question is who wrote Alabama's medical findings, and why the answers did not say.**
+**The question is where Alabama's medical findings came from. The record that would answer it is the draft that first brought in the 16 findings, with its source notes.**
 
 ##### The wider pattern
 
@@ -3690,7 +3708,7 @@ Not charged: that drafting help is wrong, that the sponsor or the State's lawyer
 |---|---|---|---|
 | **The sponsor knew that outsiders had helped** | The drafting lawyer swore that "the Senate and House legislative sponsors contacted me". Wes Allen carried the House bill from 2020 to 2022, and stood with Eagle Forum at its press conference | The declaration does not name the sponsors or give the date | **Reasonable inference** |
 | **The sponsor knew who wrote the 16 findings** | The findings came in with the 2022 bill as filed | Nothing held says how they reached the bill | **Not known** |
-| **The sponsor avoided the question** | Asked twice who wrote the findings, Allen answered with whose name was on the bill. Allen named no outside help | A voice says "I did" just before, and England's next words treat it as Allen's answer. If it was, Allen did answer, and claimed text that was two years old | **Reasonable inference of avoidance, or a wrong answer.** The recording does not settle which |
+| **The sponsor avoided the question** | Asked twice who wrote the findings, Allen answered with whose name was on the bill. Allen named no outside help | A voice says "I did" just before, and England's next words treat it as Allen's answer. If it was, Allen did give an answer. An adopted text can also be older than its adopter | **Reasonable inference of avoidance in the two answers that are Allen's.** The voice that says "I did" is not identified, so nothing is held against anyone for it |
 | **The State's lawyer knew and kept it back** | The sponsors had asked for the help, and the lawyer defended their law | Nothing shows that anyone told the lawyer, who offered to answer more detailed questions | **Not shown** |
 | **The drafters meant to look like independent support** | They prepared "numerous expert and fact witnesses" for a bill they had helped to draft | They backed the bill in public. What the witnesses or committees were told is unknown | **Not shown** |
 
@@ -3705,7 +3723,7 @@ Eagle Forum of Alabama and the Southeast Law Institute → the Senate and House 
 | Element | Shown? | Basis |
 |---|---|---|
 | (a) Instrument | Yes | The Act, and the drafts that preceded it |
-| (b) Conscription | Partly | Witnesses were arranged and prepared by the drafter. Whether they or the committees knew how the roles fitted together is **U** |
+| (b) Conscription | No | Witnesses were arranged and prepared by the drafter. Nothing shows that any was used without consent. What the committees knew of this is **U** |
 | (c) Legibility | Yes | The drafters appear nowhere in the State's answer to the judge. Their lawyer swore that legislators "must believe they can receive this legal assistance without fear of their consultations being open to public comment" |
 | (d) Mental element | The wish to keep consultations confidential is sworn. For the rest, see the table above. Intent toward the affected group is **U** | Johnston ¶¶ 3–4 |
 
@@ -4250,7 +4268,7 @@ The letters do not say which public statements they mean, or when they were made
 
 The matching text, the sponsor's answer to the committee, the sworn drafting and witness preparation, the State's answer to the judge, the papers never produced, and the 2025 statements.
 
-**Weakest joint:** what was already public. The federal government's "several public statements" have not been found, and neither has the public hearing a week before the recorded meeting. If the drafters or the earlier text were named there, or in print before then, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point: if it is the sponsor's voice, he claimed the text as his own.
+**Weakest joint:** what was already public. The federal government's "several public statements" have not been found, and neither has the public hearing a week before the recorded meeting. If the drafters or the earlier text were named there, or in print before then, the committee had been told, and the charge falls to the judge's question and the 2025 statements. The "I did" on the recording is the second weak point. Whose voice it is has not been settled, and nothing here rests on it.
 
 ##### Symmetry
 
@@ -4300,8 +4318,8 @@ Who first wrote the findings? Did anyone tell an Alabama committee where they ca
 **Preserve** drafts, legal memos, witness lists and email about the Vulnerable Child Compassion and Protection Act and its earlier versions, 2019–2022. One drafter swore that he might "limit the number of documents I create and preserve" in future.
 
 **Disclose**
-1. Each draft given to a legislator, with its date and author. This asks for the drafts themselves. It does not ask for confidential legal advice.
-2. The document that first brought the 16 medical findings into Alabama's drafting, with the message it came with. Who wrote them, how they came to match Iowa's 2020 bill, and the studies they rest on.
+1. The draft that first brought the 16 medical findings into Alabama's drafting, with the message it came with and its source notes. Who wrote them, how they came to match Iowa's 2020 bill, and the studies they rest on.
+2. Each draft given to a legislator, with its date and author. This asks for the drafts themselves. It does not ask for confidential legal advice.
 3. Each witness that Eagle Forum arranged or prepared, and whether the committee was told.
 4. What the Attorney General's office knew about the drafters on 6 May 2022.
 

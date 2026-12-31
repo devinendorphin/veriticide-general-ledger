@@ -6,7 +6,7 @@
 
 **"She was never charged."** Conceded. The statement went further: she was "never under criminal investigation".
 
-**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "never", whatever else was going on.
+**"A death investigation is not a criminal investigation of her."** The strongest reply available. Deputies asked prosecutors whether she could be charged. That is hard to square with "never". It is not proof that she was formally classed as a suspect. The incident's classification, and the date on which prosecutors were asked, would show it.
 
 **"They were worried about her."** The sergeant who ran the search says so, in a report written after the controversy began. It is the best evidence for Flock's account, and it may be true. An investigation can include real concern for the person being looked for. It does not make the investigation disappear. The affidavit, the case number and the words typed into the log all point to one.
 

@@ -14,7 +14,7 @@
 
 **"A story can be badly sourced and still come true."** Conceded.
 
-**"You can object, ask for a review, or correct us."** Conceded.
+**"You can object, ask for a review, or correct us."** Conceded. The charge is withdrawn because of it.
 
 **"Defamation suits cost millions. This is cheaper."** Conceded.
 
@@ -24,13 +24,13 @@
 
 **"A dead link is not concealment."** Conceded.
 
-## What survives
+## What is left, as questions
 
 - The company says that the scores have uses, and also that they do not significantly affect anyone. What was read does not explain how both are true.
 - It says that the method is published. It could not be read at the address given.
-- The founder said that a story proved right would raise a rating in a later version. The score had not moved five months later.
+- The founder said that a story proved right would raise a rating in a later version. The policy says that the index counts later evidence. The one article score that was checked had not moved five months later.
 
-**Weakest joint:** consequence. No one is shown to have lost anything because of a score.
+No one is shown to have lost anything because of a score.
 
 ## Symmetry table
 

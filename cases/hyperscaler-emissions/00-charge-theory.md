@@ -2,7 +2,7 @@
 
 ## The charge
 
-**A dated goal is restated each year as the numbers move the other way, and no expected result for 2030 was found in either company's 2026 report.** Microsoft once gave an explicit assessment for one part of its goal, the largest part. It no longer does.
+**A dated goal is restated each year as the numbers move the other way, and no expected result for 2030 was found in either company's 2026 report.** Microsoft once gave an explicit assessment for one part of its goal, the largest part. Its 2026 report was not found to give one. Its other filings have not been read.
 
 What is asked for is a forecast with its range, or a plain statement that there is none.
 

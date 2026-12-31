@@ -6,7 +6,7 @@
 
 ## Defense 2: "DOGE advised. Rubio decided. Rubio said so under questioning in the Senate."
 
-**This is the strongest defense, and it is partly right.** The email of 11 February says that Rubio and Marocco had ordered the cancellations. If Rubio went line by line, then responsibility for the choices is Rubio's. DOGE would still have to answer for the payment system and for telling health staff not to look. If Rubio did not, the Senate was told something wrong. The logs decide it.
+**This is the strongest defense, and it is partly right.** The email of 11 February says that Rubio and Marocco had ordered the cancellations. If Rubio went line by line, then responsibility for the choices is Rubio's. DOGE would still have to answer for the payment system and for telling health bureaus not to run their own reviews first. If Rubio did not, the Senate was told something wrong. The logs decide it.
 
 ## Defense 3: "The main evidence is one aggrieved former official."
 
@@ -18,7 +18,7 @@
 
 ## Defense 5: "The savings site had a method, and errors were fixed."
 
-**It states a method. v0.1 said it had none, and that was wrong.** Some errors were corrected, including one that began as a typo in the government's own data. The federal audit then found that most contract savings do not follow the stated method, and that no USAID contract on the site can be identified. An error that is fixed is ordinary. A figure that cannot be traced, defended by silence to the auditor, is a fair subject for a demand.
+**It states a method. v0.1 said it had none, and that was wrong.** Some errors were corrected, including one that began as a typo in the government's own data. The federal audit then found that most contract savings do not follow the stated method, and that no USAID contract on the site can be identified. An error that is fixed is ordinary. A figure that cannot be traced is a fair subject for a demand. DOGE did not answer the auditor's questions, and its reason is not known. This is a question about money. It is kept apart from the payments to health partners.
 
 ## Defense 6: "No death can be traced to DOGE."
 

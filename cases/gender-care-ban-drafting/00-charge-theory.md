@@ -42,7 +42,7 @@
 |---|---|---|---|
 | **The sponsor knew that outsiders had helped** | The drafting lawyer swore that "the Senate and House legislative sponsors contacted me". Wes Allen carried the House bill from 2020 to 2022, and stood with Eagle Forum at its press conference | The declaration does not name the sponsors or give the date | **Reasonable inference** |
 | **The sponsor knew who wrote the 16 findings** | The findings came in with the 2022 bill as filed | Nothing held says how they reached the bill | **Not known** |
-| **The sponsor avoided the question** | Asked twice who wrote the findings, Allen answered with whose name was on the bill. Allen named no outside help | A voice says "I did" just before, and England's next words treat it as Allen's answer. If it was, Allen did answer, and claimed text that was two years old | **Reasonable inference of avoidance, or a wrong answer.** The recording does not settle which |
+| **The sponsor avoided the question** | Asked twice who wrote the findings, Allen answered with whose name was on the bill. Allen named no outside help | A voice says "I did" just before, and England's next words treat it as Allen's answer. If it was, Allen did give an answer. An adopted text can also be older than its adopter | **Reasonable inference of avoidance in the two answers that are Allen's.** The voice that says "I did" is not identified, so nothing is held against anyone for it |
 | **The State's lawyer knew and kept it back** | The sponsors had asked for the help, and the lawyer defended their law | Nothing shows that anyone told the lawyer, who offered to answer more detailed questions | **Not shown** |
 | **The drafters meant to look like independent support** | They prepared "numerous expert and fact witnesses" for a bill they had helped to draft | They backed the bill in public. What the witnesses or committees were told is unknown | **Not shown** |
 
@@ -57,7 +57,7 @@ Eagle Forum of Alabama and the Southeast Law Institute → the Senate and House 
 | Element | Shown? | Basis |
 |---|---|---|
 | (a) Instrument | Yes | The Act, and the drafts that preceded it |
-| (b) Conscription | Partly | Witnesses were arranged and prepared by the drafter. Whether they or the committees knew how the roles fitted together is **U** |
+| (b) Conscription | No | Witnesses were arranged and prepared by the drafter. Nothing shows that any was used without consent. What the committees knew of this is **U** |
 | (c) Legibility | Yes | The drafters appear nowhere in the State's answer to the judge. Their lawyer swore that legislators "must believe they can receive this legal assistance without fear of their consultations being open to public comment" |
 | (d) Mental element | The wish to keep consultations confidential is sworn. For the rest, see the table above. Intent toward the affected group is **U** | Johnston ¶¶ 3–4 |
 

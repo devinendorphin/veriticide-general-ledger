@@ -50,3 +50,5 @@ Not charged: that the President lacked power to remove them, that each removal t
 *v0.3.1, 2026-12-30. Added the letter to Congress (`08`). The three newest evidence items promoted to `VERIFIED` by Endorphin's decision.*
 
 *v0.4, 2026-12-31. First outside read: `docs/external-review-2026-12-31-all-cases-round-1.md`. The charge no longer says "never" for all 17, because the government's admission covers eight. The lockout is attributed to the senators throughout. Added: a table of the removals, the risk to investigation files, and how the sequence bears on intent.*
+
+*v0.4.1, 2026-12-31. Changed after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). The first act was labeled "concealment of reasons". What is shown is that the reasons were not delivered to the body that the law says must have them. That label had favored the charge*

@@ -13,7 +13,7 @@ In this kind of filing one side lists facts, and the other says of each whether 
 - And: "suggest that the description was deliberately vague because of copyright concerns"
 - Paragraph 276, Dr. Amodei's question: "Undisputed that Books Ex. 371 contains the quoted text"
 - What OpenAI says of it: "not that the naming decision was motivated by copyright concerns or an effort to conceal LibGen"
-- **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
+- **Paragraph 341, an earlier paper, 19 July 2019.** The authors quote Sam McCandlish: "We’re not sure if we’re going to release the Foresight LM Scaling paper publicly, but if we do we were thinking about removing all mentions of LibGen, since it’s a bit of a sketchy data source"
 - **Dr. Amodei's reply, as quoted there** (then OpenAI's research director): "as a training set [LibGen is] a bit sketchier"
 - **The reason McCandlish gave, as quoted there:** "I was just worried about optics - i.e. ‘openai uses copyrighted data from sketchy russian website’ showing up on HN would be unfortunate."
 - OpenAI's answer to paragraph 341: "Undisputed that the cited exhibit contains the quoted statements. However, disputed that Plaintiffs’ characterization of and inferences drawn from those statements are corroborated by the cited evidence."

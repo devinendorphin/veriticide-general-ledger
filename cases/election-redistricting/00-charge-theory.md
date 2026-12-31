@@ -2,7 +2,7 @@
 
 ## The charge
 
-In the summer of 2017 the leaders of North Carolina's legislature let a federal court and their own colleagues believe that new maps had not been drawn. Their mapmaker had largely finished them in June and had scored whom each district would favor.
+In the summer of 2017 the leaders of North Carolina's legislature asked a federal court for time to prepare new maps without telling it that their mapmaker already had drafts, and told their own colleagues that they knew of none. By late June those drafts already placed most of the state's people in their final districts, and each district had been scored for whom it would favor.
 
 **Protected interest:** the ability of a court, and of the public, to correct a proven wrong on true facts. The wrong here was a set of racial gerrymanders covering 83% of the state's people. **Respondent:** the "Legislative Defendants" in *Covington* and *Common Cause v. Lewis*, that is, the leaders of the House, the Senate and their redistricting committees, acting in office. The mapmaker has died and is not charged.
 
@@ -15,7 +15,7 @@ In the summer of 2017 the leaders of North Carolina's legislature let a federal 
 | 3 | **The court was told the work lay ahead.** The filing of 6 July 2017 speaks of time to "prepare draft remedial plans" and says there was "no reason" to start earlier. It does not mention any drafts | `nc-statements-2017` |
 | 4 | **Colleagues who asked were told no.** "Not that I know of, sir." "Nor am I aware of any other entity operating in conjunction with the leadership that has drawn maps" | `nc-statements-2017` |
 | 5 | **The aim was denied.** On 10 August 2017 Lewis said the leadership did not "have a goal of maintaining the current partisan advantage in the House and the Senate". At the same meeting a senator moved to forbid seeking a party advantage, and Lewis opposed it. The 2019 court found that the maps were drawn for that advantage | `covington-2018`; `nc-court-findings` |
-| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says "no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
+| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says, "To the best recollection of [Legislative] Defendants, no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
 
 Acts 1 and 2 are findings of a court. Acts 3 to 6 are the leaders' own words. **Whether the leaders knew is the question that joins them.** Act 5 needs it least: the 2019 court found that the partisan aim was the leaders' own.
 
@@ -54,7 +54,7 @@ In 2019 the Supreme Court said that the Commerce Secretary's only stated reason 
 |---|---|---|
 | (a) Instrument | Yes | Mapping software and scoring sheets that measured each draft district |
 | (b) Conscription | No | — |
-| (c) Legibility | Yes | The federal court asked in writing, on 31 July 2017, for the missing evidence |
+| (c) Legibility | Yes | On 31 July 2017 the federal court noted in writing that the leaders had offered no evidence that work had not begun |
 | (d) Mental element | Inferred; see the table above | The court's "highly improbable" finding |
 
 ## Forum now

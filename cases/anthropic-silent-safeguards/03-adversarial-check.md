@@ -10,7 +10,7 @@
 
 **"You have not shown one customer who got a worse answer."** Conceded.
 
-**"We owned the mistake."** Conceded. It is why this is a small case.
+**"We owned the mistake."** Conceded.
 
 **"The post was talking about classifiers, and this was not one."** Fair as to the sentence about informing users. The sentence promising "each" new safeguard has no such limit, and it opens the whole section.
 

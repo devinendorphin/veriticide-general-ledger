@@ -20,11 +20,11 @@
 
 ## The charge
 
-**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit for those turbines. A permit process is where neighbors get notice, can object, and see limits set before the turbines run. They had none of that. Federal limits and tests may have applied anyway. Nothing held here shows that anyone checked.**
+**xAI ran what amounted to a power plant near Boxtown for about a year without an air permit for those turbines. A permit process is where neighbors get notice, can object, and see limits set before the turbines run. For these turbines there was no such process before they ran. The neighbors did object, through lawyers, from August 2024. Federal limits and tests may have applied anyway. Nothing held here shows that anyone checked.**
 
 **On scale.** The lawyers estimated that the 35 turbines *could* emit 1,000 to 2,100 tons of nitrogen oxides a year. The permit for 15 turbines with controls caps the site at 87. These are an estimate and a legal cap for two different sets of machines. They are not a before and after.
 
-**The county health department has a separate part, and the evidence for it is stronger.** It had the exception in writing from August 2024. It thought it serious enough to send to EPA. **In June 2025 it quoted the rule to the same lawyers without the exception.** The same letter said that EPA "has not objected". It did not say that EPA's formal review, seven months old, had given no answer. The county had told the lawyers about that review in November, so it was not hidden from them. A year later xAI quoted the sentence to a federal court in its own defense.
+**The county health department has a separate part, and the evidence for it is stronger.** It had the exception in writing from August 2024. It thought it serious enough to send to EPA. **In June 2025 it quoted the rule to the same lawyers without the exception.** The same letter said that EPA "has not objected". EPA had written that its staff gave only "informal feedback", and that a formal review would follow. The letter did not say that this review, seven months old, had given no answer. The county had told the lawyers about that review in November, so it was not hidden from them. It also gave its other reason, that temporary units are not "construction". A year later xAI quoted the sentence about EPA to a federal court in its own defense. **In a footnote xAI told that court about the formal review, and that no answer had been issued.**
 
 **No tier of the framework is claimed.** This is a case about a permit, public notice and an honest account of the law.
 
@@ -88,3 +88,5 @@
 - *A sentence from the appeal had been misquoted, so that installing and running seemed to start together.*
 - *The case had said that the county kept EPA's review from the lawyers. The county had sent them EPA's letter. That error favored the charge, and it was found while checking.*
 - *Added: what the county did after it was told of the exception, the county's second argument in the summary, and a model demand.*
+
+*v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). **Corrected, having favored the charge:** "They had none of that" hid the objections made from August 2024, and the summary left out that xAI told the court about the unanswered review*

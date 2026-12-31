@@ -17,7 +17,7 @@ Grades are defined in `02-source-bundle.md`. Every item is in this packet's `evi
 | 11 | The campaign's stated aim was "to systematically disable the ICC’s ability to operate" | `state-icc-campaign-launch` | P1 (embassy copy) |
 | 12 | The Court was sanctioned on 9 October 2026: "crippling its ability to operate"; "we will end the ICC" | `state-icc-institution-designation` | P1 |
 | 13 | Ordinary dealings with the Court are licensed until 7 April 2027. The licence does not cover the individuals | `ofac-licences-2026-10-09` | P1 |
-| 14 | Three judges say accounts were blocked and credit cards stopped | `us-court-opinions` (*Prost* complaint, ¶¶132–134) | P1, pleaded |
+| 14 | In a suit by three judges, one says that an account was frozen and her credit cards stopped; another says that an account was frozen | `us-court-opinions` (*Prost* complaint, ¶¶132–134) | P1, pleaded |
 | 15 | By May 2025 the AP had reported lost email, a frozen account, groups that stopped working with the Court, and a claim that the Sudan investigation had halted | `ap-sanctions-operational-effects` | S1; the Sudan claim is from an interested lawyer |
 | 16 | Microsoft speaks of "the disconnection of its sanctioned official", and withdrew its claim that the Court alone did it | `microsoft-correction-2026` | S1, quoting Microsoft |
 | 17 | The Court has other work: a Darfur commander convicted in October 2025, with appeals and reparations pending | `icc-non-ally-docket` | P1, interested |

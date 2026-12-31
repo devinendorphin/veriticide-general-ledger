@@ -12,7 +12,7 @@
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
 | `doge-savings-subset` | P1 | HASHED-PENDING-BACKUP | A | `e7a29aa2b519…` |
-| `enrich-statement` | P2 (first-hand account) | VERIFIED | C | `f9b25089acf5…` |
+| `enrich-statement` | P2 (first-hand account) | VERIFIED | C | `0602974a4fba…` |
 | `gao-wall-of-receipts` | P1 | VERIFIED | A | `4e10887b994e…` |
 | `gawande-democracynow` | P2 (named expert, former USAID global health head) via S1 | VERIFIED | C / IV(4) | `667c45a25c2c…` |
 | `hfac-letter-jan24` | P1 (direct PDF locator) | HASHED-PENDING-BACKUP | C | `1d7e7e564b45…` |

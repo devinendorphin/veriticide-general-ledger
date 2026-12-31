@@ -1,14 +1,16 @@
 # CHARGE THEORY: THE PRIMARY (FORMERLY OBJECTION.AI)
 
-## The charge
+## The charge is withdrawn (31 December 2026)
 
-**A company scores people who did not ask for it, tells them that the scores have uses, and tells them that the method is published where it could not be read.** Each part comes from its own policy or its own address.
+It said that people scored could not check the method or challenge the reasons. The policy gives them an objection, a review of a score that "rests on an error", and notice within a month. One failed visit to the method page does not outweigh that. Whether the route works in practice is not known.
+
+**What the record does show:** a company scores people who did not ask for it, tells them that the scores have uses, and names an address for the method that led to the home page when read without signing in on 31 December 2026. The rest of this page is kept as the working behind the open questions.
 
 **Why the method matters.** A person who is scored can ask for a correction or a review. To do that well, they need to know what lowered the score. In April the founder said that anyone could read the full method. The later product should meet the same promise.
 
 **The two statements that need to be squared.** The scores are used to rank, to invite and to grade. The company also says that it does not use them for decisions that "significantly affect" anyone. Both may be true. Contributors are not paid, so a missed invitation costs no fee. The company has not explained it in what was read.
 
-**A gap in this reading.** The policy speaks of "experts". Its scored pages are about journalists. Whether a journalist's score is used for invitations is not known.
+**A gap in this reading.** The policy speaks of "experts". Its scored pages are about journalists. Whether a journalist's score is used for invitations is not known. The policy says that the index counts "whether later evidence corroborated or contested" a claim. Whether the separate score on an article does the same is not known either.
 
 ## How intent is read here
 
@@ -48,10 +50,11 @@ Each step can be read as a company improving its product. The second and third a
 | "It scored reporters under Objection" (v0.1) | **REMOVED** | No score on a real journalist had been published by 30 April. The Primary does score them |
 | "Rich clients can buy a score in The Primary" | **REMOVED** | No client or fee was found. The founder says that he is its main funder and that it is "pre-revenue" |
 | "It earned money from cases against reporters" | **NARROWED** | It sold them. The founder says that everyone was refunded |
+| "People scored could not check how, or challenge the reasons" (v0.4) | **WITHDRAWN** | The policy offers an objection and a review, and promises notice within a month |
 | "Rating journalists is itself suspect" | **REMOVED** | Criticism of the press is protected speech, and useful |
 | "It continues the Gawker suit" | **NARROWED** | The founder draws the comparison himself. That shows his purpose for the product, not a joint plan with any investor |
 
-## The acts
+## The acts on record (none is charged)
 
 | # | Act | Stage | Source |
 |---|---|---|---|
@@ -59,7 +62,7 @@ Each step can be read as a company improving its product. The second and third a
 | 2 | Stating uses for the scores, and stating that they do not significantly affect people | December | Privacy policy [P1] |
 | 3 | Saying that the method is published, at an address that did not show it | December | Privacy policy, terms, the address [P1] |
 | 4 | Keeping the right to go on scoring someone who objects | December | Privacy policy [P1]. No use of it is known |
-| 5 | Leaving a score unchanged after agreeing that the story was right | July to December | Hard Reset [S1]; the scored page [P1] |
+| 5 | Leaving an article's score unchanged after agreeing that the story was right | July to December | Hard Reset [S1]; the scored page [P1] |
 
 **Background, not charged:** opening public cases against reporters who had not agreed, and "under investigation" labels on X before any finding.
 

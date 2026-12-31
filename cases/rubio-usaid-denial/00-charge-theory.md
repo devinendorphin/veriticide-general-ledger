@@ -11,7 +11,7 @@
 | **Care** | "are receiving their care right now" (Senate); "currently still receiving their assistance" (House Foreign Affairs); "now receiving PEPFAR services" (House Appropriations) | "an estimated 85 percent of beneficiaries who **could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24" |
 | **Deaths** | "No one has died because of USAID." "No children are dying on my watch." | No assessment identified, then or since. Asked on 15 July, the deputy secretary said "I would stand by Secretary Rubio's statement" |
 
-Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
+Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. The records to ask for are the number itself, the group it is a share of, the services it counts, its date, and the briefing Rubio was given, with any warning in it about what the figure meant. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
 
 ## Why it matters who decided
 
@@ -26,8 +26,8 @@ Endorphin set the standard on 31 December 2026: **"Intent can be inferred throug
 | intend to end USAID's programs? | **Very strong.** "I did it." |
 | know that people relying on them could die? | **Strong.** Two letters to Rubio said so, on 24 January and 10 February. Memos inside USAID and an ambassador's cable said the same |
 | know that "receiving" and "could be receiving" were different? | **Substantial.** The written answer draws the line exactly, and the oral claim was made at least six times in two days, across three hearings |
-| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng goes to the second. The briefing papers would settle it |
-| mean to keep the public from seeing the deaths? | **Credible, from circumstance.** The assurance was repeated, put in writing in softer words, and then endorsed unchanged two months later |
+| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng bears on the second, and only weakly. The briefing papers would settle it |
+| mean to keep the public from seeing the deaths? | **Weak, from circumstance.** The statement on deaths was repeated, and the deputy secretary stood by it two months later. Failing to name an assessment is weak evidence of avoiding one. The softer wording in the written answer was about care, and it is not evidence on this point |
 | mean for anyone to die? | **Not shown, and not charged** |
 
 **The strongest innocent reading:** Rubio was given one briefing line, "85 percent", repeated it loosely, and believed it. The written answer corrected it. That reading would be complete if the department had also corrected the statement about deaths. It stood by it.

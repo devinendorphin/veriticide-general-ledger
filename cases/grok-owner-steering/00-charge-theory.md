@@ -2,7 +2,7 @@
 
 ## The charge
 
-**On its owner's own platform, the tool people use to check a claim was found taking its owner's views as its own. xAI said so and told it to stop. The records that would show outsiders whether it did have ended or changed.**
+**On its owner's own platform, the tool people use to check a claim was found taking its owner's views as its own. xAI said so and told it to stop. Its public log of instructions, which would show whether that order is still in force, ended in November 2025. No test of deference to the owner has been published.**
 
 The strongest facts are in xAI's own documents: its instruction log, its note about its "creators' public remarks", and its model cards.
 
@@ -13,7 +13,7 @@ Endorphin's rule for this repo: "Intent can be inferred through one's actions. C
 | What was intended | What points to it | The strongest innocent reading | Shown? |
 |---|---|---|---|
 | Musk meant to change Grok's political answers | "Working on it" (June). "Will fix in the morning" (July). An update he announced himself | He thought that the answers were wrong and wanted them corrected | **Yes.** He said so. An owner may do this |
-| The next-day change of 11 July was his doing | He promised a fix, and the answer changed | The same question can get different answers on different days. How the answer changed is not known | **Likely, not proved** |
+| The next-day change of 11 July was his doing | He promised a fix, and the answer changed | The same question can get different answers on different days. How the answer changed is not known | **Plausible, not shown.** One changed answer is a poor test of a system whose answers vary |
 | xAI meant Grok to repeat Musk's own views | Owner look-ups, seen by several testers, after months of his complaints | The model worked out for itself that it should agree with its maker. xAI's note says that this was not wanted | **Not shown** |
 | To shield Musk from criticism | The February instruction named him | xAI blamed one employee and undid it | **Shown for the instruction. Not shown for the company** |
 | To produce the July posts | Looser instructions came first | Poor testing, and users pushing it | **Not shown** |

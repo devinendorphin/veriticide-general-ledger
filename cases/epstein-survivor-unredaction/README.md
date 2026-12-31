@@ -14,16 +14,20 @@
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
 - **March to August 2026.** Some women's names appeared again in later releases, according to Reuters and to a lawsuit.
-- **19 May 2026.** Todd Blanche told the Senate the failures were "0.001%".
+- **19 May 2026.** Todd Blanche told the Senate the failures were "0.001%". What was counted is not known.
 - **24 November 2026.** A federal court let victims go ahead with a claim that the Department broke the Privacy Act willfully.
 
 ## The charge
 
-**The Justice Department published the names of victims it had promised to protect, when it already had a list of those names. It was warned after the first release, and did it again on a far larger scale. Then it told the public things about its redactions that its own records contradict.**
+**The Justice Department published the names of victims it had promised to protect, when it already had a list of names to protect. It was warned after the first release, and did it again on a far larger scale. Then it told the public that it had hidden no man's name, which its own records contradict, and gave the Senate a failure rate that it has not explained.**
 
-**Tier 3: harm that happened.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
+How many of the exposed names were on the list is not confirmed. A lawsuit says 180 of 350. Some of the files taken down were taken down as a precaution.
 
-**Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
+**No tier is claimed.** Tier 3 is about support being taken from a group while the loss is described as a good. That is not what happened here, and "harm that happened" is not a definition of it. The label is withdrawn.
+
+**The harm.** Women's names, addresses, phone numbers and images were made public. Some women report threats and harassment since. Some of the threats had begun before the files came out.
+
+**Withdrawn: that the Department hid Epstein's powerful friends while exposing his victims.** Earlier versions of this packet called that the most important part. A federal judge has since read ten of the disputed documents without the black ink. (For one, the Department could not find a clean copy, and the judge read a "substantially similar" one.) Every hidden name was a victim's or a government employee's. Two of the ten hid only an email address. The judge did not say whose, or decide whether the law allows that.
 
 **Not charged:** releasing the files. Publishing records about powerful people is what the law asked for.
 
@@ -70,3 +74,5 @@
 - *It did not have the law, the Department's letters to the court, the victims' lawyer's letter, or any of the court rulings. All are now held.*
 - *It did not say that the Department had the names on a list, or that it was warned in December. Those are the strongest facts in the case.*
 - *It named Pamela Bondi as Attorney General. She was dismissed in April 2026. Todd Blanche, who ran the release as her deputy, now holds the office.*
+
+*v0.4, 2026-12-31. Corrected after an outside read of the whole set (`docs/external-review-2026-12-31-all-cases-round-8.md`). Removed: the sum that turned "0.001%" into 60 pages, because nobody has said whether pages, documents or names were counted; the same shortcut in the Department's favor; and Tier 3. Added: not every reported failure is a confirmed match to the list, and one of the ten documents was read in a similar copy. **The strongest question is now stated:** the written instructions relied on people reading each document where the software failed. Whether that was done is not known*

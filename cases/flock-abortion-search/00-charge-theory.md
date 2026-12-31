@@ -2,7 +2,7 @@
 
 ## The charge
 
-Flock categorically denied any criminal investigation, and attacked the reporting, while defending a search whose own log tied it to an abortion. Police records published later connect the search to a death investigation in which charges were considered.
+Flock categorically denied any criminal investigation by Johnson County, and attacked the reporting, while defending a search whose own log tied it to an abortion. Police records published later connect the search to a death investigation in which charges were considered.
 
 **Protected interest:** a town's ability to judge how its cameras are used, and a person's ability to know that the search happened and why. **Respondent:** Flock Safety, for its public account. The sheriff's office ran the search and gave the explanation. It is a source of the harm, and this case does not hold enough of its records to charge it.
 
@@ -11,7 +11,7 @@ Flock categorically denied any criminal investigation, and attacked the reportin
 | # | Act | Move | Source |
 |---|---|---|---|
 | 1 | "She was never under criminal investigation by Johnson County." | Move 2, a verdict stated without proof | Flock, June 2025 [P1] |
-| 2 | "being searched for as a missing person, not as a suspect of a crime" | Move 5, euphemism | Same [P1] |
+| 2 | "being searched for as a missing person, not as a suspect of a crime" | No move is claimed. Her welfare may have been a real purpose alongside the investigation | Same [P1] |
 | 3 | "purposefully misleading reporting"; "clickbait-driven" | Move 3, disqualifying whoever objects | Same [P1] |
 | 4 | An audit that "found not a single credible case" of police locating "vulnerable women seeking healthcare" | A claim nobody outside can test: the method is not published. The wording also leaves room to exclude a search about *past* care | Same [P1] |
 

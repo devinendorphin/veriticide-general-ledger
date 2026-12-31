@@ -9,10 +9,10 @@ Grades are defined in `02-source-bundle.md`. Items are in `evidence/`. "Enrich" 
 | 1 | DOGE turned off USAID's payment systems, and approved lifesaving work could not be paid for | Enrich, p. 10 | P2 |
 | 2 | None of the health bureau's partners ever got access to funds afterward | Enrich, p. 20 | P2 |
 | 3 | Two DOGE employees vetoed PEPFAR payments that USAID's interim leaders had approved | *Washington Post* opinion column, 24 February 2025, as repeated elsewhere: `rubio-waivers-nonfunctional` | S1 |
-| 4 | A DOGE staff member told bureaus not to review awards before cancelling them | Enrich, p. 13, quoting the email of 11 February 2025 | P2 |
+| 4 | A DOGE staff member told bureaus not to run their own reviews before cancelling awards. Enrich offered to stop if told to, and says no reply came | Enrich, p. 13, quoting the email of 11 February 2025 | P2 |
 | 5 | Later cancellation lists left out the instruction to check for waivers | Enrich, p. 13 | P2 |
 | 6 | 72 lifesaving activities were submitted from 18 February and none was approved | Enrich, p. 7 | P2 |
-| 7 | All or nearly all remaining health awards were cancelled on 26 February 2025 | Enrich, pp. 9, 13 | P2 |
+| 7 | All or nearly all of the health bureau's remaining awards were cancelled on 26 February 2025 | Enrich, pp. 9, 13 | P2 |
 | 8 | Musk posted that "we" fed USAID into the wood chipper | `musk-woodchipper-posts` | P1 |
 
 ## What was known
