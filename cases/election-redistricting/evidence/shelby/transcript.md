@@ -21,3 +21,5 @@ opinion by Chief Justice Roberts.
 **Why it is here:** the first removal in the arc — the apparatus that *measured* discriminatory voting
 changes before they took effect is switched off, while the apparatus that *computes* the diluting effect
 keeps improving.
+
+**Dated note, 2026-12-31.** The exact words are "Nearly 50 years later, things have changed dramatically", and "the Act imposes current burdens and must be justified by current needs". The Court also wrote: "voting discrimination still exists; no one doubts that." The ruling ended a system of advance approval. It is background, and it is not charged.

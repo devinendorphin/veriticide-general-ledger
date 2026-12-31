@@ -1,145 +1,64 @@
-# 00 — CHARGE THEORY
+# CHARGE THEORY: NORTH CAROLINA'S 2017 MAPS
 
-*One page. The performed-ignorance case: the effect is computed to the decimal in private, then
-reproduced as officially unknowable at the moment it would create accountability.*
+## The charge
 
----
+In the summer of 2017 the leaders of North Carolina's legislature let a federal court and their own colleagues believe that new maps had not been drawn. Their mapmaker had largely finished them in June and had scored whom each district would favor.
 
-## The charge, in one sentence
+**Protected interest:** the ability of a court, and of the public, to correct a proven wrong on true facts. The wrong here was a set of racial gerrymanders covering 83% of the state's people. **Respondent:** the "Legislative Defendants" in *Covington* and *Common Cause v. Lewis*, that is, the leaders of the House, the Senate and their redistricting committees, acting in office. The mapmaker has died and is not charged.
 
-**In U.S. congressional and legislative redistricting, mapmakers and their vendors use precinct-level
-partisan and racial data and optimization software to compute a districting plan's vote-diluting
-effect to high precision — and that computed effect is then rendered officially undiscernable as harm
-by (a) a doctrinal architecture that declares the effect non-justiciable or presumptively innocent
-(Shelby 2013 → Rucho 2019 → Alexander 2024 → Callais 2026) and (b) operators who disavow in public
-what they calculated in private (the Hofeller mechanism) — laundering a foreseeable, quantified,
-at-scale reduction of a population's political viability as either "just politics" or as unknowable.**
+## The acts
 
-This is **Performed Ignorance**: an effect an instrument in the actor's own hands already quantifies
-(and operators admit intending) is reproduced as officially *unknown* at the exact point it would
-create accountability — the operational form of Art. II(3)(d) ("engineered ignorance is constructive
-knowledge").
+| # | Act | Evidence |
+|---|---|---|
+| 1 | **The maps were largely drawn before the process began.** By 24 June 2017 the draft Senate map had 95.6% of people in their final districts. By 28 June the House map had 88.2%. The public rules for drawing were adopted on 10 August | `nc-court-findings` |
+| 2 | **The political effect was measured in private.** Spreadsheets from November 2016 to June 2017 score every draft district. One counts 28 of 50 Senate seats above 53% Republican. The formula used was not the one the leaders later announced | `nc-court-findings` |
+| 3 | **The court was told the work lay ahead.** The filing of 6 July 2017 speaks of time to "prepare draft remedial plans" and says there was "no reason" to start earlier. It does not mention any drafts | `nc-statements-2017` |
+| 4 | **Colleagues who asked were told no.** "Not that I know of, sir." "Nor am I aware of any other entity operating in conjunction with the leadership that has drawn maps" | `nc-statements-2017` |
+| 5 | **The aim was denied.** On 10 August 2017 Lewis said the leadership did not "have a goal of maintaining the current partisan advantage in the House and the Senate". At the same meeting a senator moved to forbid seeking a party advantage, and Lewis opposed it. The 2019 court found that the maps were drawn for that advantage | `covington-2018`; `nc-court-findings` |
+| 6 | **It was repeated after the vote.** The filing of 7 September 2017 lists the alternative maps considered and leaves out Hofeller's drafts. A later discovery answer says "no drafts of the 2017 Plans existed prior to August 10, 2017" | `nc-statements-2017` |
 
-## The spine (order of proof)
+Acts 1 and 2 are findings of a court. Acts 3 to 6 are the leaders' own words. **Whether the leaders knew is the question that joins them.** Act 5 needs it least: the 2019 court found that the partisan aim was the leaders' own.
 
-> Prove the effect is **computed** (the instrument quantifies it) · prove the intent is **admitted**
-> at the operator level (Hofeller study; Lewis "10–3") · prove the **official unknowability** is
-> produced (the doctrinal arc) · prove the **realized harm** (diluted representation; party-for-race
-> proxy) · mark each actor's intent at the right altitude — operator admitted, doctrinal open —
-> and charge the **structure**.
+## How intent is read here
 
-## The protected interest (Art. II(1))
+*Endorphin's standard: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each object of intent is rated separately.*
 
-Two limbs, indivisible: (1) the **political viability** of a delineable population — voters whose
-ability to elect representatives of choice is reduced; in the racial-dilution line, Black and Latino
-voters; the group is delineated **downstream, off the maps' demonstrated dilution** (Tier-3
-evidentiary-delineation clause), not off any perpetrator's stated target; and (2) the **discernment
-commons** — the shared capacity to recognize, contemporaneously, that vote dilution is occurring,
-which the non-justiciability / good-faith / disentanglement / §2-evisceration doctrines attack.
-
-## The act — documented components
-
-| # | Component | Move / Element | Item |
+| Intended or known? | What points to it | What points away | Reading |
 |---|---|---|---|
-| 1 | **Effect computed:** optimization software + precinct partisan/racial data quantify the seat-level effect at a scale beyond unaided agency | Art. II(3)(a) Instrument; II(3)(d) | `mapmaking-instrument` |
-| 2 | **Intent admitted, then disavowed:** the effect calculated in private ("advantageous to Republicans and Non-Hispanic Whites"), denied in public; the precise partisan target stated on the record | predicate / II(3)(d) | `hofeller-files`, `rucho-record` |
-| 3 | **Official unknowability produced:** partisan effect non-justiciable; "presumption of good faith"; plaintiffs must "disentangle race and politics"; §2 narrowed | Move 4 (unfalsifiable overlay) + Move 5 (proceduralism) / II(2)(d) | `rucho`, `alexander`, `callais` |
-| 4 | **Measurement apparatus dismantled:** preclearance coverage formula struck; §2 enforcement eviscerated | II(2)(d) | `shelby`, `callais` |
-| + | **Realized harm + proxy:** representation diluted; partisanship used as the actionable proxy for race | Tier 3 + II(2)(b) | `tx-ca-2025` |
+| **To keep Republican control through the maps** | The spreadsheets; the 53% line; "pressure points" listed only for Republican incumbents | County rules fix many lines | **Shown.** The trial court found it as fact |
+| **The leaders knew drafts existed when they spoke** | They hired Hofeller on 27 June, with drafts nearly done. In late June an aide to the leaders asked for the files of a set of demonstration maps; within about a week Hofeller had scored those same maps. Finished maps appeared eight or nine days after Hofeller was given the rules. The court found it "highly improbable" that nobody was told | No message between Lewis and Hofeller has been produced. Both sides signed a paper in July 2017 saying that Lewis did not know | **Strongly inferred, and denied** |
+| **To avoid a special election by hiding the drafts** | The filing argues against an election and asks for time in the same pages. The drafts would have undercut the request | The court had other reasons, and nothing shows the leaders discussed hiding them | **Plausible, not shown** |
+| **To use race and deny it** | Race data was on Hofeller's own computer for every draft, the plaintiffs say. The court did not believe the leaders' later account of a race check, and found that Black voters were split where it helped the party | The leaders say their statement was about the state's computer. The court made no finding that race data was used to draw lines | **Open** |
 
-Component 3 is the load-bearing one: computing a partisan effect is ordinary politics; **declaring it
-unknowable while your own optimizer prints it** is the chargeable inversion. The diagnostic is the
-**conjunction** — a privately-computed effect *and* a publicly-produced unknowability.
+**The strongest innocent reading.** Hofeller had worked on these maps for years and kept working without being asked. Under North Carolina's county rules many lines draw themselves, so any two lawful maps look alike. The leaders said what they knew, and in a signed paper they told the other side that they did not know what Hofeller had done. **That reading leaves two things unexplained.** Once they had hired Hofeller, they had someone to ask. And the paper itself shows that they knew the question was live, yet the filings to the court never raised it.
 
-## The instrument (Art. II(3)(a)) — a genuine system at scale
+The signed paper cuts both ways. It is the best evidence that they did not claim more than they knew. It is also evidence that they saw what they did not know, and left it there.
 
-The **redistricting optimization apparatus**: precinct-level partisan and racial datasets plus
-map-scoring software (the workflows documented in the Hofeller files and in partisan map programs)
-that generate and grade enormous numbers of candidate maps against partisan/racial metrics — a system
-producing locally defensible justifications ("compact," "communities of interest," "just politics")
-at a scale and speed exceeding unaided human agency. A second, higher-order instrument operates at the
-discernment layer: the **doctrinal apparatus** itself, whose precedents manufacture locally defensible
-"non-justiciable" / "good-faith" justifications across every downstream case (cited under II(2)(d),
-not as the base II(3)(a) instrument).
+## What the tests removed
 
-## The elements (Art. II(3), base offence)
+| Claim | Result | Why |
+|---|---|---|
+| Four Supreme Court rulings built an official "unknowability" | **REMOVED** | The opinions describe the effect. They limit what federal courts may do about it |
+| The Lewis "10 Republicans and 3 Democrats" statement shows a hidden aim | **REMOVED** | It was said openly, in a committee meeting |
+| The Hofeller citizenship study shows an effect computed and then disavowed | **REMOVED** | No one is shown to have known of it and denied it |
+| Texas hid a racial map behind party | **REMOVED** | One court found it. The Supreme Court reversed |
+| New southern maps in 2026 are part of this charge | **REMOVED** | They are in other suits, and no hidden measurement is held |
 
-| Element | Status |
-|---|---|
-| (a) **Instrument** | **Met (strong)** — the redistricting optimization apparatus, at scale. |
-| (b) **Conscription** | **N/A** (compelled census/voter data noted; not charged — do not overclaim). |
-| (c) **Legibility** | **Met at its strongest** — the effect is not merely foreseeable, it is *computed*; the Hofeller study and the Lewis admission are the receipts. |
-| (d) **Mental element** | **Two altitudes.** *Operator level:* **admitted** (Hofeller "advantageous to Republicans and Non-Hispanic Whites"; Lewis "10 Republicans, 3 Democrats") → actual knowledge. *Doctrinal level:* **OPEN, charged at the structural level** — the doctrine's documented *effect* is the removal of the means of recognition; whether that effect was intended by any jurist is **not** asserted. Engineered ignorance = constructive knowledge per II(3)(d). |
+## A parallel, not charged here
 
-## Tier placement
+In 2019 the Supreme Court said that the Commerce Secretary's only stated reason for a census citizenship question "seems to have been contrived" (`census-question-ruling`). That is another official reason given to the public that the record did not match. It involves other people and other facts, and it proves nothing about North Carolina.
 
-- **Tier 3 — subgraph erasure:** the political viability of a delineable population is reduced; where
-  **partisanship is used as the proxy** for race (the South's race/party correlation), the
-  proxy-construction is itself part of the act (Tier-3 proxy clause).
-- **Tier 4 — veriticide proper:** the recognition attack — non-justiciability, the good-faith
-  presumption, the disentanglement burden, and the §2 evisceration render the dilution undiscernable
-  as harm while it is still occurring.
+## Elements (Art. II(3))
 
-## The respondent — and the enabling condition (kept distinct)
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes | Mapping software and scoring sheets that measured each draft district |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | The federal court asked in writing, on 31 July 2017, for the missing evidence |
+| (d) Mental element | Inferred; see the table above | The court's "highly improbable" finding |
 
-**The respondent (base offence).** The named respondents are the **partisan mapmakers / vendors and the
-legislatures that adopt their maps** — the operator level, where the instrument is run (II(3)(a)) and
-where intent is **on the record** (II(3)(d): the Hofeller study, the Lewis admission). This is the
-charged party.
+## Forum now
 
-**The enabling condition (NOT a charged respondent).** The **doctrinal apparatus** (Shelby → Rucho →
-Alexander → Callais) is **not** named as a defendant, and the case seeks **no finding against any court
-or judge**. It is documented **only** at the Art. II(2)(d) discernment-defeat layer — by its public,
-on-the-record *effect* (the removal of the means to recognize the diluting effect) — with jurists'
-intent **open and not asserted**. It is the environment in which the operator's performed ignorance
-becomes unfalsifiable, not a co-perpetrator.
-
-**Why the altitudes are kept apart.** Collapsing them is this packet's main over-reach risk
-(`03-adversarial-check.md`, Defense 2 and the residual-soft-spots log): charge the **operator** for an
-effect computed and admitted; document the **doctrine** for an effect it forecloses. The distributed,
-multi-actor shape is the case's structural feature, conceded openly — operator-level ignorance is
-*performed* (authored, dated: Hofeller/Lewis), while the systemic unknowability is *manufactured*
-(institutional output, intent open). Neither claim is inflated into the other.
-
-## What this charge theory does NOT establish
-
-- That **partisanship as such** is wrongful — it is not; openly-avowed partisan maps where the effect
-  is *published, not disavowed* are **not** this case (California Prop 50 CONTROL; `03`).
-- That any **judge** acted with veriticidal intent — doctrinal intent is **open**; only operator-level
-  intent (Hofeller/Lewis) is charged.
-- That the system is **monolithic** — *Allen v. Milligan* (2023, §2 upheld) is the CONTROL where the
-  dilution **was** recognized.
-- A **verdict** — this is step one (a basis to demand preservation of map files/metrics, disclosure of
-  the data used, and independent audit), not a tribunal finding.
-
-
-## Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
-
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation/spoliation demand** for the map files, optimization logs, and the precinct-level
-  partisan/racial data used — the Hofeller-files precedent shows these exist and are hidden absent a hold.
-- **State public-records requests** for mapmaker/vendor communications and the data behind enacted plans.
-- **Independent (academic/nonpartisan) audit** of an enacted plan's computed dilution.
-- **Redistricting-commission / public-comment dockets** where a state provides them.
-- **Journalism-with-custody** — the evidence set with its hash chain.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **State-court partisan-gerrymandering claim** — the live forum, because the **federal partisan forum is
-  doctrinally FORECLOSED** (*Rucho* 2019; recorded here as a closed vehicle — that foreclosure is itself
-  part of the charged doctrinal architecture). *Preconditions to flip:* a state with a justiciable state-
-  constitutional claim and a plaintiff with standing. *Register shift:* from "demand the data" to "assert
-  unlawful dilution."
-- **VRA §2 racial-vote-dilution suit** — the live *federal* racial vehicle. *Preconditions to flip:* a §2
-  plaintiff, the *Gingles* preconditions, and post-*Callais* viability (the `milligan-control` item is the
-  recognition CONTROL). *Register shift:* to "assert racial dilution."
-- **Tier-4 / tribunal — OFF.**
-
----
-
-*Cross-reference: `ledger/ledger.md` Pattern Registry Entry 17 (Performed Ignorance — this packet is
-its anchor specimen); Pattern Registry Entry 12 (Drug War as Mature Veriticide Template — sibling
-"mature template"); Track F entry TF-007 (custody). This page is the cold extract; the ledger is the
-source of record.*
+- **CLOSED:** *Covington* and *Common Cause v. Lewis*.
+- **NONE KNOWN OPEN.** What remains is the public record.
+- **NOT ASSERTED:** perjury, contempt, or any crime.

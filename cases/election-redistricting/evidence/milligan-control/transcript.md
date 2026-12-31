@@ -18,3 +18,5 @@ Chief Justice Roberts.
 **Why it is here:** it proves the mechanism is not metaphysical — when the apparatus is allowed to
 measure and act, it does. *Callais* (2026) then narrows this path, which is why *Milligan* dates the
 safe harbor's last clear opening rather than refuting the charged arc.
+
+**Dated note, 2026-12-31.** Still a useful comparison: the effect was measured, argued over in the open, and remedied. The remedy did not last. After *Callais* the Supreme Court let Alabama use its 2023 map for the 2026 elections, and in December 2026 it threw out the ruling that the map was discriminatory (`after-callais`).

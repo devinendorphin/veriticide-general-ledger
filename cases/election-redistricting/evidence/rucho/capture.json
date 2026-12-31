@@ -1,19 +1,20 @@
 {
   "item_id": "rucho",
   "source_url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause",
-  "capture_method": "Sanctioned web search via Claude Code agent proxy (2026-06-29). Canonical URL + verbatim text verified and hashed as transcript.md (LOCATOR-VERIFIED). Original-form WARC/PDF/PNG not yet captured in this environment \u2014 see ../CAPTURE-RUNBOOK.md for the promotion run.",
+  "capture_method": "Sanctioned web search via Claude Code agent proxy (2026-06-29). Canonical URL + verbatim text verified and hashed as transcript.md (LOCATOR-VERIFIED). Original-form WARC/PDF/PNG not yet captured in this environment — see ../CAPTURE-RUNBOOK.md for the promotion run.",
   "captured_by": "Claude Code session (operator: gallegos.devon@gmail.com)",
   "captured_at": "2026-06-29T00:00:00Z",
   "bears_date": "2019-06-27",
   "grade": "P1 (Supreme Court opinion)",
-  "track": "II(2)(d) \u2014 partisan effect rendered non-justiciable",
+  "track": "II(2)(d) — partisan effect rendered non-justiciable [charge withdrawn 2026-12-31; background only]",
   "custody_state": "HASHED-PENDING-BACKUP",
-  "sha256_transcript": "dc568c49eea217692bbc2925b27deaa9417c25ed1303f84db382eb66a8315142",
+  "sha256_transcript": "5cc297f32fd3507781eb635fac3fdae07ef7aaf0c11a2d0e11b15b4d996d552e",
   "custodians": [
     "devinendorphin/veriticide-general-ledger (git)"
   ],
   "original_form_capture": "CAPTURED: 4 artifact(s) in original/ (manifest.json). Complete VERIFIED by adding a 2nd custodian + off-platform backup.",
-  "notes": "588 U.S. 684 (2019), 5\u20134, Roberts. The forum for the computed partisan effect is closed.",
+  "notes": "588 U.S. 684 (2019), 5–4, Roberts. The forum for the computed partisan effect is closed.",
   "promoted_at": "2026-06-29T17:35:45.007746Z",
-  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md."
+  "custody_reconciled": "2026-07-02: reset VERIFIED->HASHED-PENDING-BACKUP. The off-platform second custodian / backup that VERIFIED requires was never completed; some captures predate open egress and may hold interstitial/error-page bytes. See docs/custody-status-2026-07-02.md.",
+  "transcript_corrected": "2026-12-31: analysis corrected in a check of the older packets, checked against the official records. The originals did not change. Previous transcript hash: dc568c49eea217692bbc2925b27deaa9417c25ed1303f84db382eb66a8315142"
 }

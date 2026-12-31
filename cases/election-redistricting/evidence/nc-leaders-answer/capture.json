@@ -1,0 +1,14 @@
+{
+  "item_id": "nc-leaders-answer",
+  "title": "The legislative leaders' answer, 17 June 2019",
+  "grade": "P1 (a party's own filing)",
+  "track": "the defense",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.brennancenter.org/sites/default/files/legal-work/2019-06-17-Response%20to%20Motion%20for%20Direction.pdf",
+    "https://www.wral.com/gop-lawmakers-we-didn-t-lie-about-election-maps/18457541/"
+  ],
+  "sha256_transcript": "c2d4f367224dcddd6435e47cf6d401ea4daa559fab39297b5499ec0a4f0c6731",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

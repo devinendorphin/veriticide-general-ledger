@@ -1,0 +1,13 @@
+{
+  "item_id": "nc-supreme-court-2023",
+  "title": "Harper v. Hall, 413PA21-2 (N.C. Supreme Court, 28 April 2023)",
+  "grade": "P1",
+  "track": "the law now",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.lwv.org/sites/default/files/2023-05/413PA21-2.pdf"
+  ],
+  "sha256_transcript": "4e7baf8fad1f839a1198e51176e320b90dcf99299f79293a23c4b4d85751913c",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

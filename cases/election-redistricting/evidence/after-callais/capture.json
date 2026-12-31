@@ -1,0 +1,15 @@
+{
+  "item_id": "after-callais",
+  "title": "New congressional maps in Tennessee, Louisiana and Alabama, 2026",
+  "grade": "S1",
+  "track": "background",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://redistricting.lls.edu/state/louisiana/",
+    "https://redistricting.lls.edu/state/tennessee/",
+    "https://scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/"
+  ],
+  "sha256_transcript": "aedc2b30b6ee02a0b94e1c6e6d4450702c9cb955097777a9dcada60390165a03",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

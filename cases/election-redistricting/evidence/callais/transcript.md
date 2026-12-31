@@ -32,3 +32,5 @@ promotion; this transcript records the reported holding and effect, graded accor
 
 **Why it is here:** the 2026 capstone of the arc — it narrows the very §2 path that *Allen v. Milligan*
 (see `milligan-control`) had kept open, closing the safe harbor again.
+
+**Dated note, 2026-12-31.** Read in full. The holding is now quoted from the opinion's syllabus: section 2 "imposes liability only when the evidence supports a strong inference that the State intentionally drew its districts to afford minority voters less opportunity because of their race." Challengers must now separate race from party in their proof. The word "eviscerated" is an advocate's and is not the Court's. The Court says it did not overrule *Allen v. Milligan*; the dissent sees the effect as far larger. **Withdrawn:** calling the new maps in Louisiana, Tennessee and Florida "realized subgraph erasure" done by people who denied a measured effect. Nothing held shows such a denial (`after-callais`).

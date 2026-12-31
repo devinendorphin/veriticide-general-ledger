@@ -1,0 +1,14 @@
+{
+  "item_id": "census-question-ruling",
+  "title": "Department of Commerce v. New York, 588 U.S. 752 (27 June 2019), and the later sanctions ruling",
+  "grade": "P1; S1 for the sanctions ruling",
+  "track": "the parallel case",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.supremecourt.gov/opinions/18pdf/18-966_bq7c.pdf",
+    "https://talkingpointsmemo.com/?p=1310237"
+  ],
+  "sha256_transcript": "462fcac2896a9b1d84b40619d357c96a3ff0d4ff369a5dc39308f35baf20e1d4",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

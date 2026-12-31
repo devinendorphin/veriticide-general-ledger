@@ -1,0 +1,14 @@
+{
+  "item": "nc-supreme-court-2023",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "harper-v-hall-413PA21-2.pdf": {
+      "source_url": "https://www.lwv.org/sites/default/files/2023-05/413PA21-2.pdf",
+      "description": "Opinion of the Court",
+      "http_status": 200,
+      "sha256": "94ee72c5d526f419abceb93a1fa4aa9cc312ba0e5b910382d7c33eae6fa380d1",
+      "bytes": 1003094
+    }
+  }
+}

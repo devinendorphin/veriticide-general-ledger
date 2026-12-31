@@ -1,0 +1,21 @@
+{
+  "item": "covington-orders",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "covington-ecf-180.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Order_07.31.17.pdf",
+      "description": "Order denying a special election, Doc. 180",
+      "http_status": 200,
+      "sha256": "bbbe7906f9449d07ad1751e2883ed76965ff6bf5ce8d2796ec3a8f322c054e53",
+      "bytes": 202092
+    },
+    "covington-ecf-191.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/Covington_MemorandumOpinion_09.19.17.pdf",
+      "description": "Memorandum opinion explaining the order, Doc. 191",
+      "http_status": 200,
+      "sha256": "42ff0ae4d180e48c7cfb1a3c0bfefe3ef7c77c6106fc9933baf5ce9575b7332b",
+      "bytes": 275014
+    }
+  }
+}

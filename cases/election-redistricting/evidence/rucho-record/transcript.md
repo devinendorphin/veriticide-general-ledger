@@ -16,3 +16,5 @@ because I do not believe it's possible to draw a map with 11 Republicans and two
 
 **Why it is here:** it fixes intent at the operator level — actual, admitted, precise — so the
 ignorance that the doctrine later performs cannot be attributed to genuine uncertainty.
+
+**Dated note, 2026-12-31.** Corrected: this is an **open statement**. Lewis said it in a public committee meeting. It shows what was intended. It is the opposite of hiding an effect, and it cannot be evidence for a charge about hiding one. The Supreme Court quotes it on that footing, and quotes Lewis as adding: "So I drew this map to help foster what I think is better for the country." The words "to the decimal" are withdrawn; the statement gives a number of seats.

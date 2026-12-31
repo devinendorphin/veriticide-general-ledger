@@ -1,0 +1,13 @@
+{
+  "item_id": "covington-2018",
+  "title": "Covington v. North Carolina, memorandum opinion of 21 January 2018 (Doc. 242)",
+  "grade": "P1",
+  "track": "what followed",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Memorandum-Opinion-and-Order_Amended_1.21.18.pdf"
+  ],
+  "sha256_transcript": "e8e6872e7a0b2b5f2b36ad76090d74cb43eb72b28b499ccca450515b1fce48e7",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

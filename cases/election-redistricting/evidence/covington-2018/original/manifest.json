@@ -1,0 +1,14 @@
+{
+  "item": "covington-2018",
+  "captured_at": "2026-12-31",
+  "capture_method": "HTTPS GET, bytes saved as served",
+  "artifacts": {
+    "covington-ecf-242.pdf": {
+      "source_url": "https://www.brennancenter.org/sites/default/files/legal-work/Covington_Memorandum-Opinion-and-Order_Amended_1.21.18.pdf",
+      "description": "Memorandum opinion and order, amended, Doc. 242",
+      "http_status": 200,
+      "sha256": "5cc9d9609c8d25836000d79131995d6b307ba7479c409e436853546a15fb8be5",
+      "bytes": 289436
+    }
+  }
+}

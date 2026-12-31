@@ -1,0 +1,14 @@
+{
+  "item_id": "texas-rulings",
+  "title": "Abbott v. League of United Latin American Citizens: stay of 4 December 2025 and reversal of 27 April 2026",
+  "grade": "P1",
+  "track": "a claim that failed in court",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://www.supremecourt.gov/opinions/25pdf/25a608_7khn.pdf",
+    "https://redistricting.lls.edu/wp-content/uploads/TX-lulac-20260427-reverse.pdf"
+  ],
+  "sha256_transcript": "d945e237476a7f70b75a616512d7beca57e47b78db4a62977fde37a6a00bc104",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

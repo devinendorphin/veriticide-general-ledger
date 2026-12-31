@@ -39,7 +39,7 @@ material before meeting the widest framing.
 | Case | Path | Drawn from | Custody |
 |---|---|---|---|
 | DOGE / USAID–PEPFAR | `cases/doge-usaid-pepfar/` | Ledger Cluster 4 — Tier 3; payments and safety checks shut off after written warnings of deaths, while the public was told that funding was back. Rebuilt 2026-12-31 after an outside read | 5 VERIFIED · 11 HASHED-PENDING-BACKUP · 1 LOCATOR-VERIFIED |
-| Redistricting / performed ignorance | `cases/election-redistricting/` | Pattern Registry Entry 17 — Tier 3+4; nine-item store on a P1 public-record spine (SCOTUS opinions + Hofeller corpus), with two CONTROL lines | 0 VERIFIED · 9 HASHED-PENDING-BACKUP |
+| North Carolina's 2017 maps and what the court was told | `cases/election-redistricting/` | Pattern Registry Entry 17 — Tier 4 candidate. Rebuilt 2026-12-31 on a court's findings: maps largely drawn and scored for party strength before the leaders told a federal court that drafting lay ahead. The earlier charge, against Supreme Court doctrine, is withdrawn | 0 VERIFIED · 18 HASHED-PENDING-BACKUP |
 | xAI / Boxtown turbines | `cases/xai-boxtown-turbines/` | Cluster 9 / pattern brief S-2 — Tier 1–3; unpermitted gas turbines beside an EJ community; a live Clean Air Act permit record; **deliberately not inflated to Tier 4** | 9 VERIFIED · 2 HASHED-PENDING-BACKUP |
 
 **Band 2 — structure-documented, hardest joint conceded on the record**
