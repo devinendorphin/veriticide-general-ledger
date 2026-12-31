@@ -1,4 +1,4 @@
-# LATEST: continuity seed (2026-12-30)
+# LATEST: continuity seed (2026-12-31)
 
 **Read first:** `RULES.md` at the repo root (standing rules R1–R5).
 
@@ -10,10 +10,20 @@ Earlier the same day: `sessions/2026-12-30-entry-7-5-rogue-ai-incidents.md` (mer
 - **Case packets:** 28 in `cases/`. 17 are new (fossil, inspectors general, DOGE authority, gender-care, OpenAI and Anthropic agent intrusions, AI training, OpenAI safety commitments, Anthropic pause commitment, Anthropic silent safeguards, OpenAI safety dismissals, Anthropic internal dissent, Grok owner steering, Objection AI, Google and Microsoft emissions, Altman testimony v0.3; Flock v0.2), all reread against held evidence. Two of them (inspectors general, DOGE authority) have had an outside read. 124 items across all 17 new packets were promoted to `VERIFIED` (custody only). Two are still `HASHED-PENDING-BACKUP`: gender-care `committee-asks-sponsor` (one voice not identified) and `objection-ai/site-shell` (a page shell). `objection-ai/site-shell` was held back as a page shell.
 - **One archive has no second custodian** (over the Drive connector's size limit, and could be uploaded in pieces): `fossil-climate-suppression`. Its hash is in `05-custody-manifest.md`.
 
-- **Outside read of all 28 cases: Round 1 (Cases 1–4) is back, checked and applied (2026-12-31).** The reader is ChatGPT. Review: `docs/external-review-2026-12-31-all-cases-round-1.md`; disposition: the same name with `-disposition`. Cases 1 and 2 were rebuilt, 3 and 4 corrected. **Rounds 2–8 are awaited.** When one arrives: file it verbatim, check it against the sources, then apply (`RULES.md` R4). For Round 8 the reader needs the rebuilt files in `docs/handoffs/outside-read-all-cases-2026-12-31/`, since Cases 1–4 have changed.
+- **Outside read of all 28 cases: Round 1 (Cases 1–4) is back, checked and applied (2026-12-31).** The reader is ChatGPT. Review: `docs/external-review-2026-12-31-all-cases-round-1.md`; disposition: the same name with `-disposition`. Cases 1 and 2 were rebuilt, 3 and 4 corrected. **Rounds 2–8 are awaited.** When one arrives: file it verbatim, check it against the sources, then apply (`RULES.md` R4). For Round 8 the reader needs the rebuilt files in `docs/handoffs/outside-read-all-cases-2026-12-31/`, since twelve cases have changed.
 - **Endorphin's standard on intent (2026-12-31), for every case:** "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence." Each possible purpose is taken separately, with the strongest innocent reading beside it.
 - **Four new evidence items** are `HASHED-PENDING-BACKUP`: `enrich-statement` and `gao-wall-of-receipts` (Case 1), `hearing-record-2025` (Case 2), `acting-administrator` (Case 3).
-- **Older packets (5–7, 9, 11–13, 16) have had no reread like the one Cases 1 and 2 got.** Expect the same kind of error: quotations taken from search results, and press dates given as event dates.
+- **The eight older packets (5, 6, 7, 9, 11, 12, 13, 16) were rechecked and rewritten on 2026-12-31 (all v0.2).** A self-check by the same analyst, not an outside read. Where they stand:
+  - **5, Rubio and the ICC:** holds, narrowed.
+  - **6, Epstein victims' names:** holds on the names. The claim that powerful men were shielded is withdrawn.
+  - **7, redistricting:** rebuilt on what North Carolina's leaders told a court in 2017. The charge against the Supreme Court is withdrawn.
+  - **9, Palantir and ELITE:** rebuilt on three official accounts that left things out. A ruling is awaited in *California v. HHS*.
+  - **11, prediction markets:** charge withdrawn. One question stays open.
+  - **12, X:** the "bots defeated" charge is withdrawn. Rebuilt on the paid check mark and closed data, in the EU. X's six months end in mid-January 2027.
+  - **13, CTF-1:** no charge. The folder is a record.
+  - **16, xAI turbines:** rebuilt on the missing permit and the county's letters. No tier. The Mississippi plant is kept apart. The Memphis permit runs out on 2 January 2027.
+  - Their new originals are in Drive and read back, except five large court files (Cases 5, 7 and 9), which are over the upload limit. Receipts: `evidence/custody-receipt-drive-2026-12-31-recheck.md` in each case. New items are `HASHED-PENDING-BACKUP` until Endorphin promotes them.
+  - The files for the outside reader were rebuilt. **Use the new files for Rounds 2–8.**
 - **Entry 7.5 (2026 "rogue AI" incidents): stable.** Four Gemini reviews are filed and applied. 20 sources are `VERIFIED` (custody only). Section 4c is new in form and has had no outside read. That is recorded, not queued.
 - **Page figures for Entry 7.5:** `HASHED-PENDING-BACKUP`. The entry uses none of them. No work owed.
 - **CoT monitorability collection:** active, unchanged since 2026-12-19. Evidence `HASHED-PENDING-BACKUP`. It begins the Anthropic leg of row 10's owed symmetry test.

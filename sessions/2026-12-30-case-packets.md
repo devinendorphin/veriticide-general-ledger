@@ -41,6 +41,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "No I said relatively private which means that you do not offer to engage with any of these entities that we're currently making cases for"
 - "Now make a prompt for an outside reader to look at all the cases and to give feedback."
 - Pasted the outside reader's Round 1 answer, with their own two messages to it: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence. If the court evidentiary standard" and "Well I have it govern the previous reading too"
+- "Go check the older cases the same way"
 
 ## What did not work
 
@@ -72,6 +73,16 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The Altman packet's v0.2 dropped a fact the ledger already held**: her side's statement that her written answers were marked confidential as well as her deposition. That favored the defendant. It also failed to say that the sentence added on 29 December is standard wording in that court. That one went against the defendant. And it left open whether she had opposed that sentence, when her response was publicly available.
 
 - **Cases 1 and 2 had errors that had stood since June.** The outside reader found most of them in one pass. 27 of the 33 favored the charge. The causes were quotations taken from search results instead of the hearing record, press dates given as the dates of events, and a figure joined to the wrong study. An internal assessment in October had flagged one sentence, and it was never removed. While checking, Claude found a misquotation ("USAID cuts") and Rubio's "I did it", which the reader had missed.
+
+- **The other eight older packets (5, 6, 7, 9, 11, 12, 13, 16) had the same faults, and worse ones.** Claude rechecked them on 31 December 2026 against original sources. This was a self-check, not an outside read. **In five of the eight the main charge was replaced or withdrawn (7, 9, 11, 12, 13). In the other three it was narrowed (5, 6, 16).** Most of the errors favored the charge. What went wrong, by kind:
+  - *Wrong subject.* A lawsuit and a pollution figure from Mississippi were used against the Memphis site (16). A letter to New Jersey's pension council was called oversight of Palantir (9). The one person shown as harmed by a 2025 tool was arrested in 2017 (9).
+  - *Words nobody was found to have said.* "The bots are defeated" was put in quotation marks as Musk's (12). Three passages were quoted from an article that does not contain them (16).
+  - *A cut that changed the meaning.* "Threatening letters" was quoted as "letters" (5). The CFTC's line that war contracts are "highly likely" to be against the public interest was left out (11).
+  - *The other side's answer was in the same source and was left out* (6, 9, 16).
+  - *Ordinary speech treated as harm.* Six posts by a private person were charged. A report of death threats was called an "alibi" (13).
+  - *The best evidence was public and missing.* The North Carolina findings of 2019 (7), the European decision (12), the county's letters to EPA (16), the Department's own list of names (6).
+- **An outside note had already flagged the Southaven mix-up on 17 November 2026,** and the check was marked as owed. It was not done until 31 December.
+- **`VERIFIED` did not catch any of this.** Several items with that mark were misread. It covers the copy, not the reading.
 
 ## Next
 

@@ -78,11 +78,11 @@ This is not theory. Here are real cases in the record:
 
 - **PEPFAR and USAID cuts.** Life-saving AIDS medicine and emergency food for children were cut off. The cuts were sold to the public as fighting "waste and fraud." Officials had warned in writing that people would die. By the account of the person in charge, DOGE turned off the payment system and told health staff to stop checking what was about to be cancelled. A savings website listed the "receipts", and in 2026 the government's own auditor could not trace most of them. The case asks for the payment records. It does not claim that any one person pulled a trigger.
 
-- **Redistricting.** Voting maps drawn to quietly cancel out the power of certain voters, with the intent hidden behind a claim of not knowing.
+- **Redistricting.** In 2017, North Carolina's legislative leaders told a federal court that drawing new voting maps lay ahead. A court later found that their mapmaker had already drawn most of the maps and had measured which party they would help. The leaders deny that they knew.
 
 - **Gas turbines near a neighborhood.** xAI ran gas turbines for about a year without an air permit, near a community already carrying heavy pollution. The county said that no permit was needed. It left out the part of the rule that said otherwise. Nobody was required to measure the air, and the case does not claim that anyone was made ill.
 
-- **Survivor re-exposure.** A system meant to protect people was turned around to expose the very survivors it should shield, while protecting the people who enabled the harm.
+- **Survivor re-exposure.** The Justice Department published the names of Epstein's victims after promising to protect them. It already had a list of those names. We used to say that it was also shielding powerful men. A judge checked ten of the disputed documents and found nothing like that, so we withdrew it.
 
 Each of these follows the same rule: we charge the **act** and the **tool**, backed by locked, dated proof.
 

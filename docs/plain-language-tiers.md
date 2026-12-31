@@ -99,7 +99,7 @@ A "subgraph" is just a defined slice of a larger population — a nameable group
 **Named examples:**
 - **The USAID / PEPFAR cuts.** Life-saving AIDS medicine and children's emergency food cut off, sold to the public as fighting "waste and fraud," while named children died. (Built as a case file.)
 - **The Boxtown turbines.** Gas turbines run without a permit near a community already carrying heavy pollution. (Built as a case file. *Dated note, 2026-12-31: the case no longer claims this rung. The missing permit is shown. Harm from these turbines is not.*)
-- **Redistricting.** Voting maps drawn to erase a group's voting power, with the intent hidden behind claimed ignorance. (Built as a case file.)
+- **Redistricting.** Voting maps drawn to erase a group's voting power, with the intent hidden behind claimed ignorance. (Built as a case file. *Dated note, 2026-12-31: the case no longer claims this rung. It now rests on what North Carolina's leaders told a federal court in 2017.*)
 - **The drug war** stands as the mature, decades-old template for this whole rung: a group acted on through a stand-in (a substance), the harm sold as care and public safety.
 
 ---

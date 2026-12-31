@@ -107,7 +107,7 @@ The domains the ledger covers — the organs through which the one mechanism (ab
 - **Objection.ai** — Adjudicative capture instrument (launched April 2026, published at least three verdicts on cases it opened itself, taken down in late May 2026, and relaunched by the same company in July 2026 as The Primary, which scores journalists. The INSTRUMENT classification rests on the design. No chilling effect on a reporter or source is shown)
 - **Venture accelerationism** — Andreessen Horowitz / Marc Andreessen: the Techno-Optimist Manifesto's enemy-list as a negative map of accountability infrastructure
 - **Fossil fuel / AI-energy nexus** — 40-year climate-science suppression record continued as the demand-side enabler of fossil revival under a "beneficial AI" mandate
-- **Palantir** — The surveillance substrate beneath DOGE, ICE, law enforcement, and military targeting; charged at the level of missing contestability
+- **Palantir** — The surveillance substrate beneath DOGE, ICE, law enforcement, and military targeting. The case file (rebuilt 2026-12-31) rests on three official accounts of one tool that left things out
 - **Any URL** — Add to `scraper/config.yaml` to include it
 
 ---
