@@ -3,7 +3,7 @@
   "title": "Outside tests of Grok's political lean, for and against",
   "grade": "S1; preprints and vendor posts, none peer-reviewed as held. Digg and abit are S2",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://arxiv.org/pdf/2609.23039",
@@ -15,5 +15,7 @@
     "https://platform.claude.com/docs/en/release-notes/system-prompts"
   ],
   "sha256_transcript": "a996676d78a135780dd0cfc40e214d72728678712267fc238b8309ea7ee6e556",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 16 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

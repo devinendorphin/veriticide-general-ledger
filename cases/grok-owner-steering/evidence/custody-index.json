@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 7,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 5,
-    "VERIFIED": 2
+    "VERIFIED": 7
   },
   "items": [
     {
@@ -11,7 +10,7 @@
       "path": "engineer-suit-2026",
       "held": "this packet",
       "grade": "P1 as a court filing; its content is allegation, P2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "july-2025",
@@ -32,28 +31,28 @@
       "path": "model-cards-2025-2026",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "outside-tests-2025-2026",
       "path": "outside-tests-2025-2026",
       "held": "this packet",
       "grade": "S1; preprints and vendor posts, none peer-reviewed as held. Digg and abit are S2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "owner-and-answers",
       "path": "owner-and-answers",
       "held": "this packet",
       "grade": "S1; SFist is S2. Both September reports relay a New York Times analysis that is not held",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     },
     {
       "item_id": "prompt-log-2025",
       "path": "prompt-log-2025",
       "held": "this packet",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "title": "The owner's public complaints, and what happened to the answers",
   "grade": "S1; SFist is S2. Both September reports relay a New York Times analysis that is not held",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-30",
   "source_url": [
     "https://fortune.com/2025/02/24/xai-chief-engineer-blames-former-openai-employee-grok-blocks-musk-trump-misinformation",
@@ -16,5 +16,7 @@
     "https://simonwillison.net/tags/grok/"
   ],
   "sha256_transcript": "d93f22a2ab7cef9a63f30aa8a3e685101e76bae6b73d704f44faed67c1904d65",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to whether to mark these 5 sets verified): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching upload SHA-256 and matching per-file hashes (../custody-receipt-drive-2026-12-31-v0.3.md); (3) content: 18 quoted passage(s) matched in the named file. Limits: live copies of 2026-12-30/31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }
