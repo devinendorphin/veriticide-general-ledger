@@ -7,7 +7,7 @@
 > bundle, custody manifest) shows a custody state that conflicts with this table, **this
 > table is authoritative.** Per-row custody marks elsewhere are indicative/historical.
 
-**Generated:** 2026-12-31 · **Items:** 25 · **States:** HASHED-PENDING-BACKUP 16, VERIFIED 9
+**Generated:** 2026-12-31 · **Items:** 25 · **States:** HASHED-PENDING-BACKUP 15, VERIFIED 10
 
 | Item | Grade | Custody | Track | sha256(transcript) |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@
 | `s-res-546` | P1 (U.S. Senate) | VERIFIED | B | `f9b3d86d0c6b…` |
 | `senators-letter-2024` | P1 text as reprinted by the Council on Foreign Relations (S1 for the reprint); date S1 | VERIFIED | B | `07fdfde14736…` |
 | `state-albanese-designation` | P1 (State Dept) | HASHED-PENDING-BACKUP | D | `b5a42ecf6319…` |
-| `state-ending-sanctions-2021` | P1 | HASHED-PENDING-BACKUP | B | `b7fce38eff11…` |
+| `state-ending-sanctions-2021` | P1 | VERIFIED | B | `b7fce38eff11…` |
 | `state-icc-campaign-launch` | P1 (State Media Note, U.S. Mission mirror) + S1 (Al Jazeera, video quotes) | HASHED-PENDING-BACKUP | A / B / C | `c249c774441d…` |
 | `state-icc-designation-chain` | P1 (State Dept, four releases) | HASHED-PENDING-BACKUP | A / B / D | `7948107ebd78…` |
 | `state-icc-institution-designation` | P1 (State Dept press statement + fact sheet + index) | HASHED-PENDING-BACKUP | A / B | `666096c38ba4…` |

@@ -9,7 +9,7 @@
 - **19 November 2025.** A new law gave the Justice Department 30 days to publish its Epstein files. It let the Department black out victims' details.
 - **4 December 2025.** Victims' lawyers say the Department had their list of names by this date. A later lawsuit says the list had 350.
 - **19 December 2025.** The first release. The next day a victims' lawyer reported hundreds of failed redactions.
-- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files".
+- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files". They told reviewers to read each document carefully for that reason.
 - **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible. On the day of the release the Department had told Congress that "inconsistencies will likely exist" in the redactions.
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.

@@ -12,4 +12,4 @@ This covers `subpoena-letters-2022`.
 
 The archive also holds the originals of two other cases. Match files by hash to `original/sha256sums.txt`.
 
-The state stays `HASHED-PENDING-BACKUP` until Endorphin decides otherwise.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Yes please"). The mark covers the saved copy. It does not say that the content is true.

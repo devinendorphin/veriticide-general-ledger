@@ -3,7 +3,7 @@
   "title": "August to October 2022: what the government and the press already said about who drafted Alabama's bill",
   "grade": "P1; S1; S2",
   "track": "F",
-  "custody_state": "HASHED-PENDING-BACKUP",
+  "custody_state": "VERIFIED",
   "captured_at": "2026-12-31",
   "source_url": [
     "https://storage.courtlistener.com/recap/gov.uscourts.almd.77755/gov.uscourts.almd.77755.151.1.pdf",
@@ -12,5 +12,7 @@
     "https://www.thegatewaypundit.com/2022/10/breaking-judge-quashes-doj-merrick-garlands-subpoena-harassing-alabama-eagle-forum-trans-legislation/"
   ],
   "sha256_transcript": "4b8f667ce2ce6769b9dc503672b1ebedd6393181815eaa800d02355e9a6ad118",
-  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo.",
+  "verified_at": "2026-12-31",
+  "verified_basis": "2026-12-31, operator-authorized (Endorphin: \"Yes please\", in answer to \"Do you want me to mark those three new evidence sets as verified?\"): (1) original bytes hashed in original/manifest.json; (2) off-platform second custodian: the operator's Google Drive, read back with matching archive and per-file hashes (../custody-receipt-drive-2026-12-31-outside-read-2.md); (3) content: 2 quoted passage(s) matched by machine in the named file(s); 2 read by eye from the page images. Limits: live copies of 2026-12-31; read for the passages used, not proofread in full. VERIFIED is a custody state, not a finding that the content is true. Previous state: HASHED-PENDING-BACKUP."
 }

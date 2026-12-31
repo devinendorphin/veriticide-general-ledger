@@ -3,8 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 25,
   "custody_states": {
-    "HASHED-PENDING-BACKUP": 16,
-    "VERIFIED": 9
+    "HASHED-PENDING-BACKUP": 15,
+    "VERIFIED": 10
   },
   "items": [
     {
@@ -158,7 +158,7 @@
     {
       "item_id": "state-ending-sanctions-2021",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "B",
       "source_url": [
         "https://2021-2025.state.gov/ending-sanctions-and-visa-restrictions-against-personnel-of-the-international-criminal-court/"

@@ -3,8 +3,8 @@
   "generator": "evidence/build-custody-index.py",
   "item_count": 15,
   "custody_states": {
-    "VERIFIED": 10,
-    "HASHED-PENDING-BACKUP": 5
+    "VERIFIED": 11,
+    "HASHED-PENDING-BACKUP": 4
   },
   "items": [
     {
@@ -21,13 +21,13 @@
     {
       "item_id": "doj-letter-and-protocol-2026-01",
       "grade": "P1",
-      "custody_state": "HASHED-PENDING-BACKUP",
+      "custody_state": "VERIFIED",
       "track": "F",
       "source_url": [
         "https://www.justice.gov/media/1426281/dl",
         "https://www.justice.gov/letter-to-congress.pdf"
       ],
-      "sha256_transcript": "054759c1d2751cb7681cb5b1ef7adac19aa75c0a81a48471d60a74aa198c2dc3"
+      "sha256_transcript": "95dc1a954228e886008d8dd9bfb745f4a092086b1afc52bc391aef1e77a8cf46"
     },
     {
       "item_id": "doj-public-statements",

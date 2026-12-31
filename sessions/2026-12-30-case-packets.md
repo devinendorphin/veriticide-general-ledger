@@ -45,6 +45,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Mark the new evidence sets as verified" (the 66 sets added in the recheck of the eight older cases)
 - "Yes, upload the hearings and mark them verified" (the three House hearings, then the four Round 1 sets in Cases 1–3)
 - Pasted Round 2 of the outside read (Cases 5–8)
+- "Yes please" (to marking the three new evidence sets from Round 2 as verified)
 
 ## What did not work
 

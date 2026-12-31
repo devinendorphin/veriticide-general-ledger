@@ -9,7 +9,7 @@
 **The list, and what the software could not do** (page 6)
 
 - The list: "Attached is a highly confidential list of victim names that must be redacted." *[eye]*
-- A known limit: "The highlighting may be both underinclusive (for example, not highlighting a misspelling of a name)" *[eye]*
+- A known limit, and the instruction that went with it: "The highlighting may be both underinclusive (for example, not highlighting a misspelling of a name) and overinclusive (capturing names not on the victim list), so please undertake a careful review of the entire document for third-party names." *[eye]*
 - A second one: "the highlighting function does NOT work for Excel files, and image files." *[eye]*
 - What reviewers were to do instead: "for any images or Excel files, please review carefully for any potential victim PII." *[eye]*
 
@@ -31,13 +31,14 @@
 **Written on the day of the large release**
 
 - Page 4: "inconsistencies will likely exist in how reviewers applied redactions."
-- Pages 4 and 5: "variations are inevitable given the volume of materials reviewed"
+- Page 4: "The multiple-layered review process, including quality control check, was designed to minimize inconsistencies"
+- Pages 4 and 5: "variations are inevitable given the volume of materials reviewed, the necessity for manual review, the importance of redacting victim information, and the iterative nature of the various elements of the protocol."
 - Page 5, on names that came in during the review: "This engagement led to additional victim names being added to the review guidance."
 - Page 5, on people no longer treated as victims: "those names were not redacted on a go­forward basis."
 
 **What was searched for before the release** (page 3)
 
-- For files under a New York court order, the prosecutors there reviewed: "any document identified through search terms as containing a known victim name"
+- For files under a New York court order, the prosecutors there reviewed: "any document identified through search terms as containing a known victim name; (ii) categories of particularly sensitive victim documents (such as prior statements of victims and other related witnesses); and (iii) a random sampling of remaining documents."
 - For the southern Florida files: "a third-level review based on searches for sensitive victim information."
 - For everything else, the second check: "These attorneys conducted a sample-based review of the files reviewed by the first-level reviewers"
 

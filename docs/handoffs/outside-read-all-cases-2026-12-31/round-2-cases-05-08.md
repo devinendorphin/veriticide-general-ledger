@@ -152,7 +152,7 @@ It has Cases 5–8. Do round 2 and stop. Where a case points to one that is not 
 
 # CASE 5: rubio-icc-dismantlement
 
-**Custody states:** HASHED-PENDING-BACKUP 16, VERIFIED 9
+**Custody states:** HASHED-PENDING-BACKUP 15, VERIFIED 10
 
 ## Case 5, Part 1: the case
 
@@ -2042,7 +2042,7 @@ It charges a government with answering speakers by describing them. Every descri
 
 # CASE 6: epstein-survivor-unredaction
 
-**Custody states:** HASHED-PENDING-BACKUP 5, VERIFIED 10
+**Custody states:** HASHED-PENDING-BACKUP 4, VERIFIED 11
 
 ## Case 6, Part 1: the case
 
@@ -2059,7 +2059,7 @@ It charges a government with answering speakers by describing them. Every descri
 - **19 November 2025.** A new law gave the Justice Department 30 days to publish its Epstein files. It let the Department black out victims' details.
 - **4 December 2025.** Victims' lawyers say the Department had their list of names by this date. A later lawsuit says the list had 350.
 - **19 December 2025.** The first release. The next day a victims' lawyer reported hundreds of failed redactions.
-- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files".
+- **4 January 2026.** The Department gave its reviewers written instructions, with the list of names attached. The instructions said that the software would highlight the listed names, that it could miss a misspelling, and that it did "NOT work for Excel files, and image files". They told reviewers to read each document carefully for that reason.
 - **30 January 2026.** The big release, more than three million pages. Within two days the same lawyer reported thousands of failures, for nearly 100 women. The lawyer described one email that listed 32 child victims, with 31 of the names left visible. On the day of the release the Department had told Congress that "inconsistencies will likely exist" in the redactions.
 - **2 February 2026.** The Department told a court it had taken down "several thousands of documents and media", and gave the cause as "various factors, including technical or human error".
 - **5 to 13 February 2026.** The Department said it had hidden no man's name. Four days later, after two members of Congress complained, it restored several.
@@ -2309,7 +2309,7 @@ These are the Department's own words in its own defense. The full account of the
 **The list, and what the software could not do** (page 6)
 
 - The list: "Attached is a highly confidential list of victim names that must be redacted." *[eye]*
-- A known limit: "The highlighting may be both underinclusive (for example, not highlighting a misspelling of a name)" *[eye]*
+- A known limit, and the instruction that went with it: "The highlighting may be both underinclusive (for example, not highlighting a misspelling of a name) and overinclusive (capturing names not on the victim list), so please undertake a careful review of the entire document for third-party names." *[eye]*
 - A second one: "the highlighting function does NOT work for Excel files, and image files." *[eye]*
 - What reviewers were to do instead: "for any images or Excel files, please review carefully for any potential victim PII." *[eye]*
 
@@ -2331,13 +2331,14 @@ These are the Department's own words in its own defense. The full account of the
 **Written on the day of the large release**
 
 - Page 4: "inconsistencies will likely exist in how reviewers applied redactions."
-- Pages 4 and 5: "variations are inevitable given the volume of materials reviewed"
+- Page 4: "The multiple-layered review process, including quality control check, was designed to minimize inconsistencies"
+- Pages 4 and 5: "variations are inevitable given the volume of materials reviewed, the necessity for manual review, the importance of redacting victim information, and the iterative nature of the various elements of the protocol."
 - Page 5, on names that came in during the review: "This engagement led to additional victim names being added to the review guidance."
 - Page 5, on people no longer treated as victims: "those names were not redacted on a go­forward basis."
 
 **What was searched for before the release** (page 3)
 
-- For files under a New York court order, the prosecutors there reviewed: "any document identified through search terms as containing a known victim name"
+- For files under a New York court order, the prosecutors there reviewed: "any document identified through search terms as containing a known victim name; (ii) categories of particularly sensitive victim documents (such as prior statements of victims and other related witnesses); and (iii) a random sampling of remaining documents."
 - For the southern Florida files: "a third-level review based on searches for sensitive victim information."
 - For everything else, the second check: "These attorneys conducted a sample-based review of the files reviewed by the first-level reviewers"
 
@@ -2731,7 +2732,7 @@ No report from either office was found as of 31 December 2026.
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
-**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order.
+**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order. Prosecutors there also read the most sensitive kinds of document and a random sample of the rest. And reviewers had been told in writing not to rely on the highlighting.
 *Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
 
 **6. "A judge looked, and the hidden names were victims."**
@@ -3593,7 +3594,7 @@ The same list would fit any legislature, of either party, that told a court or i
 
 # CASE 8: gender-care-ban-drafting
 
-**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 12
+**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 13
 
 ## Case 8, Part 1: the case
 
@@ -3611,7 +3612,7 @@ The same list would fit any legislature, of either party, that told a court or i
 - **The findings were not new.** All 16 are in a bill filed in Iowa on 7 February 2020, in the same order and in about 91% of the same words. A 2021 North Carolina bill matches nearly all of their wording. Alabama's own 2020 bill, and its 2021 bills as filed, had none of them.
 - **8 April 2022.** Alabama's governor signed the Vulnerable Child Compassion and Protection Act. It makes it a felony to give puberty blockers or cross-sex hormones to a minor for gender transition. Families sued.
 - **6 May 2022.** In open court, federal judge Liles Burke asked: "I certainly know who sponsored this bill. Where did this bill come from? Who wrote this bill?" The State's lawyer answered that "this is the work product of the Legislature". The judge left the door open. The lawyer said: "That's what we have to say, Your Honor." The federal government's lawyer said that it did not know.
-- **9 August 2022.** Three months later the federal lawyer sent subpoenas to two groups. "Several public statements", the letters said, suggested that their staff "may have had some involvement in drafting the legislation". The letters do not say which statements.
+- **9 August 2022.** Three months later the federal lawyer sent subpoenas to two groups. "Several public statements", the letters said, suggested that their staff "may have had some involvement in drafting the legislation or its predecessor bills". The letters do not say which statements.
 - **September 2022.** Under penalty of perjury, three people answered the question.
   - The director of Eagle Forum of Alabama: "we developed proposed legislation". "We arranged for witnesses who could testify at legislative committee hearings."
   - Its general counsel: she proposed drafts and amendments, sent legal memos to legislators, and "interviewed and helped prepare numerous expert and fact witnesses".

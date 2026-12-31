@@ -14,7 +14,7 @@
 **4. "We fixed it as soon as we were told."** The letters describe takedowns within a day.
 *Answer:* the letters support this for many files. Counsel and Reuters describe names left up after notice, and names published again in later releases.
 
-**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order.
+**5. "We did search for the names."** The letter to Congress says so for the files under a New York court order. Prosecutors there also read the most sensitive kinds of document and a random sample of the rest. And reviewers had been told in writing not to rely on the highlighting.
 *Answer:* accepted for those files. The same letter says other files had only a sample checked a second time. The instructions of 4 January show that the Department knew its highlighting could miss names.
 
 **6. "A judge looked, and the hidden names were victims."**

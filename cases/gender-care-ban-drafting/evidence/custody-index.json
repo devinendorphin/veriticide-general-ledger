@@ -2,8 +2,8 @@
   "generated": "2026-12-31",
   "item_count": 14,
   "custody_states": {
-    "VERIFIED": 12,
-    "HASHED-PENDING-BACKUP": 2
+    "VERIFIED": 13,
+    "HASHED-PENDING-BACKUP": 1
   },
   "items": [
     {
@@ -102,7 +102,7 @@
       "path": "subpoena-letters-2022",
       "held": "this packet",
       "grade": "P1; S1; S2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }
