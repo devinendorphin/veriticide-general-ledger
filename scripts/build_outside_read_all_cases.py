@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Build the outside-read handoff for every case packet (2026-12-31).
+
+Writes one file holding the prompt and all 28 cases, and seven smaller files (the prompt and four
+cases each). Removes the drafter's notes on its own errors, version history and earlier outside
+reviews, so that they do not steer the reader. Public-repo material only.
+"""
+import gzip, json, pathlib, re
+R = pathlib.Path(__file__).resolve().parents[1]
+O = R / "docs/handoffs/outside-read-all-cases-2026-12-31"
+ORDER = """doge-usaid-pepfar rubio-usaid-denial doge-unconfirmed-authority inspector-general-removals
+rubio-icc-dismantlement epstein-survivor-unredaction election-redistricting gender-care-ban-drafting
+palantir-ice-contestability flock-abortion-search prediction-markets x-bot-swarm
+ctf1-corpus grok-owner-steering objection-ai xai-boxtown-turbines
+fossil-climate-suppression hyperscaler-emissions ai-training-conscription altman-testimony-designation
+anthropic-rsp-pause-removal anthropic-asl3-narrowing openai-safety-commitments anthropic-silent-safeguards
+anthropic-agent-intrusions openai-agent-intrusions anthropic-internal-dissent openai-safety-dismissals""".split()
+assert sorted(ORDER) == sorted(p.name for p in (R / "cases").iterdir() if p.is_dir())
+
+# Exact drafter self-assessment passages; each must be found once, so a changed packet fails loudly.
+CUT = {
+ "ai-training-conscription/README.md": [" No outside read has been done."],
+ "anthropic-agent-intrusions/README.md": [" **The first case list and both earlier versions of this packet contained errors in Anthropic's favor** (`04`)."],
+ "anthropic-rsp-pause-removal/README.md": [" Version 0.2's errors favored Anthropic (see the footer). No outside read has been done."],
+ "anthropic-silent-safeguards/README.md": [" The ledger's first theory of this case was wrong and was corrected in Anthropic's favor. Version 0.2 then missed things on both sides (see the footer)."],
+ "anthropic-asl3-narrowing/03-adversarial-check.md": [
+   """*v0.1 followed each concession with "What it leaves". An outside reader found that this took back three of the seven. The concessions below stand alone. What survives of the charge is stated once, after them.*""",
+   " v0.1 missed those audits and said that no outside assessment was in the record.",
+   " v0.1 answered only the two weakest of these and left out the rest."],
+ "anthropic-asl3-narrowing/04-falsification-memo.md": [" v0.1 said that one record would end the whole case. That was wrong, and it was too easy on Anthropic."],
+ "anthropic-asl3-narrowing/02-source-bundle.md": [", and missed by v0.1"],
+}
+RX = {
+ "anthropic-asl3-narrowing/README.md": [r" GPT-6\.3 Astra, an OpenAI model.*?docs/external-review-2026-12-30-asl3-case-file\.md`\."],
+ "anthropic-asl3-narrowing/03-adversarial-check.md": [r"\| 6 \| Outside review \|.*?\n", r"[^\n]*In earlier drafts of the ledger entry, seven errors favored Anthropic\.[^\n]*\n"],
+}
+RX["rubio-icc-dismantlement/00-charge-theory.md"] = [r"\*Disposition 2026-10-10:\*.*?not yet established\.\n"]
+RX["rubio-icc-dismantlement/03-adversarial-check.md"] = [r"5\. Independent review \(countermeasure 6\):.*?review is owed\.\n", r"\| 6 \| External review, both directions \|[^\n]*\n?"]
+# The operator's own account handles appear in one packet. The disclosure stays; the handles do not.
+HANDLE = re.compile(r"`?@(glubose|devinendorphin)`?(\s*/\s*`?@devinendorphin`?)?")
+SELF = re.compile(r"^\*\*(Reflexive check|Second reflexive check|What this pass got wrong)")
+
+def clean(rel, t):
+    for a in CUT.get(rel, []):
+        assert t.count(a) == 1, (rel, a[:60], t.count(a)); t = t.replace(a, "")
+    for a in RX.get(rel, []):
+        t, n = re.subn(a, "", t, flags=re.S); assert n == 1, (rel, a[:60], n)
+    if rel.endswith("README.md"):
+        t = t.split("\n## The cold extracts")[0]
+        t = re.split(r"\n---\s*\n+\*v0\.", t)[0]
+    out, skip = [], False
+    for l in t.splitlines():
+        if SELF.match(l): skip = True
+        elif l.startswith("## "): skip = False
+        if not skip: out.append(l)
+    t = "\n".join(out)
+    t = t.replace("the operator-`@glubose` companion", "the operator's companion").replace("posts as @glubose; the", "posts in the corpus too; the")
+    t = HANDLE.sub("the operator's account", t).replace("the operator's account (the operator; see", "the operator's account (see")
+    t = re.sub(r"`?/mnt/data/(\d+\.jpg)`?", r"\1", t)
+    t = re.sub(r"\*Transcript of the passages relied on\..*?sizes\.\*\n", "", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+def demote(t): return re.sub(r"^(#+) ", lambda m: "#" * min(6, len(m[1]) + 3) + " ", t, flags=re.M)
+
+def urls(folder):
+    """Source addresses of a shared evidence folder: from its manifest, or from its WARC records."""
+    out = []
+    for name, a in json.loads((folder / "original/manifest.json").read_text())["artifacts"].items():
+        if a.get("source_url"): out.append((a.get("description", name), a["source_url"]))
+    for w in sorted((folder / "original").glob("*.warc.gz")) if not out else []:
+        m = re.search(rb"WARC-Type: response.*?WARC-Target-URI: <?([^\s>]+)", gzip.open(w).read(), re.S)
+        if m: out.append((w.name.removesuffix(".warc.gz"), m[1].decode()))
+    return out
+
+def shared(d):
+    """Items a packet reads from another store. Copy their passages in, or list their addresses."""
+    j = json.loads((d / "evidence/custody-index.json").read_text())
+    s = ""
+    for x in (i for i in j["items"] if i.get("held") == "shared"):
+        folder = (d / "evidence" / x["path"]).resolve()
+        if not folder.exists(): folder = (d / x["path"]).resolve()
+        assert folder.is_dir(), folder
+        s += f"\n\n#### [shared item: {x['item_id']}]\n\n"
+        if (folder / "transcript.md").exists():
+            s += demote(clean("shared", (folder / "transcript.md").read_text())); continue
+        title = json.loads((folder / "capture.json").read_text())["title"]
+        s += f"{title}. **No passages are copied here.** The quotations are in the evidence table above. Check them at the source:\n"
+        u = urls(folder)
+        s += "".join(f"\n- {t}: <{a}>" if " " not in a else f"\n- {t}: {a}" for t, a in u) or "\n- A public court filing, on the docket named in the title."
+    return s
+
+def case(n, slug):
+    d = R / "cases" / slug
+    f = lambda p: f"\n\n#### [{p.relative_to(d)}]\n\n" + demote(clean(f"{slug}/{p.relative_to(d)}", p.read_text()))
+    top = lambda k: sorted(d.glob(f"0{k}-*.md"))
+    idx = (d / "evidence/custody-index.md").read_text()
+    states = re.search(r"\*\*States:\*\*\s*([^\n]+)", idx)
+    s = f"\n\n---\n\n# CASE {n}: {slug}\n\n**Custody states:** {states[1] if states else 'see the public index'}\n\n## Case {n}, Part 1: the case"
+    for p in [d / "README.md"] + top(0) + top(1) + top(2) + top(6): s += f(p)
+    s += f"\n\n## Case {n}, Evidence: passages relied on"
+    for p in sorted(d.glob("evidence/*/transcript.md")): s += f(p)
+    s += shared(d)
+    s += f"\n\n## Case {n}, Part 2: the writer's answer to the defense"
+    for p in top(3) + top(4) + top(7): s += f(p)
+    return s + f"\n\n**END OF CASE {n}**"
+
+prompt = (O / "PROMPT.md").read_text().rstrip()
+cs = [case(i + 1, s) for i, s in enumerate(ORDER)]
+listing = "\n\n## Case list\n\n| Case | Name |\n|---|---|\n" + "\n".join(f"| {i+1} | `{s}` |" for i, s in enumerate(ORDER))
+(O / "all-28-cases-onefile.md").write_text(prompt + listing + "".join(cs) + "\n")
+for r in range(7):
+    a = r * 4
+    note = (f"\n\n## This file holds round {r+1} only\n\nIt has Cases {a+1}–{a+4}. Do round {r+1} and stop. "
+            "Where a case points to one that is not here, say so instead of guessing.")
+    (O / f"round-{r+1}-cases-{a+1:02d}-{a+4:02d}.md").write_text(prompt + note + listing + "".join(cs[a:a+4]) + "\n")
+for p in sorted(O.glob("*.md")): print(p.name, p.stat().st_size, len(p.read_text().split()))

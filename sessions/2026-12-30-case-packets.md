@@ -38,6 +38,8 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (the 6 Google and Microsoft evidence sets, then the Sam Altman testimony case)
 - "Yes please" (the 3 Altman testimony evidence sets)
 - "Yes please" (back up the fossil fuel and DOGE files in parts, then promote those ten sets and the Flock one). The operator also instructed that no requests or letters will be sent, and that Claude stop offering.
+- "No I said relatively private which means that you do not offer to engage with any of these entities that we're currently making cases for"
+- "Now make a prompt for an outside reader to look at all the cases and to give feedback."
 
 ## What did not work
 
