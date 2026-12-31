@@ -2,7 +2,7 @@
 
 ## The charge
 
-**The law asks for one thing before a watchdog is removed: tell Congress why. That was not done for 17 of them at once. For the eight who sued, the government now lists the missing notice and the missing reasons as undisputed facts. The explanation is still owed.**
+**The law asks for one thing before a watchdog is removed: tell Congress why. That was not done before 17 of them were removed at once. For the eight who sued, the government now lists the missing notice and the missing reasons as undisputed facts. For the other nine, no later explanation has been found here. The explanation is still owed.**
 
 ## Why the explanation can still be demanded
 
@@ -28,10 +28,41 @@ It also says where the duty can be enforced. The law "creates an obligation to C
 | 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Concealment of reasons from the body owed them | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
 | 2 | The reason in the emails, "changing priorities" | Move 5: a generic phrase where the statute asks for case-specific reasons | Doc. 66-1, ¶¶ 31–45, undisputed [P1] |
 | 3 | The reason given to the press: "a very common thing to do", and unnamed people thought unnamed inspectors general "were unfair" or "were not doing the job" | An accusation made in public, and never put in the written form that would let Congress test it | Doc. 14-5, p. 3 [P1] |
-| 4 | No reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |
-| 5 | Removal of USAID's inspector general the day after a critical report, with no reason | Discrediting or removing testimony (**candidate**) | The report [P1]; CBS [S1]; senators' letter [P1 for what they wrote] |
+| 4 | For the eight plaintiffs, no reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |
+| 5 | Removal of USAID's inspector general the day after a critical report, with no reason. By two senators' account, the office's staff had been barred that morning, so that they could not secure "active investigation files, or ongoing whistleblower matters" | Discrediting or removing testimony (**candidate**) | The report [P1]; CBS [S1]; senators' letter [P1 for what they wrote] |
 | 6 | Removal of the Export-Import Bank's inspector general on 15 October 2025, three weeks after the ruling, without telling Congress | Repetition with notice | Government Executive, quoting Senator Grassley [S1] |
 | 7 | Immediate loss of access, without the finding of a threat that the law requires | Skipping the lawful quick route as well | *Storch*, p. 10 [P1] |
+
+## Removal by removal
+
+| Office | Inspector general | Told Congress first? | Reasons since? | Successor by 30 November 2026 |
+|---|---|---|---|---|
+| Defense | Robert Storch | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Veterans Affairs | Michael Missal | No, undisputed | None, undisputed | Confirmed, July 2025 |
+| Health and Human Services | Christi Grimm | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| State | Cardell Richardson | No, undisputed | None, undisputed | Nominee pending |
+| Education | Sandra Bruce | No, undisputed | None, undisputed | Nominee pending |
+| Agriculture | Phyllis Fong | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Labor | Larry Turner | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Small Business | Mike Ware | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| The other nine of 24 January 2025 | Not listed here | No, by the senators' letter of 28 January 2025 | **Not established here** | Not checked |
+| USAID, 11 February 2025 | Paul Martin | No, by two senators' letter | **Not established here** | Not checked |
+| Export-Import Bank, 15 October 2025 | Not named here | No, by Senator Grassley | **Not established here** | Not checked |
+
+Which investigations were open at each office, and what became of them, is not held for any row. That is a gap in this packet and a reason for the demand.
+
+## How intent is read here
+
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** The events in order:
+
+1. In 2020 the same President gave the notice.
+2. Congress then tightened the rule because of those removals.
+3. In January 2025, 17 were removed with no notice. The chair of the inspectors general's council quoted the rule to the White House that night, and leaders of both parties followed in writing four days later.
+4. In February, USAID's was removed the same way.
+5. In September a judge called the violation "obvious".
+6. In October it was done again.
+
+**Knowing disregard of the notice rule: very strong.** Each step after the first came with the rule in view. **A purpose of stopping scrutiny: a credible question,** strongest for USAID. **One purpose behind all the removals: not shown.** The strongest innocent reading is that the White House believed the rule unconstitutional. It has argued that in court about the 30-day wait. It did not tell Congress so at the time, on the record held here.
 
 ## Authorization chain
 

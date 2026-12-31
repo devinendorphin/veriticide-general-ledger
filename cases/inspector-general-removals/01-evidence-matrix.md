@@ -6,8 +6,8 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 |---|---|---|---|
 | 1 | The statute requires 30 days' notice and case-specific reasons | 5 U.S.C. § 403(b) | P1 |
 | 2 | 17 were removed by email on 24 January 2025, "due to changing priorities" | Doc. 66-1, ¶¶ 26–45, undisputed by the government for the eight plaintiffs' emails | P1 |
-| 3 | Congress was not notified first | Doc. 66-1, ¶ 49, undisputed | P1 |
-| 4 | No communication giving Congress the reasons has been identified, 22 months later | Doc. 66-1, ¶ 50, undisputed; Doc. 66, p. 5 | P1 |
+| 3 | Congress was not notified first | Doc. 66-1, ¶ 49, undisputed for the eight plaintiffs; for all 17, the letter of 28 January 2025 | P1 |
+| 4 | For the eight plaintiffs, no communication giving Congress the reasons has been identified, 22 months later. For the other nine this is not established | Doc. 66-1, ¶ 50, undisputed; Doc. 66, p. 5 | P1 |
 | 5 | The court found the violation "obvious" | *Storch*, p. 3 | P1 |
 | 6 | The President told the press it was "a very common thing to do", and "I don't know them, but some people thought that some were unfair or some were not doing the job" | White House transcript, Doc. 14-5, p. 3 | P1 |
 | 7 | The President said the Justice Department's inspector general was staying, and praised that official's "incredible" report on James Comey | Same | P1 |
@@ -15,7 +15,7 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | 9 | The Senate Judiciary chair (Republican) and ranking member (Democrat) asked in writing for the reasons on 28 January 2025 | Their letter; Doc. 66-1, ¶¶ 51–54, undisputed | P1 |
 | 10 | The government says the duty to explain is owed to Congress and is Congress's to enforce, and does not ask the court to strike it down | Doc. 66, pp. 10, 27 | P1 |
 | 11 | USAID's inspector general reported that more than $489 million in food aid was at risk | The report, 10 February 2025, p. 3, citing USAID staff | P1 |
-| 12 | The USAID office's staff were locked out the next day, before the firing that evening | Letter of two Democratic senators, 13 February 2025 | P1 for the letter |
+| 12 | Two senators wrote that their offices "became aware" the next morning that the USAID office's staff had been barred from their space, before the firing that evening, and that investigation files and whistleblower matters could not be secured | Letter of two Democratic senators, 13 February 2025 | P1 for the letter |
 | 13 | The USAID email had two sentences and no reason | CBS News | S1 |
 | 14 | The Export-Import Bank's inspector general was fired on 15 October 2025 without Congress being told | Government Executive, quoting Senator Grassley | S1 |
 | 15 | In 2024 President Biden gave notice and a misconduct reason, and used the quick route | Congressional Research Service | S1 |

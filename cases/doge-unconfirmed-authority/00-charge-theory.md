@@ -2,11 +2,11 @@
 
 ## The charge
 
-**Two decisions began the end of USAID, and nothing on the public record held here says who made them.** The headquarters was closed for good and the website was taken down. Musk said in public that he was shutting the agency down. The government said under oath that Musk had no power to decide anything. When a judge asked for the orders, it produced none for these two.
+**Two decisions began the end of USAID, and nothing on the public record held here says who made them.** The headquarters was closed for good and the website was taken down. Musk said in public that he was shutting the agency down. The government said under oath that Musk had no authority "to make government decisions himself" and could "communicate the President's directives". When a judge asked for the orders, it produced none for these two.
 
 ## Why these two
 
-The trial judge asked for the "specific orders or other decision documents, signed by the authorizing government official" for a list of decisions. The government gave documents for most of them, "but not for these two". Almost eleven months later the judge wrote that the government had still not supplied them, and had "effectively acknowledged that these orders were given orally, with no documentary record".
+The trial judge asked for the "specific orders or other decision documents, signed by the authorizing government official" for a list of decisions. The government gave documents for most of them, "but not for these two". Almost eleven months later the judge wrote that the government had still not supplied them, and had "effectively acknowledged that these orders were given orally, with no documentary record". The judge reached that by assuming that the government had answered in good faith.
 
 So the question is small and can be answered. There are three possible answers, and each one closes the charge or moves it:
 
@@ -15,6 +15,10 @@ So the question is small and can be answered. There are three possible answers, 
 | Secretary Rubio or Marocco | An appointed official decided. The charge ends once that is said under oath |
 | The President, with Musk passing it on | The sworn account fits: Musk could "communicate the President's directives". Then the President is the one to answer for it |
 | Musk | The government's own brief says Musk "lacked the authority to make that decision" |
+
+Each decision had several steps, and one name may not cover them. For each of the two, who **proposed** it, **passed it on**, **authorized** it, **carried it out** and **approved it afterward**?
+
+Rubio has since told the Senate, of the cuts to USAID: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions" (20 May 2025; `cases/rubio-usaid-denial/evidence/hearing-record-2025/`). That was about contracts, and Rubio did not mention the headquarters or the website. If Rubio meant those too, saying so under oath would end the charge.
 
 ## What the disconfirming tests removed
 
@@ -32,11 +36,11 @@ So the question is small and can be answered. There are three possible answers, 
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | No order produced for closing the headquarters or taking down the website, after a judge asked for them by name | Concealment of who gave the order | Opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8 [P1] |
-| 2 | Two accounts of one person's role. **To the courts:** "no actual or formal authority to make government decisions himself" (17 February 2025). **To the public, two days later:** the President "put a man named Elon Musk in charge" | Conduct move: denial, in the form of two incompatible accounts | Fisher declaration, ¶ 5 [P1]; joint appendix, p. 67 [S1 for the speech] |
+| 1 | No order produced for closing the headquarters or taking down the website, after a judge asked for them by name | Unresolved attribution of authority | Opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8 [P1] |
+| 2 | Two accounts of one person's role. **To the courts:** "no actual or formal authority to make government decisions himself" (17 February 2025). **To the public, two days later:** the President "put a man named Elon Musk in charge" | Two accounts, one about formal authority and one about who was in charge. They can both be true. Neither says who decided | Fisher declaration, ¶ 5 [P1]; joint appendix, p. 67 [S1 for the speech] |
 | 3 | A sworn statement by DOGE's acting administrator that "Elon Musk does not work at USDS" and that they did not report to each other. A second judge said it "is contradicted by President Trump's and Musk's own statements" | Same | Joint appendix, pp. 145, 164 [P1] |
 | 4 | Musk's own post: "We spent the weekend feeding USAID into the wood chipper" | The public account, in the first person | [P1], held in original form in the USAID packet |
-| 5 | No one named as administrator from 20 January to 25 February 2025, and no answer when a judge asked. The two decisions fall inside those weeks | Concealment of the office-holder | 4th Cir. order, p. 38 [P1] |
+| 5 | No one named in public as administrator from 20 January to 25 February 2025, and no answer when a judge asked. **Partly answered since:** DOGE's representative testified that there was no formal acting administrator from 5 to 18 February, that Steve Davis was the senior political adviser and made decisions that "Gleason later ratified", and that Gleason started on 18 February. The two USAID decisions fall before 5 February, and those days are still unanswered | Unresolved attribution of authority | 4th Cir. order, p. 38 [P1]; `acting-administrator` [S1, P1] |
 | 6 | Assurances to the court about preserving records that did not match what DOGE officials said in public | The same split, again | Case summary, order of 20 Nov 2025 [S1] |
 | 7 | Resistance to deposition | **Protected.** Recorded as fact, not charged | *In re Musk* [P1] |
 
@@ -49,9 +53,9 @@ President → an executive order creating DOGE → DOGE staff at agencies → ag
 | Element | Shown? | Basis |
 |---|---|---|
 | (a) Instrument | Yes | DOGE teams placed across agencies |
-| (b) Conscription | Partly | Agency officials signed what another body may have decided |
+| (b) Conscription | No | Officials signing papers for a decision made elsewhere is ordinary government |
 | (c) Legibility | Yes | A decision with no named decider cannot be examined |
-| (d) Mental element | Knowledge that the two accounts differed: supported, since both came from the White House within two days. Knowledge that the orders were missing: strong, since a judge said so in March 2025 and again in February 2026. Purpose is **U** | As cited |
+| (d) Mental element | Knowledge that the two accounts differed: supported, since both came from the White House within two days. Knowledge that the orders were missing: strong, since a judge said so in March 2025 and again in February 2026. Purpose is **U**. The one documented case of an adviser deciding first and an official ratifying later (act 5) shows how the split could work. It does not show who made these two decisions | As cited |
 
 **Protected interest:** the public's ability to know who governs. **Respondents:** the United States, for the missing answer; Elon Musk, for the public account.
 

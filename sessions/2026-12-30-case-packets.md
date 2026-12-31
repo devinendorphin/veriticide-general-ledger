@@ -40,6 +40,7 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - "Yes please" (back up the fossil fuel and DOGE files in parts, then promote those ten sets and the Flock one). The operator also instructed that no requests or letters will be sent, and that Claude stop offering.
 - "No I said relatively private which means that you do not offer to engage with any of these entities that we're currently making cases for"
 - "Now make a prompt for an outside reader to look at all the cases and to give feedback."
+- Pasted the outside reader's Round 1 answer, with their own two messages to it: "Intent can be inferred through one's actions. Cross-reference with circumstantial evidence. If the court evidentiary standard" and "Well I have it govern the previous reading too"
 
 ## What did not work
 
@@ -69,6 +70,8 @@ Branch `claude/exciting-fermi-lj65mr`. Not merged. No PR was asked for.
 - **The Objection packet's v0.2 was wrong about what the company did and whether it was still running.** It said that no verdict was known, when two April reports described them. It said the site was down for rebuilding, when the company had been scoring journalists under a new name for five months. Claude had captured only the page's title and did not open the page in a browser.
 - **The emissions packet's v0.2 missed its strongest evidence.** It never opened Microsoft's 2025 report, so it did not see that a target bar and an hourly goal had dropped out by 2026. It held Google's full report and missed the 240% operational rise on the page it cited. It also missed both 2026 shareholder votes and Microsoft's gas contract. A draft of v0.3 said that Microsoft's emissions chart was gone. Looking at every page showed that the chart is there and the target bar is not.
 - **The Altman packet's v0.2 dropped a fact the ledger already held**: her side's statement that her written answers were marked confidential as well as her deposition. That favored the defendant. It also failed to say that the sentence added on 29 December is standard wording in that court. That one went against the defendant. And it left open whether she had opposed that sentence, when her response was publicly available.
+
+- **Cases 1 and 2 had errors that had stood since June.** The outside reader found most of them in one pass. 27 of the 33 favored the charge. The causes were quotations taken from search results instead of the hearing record, press dates given as the dates of events, and a figure joined to the wrong study. An internal assessment in October had flagged one sentence, and it was never removed. While checking, Claude found a misquotation ("USAID cuts") and Rubio's "I did it", which the reader had missed.
 
 ## Next
 

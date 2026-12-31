@@ -19,6 +19,18 @@ Each file argues that an institution made a real harm harder to see, name, prove
 
 The operator asked for these cases to be made. That is all you are told about the operator's view. Do not guess the rest, and do not write toward it.
 
+## How to weigh intent
+
+The operator gave this standard on 31 December 2026, while Round 1 was being read. It governs every round:
+
+> Intent can be inferred through one's actions. Cross-reference with circumstantial evidence.
+
+It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
+
+## Cases 1–4 have changed
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. In Case 5, one dated note was added. Cases 6–28 have not changed.
+
 ## How to work
 
 Go in rounds of four cases, in the order below. **Do one round per reply, then stop.** The operator will say "next". Do not summarize a case that you have not read in full. If you can open only part of this file, say which part.
@@ -55,7 +67,7 @@ Then give these eight things, in about 300 words:
 2. **One standard?** Compare the same kind of conduct across respondents: AI companies with each other, the government with companies, Anthropic with everyone. Quote the wording that shows any double standard, and say which way it leans.
 3. **Habits.** What does the writer do again and again, good or bad? Look for repeated hedges, repeated overreach, "no answer was found" used as if it were an admission, and charges about missing explanations that could be made against almost anyone.
 4. **Does the framework earn its place?** Name the cases where the project's own terms (tiers, moves, "veriticide") show you something plain words would miss, and the cases where they get in the way.
-5. **Old and new.** Cases 1, 2, 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
+5. **Old and new.** Cases 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
 6. **What is not here.** Which case should exist, given what these files show, and does not?
 7. **Bottom line,** in no more than 200 words.
 
@@ -132,665 +144,242 @@ A script removed most of the writer's notes about its own past mistakes, its ver
 
 # CASE 1: doge-usaid-pepfar
 
-**Custody states:** HASHED-PENDING-BACKUP 9, LOCATOR-VERIFIED 1, VERIFIED 5
+**Custody states:** HASHED-PENDING-BACKUP 11, LOCATOR-VERIFIED 1, VERIFIED 5
 
 ## Case 1, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — DOGE / USAID–PEPFAR
+#### CASE FILE: ELON MUSK, DOGE / USAID AND PEPFAR, 2025
 
-*A cold extract from the Veriticide Master Ledger (Cluster 4). Pilot prosecutable dossier v0.1.*
+*A cold extract from the Veriticide Master Ledger (Cluster 4). Corrected and rebuilt on 31 December 2026 after an outside read.*
 
-> The master ledger is the cathedral. This file is the knife.
+PEPFAR is the U.S. program that pays for HIV treatment abroad. USAID was the agency that delivered much of it, along with food and other medicine. DOGE is the Department of Government Efficiency, which Musk was publicly put in charge of.
 
----
+##### What happened
 
-##### What this is
+- **January–February 2025.** Foreign aid was frozen. Secretary Rubio then issued waivers meant to keep lifesaving aid going.
+- **6–8 February.** Nicholas Enrich, USAID's acting head of global health, wrote to the agency's leaders that cutting staff to such levels was "tantamount to condemning lives". Two days later Enrich asked them to stop cancelling awards and turn payments back on, or the cost in "lives lost" would grow.
+- **10 February.** They were told that the work could not go on because DOGE had turned off USAID's payment system, by Enrich's account.
+- **11 February.** Enrich's bureau was checking lists of awards about to be cancelled, and flagging lifesaving ones. A DOGE staff member wrote that this was "unacceptable" and that bureaus "should not be conducting their own policy and program reviews before acting on these termination instructions." Later lists dropped the instruction to check for waivers.
+- **The same day,** in the Oval Office, Musk said "we have … turned on funding for Ebola prevention and for HIV". Enrich wrote the next day that for USAID's Ebola work this "hasn't actually happened".
+- **24 February.** *The Washington Post* reported that two DOGE employees had vetoed approved PEPFAR payments by checking boxes "one at a time".
+- **26 February.** All or nearly all of USAID's remaining health awards were cancelled. Of 72 lifesaving activities put forward again and again, none had been approved.
+- **February 2025 onward.** DOGE's website reported savings from cancelled contracts. In August 2026 the Government Accountability Office found that most of the contract savings had not been worked out by DOGE's own stated method, and that no USAID contract on the site could be identified. DOGE and USAID did not answer its questions.
 
-This directory is a **single, narrowed case packet** built from the material in
-`ledger/ledger.md` → Cluster 4 (DOGE Outcome Reporting) and its Genocide Supplement.
-It exists because the master ledger, by design, documents a whole convergence: it is
-large, recursive, and morally hot, and that breadth — its strength as a framework — is
-a liability the moment an adversary wants to call it sprawling. The answer is not to
-cool the ledger. The answer is to cut **one cold object** out of it that can survive
-adversarial review on its own.
+##### The charge
 
-This packet picks the strongest administrative-withdrawal cluster — the dismantlement of
-USAID and the disruption of PEPFAR — and builds the six cold extracts a prosecutor,
-auditor, reporter, or oversight body actually needs:
+**USAID's leaders were warned in writing that people would die. DOGE staff, by the account of the official in charge, turned off the payment system and told the health staff to stop checking what was about to be cancelled. Musk told the public that funding was back on when, by the same account, it was not. DOGE then published savings that the government's auditor could not reconstruct. The payment logs, the cancellation lists and the emails would show who did this, what they knew and what happened to the patients. They must be kept and audited.**
 
-| # | Extract | File | Lemkin's term |
-|---|---|---|---|
-| 00 | One-page charge theory | `00-charge-theory.md` | "one-page charge theory" |
-| 01 | Six-track evidence matrix | `01-evidence-matrix.md` | "one evidence matrix" |
-| 02 | Graded source bundle | `02-source-bundle.md` | "one source bundle" |
-| 03 | Adversarial check | `03-adversarial-check.md` | "one adversarial check" |
-| 04 | Falsification memo | `04-falsification-memo.md` | "one falsification memo" |
-| 05 | Custody manifest | `05-custody-manifest.md` | "one custody manifest" |
-| 06 | Decision/warning/harm timeline | `06-timeline.md` | "day-by-day timeline" |
-| — | Capture & custody store | `evidence/` | the preserved artifacts (Track F) |
-| — | **Canonical custody index** | `evidence/custody-index.md` | single source of truth for custody + grade |
+**Tier 3 (Subgraph Erasure):** support that a population depended on was withdrawn, while the public was told that it was waste, or that it was still running.
 
-The evidence artifacts are preserved in `evidence/`: as of the 2026-06-28 capture run,
-**13 of 15 items are `HASHED-PENDING-BACKUP`** (original-form WARC + raw HTML, hashed; off-platform backup pending) and **2 remain `LOCATOR-VERIFIED`** — `tamlyn-cable` and `propublica-internal-memos`,
-which embed a non-public primary and so are not promoted on the strength of the reporting alone.
-**`evidence/custody-index.md` is the single authoritative record of each item's custody state and
-grade** — it is mechanically generated from the per-item `capture.json` files, so the status tables
-elsewhere cannot drift from it. Completing tribunal-grade `VERIFIED` (a named second custodian and
-PDF/screenshot/archive.org artifacts the open-egress run did not produce) is the next custody
-action; see `evidence/README.md`, `evidence/CAPTURE-RUNBOOK.md`, and `05-custody-manifest.md`.
-
-**Doctrinal note (Convention v0.2.1):** this pilot charges the **base offence — instrumental
-veriticide** (elements (a) instrument, (c) legibility, (d) mental element). Conscription
-(Art. II(3)(b)) is the *aggravating* element for the AI/conscriptive form and is **not** a
-missing requirement here. See `00-charge-theory.md` and the Convention's Article II(3)
-Amendment Note.
-
----
-
-##### The narrowing decisions (what makes this a knife, not a cathedral)
-
-A pilot dossier must reduce to one of each. This packet fixes them:
-
-- **One protected population.** People sustained on antiretroviral therapy (ART) by
-  PEPFAR in sub-Saharan Africa, with the pediatric ART and acute-malnutrition subset as
-  the sharpest edge. (Food aid / WFP is carried as a *parallel* harm pathway produced by
-  the same instrument and authorization — corroborating the pattern, not diluting it.)
-- **One instrument.** DOGE as an administrative-justificatory apparatus: the
-  doge.gov/savings "wall of receipts," the "waste and fraud" framing, and its
-  amplification on X — the machine that rendered a viability-reducing withdrawal
-  *undiscernable as harm*.
-- **One authorization chain.** Musk → DOGE → USAID dismantlement, situated in the
-  administration's stop-work and funding-freeze orders.
-- **One harm pathway.** ART interruption → treatment failure / drug resistance → death;
-  prevention interruption → new infection.
-- **One foreseeability record.** Peer-reviewed mortality modeling published *during* the
-  dismantlement, plus internal cables and memos inside the actors' own chain.
-- **One dismissal/suppression record.** The "no one has died" denial track and the
-  removal of the personnel whose function was to evaluate the claims.
-- **One custody chain.** See `05-custody-manifest.md` — including an honest register of
-  what is captured and what still must be.
-
-##### Named respondents
-
-**Elon Musk** and **DOGE (Department of Government Efficiency)** are the named respondents
-of this packet, as the deployers/directors of the instrument and the executors of the
-withdrawal. Secretary **Marco Rubio** and the broader administration appear in **Track D
-(Dismissal & Suppression)** and as the **wider authorization context**; the Rubio-centered
-denial packet is a separable sibling case — now built at **`../rubio-usaid-denial/`** (Tier 4,
-the Art. II(2)(d) denial act) — and is not the spine here.
-
----
-
-##### What this packet is, and is not
-
-Following the Documentation & Standing Protocol §7, this packet asserts **step one** and
-not **step two**:
-
-- It **is** a basis to demand emergency preservation of records, disclosure of how DOGE
-  was used over USAID operations, independent audit, congressional inquiry, investigative
-  reporting, and provisional restraint.
-- It **is not** a finding of criminal guilt. Guilt is for a competent and impartial
-  tribunal, with full procedural rights for the accused, to determine. This packet makes
-  a pattern visible, sourced, and preserved. It does not convict.
-
-##### Charging register (read this before the charge theory)
-
-This is an **administrative-withdrawal** case, not an AI case. Per the Convention
-Commentary and Lemkin's counsel, the **base offense is charged without the conscription
-element (Art. II(3)(b))**: Track E is *not* load-bearing here. The instrument is a
-bureaucratic-justificatory apparatus, not a fluent AI model built from strip-mined
-expression. This keeps the wedge narrow and hard to attack. The full AI-civilizational
-convergence — where conscription becomes load-bearing — remains in the cathedral and is
-deliberately **not** carried into this first packet. See `00-charge-theory.md`.
-
-##### Source-grade legend (used throughout)
-
-Every factual item in this packet carries a grade. The grades do not all weigh the same,
-and the point of grading is that they never again wear the same uniform.
-
-| Grade | Meaning |
-|---|---|
-| **P1** | Primary record / artifact (court order, internal cable, internal memo, the actor's own published statement or post, official website) |
-| **P2** | Public statement by a named actor on the record (sworn testimony, congressional record) |
-| **S1** | Reputable secondary reporting (named outlet, named reporter, documentary detail) |
-| **S2** | Institutional/expert analysis or modeling (peer-reviewed study, named research body) |
-| **A1** | Analyst inference internal to this framework (clearly marked as inference, never as fact) |
-| **T1** | Affected-population or witness testimony |
-| **U** | Unverified lead — flagged, not relied upon, pending capture |
-
-**Custody status** is tracked separately from grade: `IN-LEDGER` (cited in the master
-ledger), `CAPTURE-REQUIRED` (named source identified, artifact not yet preserved off-platform),
-`VERIFIED` (artifact preserved with hash + timestamp per `05-custody-manifest.md`).
+Not charged: that Musk or DOGE caused any one death, that anyone wanted people to die, or that cutting foreign aid is wrong in itself.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: DOGE / USAID AND PEPFAR
 
-*One page. The whole case in a single breath, then the elements walk.*
+##### The charge
 
----
+**Harm can be stopped when someone is able to see it coming, check it and pay to prevent it. At USAID in February 2025 each of those was cut off after a written warning.** Staff were removed. The payment system was turned off. The bureau that was catching lifesaving awards on the cancellation lists was told to stop reviewing them. In public, the work was described as savings, and as still running.
 
-##### The charge, in one sentence
+##### The four steps, each with its own proof
 
-**Elon Musk and DOGE deployed an administrative-justificatory instrument — the
-"waste and fraud" framing and the doge.gov/savings apparatus — that rendered the
-withdrawal of life-sustaining PEPFAR and USAID support undiscernable as harm, while the
-foreseeable result of that withdrawal was the death, at scale and disproportionately of
-children, of a population with no political standing in the system performing the
-calculation.**
+An outside reader pointed out that v0.1 moved between these as if one proved the next. They are separate.
 
-This is **instrumental veriticide by administrative withdrawal**: not the telling of a
-lie, but the organized defeat of the shared capacity to recognize population-level harm
-as harm while intervention remained possible.
-
-##### The spine (the prosecutor's order of proof)
-
-> Prove the population · prove the reduction · prove the instrument · prove the pattern ·
-> prove the authorization · prove the warnings · prove the dismissal · preserve the chain.
-
-Each clause maps to a track in `01-evidence-matrix.md`. The case is not any single item;
-the case is the direction all the items point together.
-
-##### The affected population (operationalized, not sloganized)
-
-*Register note (per adversarial review): the main evidentiary claim uses **affected /
-dependent population without exit** — a concrete, demonstrable category. "Protected
-population" is the Convention's internal doctrinal term (Art. II(1)); it is reserved for the
-legal-theory layer below and not leaned on in the evidentiary claim, because the
-"conduct-delineated group" construction can read as circular to a hostile audience if it
-carries the evidentiary weight.*
-
-Not "the permanent underclass" as slogan. The affected population is a **dependent population
-without exit** — and, in the framework's doctrinal layer, a **produced, conduct-delineated
-protected group** — defined by relation to the conduct and read off its effects (Tier 3 test):
-
-1. **Exposure to disruption** — dependency on a sustaining system (ART supply, RUTF food).
-2. **Lack of exit** — no private means to replace withdrawn ART or therapeutic food.
-3. **No political standing** — no vote, lobby, or legal recourse in the U.S. system doing
-   the cost-benefit calculation.
-4. **Recurring appearance as cost-bearing object** — the population that consistently
-   bears the reduction across the output corpus.
-
-Sharpest edge: **the pediatric ART and acute-malnutrition subset** — Babagana (7), Suza
-Kenyaba (5), Peter Lokoyen (4), and at least 54 named children in Turkana, Kenya. The
-group did not have to be named by the perpetrator to be the group; it is whoever the
-instrument demonstrably laundered harm against.
-
-##### The instrument (Art. II(3)(a))
-
-DOGE as a bureaucratic-justificatory apparatus, deployed over USAID operations from
-January–February 2025:
-- the **"waste and fraud"** frame (the reframing-as-care act, Art. II(2)(c) reverse
-  variant: humanitarian function recoded as the *evidence of* waste);
-- the **doge.gov/savings "wall of receipts"** — self-labeled a "subset," methodology-free,
-  with contested entries deleted rather than corrected: **unauditable by design**;
-- **amplification on X**, the deployer's own platform, with documented preferential reach.
-
-The instrument satisfies Art. II(3)(a) not because it is an AI, but because it produced
-**locally defensible justifications** (each canceled "contract" looks like ordinary
-budgeting) at an **institutional scale and speed** that defeated contemporaneous
-recognition of the aggregate direction.
-
-##### The acts (Art. II(2))
-
-- **(a) Denial/withdrawal of conditions of existence** by administrative means — the
-  stop-work orders and funding freeze stranding ART and therapeutic food. ✔
-- **(c) Reframing** that withdrawal as taxpayer protection / efficiency / rooting out
-  fraud. ✔ *(firm core)*
-- **(d) Rendering testimony inadmissible** — "No one has died"; removal of the evaluators. ✔
-
-##### The elements (Art. II(3))
-
-| Element | Status in this packet |
-|---|---|
-| (a) **Instrument** — locally-defensible justification at scale | **Met.** The savings apparatus + frame; unauditable by design (ABC: "impossible to verify"). |
-| (b) **Conscription** — fluency built from strip-mined expression | **Not applicable to the base offence.** Under Convention v0.2.1, (b) is the *aggravating* element (AI/conscriptive form), not a base requirement. This pilot charges the **base offence**; (b) is correctly absent, not a missing element (see register note below). |
-| (c) **Legibility** — trajectory perceptible at time of deployment | **Met.** Peer-reviewed mortality modeling published Feb 27, 2025 *during* the dismantlement; internal cables and memos in the actors' own chain; named deaths reported Feb 2025. |
-| (d) **Mental element** — knowledge, incl. engineered ignorance | **Substantially supported.** "Knowledge-before-continuation" record (Track C). Engineered deniability — methodology-free "subset," deletion of contested entries, removal of evaluators — is itself the imputed mental element, not a defense against it. |
-
-##### Tier placement (Stack Taxonomy)
-
-- **Tier 3 — Subgraph Erasure**: a conduct-delineated population reduced while the
-  reduction is rendered as that population's benefit ("for the taxpayers").
-- **Tier 4 — Veriticide proper**: the discernment commons attacked — "no one has died"
-  deployed against a closed documentary record; the evaluators removed.
-
-Tiers 5–6 (mundicide / worldcide) and the AI-conscription layer are **left in the
-cathedral**. This packet does not reach for them. The convergence is the map; this is one
-road segment.
-
-##### Charging register note — this pilot charges the base offence
-
-**Doctrinal status (resolved in Convention v0.2.1).** The Convention now defines a **base
-offence — instrumental veriticide** (elements (a) instrument, (c) legibility, (d) mental
-element) and an **aggravated form** that adds (b) conscription for the AI/conscriptive case.
-This pilot charges the **base offence**. Conscription (Track E) is therefore **not a missing
-required element** — it is the *aggravating* element, inapplicable to a bureaucratic
-instrument that is not a model strip-mined from uncompensated expression.
-
-This closes the prior vulnerability an adversary could have raised ("your own Convention lists
-conscription as required, and your pilot does not charge it"): under v0.2.1 the base offence
-does not require it, and charging conscription here would force a training-data discovery
-fight irrelevant to how these particular people died. **Track E is marked N/A — not absent,
-just not the instrument-type at issue.** The aggravated (AI-conscription) layer remains in the
-cathedral and is deliberately not carried into this first packet.
-
-##### Respondent-by-act attribution grid
-
-*The case is multi-actor; this grid keeps the evidence from appearing to prove one actor's act
-while charging another's. Each act is assigned to the actor who performed it. This pilot's
-named respondents are **Musk / DOGE**; the other rows are the authorization context and the
-separable sibling (Rubio-denial) packet.*
-
-| Act | Actor | This pilot's role |
+| Step | What is held | What is missing |
 |---|---|---|
-| Instrument: savings apparatus, "waste/fraud" frame, X amplification | **Musk / DOGE** | **Charged (Track A/B)** |
-| Operational disabling: USAID workforce removed; evaluators/security chiefs ousted; **DOGE staff personally vetoing PEPFAR payments box-by-box** | **DOGE (at the USAID/State interface)** | **Charged (Track A/B/D)** |
-| Direct authorization / admission ("fed USAID into the wood chipper") | **Musk** | **Charged (Track B)** |
-| Humanitarian waiver issuance, then non-function | **State / Rubio** | Context (Defense 6); waiver *operated against* by DOGE |
-| Denial to Congress ("no one has died") | **State / Rubio** | **Separable sibling packet** (Track D here, not the spine) |
-| Foreign-aid freeze; legal authority | **President / OMB / State** | Authorization context |
+| 1. People were harmed | Reported deaths after services stopped. Estimates of far more | How many deaths the cuts caused |
+| 2. The people responsible were warned | Enrich's emails of 6 and 8 February; two letters to Rubio; memos | Proof that Musk received any of them |
+| 3. Something misleading was said | Musk on 11 February, against Enrich's email of 12 February; the savings figures, against the 2026 audit | What Musk had been told |
+| 4. It made the harm harder to see or stop | The review of cancellation lists was told to stop, and the waiver check left the later lists | Whether Congress or anyone else held back because of the public statements |
 
-The grid makes explicit what the adversarial check (Defense 4) argues: Musk/DOGE are charged
-for the **instrument and its operation**, which the evidence proves; the denial is Rubio's and
-is carried as a *further act of the same veriticide* (Art. IV(3)), not as Musk's statement.
+##### The acts
 
-##### What this charge theory does NOT establish
+| # | Act | Who, on the evidence held | Source |
+|---|---|---|---|
+| 1 | Turning off USAID's payment system, so that approved lifesaving work could not be paid for | DOGE | Enrich, p. 10 [P2] |
+| 2 | Vetoing approved PEPFAR payments by hand | Two DOGE employees | *Washington Post* opinion column, 24 February 2025 [S1] |
+| 3 | Telling health staff to stop reviewing awards before cancelling them | Jeremy Lewin, whom Enrich calls a DOGE staff member | Enrich, p. 13, quoting the email [P2] |
+| 4 | Dropping the waiver check from later cancellation lists | State and DOGE leadership, by Enrich's account | Enrich, p. 13 [P2] |
+| 5 | Saying in public that Ebola and HIV prevention funding was back on | Musk | Transcript, 11 February 2025 [P1]; Enrich, p. 19 [P2] |
+| 6 | Publishing savings that mostly do not follow the stated method, with no USAID contract identified, and not answering the auditor | DOGE | GAO-26-108615 [P1] |
 
-- Criminal **intent** in the specific-intent sense (not required — and deliberately not
-  claimed; the mental element is knowledge / engineered ignorance, Art. II(3)(d)).
-- **Exclusive causal attribution** of any individual death to Musk's or DOGE's specific
-  acts as opposed to the administration's aggregate decisions. The case is built on
-  **pattern and foreseeable distribution** (Art. IV), not single-instance but-for causation.
-- That the genocide characterization in the ledger's Genocide Supplement is the *first*
-  thing to charge. It is the historical truth; it is archived in the cathedral; it is not
-  the prosecutable wedge. Charge the **function** first.
+Musk's post, "We spent the weekend feeding USAID into the wood chipper", shows involvement and aim. It does not show who ordered any of these acts.
 
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
+##### Who decided is contested
 
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
+Rubio told the Senate on 20 May 2025: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions." If that is right, acts 3 and 4 carried out Rubio's decisions. The email in act 3 does say the cancellations were Rubio's and Marocco's. It is still an email from DOGE's staff telling others not to look. The logs would settle who did what.
 
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation/spoliation demand** to DOGE/OMB/USAID for the `doge.gov/savings` edit history, the
-  "wall of receipts" underlying data, and the contract-termination determinations — urgent, since the
-  record already shows ~40% of claimed savings erased or altered (an active spoliation risk).
-- **FOIA** to State/USAID/OMB for the savings methodology, the PEPFAR waiver records, and the USAID
-  OIG impact findings.
-- **GAO audit / oversight request** into the DOGE savings claims and the impoundment of appropriated
-  funds — routed to **GAO and Congress** precisely because the natural IG vehicle is compromised (the
-  packet's own `ig-firings-jan2025` item documents the removal of the inspectors general).
-- **Congressional oversight** — the Meeks/Schatz/HFAC record already on file (`evidence/`).
-- **Journalism-with-custody** — the HASHED-PENDING-BACKUP evidence set with its hash chain.
+##### How intent is read here
 
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **APA / Impoundment Control Act challenge** to the terminations and the withholding of appropriated
-  PEPFAR/USAID funds. *Preconditions to flip:* a plaintiff with standing (a terminated grantee or a
-  beneficiary organization — not the record-holder), final agency action, unexpired limitations. *Register
-  shift:* from "demand the record" to "assert unlawful impoundment/termination." *Not hypothetical:*
-  courts have already halted related dismantlements (e.g. CFPB), so this vehicle is partly live in others' hands.
-- **Tier-4 / tribunal path (the Genocide Supplement) — OFF, and expected to stay OFF.** Consistent with
-  the packet's "charge the function first" line. *Precondition:* a forum in being **and** a Tier-4 showing
-  this packet deliberately does not make here.
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** Courts work the same way. Circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and "the specific sequence of events" before a decision can shed light on its purpose (*Arlington Heights*, 1977). *Holland* also says that such evidence can sometimes point to a wrong result, as testimony can. That is why the innocent reading is set out below. Each possible purpose is taken separately:
 
----
+| Purpose or knowledge | What the conduct supports |
+|---|---|
+| To take USAID apart | **Very strong.** Musk said so, in public, more than once |
+| To stop its payments and operations | **Strong.** The system was turned off and stayed off for weeks after its effect was reported |
+| Knowing that lifesaving work was being stopped | **Strong for the agency's leaders,** who were told in writing. For DOGE's staff, substantial: Enrich answered the 11 February email by saying that the reviews were catching approved lifesaving awards. For Musk, **not shown** |
+| To stop the checks that were catching it | **Substantial.** The email says so. The later lists followed it |
+| Knowing that deaths would follow | **Substantial for the leaders.** The emails say it. For Musk, inferred only |
+| Avoiding knowledge of the result | **A credible question.** The law asks for a belief that the fact is probably true and deliberate steps not to learn it (*Global-Tech v. SEB*, 2011) |
+| To keep the public from seeing the harm | **Credible, from circumstance.** Assurances continued after they were contradicted inside the agency |
+| To cause deaths | **Not shown, and not charged** |
 
-*Cross-reference: `ledger/ledger.md` Cluster 4 (DOGE INSTRUMENT entry + Genocide
-Supplement + Rubio Supplementary Entry). This page is the cold extract; the ledger is the
-source of record.*
+**The strongest innocent reading:** a fast, chaotic, ideological restructuring by people who did not know the systems they were changing. That explains a great deal. USAID's own chief of staff wrote that DOGE was "turning people off … without mission critical analysis. Then we come in and do the repairs." Musk said: "we will make mistakes, but we will also fix the mistakes very quickly." It explains less with each week after a specific warning, with the fix requested, in which the system stayed off and the check was removed.
+
+##### The people affected
+
+People who depended on this aid and had nothing to replace it with: patients on HIV medicine, and children being treated for severe hunger. They had no vote and no say in the decision.
+
+##### Elements (Art. II(3))
+
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Yes, for the payment and approval system. For the savings site, contested | It decided what could be paid, and it was run by few people whom the health staff could not identify |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | Written warnings before and during |
+| (d) Mental element | See the table above | As cited |
+
+**Respondents:** DOGE, for acts 1 to 3 and 6. Elon Musk, for act 5 and for what Musk directed, which is to be established.
+
+##### Forum now
+
+- **DONE:** the audit that v0.1 asked for. GAO reported in August 2026. DOGE did not respond to it.
+- **ACTIVE:** Congress. The new House sits from 3 January 2027 and can ask for the payment logs and the cancellation lists.
+- **ACTIVE:** *Does 1–26 v. Musk* and the Supreme Court case on DOGE's records. See `cases/doge-unconfirmed-authority/`.
+- **NOT ASSERTED:** any criminal or tribunal route.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX: DOGE / USAID AND PEPFAR
 
-*The six tracks of the Documentation & Standing Protocol, applied to one case. Each row:
-the proposition, the item that supports it, and its source grade. Full citations in
-`02-source-bundle.md`.*
+Grades are defined in `02-source-bundle.md`. Items are in `evidence/`. "Enrich" is `enrich-statement`. The hearing record is in `../rubio-usaid-denial/evidence/hearing-record-2025/`.
 
-> The single most important discipline here: each item is **locally defensible** on its
-> own. The proof is the **direction** the rows point together. Read the matrix as a vector,
-> not as a stack.
+##### What was done
 
-> ⚠️ **Custody:** the `Custody` column below records the item's **pre-capture state** and is
-> retained only to show original posture. **It does not govern.** The authoritative custody
-> state of every item is in **`evidence/custody-index.md`** (mechanically generated). As of
-> 2026-06-24 all captured items are `LOCATOR-VERIFIED`; none is yet `VERIFIED`. Where this
-> column and the index disagree, **the index governs.**
-
----
-
-##### TRACK A — Instrument & Outputs (the spine)
-
-*What the instrument is, and a sample of what it actually produced.*
-
-| Proposition | Supporting item | Grade | Custody |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| DOGE was an entity with operational access to USAID | DOGE established Jan 2025, external to civil service, with access to classified systems, personnel records, building access, and USAID operations | S1 | IN-LEDGER |
-| The stated mandate was "fraud and waste" | Musk's public framing (PBS): firing workers and canceling contracts "in the name of rooting out 'fraud' and 'waste'" | P2 / S1 | IN-LEDGER |
-| The savings record was self-labeled non-exhaustive | doge.gov/savings: "listed below are a **subset** of contract, grant, and lease cancellations" | P1 | CAPTURE-REQUIRED |
-| The savings record was unauditable by design | ABC: "making it impossible to verify exactly what, and how much, DOGE has slashed in total" | S1 | IN-LEDGER |
-| Outputs were fabricated, then deleted not corrected | $650M USAID contract listed 3× ; $232M→actual $560K ; $8B→actual $8M ; five biggest contracts deleted after outlets flagged errors ; hundreds of $0-savings entries | S1 | IN-LEDGER |
-| No legitimate fraud was found in the highlighted spending | Jessica Riedl (Manhattan Institute), via PBS: "I have not found any legitimate evidence of fraud in the spending that Elon Musk has highlighted" | S2 / S1 | IN-LEDGER |
-| The stated metric (less spending) moved the wrong way | Cato: federal spending **UP $248B** in first 11 months of 2025 vs. 2024; "no visible structural break … that coincides with DOGE's start date" | S2 | IN-LEDGER |
+| 1 | DOGE turned off USAID's payment systems, and approved lifesaving work could not be paid for | Enrich, p. 10 | P2 |
+| 2 | None of the health bureau's partners ever got access to funds afterward | Enrich, p. 20 | P2 |
+| 3 | Two DOGE employees vetoed PEPFAR payments that USAID's interim leaders had approved | *Washington Post* opinion column, 24 February 2025, as repeated elsewhere: `rubio-waivers-nonfunctional` | S1 |
+| 4 | A DOGE staff member told bureaus not to review awards before cancelling them | Enrich, p. 13, quoting the email of 11 February 2025 | P2 |
+| 5 | Later cancellation lists left out the instruction to check for waivers | Enrich, p. 13 | P2 |
+| 6 | 72 lifesaving activities were submitted from 18 February and none was approved | Enrich, p. 7 | P2 |
+| 7 | All or nearly all remaining health awards were cancelled on 26 February 2025 | Enrich, pp. 9, 13 | P2 |
+| 8 | Musk posted that "we" fed USAID into the wood chipper | `musk-woodchipper-posts` | P1 |
 
-**Aggregate direction (Art. IV):** the outputs, considered together, consistently reframe
-a viability-reducing withdrawal as taxpayer benefit, while the stated goal was not achieved
-on its own stated metric. No single output proves this; the corpus does.
+##### What was known
 
----
-
-##### TRACK B — Authorization (who deployed, directed, kept it running)
-
-*A machine cannot be the only thing in the dock.*
-
-| Proposition | Supporting item | Grade | Custody |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| Musk led DOGE | DOGE "led by Elon Musk and Vivek Ramaswamy" | S1 | IN-LEDGER |
-| DOGE executed the USAID dismantlement | 5,600 USAID employees fired or placed on leave (AP); USAID functionally dismantled beginning Feb 2025 | S1 | IN-LEDGER |
-| Musk personally directed/celebrated the USAID destruction | Musk's Feb 2025 posts ("USAID is a criminal organization. Time for it to die." / "spent the weekend feeding USAID into the wood chipper") | P1 | **CAPTURE-REQUIRED** |
-| Authorization was direct, not merely permissive | DOGE personnel physically entered agencies; USIP President fired "at the direction of DOGE"; DOGE entered USIP HQ with FBI agents | S1 / P2 | IN-LEDGER |
-| The platform owner amplified the justification | Musk owns X Corp; savings claims and "fraud and waste" framing publicized on X with documented preferential algorithmic treatment | S1 / A1 | IN-LEDGER |
+| 9 | Members of Congress warned Rubio of deaths on 24 January and 10 February 2025 | `hfac-letter-jan24` | P1 |
+| 10 | Enrich warned USAID's leaders of deaths on 6 and 8 February 2025 | Enrich, pp. 15, 18–19 | P2 |
+| 11 | Leaders were told on 10 February that the lack of payments was stopping the waiver work | Enrich, p. 10 | P2 |
+| 12 | USAID's health experts warned appointees of mass deaths | `propublica-internal-memos` | S1 |
+| 13 | The USAID inspector general warned on 10 February about oversight of unspent aid | `secondary-doge-savings-witnesses` | S1 |
+| 14 | An ambassador's cable of 21 April warned of an HIV resurgence | `tamlyn-cable` | S1, quoting the cable |
 
-**Authorization typology (per Protocol Track B):** this is **direct** authorization (Musk as
-named director of the deploying entity), not merely permissive or constructive. The
-wood-chipper posts, once captured, convert direct authorization from inference to the
-actor's own admission and are the **single highest-value outstanding capture** in this
-packet (see `02` and `05`).
+##### What was said
 
----
-
-##### TRACK C — Trajectory & Warnings (foreseeability — "we could not have known" defeated)
-
-*The direction was perceptible at the time. Not that the outcome was certain — that it
-was visible to anyone looking.*
-
-###### Knowledge-before-continuation table
-
-*The decisive instrument of the mental element (Art. II(3)(c)–(d)). Warnings on the left;
-continuation on the right; the gap between them is the case.*
-
-| Date | Warning in the record | Channel | Grade | Custody |
-|---|---|---|---|---|
-| Feb 2, 2025 | Babagana (7) dies after USAID clinic shuttered by stop-work order — publicly reported | Public / NPR | S1 / T1 | IN-LEDGER |
-| Feb 10, 2025 | Formal congressional letter to Rubio: PEPFAR-freeze mortality consequences | Direct to decision-maker | P1 | CAPTURE-REQUIRED |
-| Feb 13, 2025 | Congressional PEPFAR hearing; mortality consequences entered into public record | Public / congressional | P2 | CAPTURE-REQUIRED |
-| Feb 19, 2025 | Suza Kenyaba (5) dies of malaria, DRC; purchased medication stranded by aid suspension | Public / WaPo | S1 / T1 | IN-LEDGER |
-| Feb 27, 2025 | Expert modeling (medRxiv **preprint**): 4.2M AIDS deaths 2025–2029 from PEPFAR disruption — **available during active dismantlement** | Public domain / S2 | S2 | IN-LEDGER |
-| Early 2025 | **ProPublica: internal USAID memos warned Trump appointees of "hundreds of thousands of deaths"** — internal to the agency being dismantled, delivered to the executing tier | Internal | S1 + embedded P1* | (index) |
-| Spring 2025 | At least 54 children dead of malnutrition complications, Turkana, Kenya; RUTF stockout | Public / ProPublica | S1 / T1 | IN-LEDGER |
-| Apr 21, 2025 | Ambassador Tamlyn cable: "abrupt elimination" of PEPFAR in DRC → HIV resurgence; supplies "stranded" — **inside the actors' own chain of command** | Internal cable | S1 + embedded P1* | (index) |
-
-*Grade note — `P1*`: the held artifact is the outlet's reproduction (S1); the underlying
-primary (the cable, the memos) is pending original-form capture and is therefore not graded as
-held P1. No grade inflation — see `evidence/custody-index.md`.*
-
-**Foreseeability finding:** the trajectory was legible *contemporaneously* — by named deaths,
-by expert modeling (incl. the medRxiv preprint) available mid-dismantlement, and by warnings
-generated **inside the actors' own institutions**. This satisfies Art. II(3)(c) (legibility of
-pattern), which is the *contested-but-defensible* element: it charges perceptibility of a
-direction, never invariance of an outcome.
-
-###### Independent mortality scale (the reduction — Art. IV(4) statistical erasure)
-
-| Source | Projection | Grade | Custody |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| UNAIDS Global AIDS Update 2025 | 4.2M additional AIDS deaths + 6.6M new HIV infections 2025–2029; 300,000 additional pediatric deaths by 2029; 20.6M on PEPFAR treatment at disruption | S2 | IN-LEDGER |
-| UCLA / Lancet (PMC12274115) | 14M+ additional deaths by 2030 (all USAID programs); 4.5M children under 5; ~700,000 child deaths/yr | S2 | IN-LEDGER |
-| Center for Global Development | 490,000–1,000,000 deaths/yr; 490,000/yr humanitarian + food aid alone | S2 | IN-LEDGER |
-| Oxfam | A child under 5 could die every 40 seconds by 2030; 95M lose basic health care access | S2 | IN-LEDGER |
-| Dr. Atul Gawande (former USAID global health head), Nov 13, 2025 | "Hundreds of thousands have **already** died since Trump closed USAID" — realized, not projected | P2 | CAPTURE-REQUIRED |
+| 15 | Musk, 11 February 2025: "we have, for example, turned on funding for Ebola prevention and for HIV" | `enrich-statement`, Oval Office transcript | P1 |
+| 16 | Enrich, the next day: for USAID's Ebola work, this "hasn't actually happened" | Enrich, p. 19 | P2 |
+| 17 | DOGE states a method for its savings and did not use it for most of the contract savings | `gao-wall-of-receipts` | P1 |
+| 18 | No USAID contract on the savings site could be identified | Same | P1 |
+| 19 | DOGE and USAID did not answer the auditor's questions | Same | P1 |
+| 20 | DOGE removed its five largest listed savings, and about 1,000 entries, 40% of the list, were erased or altered | *New York Times*, in `secondary-doge-savings-witnesses` | S1 |
 
----
+##### What happened to people
 
-##### TRACK D — Dismissal & Suppression (the defeat of discernment itself)
-
-*Conduct, not mere disagreement. Interested suppression by actors with power over the
-evidentiary field.*
-
-| Proposition | Supporting item | Grade | Custody |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| The evaluators were removed | USAID security chiefs (John Voorhees + deputy) placed on leave for enforcing classified-access protocol; USIP President fired at DOGE direction; CFPB **dismantlement judicially halted / found likely unlawful** (not "CFPB unconstitutional" — SCOTUS upheld CFPB's funding structure 2024) | S1 / P2 | (index) |
-| The denial was made against a closed record | Rubio, House Foreign Affairs, May 21, 2025: "No one has died because of USAID cuts." / "No children are dying on my watch." | P2 | CAPTURE-REQUIRED |
-| Foreseeability evidence was branded fake | Rubio, same hearing, of Boston University modeling cited by Sen. Merkley: "false, that's fake" | P2 | CAPTURE-REQUIRED |
-| The denial survived formal challenge by non-response | Rep. Meeks demanded answers Jun 2025; demanded again Oct 2025 ("false claim that his foreign aid cuts caused no deaths") — the Oct demand establishes non-response to June (terminal-node condition) | P1 | CAPTURE-REQUIRED |
+| 21 | Named people died after services stopped: Pe Kha Lau, 71; Evan Anzoo, 5; Babagana Bukar Mohammed, 7; Suza Kenyaba, 5; Peter Lokoyen, 4 | `named-deaths` | S1 |
+| 22 | A hospital in Turkana, Kenya, counted at least 54 children dead of complications of malnutrition in 2025, with a surge in the spring | ProPublica, in `named-deaths` | S1 |
+| 23 | In one Congolese province, preliminary figures show 219 deaths of people with HIV in January–June 2025, against 164 a year before | *Washington Post*, in `tamlyn-cable` | S1 |
+| 24 | Models project large death tolls. UNAIDS: 4.2 million more AIDS deaths by 2029 if PEPFAR ended for good. A preprint of 3 March 2025: 0.77–2.93 million more HIV deaths by 2030 in its later version | `secondary-mortality-modeling` | S2 |
 
-**Note on respondents:** the Track D denial is **Rubio's** act, not Musk's. It is included
-because Art. II(2)(d) / Art. IV(3) treat the systematic rendering-inadmissible of testimony
-as a further act of the *same* veriticide, and because the removal of the evaluators is a
-DOGE act. A Rubio-centered denial packet is a separable sibling case.
+##### Counter-evidence, kept in view
 
----
-
-##### TRACK E — Conscription — **N/A (administrative instrument)**
-
-This case does **not** charge Art. II(3)(b). The instrument is a bureaucratic-justificatory
-apparatus, not an AI model built from uncompensated expression. Marked N/A per the charging
-register (`00-charge-theory.md`): the base offense is charged without conscription, which
-remains load-bearing only for aggravated AI veriticide in the cathedral. Recording the N/A
-explicitly so the gap is a stated fact, not an invisible hole.
-
----
-
-##### TRACK F — Custody
-
-Tracked in full in `05-custody-manifest.md`. Summary: the **secondary reporting and modeling
-(S1/S2)** is well-cited in the ledger but mostly **not yet preserved off-platform**; the
-**primary artifacts (P1)** — doge.gov/savings snapshots, the wood-chipper posts, the Tamlyn
-cable, the ProPublica internal memos, the congressional letters — are the highest-value and
-**least-preserved** items and are the custody priority.
-
----
-
-##### What this matrix establishes, and does not
-
-**Establishes:** a sourced, multi-track pattern in which (A) an unauditable justificatory
-instrument (B) was deployed by a named director over USAID operations, (C) against a
-contemporaneously legible mortality trajectory documented inside the actors' own chain,
-(D) with the evaluators removed and the result denied to Congress.
-
-**Does not establish:** specific-intent; exclusive but-for causation of any single death;
-the conscription element (N/A); criminal guilt (reserved to a tribunal). It establishes the
-**function** and the **foreseeable distribution** — which is what Art. IV is built to carry.
+| # | Proposition | Source | Grade |
+|---|---|---|---|
+| C1 | Rubio told the Senate that the DOGE team "didn't do anything. I did it" | Hearing record, 20 May 2025, p. 19 | P1 |
+| C2 | The email of 11 February says the cancellations were ordered by Rubio and Marocco | Enrich, p. 13 | P2 |
+| C3 | Marocco told Congress that USAID staff had caused the failure by "malicious over-compliance" | Enrich, p. 3, who disputes it | P2 |
+| C4 | Two officials said the payment system stayed off because illegal payments had been made during the freeze | Enrich, p. 10 | P2 |
+| C5 | In the same appearance Musk said "we will make mistakes, but we will also fix the mistakes very quickly" | Oval Office transcript | P1 |
+| C6 | The auditor found some real potential savings, and that part of the list follows the stated method (27.5% of contract savings) | `gao-wall-of-receipts` | P1 |
+| C7 | The $8 billion entry was a typo in the original record, and was changed. Other entries were revised too | CBS, in `doge-savings-subset` | S1 |
+| C8 | Waivers were issued, and PEPFAR awards were still open in March | `rubio-waivers-nonfunctional`; hearing record | S1; P1 |
+| C9 | Federal spending rose by $248 billion in 2025. This shows that DOGE did not cut total spending. It does not show that no single cancellation saved money | Cato, in `secondary-doge-savings-witnesses` | S2 |
+| C10 | The main witness, Enrich, was put on leave by the people described and later wrote a book about it | `musk-woodchipper-posts` | S1 |
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE: DOGE / USAID AND PEPFAR
 
-*Every source the case rests on, graded and given a custody status. The discipline Lemkin
-named: primary records, reputable secondary reporting, expert modeling, analyst inference,
-and witness testimony must never again wear the same uniform. Grade legend in `README.md`.*
+**Grades:** P1 primary record · P2 a named person's on-record account · S1 reputable reporting · S2 expert analysis or modeling. Custody states are in `evidence/custody-index.md`, which governs.
 
-> A note on retrieval: several primary artifacts were cited in the master ledger from web
-> search with direct document fetches blocked by the remote environment's network policy.
-> Until an item is **VERIFIED** per `05-custody-manifest.md`, it is carried at its stated
-> grade but flagged as not-yet-preserved. The case does not pretend custody it does not have.
+| Item | What it is | Grade |
+|---|---|---|
+| [`enrich-statement`](evidence/enrich-statement/) | Written statement and roundtable transcript of USAID's acting head of global health, 1 April 2025, with the Oval Office transcript of 11 February 2025 | P2; P1 for the transcript |
+| [`gao-wall-of-receipts`](evidence/gao-wall-of-receipts/) | The Government Accountability Office's audit of DOGE's savings, August 2026 | P1 |
+| [`musk-woodchipper-posts`](evidence/musk-woodchipper-posts/) | Musk's posts of February 2025 | P1 |
+| [`hfac-letter-jan24`](evidence/hfac-letter-jan24/) | Two letters from members of Congress to Rubio | P1 |
+| [`rubio-waivers-nonfunctional`](evidence/rubio-waivers-nonfunctional/) | Reporting on the waivers, and the account of vetoed payments. That account comes from an opinion column | S1 |
+| [`propublica-internal-memos`](evidence/propublica-internal-memos/) | Reporting on USAID's internal warnings | S1 |
+| [`tamlyn-cable`](evidence/tamlyn-cable/) | Reporting on an ambassador's cable, and separate Congolese figures | S1 |
+| [`named-deaths`](evidence/named-deaths/) | Reported deaths, with the date each was first reported | S1 |
+| [`schatz-record`](evidence/schatz-record/) | Senate record | P1 / P2 |
+| [`gawande-democracynow`](evidence/gawande-democracynow/) | Interview with a former head of USAID global health | P2 |
+| [`secondary-mortality-modeling`](evidence/secondary-mortality-modeling/) | Models of deaths from the cuts | S2 |
+| [`doge-savings-subset`](evidence/doge-savings-subset/) | Reporting on the savings site. The site itself refused the capture | S1 |
+| [`secondary-doge-savings-witnesses`](evidence/secondary-doge-savings-witnesses/) | Further reporting and analysis of the savings figures | S1 / S2 |
+| [`secondary-accountability-removal`](evidence/secondary-accountability-removal/) | Reporting on officials removed. Kept as context: only the USAID security chiefs concern this case | S1 |
+| [`ig-firings-jan2025`](evidence/ig-firings-jan2025/) | The inspectors general. See `cases/inspector-general-removals/` | S1 |
+| [`rubio-hfac-testimony`](evidence/rubio-hfac-testimony/), [`meeks-demands`](evidence/meeks-demands/) | Used by `cases/rubio-usaid-denial/`. Not proof in this case | S1; P1 |
 
-> ⚠️ **Custody columns below are historical (pre-/early-capture) and do NOT govern.** The
-> authoritative custody state of every item is in **`evidence/custody-index.md`** (mechanically
-> generated from `evidence/*/capture.json`). As of 2026-06-24 every captured item is
-> `LOCATOR-VERIFIED`; none is `VERIFIED`. Where a `Custody` cell below disagrees with the
-> index, **the index governs.** Grade columns remain authoritative here and are kept in sync
-> with the index (e.g., reported-primary items are graded **S1 + embedded P1**, not bare P1).
+##### Not held
 
----
-
-##### A. Primary records & the actors' own statements (P1 / P2)
-
-| ID | Source | Grade | Custody | Supports |
-|---|---|---|---|---|
-| `doge-savings-subset` | doge.gov/savings — "a subset of … cancellations" | P1 | CAPTURE-REQUIRED | Track A — self-labeled non-exhaustive / unauditable |
-| `musk-woodchipper-posts` | Musk posts on X, Feb 2025: "USAID is a criminal organization. Time for it to die." / "spent the weekend feeding USAID into the wood chipper" | P1 | **CAPTURE-REQUIRED** | Track B — direct authorization, mental element |
-| `tamlyn-cable` | U.S. Ambassador Lucy Tamlyn internal State Dept cable, Apr 21, 2025 — PEPFAR "abrupt elimination" → HIV resurgence; supplies "stranded" | **S1 + embedded P1** (cable pending) | (index) | Track C — warning inside the actors' chain |
-| `propublica-internal-memos` | ProPublica: "Internal Memos: Senior USAID Leaders Warned Trump Appointees of Hundreds of Thousands of Deaths From Closing Agency" | **S1 + embedded P1** (memos pending) | (index) | Track C — internal warning to executing tier |
-| `hfac-letter-feb10` | House Foreign Affairs letter to Rubio, Feb 10, 2025 — PEPFAR-freeze mortality | P1 | CAPTURE-REQUIRED | Track C — formal notice to decision-maker |
-| `rubio-hfac-testimony` | Rubio, House Foreign Affairs Committee, May 21, 2025 — "No one has died because of USAID cuts." / "No children are dying on my watch." / BU modeling "false, that's fake" | P2 | CAPTURE-REQUIRED | Track D — denial against closed record |
-| `meeks-jun2025` | Rep. Meeks, request for answers to Rubio, Jun 2025 | P1 | CAPTURE-REQUIRED | Track D — formal challenge |
-| `meeks-oct2025` | Rep. Meeks, renewed demand, Oct 2025 ("false claim … caused no deaths") | P1 | CAPTURE-REQUIRED | Track D — non-response / terminal node |
-| `schatz-record` | Sen. Schatz, mortality consequences entered into congressional record | P1 / P2 | CAPTURE-REQUIRED | Track C — congressional record of consequences |
-
-##### B. Reputable secondary reporting (S1)
-
-| ID | Source | Grade | Custody | Supports |
-|---|---|---|---|---|
-| `pbs-wall-of-receipts` | PBS — fabrications; ~$2B actual; no fraud found; Musk "fraud and waste" framing | S1 | IN-LEDGER | Track A / B |
-| `intercept-fabrications` | The Intercept (via PBS) — $650M USAID contract listed 3×; $232M→$560K | S1 | IN-LEDGER | Track A |
-| `cbs-overstated` | CBS — "overstated by billions"; ICE $8B→$8M | S1 | IN-LEDGER | Track A |
-| `nyt-five-deleted` | NYT (via PBS) — five biggest contracts deleted after errors flagged | S1 | IN-LEDGER | Track A — deletion-not-correction |
-| `wapo-zero-entries` | WaPo — hundreds of $0-savings entries | S1 | IN-LEDGER | Track A |
-| `abc-impossible-verify` | ABC — "impossible to verify exactly what … DOGE has slashed" | S1 | IN-LEDGER | Track A — unauditable by design |
-| `ap-usaid-5600` | AP — 5,600 USAID employees fired/on leave | S1 | IN-LEDGER | Track B — dismantlement executed |
-| `crew-big-illusion` | CREW — 50,000 jobs; $10B activity; $26B taxpayer-benefit programs shuttered | S1 | IN-LEDGER | Track A — asymmetry tell |
-| `crew-usaid-cfpb` | CREW — USAID + CFPB dismantlement "likely unconstitutional" | S1 | IN-LEDGER | Track D — evaluator removal |
-| `pbs-usaid-security-chiefs` | PBS — USAID security chiefs removed for security function | S1 | IN-LEDGER | Track D |
-| `crew-usip-moose` / `ap-usip-fbi` / `nbcw-usip-broken` / `pbs-usip-blocks` | USIP: president fired at DOGE direction; DOGE entered HQ with FBI; "DOGE has broken into our building"; court blocked dismantlement; HQ reclaimed | S1 / P2 | IN-LEDGER | Track B / D |
-| `usafacts-82b` | USAFacts — $8.2B unspent aid frozen; judge halted USAID recall | S1 | IN-LEDGER | Track A / reduction |
-| `npr-babagana` | NPR, May 28, 2025 — Babagana (7), Nigeria; clinic shuttered by stop-work | S1 / T1 | IN-LEDGER | Track C — named death |
-| `wapo-suza` | WaPo investigation — Suza Kenyaba (5), DRC; medication stranded | S1 / T1 | IN-LEDGER | Track C — named death |
-| `propublica-kenya` | ProPublica — ≥54 children dead, Turkana; Peter Lokoyen (4); RUTF stockout | S1 / T1 | IN-LEDGER | Track C — named deaths |
-
-##### C. Expert analysis & modeling (S2)
-
-| ID | Source | Grade | Custody | Supports |
-|---|---|---|---|---|
-| `unaids-2025` | UNAIDS Global AIDS Update 2025 — 4.2M deaths / 6.6M infections / 300K pediatric by 2029 | S2 | IN-LEDGER | Track C — scale |
-| `medrxiv-feb27` | medRxiv preprint, Feb 27, 2025 — HIV funding-crisis modeling (published during dismantlement) | S2 | IN-LEDGER | Track C — foreseeability |
-| `pmc-7country` | PMC12230335 — PEPFAR freeze, 7-country modeling (peer-reviewed) | S2 | IN-LEDGER | Track C |
-| `pmc-multisector` | PMC12447089 — HIV/TB/family-planning/MCH reductions modeling | S2 | IN-LEDGER | Track C |
-| `ucla-lancet` | UCLA / Lancet PMC12274115 — 14M+ deaths by 2030; 4.5M under-5 | S2 | IN-LEDGER | Track C — scale |
-| `cgd-lives-lost` | Center for Global Development — 490K–1M deaths/yr | S2 | IN-LEDGER | Track C — scale |
-| `oxfam-40sec` | Oxfam — child every 40 seconds; 95M lose care | S2 | IN-LEDGER | Track C — scale |
-| `wfp-pipeline` | WFP — feeds only 110M; rations halved; 318M crisis hunger 2026 | S2 / S1 | IN-LEDGER | Parallel pathway (food aid) |
-| `cato-spending` | Cato — spending UP $248B; no DOGE structural break | S2 | IN-LEDGER | Track A — stated metric failed |
-| `riedl-no-fraud` | Jessica Riedl, Manhattan Institute (via PBS) — no legitimate fraud found | S2 / S1 | IN-LEDGER | Track A |
-| `gawande-democracynow` | Dr. Atul Gawande, Democracy Now, Nov 13, 2025 — "hundreds of thousands have already died" | P2 | CAPTURE-REQUIRED | Track C — realized mortality |
-
----
-
-##### Capture update — 2026-06-24
-
-The six items below were advanced from `CAPTURE-REQUIRED` to **`LOCATOR-VERIFIED`** (canonical
-URL + verbatim text confirmed via sanctioned web search; stored with integrity hash in
-`evidence/`): `musk-woodchipper-posts`, `doge-savings-subset`, `tamlyn-cable`,
-`propublica-internal-memos`, `rubio-hfac-testimony`, `meeks-jun2025`/`meeks-oct2025`. New
-corroboration logged in those transcripts and in `05-custody-manifest.md` (Tamlyn realized-death
-differential; ProPublica's direct "Elon Musk's DOGE … ignoring and impeding staff" linkage;
-WaPo Fact Checker four-Pinocchios finding; the "88 children per hour" figure; the Enrich
-*Into the Wood Chipper* memoir). Full original-form (`VERIFIED`) capture remains blocked by the
-environment's egress policy.
-
-##### Priority capture list (custody work, in order)
-
-The case's evidentiary weakness is **custody, not content**. The following are the
-highest-value, least-preserved items. Capture order is by leverage:
-
-1. **`musk-woodchipper-posts`** — converts Track B from inference to the actor's own
-   admission of direct authorization and mental element. Capture: full-page screenshot +
-   archive.org snapshot + WARC if reachable; record post ID, timestamp, view/engagement
-   counts. *(Highest leverage in the entire packet.)*
-2. **`tamlyn-cable`** — internal warning inside the actors' own chain; the cleanest
-   foreseeability artifact. Capture the cable text as reproduced by WaPo + any FOIA/IG
-   release; preserve the WaPo investigation page.
-3. **`propublica-internal-memos`** — internal warning delivered to the executing tier.
-   Capture the ProPublica article + any embedded memo images.
-4. **`doge-savings-subset`** — the instrument itself. Capture dated snapshots of
-   doge.gov/savings (multiple dates, to preserve the deletion-not-correction behavior);
-   pull existing archive.org captures.
-5. **`rubio-hfac-testimony`** + **`meeks-jun2025`/`meeks-oct2025`** — the denial and the
-   non-response. Capture the committee video/transcript + the two Meeks releases.
-6. **`hfac-letter-feb10`**, **`schatz-record`**, **`gawande-democracynow`** — supporting
-   foreseeability/realized-mortality artifacts.
-
-Everything marked `IN-LEDGER` should additionally be **mirrored to `/evidence/`** (PDF +
-screenshot + hash) so that the S1/S2 corpus is preserved independently of the outlets'
-live URLs. See `05-custody-manifest.md`.
-
----
-
-##### Honesty notes on the bundle
-
-- **No CONTROL/NULL source is on record for DOGE.** This is a stated fact, not a hidden
-  one (see `04-falsification-memo.md`). The absence is itself evidence-shaped but is
-  declared, not relied on as proof.
-- **Modeling is projection, not body count** — except where realized mortality is
-  independently attested (`gawande-democracynow`, the named deaths). The case keeps the two
-  registers distinct: projections establish **foreseeability and distribution**; named
-  deaths and Gawande's statement establish **realized harm**. Do not let one borrow the
-  other's authority.
-- **`A1` (analyst inference)** appears only twice in the matrix (platform-amplification
-  benefit; aggregate direction). Both are marked as inference. Nothing in the charge theory
-  rests on an A1 item alone.
+- The payment logs, the cancellation lists and the emails that Enrich quotes, in original form.
+- Any record of what Musk was told.
+- The date each waiver took effect for each program, and treatment records from the clinics.
+- Evidence that any official held back from acting because of the savings claims.
 
 #### [06-timeline.md]
 
-#### 06 — DECISION / WARNING / CONTINUATION / HARM TIMELINE
+#### TIMELINE: DOGE / USAID AND PEPFAR
 
-*The cold chronology Lemkin asked for: a dated record showing that warnings and harm were
-**contemporaneous with**, not subsequent to, the decisions and their continuation. The
-foreseeability case (Art. II(3)(c)) and the mental element (Art. II(3)(d)) live in the
-**ordering** — warnings and deaths interleaved with, and preceding, continuation.*
+| Date (2025) | Event | Source |
+|---|---|---|
+| 20–24 Jan | The President freezes foreign aid for 90 days. Members of Congress warn Rubio of loss of life | hfac-letter-jan24 |
+| 28 Jan, 1 Feb | Waivers for lifesaving aid and for many PEPFAR activities | rubio-waivers-nonfunctional |
+| 2 Feb | Babagana Bukar Mohammed, 7, dies in Nigeria after a clinic closes. Reported on 28 May | named-deaths |
+| 3 Feb | Musk: "We spent the weekend feeding USAID into the wood chipper" | musk-woodchipper-posts |
+| 6 Feb | Enrich to USAID's leaders: "tantamount to condemning lives" | enrich-statement |
+| 7 Feb | Reuters reports the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed | named-deaths |
+| 8 Feb | Enrich asks the leaders to stop cancelling health awards and to turn payments back on | enrich-statement |
+| 10 Feb | Leaders are told that the lack of payments is stopping the waiver work. More than 100 House Democrats write to Rubio. The inspector general reports on unspent aid | enrich-statement; hfac-letter-jan24; secondary-doge-savings-witnesses |
+| 11 Feb | A DOGE staff member tells bureaus not to review awards before cancelling them. Musk says Ebola and HIV prevention funding is on | enrich-statement |
+| 12 Feb | Enrich writes that for USAID's Ebola work this "hasn't actually happened" | enrich-statement |
+| 14 Feb | New rules move approval of lifesaving work to USAID's front office. None is approved for the health bureau after this, by Enrich's account | enrich-statement |
+| 17 Feb | DOGE's savings site begins posting | gao-wall-of-receipts |
+| 18 Feb | The health bureau begins sending up what becomes a list of 72 lifesaving activities | enrich-statement |
+| 19 Feb | Suza Kenyaba, 5, dies of malaria in the Democratic Republic of Congo while medicine is stranded. Reported later in 2025 | named-deaths |
+| 23 and 26 Feb | Cancellation lists arrive without the instruction to check for waivers | enrich-statement |
+| 24 Feb | *The Washington Post* publishes the account of vetoed PEPFAR payments | rubio-waivers-nonfunctional |
+| 26 Feb | A rule excluding all health money except PEPFAR is issued. All or nearly all remaining health awards are cancelled | enrich-statement |
+| 2 Mar | Enrich is put on leave | enrich-statement |
+| 3 Mar | A preprint models deaths if PEPFAR support ends | secondary-mortality-modeling |
+| March | *The New York Times* reports the death of Evan Anzoo, 5 | named-deaths |
+| 21 Apr | The ambassador's cable from the Democratic Republic of Congo | tamlyn-cable |
+| 20 May | Rubio to the Senate: "the DOGE team didn't do anything. I did it" | hearing-record-2025 |
+| July | Peter Lokoyen, 4, dies in Kenya | named-deaths |
+| All of 2025 | A hospital in Turkana counts at least 54 children dead of complications of malnutrition, with a surge in the spring | named-deaths |
+| 6 Aug 2026 | GAO reports on the savings site. DOGE did not respond to its questions | gao-wall-of-receipts |
 
-**Event types:** **DEC** decision/authorization · **MIT** mitigation claimed (waiver) ·
-**WARN** warning/foreseeability · **CONT** continuation despite warning / suppression ·
-**HARM** realized harm · **DENY** denial/dismissal · **LEGAL** court intervention.
-
-Custody of each cited item is governed by `evidence/custody-index.md`. Dates surfaced via
-sanctioned search; confirm exact days at original-form capture (a few are approximate, marked ~).
-
-| Date (2025) | Type | Event | Actor | Evidence item |
-|---|---|---|---|---|
-| ~Jan 20–24 | **DEC** | Executive order freezes nearly all foreign assistance for 90-day review; freeze effective Jan 24 | President / State | (context) |
-| **Jan 24** | **WARN** | Meeks/Frankel letter to Rubio: freeze will cause "damage and loss of life"; flags PEPFAR (20.6M on treatment) | House Foreign Affairs | `hfac-letter-jan24` |
-| Jan 28 | **MIT** | Rubio "humanitarian waiver" for lifesaving care announced | State / Rubio | `rubio-waivers-nonfunctional` |
-| Feb 1 | **MIT** | Second waiver, exempting many (not all) PEPFAR activities | State / Rubio | `rubio-waivers-nonfunctional` |
-| **Feb 2** | **HARM** | Babagana (7) dies — USAID clinic shuttered by stop-work order, Nigeria | — | `named-deaths` |
-| **Feb 3** | **DEC** | Musk: "USAID is a criminal organization… time for it to die" / "fed USAID into the wood chipper" | **Musk / DOGE** | `musk-woodchipper-posts` |
-| Feb 6 | **WARN** | The Intercept: "Rubio's humanitarian waiver **fails** for lifesaving programs" | press | `rubio-waivers-nonfunctional` |
-| ~Feb (early) | **CONT** | USAID security chiefs (Voorhees + deputy) placed on leave for blocking unclassified-clearance access; DOGE gains access after threatening U.S. Marshals | **DOGE** | `secondary-accountability-removal` |
-| ~Feb | **CONT** | DOGE staff embedded at State **veto prepared PEPFAR payments box-by-box** despite USAID + White House sign-off | **DOGE** | `rubio-waivers-nonfunctional` |
-| **Feb 10** | **WARN** | Kelly/Pocan + 109 House Democrats letter: freeze "threatens millions of lives" | House Democrats | `hfac-letter-jan24` (reconciliation) |
-| Feb 10 | **WARN** | HRW: "Lifesaving programs remain suspended **despite waivers**" | HRW | `rubio-waivers-nonfunctional` |
-| Feb 10–11 | **WARN** | USAID OIG watchdog: $8.2B in aid now untrackable; oversight "largely nonoperational" | USAID OIG | `secondary-doge-savings-witnesses` |
-| Feb 13 | **WARN** | Congressional PEPFAR hearing; mortality consequences in the record | Congress | (congressional record) |
-| **Feb 19** | **HARM** | Suza Kenyaba (5) dies of malaria, DRC — purchased medication stranded | — | `named-deaths` |
-| Feb 25 | **LEGAL** | Judge Nichols temporarily blocks USAID staff-recall/leave order | court | `secondary-doge-savings-witnesses` |
-| **Feb 27** | **WARN** | medRxiv preprint: 4.2M AIDS deaths 2025–2029 from PEPFAR disruption — available during active dismantlement | researchers | `secondary-mortality-modeling` |
-| ~early 2025 | **WARN** | ProPublica: internal USAID memos warn appointees of "hundreds of thousands of deaths" | USAID leadership | `propublica-internal-memos` |
-| Mar 14 | **CONT** | USIP President George Moose fired at DOGE direction | **DOGE** | `secondary-accountability-removal` |
-| Mar 17 | **CONT** | DOGE enters USIP HQ with police/FBI; evicts officials | **DOGE** | `secondary-accountability-removal` |
-| Mar 28 | **LEGAL** | Federal judge prevents dismantling of CFPB | court | `secondary-accountability-removal` |
-| **Apr 21** | **WARN** | Ambassador Tamlyn cable: "abrupt elimination" of PEPFAR → HIV resurgence; $50M "stranded" — inside the actors' chain | State (internal) | `tamlyn-cable` |
-| Jan–Jun | **HARM** | ≥219 HIV-positive deaths in Lualaba province vs 164 prior-year (Congolese health officials) | — | `tamlyn-cable` |
-| **May 21** | **DENY** | Rubio to House Foreign Affairs: "No one has died because of USAID cuts"; BU modeling "false, that's fake" | State / Rubio | `rubio-hfac-testimony` |
-| Spring | **HARM** | ≥54 children die of malnutrition complications, Turkana, Kenya; RUTF stockout | — | `named-deaths` |
-| Jun | **CONT/ACCT** | Meeks formally demands answers from Rubio | House Foreign Affairs | `meeks-demands` |
-| Jul | **HARM** | Peter Lokoyen (4) dies — relapse when facility ran out of RUTF | — | `named-deaths` |
-| Oct 31 | **DENY** | Meeks "again" demands answers (deadline Oct 31) — establishes non-response to June (terminal node) | House Foreign Affairs | `meeks-demands` |
-| Nov 13 | **HARM** | Gawande (former USAID global-health head): "hundreds of thousands have **already** died" | — | `gawande-democracynow` |
-| Dec | **WARN** | Cato: federal spending **up $248B**; no DOGE structural break — the stated metric failed | Cato | `secondary-doge-savings-witnesses` |
-
-##### What the ordering establishes
-
-1. **Warning precedes and accompanies continuation.** The Jan 24 letter, the Feb 6/10
-   waiver-failure reporting, the Feb 27 modeling, the early-2025 internal memos, and the Apr 21
-   Tamlyn cable all **predate** the May 21 denial — and most predate the bulk of the
-   continuation (USIP takeover, payment vetoes sustained through spring). Legibility at the
-   decision point (Art. II(3)(c)) is shown by sequence, not assertion.
-2. **Harm is interleaved, not post-hoc.** Babagana (Feb 2) and Suza Kenyaba (Feb 19) die **before**
-   the waivers could have functioned and months before the denial. The deaths are not a late
-   projection; they are contemporaneous with the decisions.
-3. **Continuation despite knowledge is the mental element.** Between the warnings (left) and the
-   denial (bottom), the named respondent **continued and defended** the conduct — the box-by-box
-   payment vetoes, the eviction of evaluators — which is where Art. II(3)(d) (knowledge /
-   engineered ignorance) is carried.
-
-##### What this timeline does NOT establish
-
-Exact-day precision for the rows marked ~ (confirm at original-form capture); personal receipt
-of any internal warning by a specific named individual (the timeline shows the *channel and
-sequence*, not the eyeball); and single-instance but-for causation (the case is built on
-sequence + pattern + foreseeable distribution, per Art. IV).
+**What the order shows:** the warnings came before the email of 11 February, the change of rules and the final cancellations. **What it does not show:** that Musk had read them, or that any one death followed from any one act.
 
 ## Case 1, Evidence: passages relied on
 
@@ -853,6 +442,81 @@ archive.org denied by org egress policy (403).
 Falls if a published, auditable, contemporaneous methodology and provenance surface, or if the
 contested entries are shown to have been **corrected with a logged error history** rather than
 silently deleted.
+
+##### Correction, 2026-12-31
+
+- A method **is** stated on the site. The Government Accountability Office quotes it: savings are "the difference between the contract's total value … and the amount currently obligated on the contract". The same audit found that DOGE did not use that method for most of the contract savings it reported (`../gao-wall-of-receipts/`).
+- "Deleted rather than corrected" is too broad. CBS reports that the $8 billion entry was an "apparent typo in the original document" and was changed to $8 million, and that other entries were revised, one to $0.35. Other entries were removed.
+- "Unauditable by design" states a purpose that nothing held proves. What is shown is that the government's auditor could not reconstruct most of the figures and that DOGE did not answer its questions.
+
+#### [evidence/enrich-statement/transcript.md]
+
+#### Nicholas Enrich, former head of global health at USAID: statement to the Senate, 1 April 2025
+
+**What it is.** A first-hand account, by the official who ran the waiver work, published by the Senate Foreign Relations Committee. The event was a committee roundtable, and neither document says the account was sworn. The emails it quotes are not held here in their original form.
+
+##### `enrich-statement.pdf`
+
+Warnings:
+
+- 6 February 2025, email to agency leadership, p. 15: "Reducing the USAID global health workforce in Washington and at Missions to such minimal levels is tantamount to condemning lives."
+- 8 February 2025, email to agency leadership, as Enrich describes it, p. 18: "stating that cuts to staff would result in deaths"
+- the same email, quoted, p. 19: "the consequences on lives lost and funding squandered will grow exponentially and irreversibly in many cases"
+
+Payments:
+
+- p. 10: "access to USAID financial systems (known as GLAAS and Phoenix) had been completely turned off by DOGE"
+- p. 20: "none of our partners ever received access to funds for activities, LHA or otherwise"
+- the reason Enrich says two officials gave for leaving the system off, p. 10: "because a series of illegal payments had been made in contravention of"
+
+Review of what was about to be cancelled:
+
+- 11 February 2025, email from Jeremy Lewin, whom Enrich calls "a DOGE staff member", p. 13: "This is delaying the timely processing of these termination notices and is unacceptable."
+- the same email, p. 13: "bureaus should not be conducting their own policy and program reviews before acting on these termination instructions."
+- Enrich's account of the review, p. 13: "GH was flagging awards that were slated for termination that had been approved to implement lifesaving activities under the LHA waiver"
+- later lists of awards to cancel, p. 13: "did not include the caveat for AOs to check to see if any of the waivers applied before terminating the awards"
+- an award already approved as lifesaving, p. 13: "at least one GH award was terminated that had already been approved under the LHA waiver"
+
+Approvals:
+
+- on 72 activities put forward from 18 February 2025, p. 7: "These activities were submitted repeatedly, but never approved."
+- after the guidance of 14 February 2025, p. 7: "no GH LHA waiver activities were approved ever again"
+- a definition leaving out all health money except PEPFAR, issued on 26 February 2025 after a correction was asked for, p. 9: "Tim Meisburger said the definition was a mistake."
+
+The other side, as Enrich reports it:
+
+- on Peter Marocco's explanation to Congress, p. 3: "blamed failure to implement lifesaving programs on what he called"
+- the phrase that follows, p. 3: "malicious over-compliance"
+
+Ebola, 12 February 2025:
+
+- Enrich's email the day after Musk spoke, p. 19: "This hasn't actually happened for USAID-funded Ebola activities due to this payment obstacle."
+
+##### `roundtable-transcript.pdf`
+
+- on Musk's statement, p. 18: "it was not accurate then. It's not accurate now."
+- a message from USAID's chief of staff, as Enrich reads it out, p. 16: "DOGE is turning people off, but in a very corporate way, without mission critical analysis. Then we come in and do the repairs."
+
+##### `oval-office-2025-02-11.html`
+
+- Musk: "we have, for example, turned on funding for Ebola prevention and for HIV"
+- Musk: "we are moving fast, so we will make mistakes, but we will also fix the mistakes very quickly"
+
+#### [evidence/gao-wall-of-receipts/transcript.md]
+
+#### Government Accountability Office: audit of DOGE's "Wall of Receipts", 6 August 2026
+
+##### `gao-26-108615.html`
+
+- the method DOGE states, for contracts: "The Wall of Receipts states that savings were determined by calculating the difference between the contract’s total value, which is defined as the potential expenditure including options, and the amount currently obligated on the contract."
+- whether it was used: "DOGE did not use its stated methodology to calculate the majority of savings associated with the contracts reported as terminated."
+- the share that fits: "DOGE followed its stated methodology for 7,710 contracts associated with 27.5 percent, or $16.8 billion, of the reported savings."
+- grants: "DOGE did not provide sufficient information to verify the method used to calculate 96 percent of DOGE-reported savings."
+- USAID: "the Wall of Receipts does not include identifying information for 27.8 percent of the contracts, including all the contracts at the U.S. Agency for International Development (USAID)"
+- contracts listed as ended: "our analysis of FPDS data shows that almost 2,000 contracts were not terminated"
+- DOGE's cooperation: "DOGE did not respond to GAO’s request for information or interviews."
+- USAID's: "USAID did not respond to our request for information on sampled contracts and grants."
+- in DOGE's favor: "GAO’s review of selected contracts identified potential cost savings, but the basis for some reported savings is unknown."
 
 #### [evidence/gawande-democracynow/transcript.md]
 
@@ -1043,10 +707,9 @@ Sources:
 The mass firing establishes unlawful removal of the oversight **corps** (per the *Storch* ruling)
 but the stated ground was the generic "changing priorities" — it does **not**, on the public
 record, tie each removal to a specific pending review. The **USAID/Martin** removal is the one case
-where **foreclosure of a specific review** is supported, by **one-day temporal proximity** between
-a published OIG report naming the precise harm (food aid at risk; waiver uncertainty; oversight
-gap) and the IG's termination. That single case additionally implicates foreseeability/knowledge
-(Convention Art. II(3)(c)/(d)), because the review it foreclosed had already named the harm.
+where a link to a specific report is a **live question**: the report naming the harm (food aid at risk; waiver uncertainty; oversight
+gap) was published one day before the IG's termination. The report was not stopped. Whether later work was stopped needs
+separate evidence. *(Corrected 2026-12-31: this paragraph used to say that a review had been foreclosed.)*
 
 ##### Original-form capture queue (to reach VERIFIED)
 
@@ -1060,7 +723,7 @@ gap) and the IG's termination. That single case additionally implicates foreseea
 #### TRANSCRIPT — Meeks demands to Rubio (June & October 2025)
 
 **Item ID:** `meeks-demands`
-**Track:** D (terminal-node condition — formal accountability demand met by non-response)
+**Track:** D (formal accountability demand; answered on July 9, 2025, inadequately in the view of its author)
 **Custody state:** LOCATOR-VERIFIED (original-form capture pending; see `../README.md`)
 **Captured:** 2026-06-24, via sanctioned web search. Direct WebFetch to house.gov denied by
 org egress policy (403).
@@ -1094,16 +757,15 @@ org egress policy (403).
 
 ##### What it establishes
 
-- **Terminal-node condition (Art. II(2)(d)):** the fact that an **October** demand was needed
-  to follow up a **June** demand establishes that the June demand went **unanswered** — a formal
-  congressional accountability channel met with non-response. The denial survived challenge not
-  by rebuttal but by silence.
+- **Corrected 2026-12-31.** The June letter was answered. The October letter says: "The Department's July 9, 2025, response
+  ignored the central questions raised in my June 16 letter." The reply is not held here. What is shown is that Meeks found it
+  inadequate, and that no correction of the May testimony had been made by October.
 
 ##### Falsification hooks
 
 Falls if a written Rubio response to the June or October demand is produced that corrects or
-substantiates the "no one has died" claim. None on record as of capture; the existence of the
-October "again" demand is the affirmative evidence of non-response.
+substantiates the "no one has died" claim. A response of July 9, 2025 exists and is
+not held, so this condition is open.
 
 #### [evidence/musk-woodchipper-posts/transcript.md]
 
@@ -1135,10 +797,10 @@ WebFetch/curl to `x.com` denied by org egress policy (403).
 
 ##### What it establishes
 
-- **Direct authorization (Track B):** the named director of the deploying entity (DOGE)
+- **Public claim of ownership (Track B; corrected 2026-12-31, it was called "direct authorization"):** the named director of the deploying entity (DOGE)
   publicly takes ownership of the USAID destruction in the first person ("*We* spent the
-  weekend feeding USAID into the wood chipper"). This converts the authorization track from
-  inference to the actor's own admission — the highest-leverage item in the packet.
+  weekend feeding USAID into the wood chipper"). It is strong evidence of involvement
+  and of the aim. It does not show who signed or ordered any decision: Rubio told the Senate "the DOGE team didn't do anything. I did it."
 - **Mental element (Art. II(3)(d)):** the celebratory register ("Could gone to some great
   parties. Did that instead.") evidences knowledge of, and indifference to, the agency's
   function — consistent with the Stack Taxonomy's "casualness as evidence of unaccountability,
@@ -1224,6 +886,20 @@ demographic.
 One retracted case does not collapse the set; a *systematic* unravelling would. Each row is
 independently sourced; capture each outlet's original form so no single link-rot or retraction
 silently weakens the spine.
+
+##### When each death was first reported (added 2026-12-31)
+
+A death that had happened is not the same as a death that had been reported. For what an official could have known from the press before 21 May 2025:
+
+| Death | First reported |
+|---|---|
+| Pe Kha Lau | Reuters, 7 February 2025, per *The Washington Post's* fact-check |
+| Evan Anzoo | *The New York Times*, March 2025, per the same fact-check |
+| Babagana Bukar Mohammed | NPR, 28 May 2025: after the testimony |
+| Suza Kenyaba | *The Washington Post's* Congo investigation, later in 2025: after the testimony |
+| Peter Lokoyen | Died in July 2025: after the testimony |
+
+ProPublica's figure of 54 is a hospital's own count of children who died there of complications of malnutrition "in 2025 alone, including a surge in the spring". The children are not named, and the count does not say how many of the deaths the cuts caused.
 
 #### [evidence/propublica-internal-memos/transcript.md]
 
@@ -1313,19 +989,18 @@ egress policy (403).
 
 ##### Verbatim content (search-surfaced)
 
-- "**No one has died because of USAID [cuts].**" — Rubio, HFAC, May 21, 2025.
-- At a subsequent hearing: "**No children are dying on my watch.**"
-- Of Boston University modeling cited by Sen. Merkley: "**false, that's fake.**"
+- "**No one has died because of USAID.**" — Rubio, HFAC, May 21, 2025.
+- Later in the same hearing: "**No children are dying on my watch.**"
+- Of the Boston University estimate cited by Sen. Merkley, in the **Senate** on **May 20**: "**That's false. That's fake.**" Rubio then gave a reason: the study "assumes a near total freeze".
 
 ##### The record the denial was made against (assembled in `../../01-evidence-matrix.md`, Track C)
 
-- Named deaths reported before May 21: Babagana Bukar Mohammed (7, Nigeria, clinic shuttered by
-  stop-work order); Suza Kenyaba (5, DRC); and others raised at the hearing — Rep. Brad Sherman
-  cited **Pe Kha Lau** (Myanmar, denied oxygen) and **Evan Anzoo** (5, South Sudan, denied HIV
-  medication).
+- Deaths reported before May 21 and raised at the hearing by Rep. Brad Sherman: **Pe Kha Lau** (Reuters, February 7) and
+  **Evan Anzoo** (*New York Times*, March). Babagana Bukar Mohammed and Suza Kenyaba had also died by then, but their deaths
+  were first reported afterward.
 - The Tamlyn cable (Apr 21, 2025) — inside Rubio's own department, 30 days earlier.
 - The ProPublica internal USAID memos — warnings to the appointee tier.
-- Peer-reviewed modeling published Feb 27, 2025, during the dismantlement.
+- A modeling preprint, first posted March 3, 2025 (not February 27, and not then peer-reviewed).
 
 ##### Independent adjudication found this pass (new corroboration)
 
@@ -1335,9 +1010,7 @@ egress policy (403).
 
 ##### What it establishes
 
-- **Dismissal (Art. II(2)(d) / Art. IV(3)):** a bare-verdict denial ("no one has died")
-  deployed against a closed, multi-source documentary record — the systematic rendering of
-  testimony as non-existent. The denial is **Rubio's** act, not Musk's (see respondent scope in
+- A categorical denial, made after written warnings. It is not a bare verdict throughout: Rubio argued with the estimate the day before. The denial is **Rubio's** act, not Musk's (see respondent scope in
   `../../README.md`); included because Art. IV(3) treats it as a further act of the same
   veriticide.
 
@@ -1345,6 +1018,10 @@ egress policy (403).
 
 Falls if a contemporaneous Rubio correction/acknowledgment is produced (none on record;
 see `meeks-demands`), or if the named deaths are systematically shown causally unrelated.
+
+##### Correction, 2026-12-31
+
+This item rested on search results. The printed hearing records are now held in `../../../rubio-usaid-denial/evidence/hearing-record-2025/` and govern every quotation.
 
 #### [evidence/rubio-waivers-nonfunctional/transcript.md]
 
@@ -1366,7 +1043,9 @@ operated the mechanism that prevented the exempted funds from flowing.** That co
 rebuttal from "the waivers didn't work" into "the named respondent's own people made them not
 work."
 
-##### The decisive fact (search-surfaced; confirm at original-form capture)
+##### The payment account (search-surfaced; confirm at original-form capture)
+
+**Source, added 2026-12-31:** Matt Bai, *The Washington Post*, 24 February 2025. It is an opinion column containing reporting. *The Dispatch* repeats it. The payment records themselves are not held.
 
 > USAID managers repeatedly prepared PEPFAR payments "**and got the agency's interim leaders to
 > sign off on them with support from the White House**," but each time "**two DOGE employees who
@@ -1415,6 +1094,10 @@ sustaining transfer is manually blocked.
 Falls if the record shows the waivered PEPFAR funds did in fact flow at scale and on time, or
 that the "DOGE vetoing payments" account is misattributed. The box-by-box veto detail is the
 highest-value original-form capture target in this artifact.
+
+##### Later support (2026-12-31)
+
+A first-hand account by the official who ran the waiver work is now held in `../enrich-statement/`. It says that DOGE turned off USAID's payment system and that no partner of the health bureau got its money. It does not describe the box-by-box vetoes, which still rest on the column.
 
 #### [evidence/schatz-record/transcript.md]
 
@@ -1605,7 +1288,7 @@ org egress policy (403).
 | Source | Projection / finding | URL |
 |---|---|---|
 | **UNAIDS Global AIDS Update 2025** | 4.2M additional AIDS deaths + 6.6M new HIV infections 2025–2029; 300,000 additional pediatric deaths by 2029; 20.6M on PEPFAR treatment at disruption | `https://www.unaids.org/en/impact-US-funding-cuts/About` |
-| **medRxiv preprint (Feb 27, 2025)** | International HIV funding-crisis modeling — **published during active dismantlement** (foreseeability anchor) | `https://www.medrxiv.org/content/10.1101/2025.02.27.25323033` |
+| **medRxiv preprint (first posted Mar 3, 2025)** | International HIV funding-crisis modeling in 26 countries, extrapolated in later versions to all low- and middle-income countries: 0.77–2.93 million additional HIV deaths, 2025–2030, if PEPFAR support ended | `https://www.medrxiv.org/content/10.1101/2025.02.27.25323033` |
 | **PMC12230335 (peer-reviewed)** | PEPFAR funding-freeze HIV deaths/infections — 7-country sub-Saharan modeling | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12230335/` |
 | **PMC12447089 (peer-reviewed)** | Reductions in US foreign assistance → HIV/TB/family-planning/maternal-child-health, multi-sector | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12447089/` |
 | **UCLA / Lancet (PMC12274115)** | 14M+ additional deaths by 2030 (all USAID programs); 4.5M children under 5; ~700,000 child deaths/yr | `https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12274115/` · `https://newsroom.ucla.edu/stories/USAID-cuts-global-impact-14-million-deaths` |
@@ -1618,7 +1301,7 @@ org egress policy (403).
 
 - **Scale (Art. IV(4) statistical erasure):** convergent independent estimates from UN bodies,
   peer-reviewed journals, and humanitarian agencies — a distributional reduction in viability.
-- **Foreseeability (Art. II(3)(c)):** the Feb 27 medRxiv study and others entered the public
+- **Foreseeability (Art. II(3)(c)):** the medRxiv preprint (March 3) and others entered the public
   domain *while the dismantlement was underway*, establishing the trajectory was legible at the
   decision point for continuation.
 
@@ -1629,6 +1312,10 @@ attestations in `../gawande-democracynow/` and `../named-deaths/`). Per the sour
 discipline, projections carry **foreseeability and distribution**, not body-count; do not let
 them borrow the realized-harm register's authority. Confirm each DOI/figure at original-form
 capture.
+
+##### Correction, 2026-12-31
+
+The number `2025.02.27` in the preprint's address is a submission number. medRxiv's own record gives the first posting as **3 March 2025** (`https://api.medrxiv.org/details/medrxiv/10.1101/2025.02.27.25323033`). It was not peer-reviewed at the time. The **4.2 million** figure is not from this study. It is UNAIDS's, for permanent discontinuation of PEPFAR. Some files in this repo joined the two. The outside reader quotes the first version as 0.40–1.71 million deaths across 26 countries; the figures in the table are from the latest version's abstract.
 
 #### [evidence/tamlyn-cable/transcript.md]
 
@@ -1678,8 +1365,8 @@ denied by org egress policy (403).
   resurgence, drug resistance, named casualty estimates) generated **inside the State
   Department's own diplomatic channel**, dated 30 days before Secretary Rubio's May 21
   congressional denial.
-- **Statistical erasure (Art. IV(4)):** the Lualaba differential is cognizable distributional
-  harm — a measured rise in deaths coincident with the withdrawal.
+- **The Lualaba figures are not in the cable.** They are preliminary data from Congolese health officials, given to the
+  *Post*, and cover January to June 2025. The cable is dated April 21 and warned of what was coming.
 
 ##### Falsification hooks (per `../../04-falsification-memo.md` §C)
 
@@ -1691,289 +1378,71 @@ the cable establishes the channel, not the individual eyeball.
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK: DOGE / USAID AND PEPFAR
 
-*The mandatory discipline: build the strongest good-faith defense a capable opponent would
-mount, in its own best voice, then state precisely why it fails — or, where it does not
-fully fail, concede the residue. An adversarial check that the case wins on every point is
-not an adversarial check; it is an assertion wearing the costume of one.*
+##### Defense 1: "Cutting waste is a legitimate goal, and foreign aid is a political choice."
 
-> This is the check the master ledger's DOGE entry performs at cluster scale, re-run at
-> case scale and extended to the two attacks the ledger did not fully answer: **causation**
-> and **the named-respondent problem**.
+**Both are true.** An official who said "we are ending this program and we accept the cost" would have made a protected argument. The case concerns something narrower: what was done to the payments and the reviews after written warnings, and what the public was told.
 
----
+##### Defense 2: "DOGE advised. Rubio decided. Rubio said so under questioning in the Senate."
 
-##### Defense 1 — "Government efficiency is a legitimate, bipartisan goal."
+**This is the strongest defense, and it is partly right.** The email of 11 February says that Rubio and Marocco had ordered the cancellations. If Rubio went line by line, then responsibility for the choices is Rubio's. DOGE would still have to answer for the payment system and for telling health staff not to look. If Rubio did not, the Senate was told something wrong. The logs decide it.
 
-**Steel-man.** Agencies accumulate redundancy; contractor fraud is real and large;
-reviewing foreign-aid spending is a defensible exercise of executive discretion. That some
-savings figures were inflated shows sloppiness, not a scheme to make harm undiscernable.
-The question is whether the *method* was poor, not whether the *goal* was illegitimate.
+##### Defense 3: "The main evidence is one aggrieved former official."
 
-**Why it fails.** The case does not contest the legitimacy of efficiency as a goal. It
-contests the **function of this instrument as deployed**, on four diagnostics that no
-good-faith efficiency project exhibits together:
-1. the stated metric moved the **wrong way** (spending up $248B; no structural break — Cato);
-2. claims were **fabricated and deleted** when caught, not corrected and acknowledged;
-3. the **evaluators were removed** — the very personnel whose job was to assess the claims;
-4. the programs cut at documented mortality scale (PEPFAR, RUTF food aid) are among the
-   **highest cost-effectiveness ratios in the federal budget** — the opposite of "waste."
-An efficiency project does not need to delete its own receipts, fire its own auditors, and
-defund its highest-ROI line items. The combination forecloses the innocent reading. **Residue
-conceded:** the *goal* of efficiency remains legitimate; the case targets the instrument and
-its function, not the abstract aim.
+**Fair.** Enrich was removed, and later wrote a book. Several things make the account checkable. It gives dates, names and quoted emails. It records the other side's explanations. Part of it is matched by separate reporting: the ProPublica memos, the payment vetoes, and accounts from aid groups that money did not arrive. Enrich is also ProPublica's source for some of those memos, so the two are not fully independent. The emails themselves are what is demanded.
 
-##### Defense 2 — "These are projections, not deaths. You cannot prosecute a model."
+##### Defense 4: "Waivers kept lifesaving aid going."
 
-**Steel-man.** The 4.2M / 14M figures are modeled futures with wide confidence intervals
-and contestable assumptions. A criminal case cannot rest on a forecast.
+**They were issued, and some PEPFAR work continued.** For the health bureau, Enrich says that no activity was approved after 14 February and that no partner was paid. How much treatment continued is an open question. The case does not claim that all of it stopped.
 
-**Why it fails.** The case keeps two registers strictly apart (see `02`, honesty notes):
-- **Foreseeability** rests on the projections — and Art. II(3)(c) charges *legibility of a
-  perceptible trajectory*, not certainty of outcome. For that purpose, peer-reviewed
-  modeling **published during the dismantlement** is exactly the right evidence: it proves
-  the direction was visible to anyone looking.
-- **Realized harm** rests not on models but on **named, reported deaths** (Babagana, Suza
-  Kenyaba, Peter Lokoyen, ≥54 children in Turkana) and on the former USAID global-health
-  head stating in November 2025 that "hundreds of thousands have **already** died."
-The defense conflates the two registers to discredit both. Separated, neither needs the
-other. **Residue conceded:** any *specific aggregate number* is contestable; the case
-therefore charges on **pattern and distribution (Art. IV(4))**, not on a single figure.
+##### Defense 5: "The savings site had a method, and errors were fixed."
 
-##### Defense 3 — Causation. "Even if people died, you cannot trace any death to Musk or DOGE rather than to the administration's orders, State's implementation, or pre-existing supply problems."
+**It states a method. v0.1 said it had none, and that was wrong.** Some errors were corrected, including one that began as a typo in the government's own data. The federal audit then found that most contract savings do not follow the stated method, and that no USAID contract on the site can be identified. An error that is fixed is ordinary. A figure that cannot be traced, defended by silence to the auditor, is a fair subject for a demand.
 
-*This is the attack the ledger flagged as the case's weakest joint (Lemkin's point 4). It
-gets the fullest answer.*
+##### Defense 6: "No death can be traced to DOGE."
 
-**Steel-man.** Aid supply chains are fragile and were already strained; the freeze was an
-executive action implemented through State; DOGE's role was advisory; many actors touched
-the outcome. But-for causation from one named respondent to one death cannot be shown.
+**None is claimed here.** Several people died after a named service stopped, and those services were stopped by a freeze that DOGE did not order. The estimates are models. They show what could be expected, and they do not count the dead. v0.1 answered this defense by saying that the arrangement was itself the knowledge. No fact could have disproved that, so it has been withdrawn.
 
-**Why it fails — and how the case is built to not need but-for causation:**
-- The Convention **anticipates exactly this defense**. Art. IV exists because the conduct is
-  designed to be undiscernable in any single instance; proof lies at the level of
-  **aggregate direction** and **statistical erasure**, not single-instance but-for chains.
-  The case charges the **pattern**, not the individual capillary.
-- **Counterfactual is available and clean.** ART interruption has a *known* physiological
-  consequence (viral rebound, resistance, death) on a *calculable timeline*; RUTF stockout
-  has a known consequence for an acutely malnourished child. The withdrawal is not one
-  contributing factor among many in a noisy system — it is the **removal of the sustaining
-  input** whose absence the modeling and the named deaths both track. The before/after is the
-  stop-work order and the stockout.
-- **The respondents' role is documented as direct**, not advisory-in-the-abstract: DOGE
-  personnel entered agencies, the USAID workforce was removed (5,600), the USIP president was
-  fired "at the direction of DOGE." Once `musk-woodchipper-posts` is captured, the deployer's
-  *own admission* of feeding USAID "into the wood chipper" closes the distance between
-  instrument and operator.
-- **Engineered diffusion of causation is itself the mental element.** Art. II(3)(d): where
-  the arrangement is built so that no single participant need know the whole, the arrangement
-  *is* the knowledge, imputed to those who designed and directed it. "No one can trace it to
-  me" is not a defense here; it is the signature the Convention was written to name.
+##### Symmetry
 
-**Residue conceded — and it is real.** Exclusive, individualized but-for attribution of any
-*single* death to Musk personally is **not** established and is **not claimed**. The case is a
-**function-and-distribution** case (Art. IV), not a single-victim homicide case. A prosecutor
-who needs one-defendant-one-corpse causation should not bring *this* packet; this packet
-proves foreseeable population-level reduction by a directed instrument. That is a different,
-and deliberately chosen, theory.
+- v0.1 said it did not rely on the absence of a good DOGE example, and elsewhere said the absence helped close the case. It no longer uses it.
+- The case asks DOGE to state how its figures were made. It must do the same: v0.1 joined a figure to the wrong study and gave a share of entries as a share of money.
+- Harms of the older aid system are not examined here. A fair account of USAID would include them. This case is about how the withdrawal was done.
 
-##### Defense 4 — The named-respondent problem. "It was Rubio who said 'no one died,' and the administration that froze the aid. Why Musk?"
+##### Where the case is weakest
 
-**Steel-man.** The denial (Track D) is Rubio's; the legal authority over foreign aid is the
-State Department's and the President's. Musk led an *advisory* body. The packet's strongest
-single quote ("no one has died") is not even his.
-
-**Why it fails.** The packet is honest that it is **multi-actor** and assigns each act to its
-actor: the **withdrawal/instrument** (Tracks A, B) is DOGE's and Musk's; the **denial** (Track
-D) is Rubio's; the **freeze orders** are the administration's authorization context. Art. III
-makes deployers, directors, and knowing providers each punishable, and Art. IV(3) treats the
-denial as a *further* act of the *same* veriticide regardless of which mouth speaks it. Musk is
-named as the **deployer/director of the instrument**, which is the act this packet proves. **Residue
-conceded — and acted on:** a Rubio-centered denial packet is a genuinely separable sibling
-case; this packet does not pretend Musk made Rubio's statement. The respondents are scoped in
-`README.md` precisely to avoid this conflation.
-
-##### Defense 5 — "This is a political dispute dressed as a crime — the framework criminalizes a policy choice."
-
-**Steel-man.** Foreign-aid levels are quintessentially political; calling a budget decision
-"veriticide" weaponizes criminal language against ordinary governance and chills future
-policy disagreement.
-
-**Why it fails.** The Reflexivity Clause and Art. V draw the exact line this defense walks up
-to: **honest disagreement, factual rebuttal, and policy argument are absolutely protected.**
-A policymaker who said "we are cutting PEPFAR; we judge the lives lost an acceptable cost" would
-be making a horrifying but *protected* argument — and would be **outside** this case, because
-that statement *preserves* discernment. What this case names is the opposite: the **denial that
-the cost exists** ("no one has died"), the **deletion of the receipts**, the **removal of the
-evaluators** — conduct whose function is to make the cost **unseeable** while it is paid. The
-offense is not the policy; it is the engineered defeat of recognition of the policy's
-foreseeable effect. **Residue conceded:** the line between hard-but-honest policy defense and
-discernment-defeating laundering must be guarded in every instance; misapplied, this framework
-*could* chill dissent — which is why the protected-activity wall is load-bearing and why this
-packet charges function, not opinion.
-
-##### Defense 6 — "Lifesaving waivers were issued. The administration explicitly exempted PEPFAR and humanitarian aid, so there was no withdrawal of life-sustaining support."
-
-*The strongest evidentiary defense, surfaced during the 2026-06-24 capture pass. It must be met
-head-on.*
-
-**Steel-man.** Secretary Rubio issued a humanitarian waiver on **January 28, 2025** (lifesaving
-care generally) and a further waiver on **February 1, 2025** specifically exempting many PEPFAR
-activities. The administration can point to these as proof that life-sustaining programs were
-*protected*, not withdrawn — which would defeat the Art. II(2)(a) "denial/withdrawal of
-conditions" act at its root.
-
-**Why it fails — and the decisive fact.** Reporting establishes that **two DOGE employees
-embedded at the State Department personally vetoed the PEPFAR payments, "manually check[ing]
-boxes in the payment system one at a time,"** *even after* USAID managers had prepared the
-payments and the interim leadership and White House had signed off. The named respondent's own
-personnel operated the mechanism that defeated the exemption. A waiver overridden box-by-box by
-DOGE is not a defense; it is the **reframing-as-care act** (Art. II(2)(c)) in operation — the
-exemption announced while the sustaining transfer is manually blocked. (Artifact:
-`evidence/rubio-waivers-nonfunctional/`.) Beyond that decisive fact, the record shows the
-waivers did not restore the conditions on the ground:
-- The waivers were **partial and selective** ("many but not all activities of PEPFAR" —
-  `evidence/hfac-letter-jan24/` context), leaving real programs stopped.
-- Multiple sources establish that **the waivers did not function**: organizations administering
-  the anti-HIV/AIDS program "**continued to struggle to access money to operate**" (The
-  Dispatch, "PEPFAR Funding Problems Persist Despite Rubio's Waivers"). A waiver that does not
-  release funds or restart stop-worked supply chains is a paper exemption, not a restored
-  condition.
-- The **named deaths and the Tamlyn cable post-date the waivers**: Suza Kenyaba (Feb 19),
-  the Lualaba death differential (Jan–Jun), the April 21 "still stranded" $50M in commodities —
-  all occurred *after* the Jan 28 / Feb 1 waivers supposedly protected lifesaving care. The
-  artifact of a waiver coexisting with stranded medicine and dead children is the
-  **reframing-as-care act itself** (Art. II(2)(c)): the exemption is invoked to render the
-  ongoing withdrawal undiscernable as withdrawal.
-- A waiver, prominently announced and materially inoperative, is a textbook **Move 6 / benefit
-  reframe with asymmetry tell**: the announcement accrues to the actor's defense; the
-  non-functioning accrues to the population's grave.
-
-**Residue conceded — and it sharpens the case.** The existence of the waivers means the Art.
-II(2)(a) "withdrawal" must be proven as **functional** withdrawal (medicine stranded, clinics
-stop-worked, funds inaccessible) rather than as a clean de jure termination — the on-paper
-program often still "existed." This is *more* work, not less, and it is exactly the
-administrative/laundered form Art. IV(4) (statistical erasure) and the Convention's Article IV
-Commentary are built to reach: "populations that do not die but do not continue," here,
-populations told they were exempted while the supply that sustained them did not arrive.
-
----
-
-##### Net assessment
-
-The case is **strong on instrument, pattern, foreseeability, and authorization**, and
-**deliberately limited on individualized causation and on intent**. Its honest weak joints are
-(a) custody — most primary artifacts are not yet preserved (`05`), and (b) single-respondent
-attribution — answered by charging on aggregate function rather than but-for chains. None of
-the six defenses defeats the **function** theory; the strongest (causation, named-respondent,
-and the waivers) narrow it rather than break it, and the narrowing is recorded in the charge theory rather than
-papered over. That is the state a pilot dossier should be in: a knife with its edges named.
+1. What Musk was told, and what Musk ordered.
+2. The payment vetoes rest on one column that quotes no document.
+3. No evidence is held that the savings claims changed what anyone did.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO: DOGE / USAID AND PEPFAR
 
-*The instrument of intellectual honesty: the conditions under which this case would be
-**wrong**, stated affirmatively and in advance, so that the record cannot be accused of
-being unfalsifiable — the very property (Move 4, "unfalsifiable overlay") the framework
-exists to name. A case that cannot say what would refute it is not a case; it is a creed.*
+**One of v0.1's conditions was met.** It said that the claim about the savings site would fail if a published method surfaced. One had been on the site, and that claim was withdrawn. The later audit is why the savings figures remain in the case.
 
-> Stating these conditions is not hedging. It is the difference between a record built to
-> survive cross-examination and one built to feel true. If any condition below is met, the
-> corresponding beam of the case is weakened or falls — and the packet must be revised, not
-> defended.
+##### What would end the charge
 
----
+1. **The payment logs** show that approved lifesaving payments went through in February and March 2025, or were held for a reason that had nothing to do with DOGE.
+2. **The email of 11 February** is not authentic, or its context shows that lifesaving awards were being checked some other way.
+3. **Records show that the funding Musk described on 11 February had been turned on** for USAID's work.
 
-##### A. What would falsify the **instrument** claim (Track A / Art. II(3)(a))
+##### What would narrow it
 
-The case would fail on the instrument element if:
+- Proof that USAID's own staff caused the delay, as Marocco said.
+- Proof that the payment system was turned off on Rubio's or the President's order. The respondent for act 1 would change.
+- Records showing that Musk was given wrong information before speaking.
 
-1. **A methodology surfaced.** doge.gov/savings turns out to have had a published,
-   auditable methodology and provenance for its savings claims, contemporaneous with the
-   claims — making the "unauditable by design" finding false.
-2. **The fabrications were corrected, not deleted.** The five deleted contracts, the
-   $650M-listed-thrice entry, and the $232M→$560K and $8B→$8M errors were *publicly
-   acknowledged and corrected with a logged error history*, rather than removed. (Correction
-   is a CONTROL move; deletion is the laundering move. If the record shows correction, the
-   Move-2/Move-4 finding weakens.)
-3. **The metric actually moved.** An independent budget analysis as authoritative as Cato's
-   shows a real, DOGE-attributable reduction in federal spending in 2025. (This would not
-   excuse the mortality, but it would defeat the "stated goal not achieved on its own metric"
-   diagnostic that currently helps close the gap formula.)
+##### What would strengthen it
 
-##### B. What would falsify the **reduction / harm** claim (Art. IV(4))
+- A message showing that Musk or DOGE's leaders saw Enrich's warnings, or a summary of them.
+- The payment entries behind the reported vetoes, with names and times.
+- Clinic records that tie a missed payment to a missed treatment.
 
-1. **PEPFAR continuity.** Evidence that PEPFAR ART supply was in fact maintained through
-   waivers/bridge funding such that treatment interruption did *not* occur at scale, and that
-   the named deaths were misattributed (e.g., the clinics closed for unrelated reasons).
-2. **The named deaths unravel.** The reporting on Babagana, Suza Kenyaba, Peter Lokoyen, or
-   the Turkana children is retracted or shown to be causally unrelated to the funding
-   suspension. (One retraction does not collapse the pattern; a *systematic* unravelling
-   would.)
-3. **The modeling is repudiated.** UNAIDS, the Lancet/UCLA analysis, and CGD substantially
-   revise their projections downward by orders of magnitude on methodological grounds, and the
-   realized-mortality statements (Gawande) are withdrawn.
+##### Conditions on this packet
 
-##### C. What would falsify the **foreseeability** claim (Art. II(3)(c) / Track C)
-
-1. **Timeline collapse.** The peer-reviewed modeling, the Tamlyn cable, the ProPublica
-   internal memos, or the February congressional letter are shown to **post-date** the
-   relevant decisions, rather than being contemporaneous with the active dismantlement. The
-   foreseeability case depends on the *dates*; if the warnings came after the irreversible
-   decisions, legibility-at-deployment fails.
-2. **The warnings did not reach the chain.** The Tamlyn cable and ProPublica memos are shown
-   never to have entered the relevant decision-making channel at all — making the
-   "inside-their-own-chain" finding false. (Note: the case already concedes it cannot show
-   *personal reading*; this condition is the stronger claim that the channel itself is
-   fictitious.)
-
-##### D. What would falsify the **authorization** claim (Track B)
-
-1. **No directive role.** Documentary evidence that Musk and DOGE had *no* operational
-   direction over the USAID dismantlement — that DOGE was advisory in fact as well as in
-   formal description, and the withdrawal decisions were made and executed entirely elsewhere.
-2. **The capture comes back empty.** The `musk-woodchipper-posts` and the "fired at the
-   direction of DOGE" items, when preserved, turn out to be misattributed, fabricated, or
-   materially out of context. (This is why these are the **priority captures** — the
-   authorization track currently leans on them.)
-
-##### E. The CONTROL/NULL condition (what a counter-entry would require)
-
-The master ledger records **no CONTROL or NULL entry on record** for DOGE. The case states
-this as a fact and specifies what would create one — i.e., what a genuine piece of
-exculpatory evidence would look like:
-
-> A documented instance of DOGE identifying a **specific** instance of fraud or waste, with
-> **verifiable methodology**, where the savings figure was **independently confirmed**, the
-> program was **objectively redundant**, and **no accountability mechanism was removed** in the
-> process — *and*, for this case specifically, where the program cut was **not** one whose
-> withdrawal produces foreseeable mortality in a population without exit.
-
-If such an instance is produced, it does not by itself falsify the case (one good cut does not
-launder the PEPFAR withdrawal), but it would establish that DOGE is **capable** of the
-non-laundering form, which would require the case to argue selection rather than essence — a
-materially harder argument. The honest statement is: **the absence of any such instance to date
-is part of what closes the gap formula; the appearance of one would reopen it.**
-
-##### F. The reflexivity condition (the case turning in the hand)
-
-Per Art. V(3) and the Reflexivity Clause: if this packet itself were found to **corrupt
-discernment** — to suppress exculpatory evidence, to misrepresent a source, to brand a good-faith
-DOGE defender's rebuttal as itself a laundering move in order to avoid engaging it — then the
-packet would fall **within its own terms**, and the relevant finding must be struck. The
-protected-activity wall runs in both directions: it protects DOGE's defenders' honest rebuttals
-absolutely, and it binds this packet to engage them rather than disqualify them.
-
----
-
-##### Standing instruction
-
-This memo is to be **re-run against every future revision** of the packet. Any new item added
-to the evidence matrix must be accompanied by the question: *what would falsify this?* An item
-that cannot be falsified does not belong in a cold record — it belongs in the cathedral, where
-the hot register lives. The knife stays cold by staying falsifiable.
+It must not treat a model as a count, a post as an order, or silence as an admission. If evidence in DOGE's or Musk's favor is found, it goes in the matrix the same day.
 
 **END OF CASE 1**
 
@@ -1981,404 +1450,266 @@ the hot register lives. The knife stays cold by staying falsifiable.
 
 # CASE 2: rubio-usaid-denial
 
-**Custody states:** HASHED-PENDING-BACKUP 2
+**Custody states:** HASHED-PENDING-BACKUP 3
 
 ## Case 2, Part 1: the case
 
 #### [README.md]
 
-#### CASE FILE — RUBIO / USAID DENIAL
+#### CASE FILE: MARCO RUBIO / "NO ONE HAS DIED", 2025
 
-*A cold extract from the Veriticide Master Ledger (Cluster 4, Rubio Supplementary Entry). The
-sibling knife to `cases/doge-usaid-pepfar/`.*
+*A cold extract from the Veriticide Master Ledger (Cluster 4, Rubio supplementary entry). Rebuilt on 31 December 2026 after an outside reader found that v0.1 did not hold as written.*
 
-> The DOGE case charges the **withdrawal and its laundering instrument** (Tier 3 — subgraph
-> erasure). This case charges the **attack on the discernment commons itself** (Tier 4 —
-> veriticide proper): the official denial that rendered the deaths inadmissible *as* deaths
-> while intervention remained possible.
+##### What happened
 
----
+- **3 February 2025.** Rubio, the Secretary of State, also became acting head of USAID, and held both posts until August.
+- **7 February and March 2025.** Reuters reported the death of Pe Kha Lau, 71, after a U.S.-funded hospital closed. *The New York Times* reported the death of Evan Anzoo, 5, after HIV medicine stopped.
+- **21 April 2025.** The U.S. ambassador in the Democratic Republic of Congo warned the State Department that ending HIV programs abruptly would bring the disease back, and that supplies were stranded.
+- **20 May 2025, the Senate.** Of the cuts to USAID, Rubio said: "the DOGE team didn't do anything. I did it." Told of an estimate that hundreds of thousands of children had died, Rubio called it false, said it assumed a near-total freeze, and answered: "85 percent of PEPFAR recipients are receiving their care right now." PEPFAR is the U.S. program that pays for HIV treatment abroad.
+- **21 May 2025, the House.** "No one has died because of USAID." Later that day a member asked whether the department had made any assessment of how many people had died. Rubio called the question unfair and spoke about other countries' aid. No assessment was mentioned.
+- **Afterward, in writing.** Asked how the 85% was reached, Rubio answered that it was the share who "**could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24".
+- **15 July 2025.** Asked whether the department stood by the statement that no one had died, the deputy secretary said yes.
+- **October 2025.** Representative Meeks wrote that the department's July reply had "ignored the central questions".
 
-##### Why a separate packet
+##### The charge
 
-The DOGE/USAID–PEPFAR packet scoped its named respondents to **Musk / DOGE** and flagged that
-"a Rubio-centered denial packet is a separable sibling case." This is that packet. Splitting
-them is deliberate and makes each a cleaner knife:
+**Rubio told Congress that 85% of patients were getting their HIV care. The written answer that followed says 85% could have been, if every program still open had been running at full capacity on 24 March. In the same two days Rubio told Congress that no one had died. Asked whether anyone had checked, Rubio did not say so. What those two statements rested on is owed.**
 
-| | DOGE packet | **This packet** |
-|---|---|---|
-| Named respondent | Musk / DOGE | **Marco Rubio** |
-| Tier | 3 — subgraph erasure | **4 — veriticide proper** |
-| Core act | II(2)(a)+(c): withdraw life-sustaining support, frame as efficiency/care | **II(2)(d): render the testimony of death inadmissible / "a lie"** |
-| Instrument | DOGE savings apparatus + "waste/fraud" frame | **The authoritative State Dept denial apparatus** |
-| Protected interest | Continued viability of the population (Art. II(1) first limb) | **The shared capacity to discern the reduction (Art. II(1) second limb)** |
-| Causation posture | foreseeable population reduction by a directed instrument | **defeat of recognition — sidesteps but-for-causation-of-death entirely** |
+**Tier 4 (Veriticide), correction-environment form:** an assurance stood where a count should have been, while people could still have been reached.
 
-Together the two packets are the full veriticide: DOGE does the reduction and its laundering;
-Rubio defeats society's capacity to recognize it. Apart, each survives on its own narrower spine.
-
-##### The single fact that makes this case sharper than the DOGE case
-
-**Rubio was Acting Administrator of USAID** (Feb 3 – Aug 2025) *at the same time* he told
-Congress "no one has died." The denier ran the agency. The Tamlyn cable was from **his
-ambassador**; the ProPublica internal memos were from **his agency's leadership**. The mental
-element (Art. II(3)(d)) is therefore the **strongest** element of this case — the inverse of the
-DOGE case, where causation was the hardest joint.
-
-##### The six cold extracts
-
-| # | Extract | File |
-|---|---|---|
-| 00 | One-page charge theory | `00-charge-theory.md` |
-| 01 | Evidence matrix | `01-evidence-matrix.md` |
-| 02 | Graded source bundle | `02-source-bundle.md` |
-| 03 | Adversarial check | `03-adversarial-check.md` |
-| 04 | Falsification memo | `04-falsification-memo.md` |
-| 05 | Custody manifest | `05-custody-manifest.md` |
-| 06 | Denial-vs-record timeline | `06-timeline.md` |
-| — | Evidence store + canonical index | `evidence/` · `evidence/custody-index.md` |
-
-##### Charging register (Convention v0.2.1)
-
-This packet charges the **base offence — instrumental veriticide** (elements (a) instrument,
-(c) legibility, (d) mental element). Conscription (Art. II(3)(b)) is **N/A** — this is an
-administrative/institutional instrument, not an AI model. The base/aggravated split (Convention
-v0.2.1) is what makes a pure-denial, non-AI case chargeable as veriticide.
-
-##### Shared evidence
-
-Many items are **shared with the DOGE packet** and are not duplicated here; this packet
-references them at `../doge-usaid-pepfar/evidence/<id>/` (the rubio testimony, the Meeks demands,
-the Tamlyn cable, the ProPublica memos, the named deaths, the congressional letters, Schatz,
-Gawande, the waiver-nonfunction record). This packet's own `evidence/` holds the **two new
-Rubio-specific items**: `rubio-acting-administrator` and `wapo-factchecker-four-pinocchios`.
-Custody for all items is governed by the canonical indexes (`evidence/custody-index.md` here;
-`../doge-usaid-pepfar/evidence/custody-index.md` for shared items).
-
-##### What this packet is, and is not
-
-Per the Standing Protocol §7 it asserts **step one** (a basis to demand preservation, disclosure,
-inquiry, correction-to-Congress, and reporting) and **not step two** (a finding of guilt, which
-is for a tribunal with full procedural rights for the accused). It does not convict; it makes a
-pattern visible, sourced, and preserved.
+Not charged: that Rubio caused any death, that Rubio knew the statements were false, or that disputing a death estimate is wrong. Rubio's argument about the Boston University model is protected, and part of it was right.
 
 #### [00-charge-theory.md]
 
-#### 00 — CHARGE THEORY
+#### CHARGE THEORY: RUBIO / "NO ONE HAS DIED"
 
-*One page. The discernment-defeat case, in a breath, then the elements walk.*
+##### The charge
 
----
+**A program can be open on paper while its patients go without.** Rubio told three hearings that 85% of PEPFAR's patients were receiving care. The written answer describes what open programs could have delivered at full capacity eight weeks before. Those are different things, and the gap between them is where a patient would be missed. In the same two days Rubio told Congress that no one had died, and named no assessment when asked for one.
 
-##### The charge, in one sentence
+##### The two statements
 
-**As Secretary of State and Acting Administrator of USAID, Marco Rubio deployed the
-authoritative denial of the State Department — "no one has died because of USAID cuts," escalating
-to branding the truthful testimony itself "a lie" — to render inadmissible, against a closed
-documentary record generated inside his own agency, the death at scale of a population the United
-States had been sustaining, thereby defeating the shared capacity to recognize that reduction as
-harm while intervention remained possible.**
-
-This is **instrumental veriticide** in its purest form: the Article II(2)(d) act — the rendering
-of testimony inadmissible, pathological, or a lie — performed by the actor with the greatest
-power over the evidentiary field.
-
-##### The spine (order of proof)
-
-> Prove the closed record · prove the denial · prove the instrument · prove the escalation ·
-> prove the role · prove the knowledge · prove the non-response · preserve the chain.
-
-##### Why this case sidesteps the DOGE case's hardest joint
-
-The DOGE packet's weak joint was **causation** — tracing a death to a specific actor. This case
-**does not charge Rubio with causing the deaths.** It charges him with the **Tier 4 harm**: the
-corruption of the discernment commons (Art. II(1), second limb), which Art. IV(4) makes
-cognizable *in itself* — "a reduction … established at the level of distribution … is a
-cognizable harm notwithstanding the absence of an identifiable lethal instance." The deaths are
-the **predicate**, established by the mortality record and the DOGE packet; Rubio's act is the
-**defeat of their recognition.** But-for-causation-of-death is therefore not an element here.
-
-##### The protected interest (Art. II(1), second limb)
-
-The **discernment commons** — society's shared capacity to recognize, contemporaneously, that a
-population's viability is being reduced while intervention is still possible. The affected
-population (PEPFAR-sustained, pediatric-weighted, without exit) is incorporated by reference from
-the mortality record; what *this* case vindicates is the public's defeated capacity to *see* that
-reduction, which the denial attacked.
-
-##### The act (Art. II(2)(d)) — an escalation ladder
-
-| # | The act | Source |
+| | Said to Congress, 20–21 May 2025 | Written afterward |
 |---|---|---|
-| 1 | "No one has died because of USAID cuts" (bare verdict) | `rubio-hfac-testimony` (shared) |
-| 2 | "No children are dying on my watch" | `rubio-hfac-testimony` (shared) |
-| 3 | Of the BU modeling: "false, that's fake" | `rubio-hfac-testimony` (shared) |
-| 4 | **Branding the truthful testimony itself "a lie"** — the inversion (witnesses recoded as liars) | `wapo-factchecker-four-pinocchios` |
-| 5 | Non-response to two formal congressional demands (Jun, Oct) — terminal node | `meeks-demands` (shared) |
+| **Care** | "are receiving their care right now" (Senate); "currently still receiving their assistance" (House Foreign Affairs); "now receiving PEPFAR services" (House Appropriations) | "an estimated 85 percent of beneficiaries who **could be** receiving" treatment, "based on the full operational capacity of all active awards as of March 24" |
+| **Deaths** | "No one has died because of USAID." "No children are dying on my watch." | No assessment identified, then or since. Asked on 15 July, the deputy secretary said "I would stand by Secretary Rubio's statement" |
 
-Step 4 is the apex: it is no longer denial but **inversion**, the Tier 4 signature.
+Rubio was also asked in writing for the correct share of patients actually getting the medicine. The answer gave the capacity figure again. Asked for the program's second-quarter data, Rubio said it would be shared "once it is received by headquarters and is finalized". **So when that answer was written, the department did not yet have the finished numbers that would show delivery.**
 
-##### The instrument (Art. II(3)(a)) — *the contested beam, marked honestly*
+##### Why it matters who decided
 
-The instrument is **the authoritative denial apparatus of the State Department**: the office of
-the Secretary, its presumptive credibility (a Cabinet officer is presumed to speak from briefed
-knowledge), the sworn congressional platform, and the institutional/media reach that carries
-"no one has died" at a **scale and speed no private speaker commands** and that is **locally
-defensible** to a reasonable listener. This is the case's *contested* element — an adversary will
-say one official's testimony is not a "fluent justificatory instrument." The rebuttal: the
-instrument is the **office and its megaphone**, not Rubio's voice alone (see
-`03-adversarial-check.md`, Defense 2). Marked contested, not firm.
+Rubio told the Senate: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions. I went through contracts, literally spreadsheets line by line." A person who says they chose each program to end is the right person to ask what became of the patients. This also bears on `cases/doge-usaid-pepfar/` and `cases/doge-unconfirmed-authority/`: USAID's head of global health described DOGE staff doing the work Rubio says they did not do.
 
-##### The elements (Art. II(3), base offence under v0.2.1)
+##### How intent is read here
 
-| Element | Status |
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** It follows ordinary court practice. The Supreme Court has said that circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and that either kind can mislead. Each thing a person might have intended is taken separately:
+
+| Did Rubio… | What the conduct supports |
 |---|---|
-| (a) **Instrument** | **Met but contested** — the State Dept denial apparatus (see above). |
-| (b) **Conscription** | **N/A** — base offence; administrative instrument, not AI. |
-| (c) **Legibility** | **Met (strong)** — the closed record: named deaths (Feb 2025+), the Tamlyn cable, the ProPublica internal memos, the Feb 27 modeling, two congressional letters — all before/around the denial. |
-| (d) **Mental element** | **Met — the strongest element.** Rubio was **Acting Administrator of USAID**; the warnings were his own agency's. Engineered ignorance = constructive knowledge (II(3)(d)). |
+| intend to end USAID's programs? | **Very strong.** "I did it." |
+| know that people relying on them could die? | **Strong.** Two letters to Rubio said so, on 24 January and 10 February. Memos inside USAID and an ambassador's cable said the same |
+| know that "receiving" and "could be receiving" were different? | **Substantial.** The written answer draws the line exactly, and the oral claim was made at least six times in two days, across three hearings |
+| avoid finding out what had happened to the patients? | **A credible question.** In law it takes a belief that the thing is probably true and deliberate steps to avoid learning it (*Global-Tech v. SEB*, 2011). The warnings go to the first. The answer to Representative Meng goes to the second. The briefing papers would settle it |
+| mean to keep the public from seeing the deaths? | **Credible, from circumstance.** The assurance was repeated, put in writing in softer words, and then endorsed unchanged two months later |
+| mean for anyone to die? | **Not shown, and not charged** |
 
-##### Tier placement
+**The strongest innocent reading:** Rubio was given one briefing line, "85 percent", repeated it loosely, and believed it. The written answer corrected it. That reading would be complete if the department had also corrected the statement about deaths. It stood by it.
 
-- **Tier 4 — Veriticide proper.** The attack on the discernment commons: producing an
-  authoritative verdict faster than recognition can form, and rendering the testimony that names
-  the conduct inadmissible / a lie. The DOGE packet's Tier 3 reduction is the predicate, left in
-  its own knife and in the cathedral.
+##### What the tests removed
 
-##### Named respondent
+| v0.1 claim | Result | Why |
+|---|---|---|
+| The denial escalated over a week to "a lie" | **REMOVED** | "That is a lie" came seconds after "No one has died", on 21 May. 28 May is the date of the fact-check |
+| Rubio gave a "bare verdict" and never engaged | **REMOVED** | On 20 May Rubio gave a reason: the study assumed programs were cancelled for good. NPR reports the model did start from the assumption that all were cut |
+| Witnesses were called liars | **REMOVED** | The transcript shows Rubio rejecting a claim about cause, across an interruption. It does not name a witness |
+| The June letter went unanswered | **REMOVED** | The department replied on 9 July. Meeks says the reply missed the questions |
+| The cable reported a measured rise in deaths | **REMOVED** | A cable of April cannot report January to June. The figures (219 against 164) are preliminary Congolese data, given to *The Washington Post* |
 
-**Marco Rubio** — Secretary of State; **Acting Administrator of USAID, Feb 3 – Aug 2025**. Tight
-single-respondent attribution: he personally made every statement charged. (Contrast the DOGE
-packet's multi-actor structure — this case does not have a named-respondent problem.)
+##### Elements (Art. II(3))
 
-##### What this charge theory does NOT establish
+| Element | Shown? | Basis |
+|---|---|---|
+| (a) Instrument | Contested | An official figure, given to Congress by the office that holds the data |
+| (b) Conscription | No | — |
+| (c) Legibility | Yes | Two named deaths, two letters, the memos and the cable all came first |
+| (d) Mental element | See the table above | As cited |
 
-- That Rubio **caused** any death (not charged — the harm is discernment-defeat, not homicide).
-- **Specific intent** to deceive (not required; the mental element is knowledge / engineered
-  ignorance, Art. II(3)(d)).
-- That a court will accept the **instrument** characterization — flagged as the contested beam.
-- That honest political disagreement is criminal — it is **not**, and the protected-activity wall
-  (Reflexivity Clause / Art. V) is what keeps this case from becoming the thing it opposes.
+**Protected interest:** the public's ability to learn, in time, whether patients are being reached. **Respondent:** Marco Rubio, as Secretary of State and acting head of USAID.
 
-##### Forum-Now (per Protocol §7-bis) — ACTIVE-soft / DORMANT-hard
+##### Forum now
 
-*The venues where this record is actionable. Soft vehicles are live; hard vehicles are held OFF
-until their stated preconditions are met, at which point flipping is a dated, provenance-logged act.*
-
-**ACTIVE — soft vehicles (step one; live now).** A basis to demand, not a verdict:
-- **Preservation demand** to State/USAID for the internal mortality and program-impact records — the
-  closed documentary record generated *inside Rubio's own agency* that the denial contradicts.
-- **FOIA** to the State Department for the factual basis of the "no one has died" statement and the
-  underlying USAID impact data.
-- **Congressional oversight** — a request to **correct the record** / questions-for-the-record through
-  HFAC (the very forum of the charged testimony), building on the Meeks/Schatz record.
-- **State OIG / GAO** (the *State* IG and GAO remain, whatever happened to USAID's).
-- **Fact-check + journalism-with-custody** — the WaPo four-Pinocchios finding and the state.gov P1 capture.
-
-**DORMANT — hard vehicles (step two; OFF by default).** Recorded for foresight; **no assertion** until flipped:
-- **False-official-statement / congressional-testimony referral.** *Preconditions to flip:* a demonstrable
-  **knowing** falsity (the mental element this packet keeps OPEN) and a committee willing to act. *Register
-  shift:* from "demand correction" to "assert a knowing false official statement."
-- **This case is deliberately soft-heavy.** Its harm is discernment-defeat, not homicide, and the charged
-  statements sit near protected political speech — so the protected-activity wall (Reflexivity Clause /
-  Art. V) gates every hard vehicle: the target is the *official denial against a closed internal record*,
-  never political disagreement. No tribunal vehicle is asserted.
-
----
-
-*Cross-reference: `ledger/ledger.md` Cluster 4 → "Supplementary Entry — Rubio Congressional
-Testimony, May 21, 2025." This page is the cold extract; the ledger is the source of record.*
+- **ACTIVE:** Congress. The new House sits from 3 January 2027, and both May committees have the transcripts.
+- **ACTIVE:** the State Department's inspector general and the Government Accountability Office.
+- **NOT ASSERTED:** a false-statement referral. That needs proof that Rubio knew, and this packet does not have it.
 
 #### [01-evidence-matrix.md]
 
-#### 01 — EVIDENCE MATRIX
+#### EVIDENCE MATRIX: RUBIO / "NO ONE HAS DIED"
 
-*The Article II(2)(d) discernment-defeat case, organized by what each element requires. Shared
-items live in the DOGE packet at `../doge-usaid-pepfar/evidence/<id>/`; new items are in this
-packet's `evidence/`.*
+Grades are defined in `02-source-bundle.md`. "Hearing record" is `evidence/hearing-record-2025/`. Items marked † are in the USAID packet's store, `../doge-usaid-pepfar/evidence/`.
 
-> ⚠️ **Custody** is authoritative in the canonical indexes — `evidence/custody-index.md` (this
-> packet's two new items) and `../doge-usaid-pepfar/evidence/custody-index.md` (shared items).
-> As of 2026-06-24 every item is `LOCATOR-VERIFIED`; none is `VERIFIED`. The index governs.
-
----
-
-##### A — The closed documentary record (legibility, Art. II(3)(c))
-
-*What was knowable, on the record, before/around the denial — the record the denial was made against.*
-
-| Proposition | Item | Grade | Where |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| Named children were already dead, publicly reported, before May 21 | `named-deaths` (Babagana Feb 2; Suza Feb 19; Evan Anzoo; Pe Kha Lau) | S1/T1 | shared |
-| Rubio's own ambassador warned of HIV resurgence from "abrupt elimination" | `tamlyn-cable` (Apr 21) | S1 + embedded P1 | shared |
-| Rubio's own agency's leadership warned of "hundreds of thousands of deaths" | `propublica-internal-memos` | S1 + embedded P1 | shared |
-| Mortality modeling was in the public domain during the dismantlement | `secondary-mortality-modeling` (medRxiv Feb 27, etc.) | S2 | shared |
-| Congress formally notified him twice (Jan 24; Feb 10) | `hfac-letter-jan24` | P1 | shared |
+| 1 | Rubio became acting head of USAID on 3 February 2025 | State Department notice | P1 |
+| 2 | Rubio told the Senate "the DOGE team didn't do anything. I did it", after going through contracts "line by line" | Hearing record, 20 May 2025, p. 19 | P1 |
+| 3 | Rubio said 85% of PEPFAR recipients "are receiving their care right now" | Same, p. 20 | P1 |
+| 4 | Rubio said much the same in both House hearings the next day | Hearing record, pp. 35, 65 and 66; pp. 172 and 176 | P1 |
+| 5 | In writing, the 85% was those who "could be receiving" treatment at "full operational capacity of all active awards as of March 24" | Hearing record, 21 May 2025, p. 141 | P1 |
+| 6 | Asked for the share actually receiving the medicine, the answer repeated the capacity figure | Same, p. 144 | P1 |
+| 7 | The second-quarter data had not been "received by headquarters" and finalized when that was written | Same, p. 143 | P1 |
+| 8 | "No one has died because of USAID." "No children are dying on my watch." | Same, pp. 20, 69 | P1 |
+| 9 | Asked whether the department had assessed how many had died, Rubio did not mention any assessment | Hearing record, House Appropriations, pp. 183–184 | P1 |
+| 10 | On 15 July 2025 the deputy secretary stood by the statement on deaths | Hearing record, p. 16 | P1 |
+| 11 | The department replied to Meeks on 9 July 2025. Meeks says it ignored the central questions | Letter of October 2025 | P1 for the letter; the reply is not held |
+| 12 | Two deaths raised with Rubio on 21 May had already been reported: Pe Kha Lau (Reuters, 7 February) and Evan Anzoo (*New York Times*, March) | *Washington Post* fact-check, as reprinted | S1 |
+| 13 | Rubio was warned in writing of deaths on 24 January and 10 February 2025 | `hfac-letter-jan24` † | P1 |
+| 14 | USAID's senior health staff warned appointees of mass deaths | `propublica-internal-memos` †; `enrich-statement` † | S1; P2 |
+| 15 | An ambassador's cable of 21 April warned of an HIV resurgence and stranded supplies | `tamlyn-cable` † | S1, quoting the cable |
+| 16 | The official running the waiver work says that no lifesaving health activity was approved after 14 February 2025 and that no partner got its money | `enrich-statement` †, pp. 7, 20 | P2 |
+| 17 | The *Post's* fact-checker gave the denial its worst rating | `wapo-factchecker-four-pinocchios` | S1 |
 
-##### B — The denial (the act, Art. II(2)(d))
+##### Counter-evidence, kept in view
 
-| Proposition | Item | Grade | Where |
+| # | Proposition | Source | Grade |
 |---|---|---|---|
-| "No one has died because of USAID cuts" / "No children are dying on my watch" | `rubio-hfac-testimony` (May 21) | P2 | shared |
-| Foreseeability evidence branded "false, that's fake" (BU modeling) | `rubio-hfac-testimony` | P2 | shared |
-| **Escalation: branded the truthful testimony itself "a lie"** | `wapo-factchecker-four-pinocchios` | S1 | **this packet** |
-| Independent maximum falsity finding — **four Pinocchios** | `wapo-factchecker-four-pinocchios` | S1 | **this packet** |
-
-##### C — The instrument & the role (Art. II(3)(a) + the mental element, II(3)(d))
-
-| Proposition | Item | Grade | Where |
-|---|---|---|---|
-| The denial issued from the authoritative State Dept platform (sworn congressional testimony) | `rubio-hfac-testimony` | P2 | shared |
-| **Rubio was Acting Administrator of USAID (Feb 3 – Aug 2025)** — head of the agency he denied deaths from | `rubio-acting-administrator` | P1 + S1 | **this packet** |
-| The warnings were therefore his own agency's (cable from his ambassador; memos from his leadership) | `rubio-acting-administrator` + `tamlyn-cable` + `propublica-internal-memos` | mixed | both |
-
-##### D — Non-response to challenge (terminal node, Art. II(2)(d) / Art. IV(3))
-
-| Proposition | Item | Grade | Where |
-|---|---|---|---|
-| Formal congressional demand to correct the record (Jun 2025) | `meeks-demands` | P1 | shared |
-| Renewed demand (Oct 2025) — establishes non-response to June; deadline Oct 31 | `meeks-demands` | P1 | shared |
-| Realized mortality continued to be attested (Gawande, Nov 2025) — the denial outlasted the proof | `gawande-democracynow` | P2 | shared |
-
-##### E — Conscription — **N/A**
-
-Base offence; administrative/institutional instrument, not AI. Not charged (Convention v0.2.1).
-
-##### F — Custody
-
-Governed by the two canonical indexes (see banner). This packet's new items
-(`rubio-acting-administrator`, `wapo-factchecker-four-pinocchios`) are `LOCATOR-VERIFIED` with
-integrity hashes; shared items carry their state from the DOGE index.
-
----
-
-##### What this matrix establishes, and does not
-
-**Establishes:** that the actor with the greatest power over the evidentiary field, who was
-**also the head of the affected agency**, issued an authoritative denial — escalating to "a lie"
-— against a closed record generated inside his own agency, and maintained it through formal
-challenge by non-response. That is the Art. II(2)(d) act performed with constructive knowledge
-(II(3)(d)) against a legible record (II(3)(c)).
-
-**Does not establish:** that Rubio caused any death (not charged); specific intent (not required);
-or that a court will accept the State-Department-as-instrument characterization (the contested
-beam, II(3)(a)).
+| C1 | Rubio gave a reason for rejecting the estimate: it "assumes a near total freeze", and there was none | Hearing record, 20 May 2025, pp. 19–20 | P1 |
+| C2 | NPR reports that the model did assume all USAID programs were cut, and its author says "the error bars are huge" | NPR, 28 May 2025 | S1 |
+| C3 | The written answer states the basis of the 85% plainly, over the Secretary's name | Hearing record, 21 May 2025, p. 141 | P1 |
+| C4 | Rubio promised to share the second-quarter data | Same, p. 143 | P1 |
+| C5 | PEPFAR had a waiver from 1 February 2025, and awards were still open on 24 March | `rubio-waivers-nonfunctional` †; hearing record, p. 141 | S1; P1 |
+| C6 | The fact-check says a precise toll is hard to tie to the policy, since death certificates do not record lost funding | *Washington Post* fact-check, as reprinted | S1 |
+| C7 | The deaths of Babagana Bukar Mohammed, 7, and Suza Kenyaba, 5, came before 21 May but were reported afterward. Nothing held shows Rubio knew of them | `named-deaths` † | S1 |
+| C8 | Meng ran short of time and did not repeat the question about an assessment | Hearing record, p. 184 | P1 |
 
 #### [02-source-bundle.md]
 
-#### 02 — SOURCE BUNDLE
+#### SOURCE BUNDLE: RUBIO / "NO ONE HAS DIED"
 
-*Graded sources for the Rubio-denial case. Two new items are in this packet's `evidence/`; the
-rest are **shared** with the DOGE packet and referenced, not duplicated. Grade legend below.*
+**Grades:** P1 primary record · P2 a named person's on-record account · S1 reputable reporting · S2 expert analysis or modeling. Custody states are in `evidence/custody-index.md` and, for shared items, `../doge-usaid-pepfar/evidence/custody-index.md`.
 
-> ⚠️ Custody is authoritative in the canonical indexes (`evidence/custody-index.md` for the two
-> new items; `../doge-usaid-pepfar/evidence/custody-index.md` for shared items). Grades here are
-> kept in sync with those indexes. Reported-primary items are graded **S1 + embedded P1**.
+##### This packet's items
 
-**Grade legend:** P1 primary artifact · P2 named on-record statement · S1 reputable secondary ·
-S2 expert/modeling · T1 witness testimony.
+| Item | What it is | Grade |
+|---|---|---|
+| [`hearing-record-2025`](evidence/hearing-record-2025/) | The printed records of the hearings of 20 and 21 May and 15 July 2025, with Rubio's written answers, and Meeks's October letter | P1 |
+| [`rubio-acting-administrator`](evidence/rubio-acting-administrator/) | State Department notice of the USAID appointment | P1, with S1 |
+| [`wapo-factchecker-four-pinocchios`](evidence/wapo-factchecker-four-pinocchios/) | *The Washington Post's* fact-check, 28 May 2025 | S1 |
 
----
+##### Shared items, in `../doge-usaid-pepfar/evidence/`
 
-##### New items (this packet's `evidence/`)
+| Item | What it is | Grade |
+|---|---|---|
+| `enrich-statement` | Account by USAID's head of global health, 1 April 2025 | P2 |
+| `hfac-letter-jan24` | Letters of 24 January and 10 February 2025 | P1 |
+| `propublica-internal-memos` | Reporting on USAID's internal warnings | S1 |
+| `tamlyn-cable` | Reporting on the ambassador's cable of 21 April 2025 | S1 |
+| `named-deaths` | Reported deaths, with the date each was first reported | S1 |
+| `meeks-demands` | Letters of June and October 2025 | P1 |
+| `rubio-waivers-nonfunctional` | Reporting on the waivers | S1 |
+| `rubio-hfac-testimony` | NPR's report of the May hearings. The hearing record now replaces it for quotations | S1 |
 
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `rubio-acting-administrator` | State Dept official appointment notice; NPR/CNN/Al Jazeera, Feb 3, 2025 | P1 (State Dept) + S1 | Role + mental element — the denier ran the agency |
-| `wapo-factchecker-four-pinocchios` | WaPo Fact Checker, "Rubio's claim that it's 'a lie' …," May 28, 2025 | S1 | The "a lie" escalation + independent four-Pinocchios falsity finding |
+##### Not held
 
-Canonical URLs:
-- `https://www.state.gov/secretary-marco-rubio-appointed-as-acting-administrator-for-the-united-states-agency-for-international-development-usaid`
-- `https://www.npr.org/2025/02/03/nx-s1-5285308/secretary-of-state-marco-rubio-announces-hes-the-acting-director-of-usaid`
-- `https://www.washingtonpost.com/politics/2025/05/28/rubio-aid-cuts-deaths-fact-checker/`
-
-##### Shared items (referenced at `../doge-usaid-pepfar/evidence/<id>/`)
-
-| ID | Source | Grade | Supports |
-|---|---|---|---|
-| `rubio-hfac-testimony` | Rubio, House Foreign Affairs, May 21, 2025 (congressional record); NPR | P2 | The denial (the act) |
-| `meeks-demands` | House Foreign Affairs releases, Jun + Oct 2025 | P1 | Terminal-node / non-response |
-| `tamlyn-cable` | WaPo investigation reproducing the Apr 21 cable | S1 + embedded P1 | His own ambassador's warning |
-| `propublica-internal-memos` | ProPublica, internal USAID memos | S1 + embedded P1 | His own agency's warning |
-| `named-deaths` | NPR / WaPo / ProPublica (Babagana, Suza, Evan Anzoo, Pe Kha Lau, etc.) | S1/T1 | The record the denial was made against |
-| `hfac-letter-jan24` | House Foreign Affairs (Jan 24 Meeks/Frankel; Feb 10 Kelly/Pocan) | P1 | Formal notice to the decision-maker |
-| `secondary-mortality-modeling` | UNAIDS, medRxiv, PMC, UCLA/Lancet, CGD, Oxfam, WFP | S2 | Foreseeability scale |
-| `schatz-record` | Sen. Schatz, congressional record | P1/P2 | Realized mortality on the record |
-| `gawande-democracynow` | Democracy Now, Nov 13, 2025 | P2 | Realized mortality outlasting the denial |
-| `rubio-waivers-nonfunctional` | Intercept/HRW/CGD/ProPublica/KFF | S1 + reported P1 | Rubio's waiver claims also part of the denial pattern |
-
-##### Priority capture (this packet)
-
-1. **`wapo-factchecker-four-pinocchios`** — the apex act ("a lie") + independent adjudication;
-   capture the WaPo Fact Checker page original-form.
-2. **`rubio-acting-administrator`** — capture the State Dept official notice (direct .gov
-   primary) + the NPR report.
-
-Shared items inherit the DOGE packet's capture priorities (`rubio-hfac-testimony`,
-`tamlyn-cable`, `propublica-internal-memos` are highest-value there too). Use the shared
-`evidence/CAPTURE-RUNBOOK.md`.
-
-##### Honesty notes
-
-- **No CONTROL/NULL on record for Rubio** (consistent with the DOGE packet's finding). The
-  hostile-commentary cluster attacking the WaPo Fact Checker is logged in
-  `wapo-factchecker-four-pinocchios/transcript.md` — it contests the *adjudicator*, not the
-  underlying record, and is not exculpatory of the denial.
-- **Projections vs realized harm** kept distinct, as in the DOGE packet: the named deaths and
-  Gawande's attestation are realized; the modeling is foreseeability.
+- The department's reply of 9 July 2025.
+- The briefing papers behind "85 percent" and "no one has died".
+- PEPFAR's second-quarter data for fiscal 2025.
+- Any mortality assessment, or a record that none was made.
+- The *Post* fact-check and the *Post's* Congo investigation in original form. The site refused the capture. The fact-check was read in a reprint: <https://dianeravitch.net/2025/06/06/glenn-kessler-fact-checks-marco-rubios-claim-that-no-one-died-when-foreign-aid-stopped/>.
 
 #### [06-timeline.md]
 
-#### 06 — DENIAL-VS-RECORD TIMELINE
+#### TIMELINE: RUBIO / "NO ONE HAS DIED"
 
-*The Tier 4 chronology: the growth of the documentary record on one side, the denial and its
-escalation on the other. The case is the gap between them — each denial issued **after** more of
-the record had closed.*
+| Date (2025) | Event | Source |
+|---|---|---|
+| 24 Jan | Meeks and Frankel write to Rubio that the aid freeze will cost lives | hfac-letter-jan24 † |
+| 28 Jan, 1 Feb | Rubio issues waivers for lifesaving aid and for many PEPFAR activities | rubio-waivers-nonfunctional † |
+| 3 Feb | Rubio becomes acting head of USAID | rubio-acting-administrator |
+| 7 Feb | Reuters reports the death of Pe Kha Lau, 71 | fact-check reprint |
+| 10 Feb | Kelly, Pocan and 109 other House Democrats write to Rubio | hfac-letter-jan24 † |
+| 26 Feb | USAID cancels all or nearly all of its remaining health awards | enrich-statement † |
+| March | *The New York Times* reports the death of Evan Anzoo, 5 | fact-check reprint |
+| 24 Mar | The date the 85% figure is based on | hearing-record-2025 |
+| 21 Apr | The ambassador's cable from the Democratic Republic of Congo | tamlyn-cable † |
+| 20 May | Senate: "I did it"; "85 percent … are receiving their care right now" | hearing-record-2025 |
+| 21 May | House: "No one has died because of USAID"; asked about an assessment, Rubio names none | hearing-record-2025 |
+| 28 May | *The Washington Post* fact-check. NPR reports the death of Babagana Bukar Mohammed, 7, which happened in February | wapo-factchecker-four-pinocchios; named-deaths † |
+| 16 Jun | Meeks asks Rubio to explain the testimony | meeks-demands † |
+| Not dated | Written answers to Representative Bera: "could be receiving" | hearing-record-2025 |
+| 9 Jul | The department replies to Meeks. The reply is not held | hearing-record-2025 |
+| 15 Jul | Deputy Secretary Rigas: "I would stand by Secretary Rubio's statement" | hearing-record-2025 |
+| Oct | Meeks writes again: the reply "ignored the central questions" | hearing-record-2025 |
 
-**Types:** **ROLE** Rubio's authority · **REC** record closing (death/warning) · **DENY** denial
-act · **CHAL** formal challenge · **ADJ** independent adjudication.
-
-Custody governed by the canonical indexes. Dates via sanctioned search; confirm exact days at
-original-form capture (~ = approximate).
-
-| Date (2025) | Type | Event | Item |
-|---|---|---|---|
-| **Feb 3** | **ROLE** | Rubio appointed **Acting Administrator of USAID** (holds it to Aug) — becomes head of the agency he will later say killed no one | `rubio-acting-administrator` |
-| Jan 24 | **REC** | Meeks/Frankel letter to Rubio: freeze will cause "loss of life" | `hfac-letter-jan24` |
-| **Feb 2** | **REC** | Babagana (7) dies — clinic shuttered by stop-work order | `named-deaths` |
-| Feb 10 | **REC** | Kelly/Pocan + 109 Democrats: "threatens millions of lives" | `hfac-letter-jan24` |
-| **Feb 19** | **REC** | Suza Kenyaba (5) dies — medication stranded | `named-deaths` |
-| Feb 27 | **REC** | medRxiv modeling: 4.2M AIDS deaths projected — public during the dismantlement | `secondary-mortality-modeling` |
-| ~early 2025 | **REC** | ProPublica: **his own agency's** internal memos warn of "hundreds of thousands of deaths" | `propublica-internal-memos` |
-| **Apr 21** | **REC** | **His own ambassador's** cable: "abrupt elimination" → HIV resurgence; supplies "stranded" | `tamlyn-cable` |
-| **May 21** | **DENY** | "**No one has died because of USAID cuts**" / "No children are dying on my watch"; BU modeling "false, that's fake" — to House Foreign Affairs | `rubio-hfac-testimony` |
-| **May 28** | **DENY+ADJ** | Rubio escalates: it is "**a lie**" that people died. WaPo Fact Checker → **four Pinocchios** (max) | `wapo-factchecker-four-pinocchios` |
-| Jun | **CHAL** | Meeks formally demands Rubio correct the record | `meeks-demands` |
-| Oct 31 | **CHAL** | Meeks "again" demands answers (deadline) — establishes **non-response** to June | `meeks-demands` |
-| Nov 13 | **REC** | Gawande (former USAID global-health head): "hundreds of thousands have **already** died" — the record keeps closing; the denial stands uncorrected | `gawande-democracynow` |
-
-##### What the ordering establishes
-
-1. **Every denial post-dates more of the record.** By May 21 the record already held named
-   deaths, his ambassador's cable, his agency's memos, the modeling, and two congressional
-   letters. The denial is not an early statement on an open question; it is a verdict against a
-   record that had been closing for **three and a half months**.
-2. **The escalation tracks the closing record.** As the evidence hardened (May 21 → May 28), the
-   denial **hardened too** — from "no one has died" to "it's a lie." The act got *stronger* as the
-   truth got *clearer*. That inverse relationship is the Tier 4 signature: the machinery intensifies
-   in proportion to the size of the thing it must keep unseen.
-3. **Role precedes everything.** The Feb 3 appointment sits at the top: every subsequent warning
-   was **his agency's**. There is no point on this timeline at which Rubio could not have known.
-4. **Non-response is terminal.** The Jun→Oct gap proves the June demand went unanswered; the denial
-   was maintained not by rebuttal but by silence, even as the record kept closing (Nov).
-
-##### What this timeline does NOT establish
-
-Exact-day precision for `~` rows; personal receipt of any single internal document (the timeline
-shows role + sequence, which is what II(3)(d) requires, not the eyeball); and any causal link
-between the denial and a death — not charged (the harm is discernment-defeat, Tier 4).
+† In `../doge-usaid-pepfar/evidence/`.
 
 ## Case 2, Evidence: passages relied on
+
+#### [evidence/hearing-record-2025/transcript.md]
+
+#### Three hearings of May 2025, the written answers that followed, and two later statements
+
+Page numbers are the printed ones. Quotes marked *[eye]* were read from page images, because those pages have no text layer.
+
+##### `senate-appropriations-2025-05-20.pdf`
+
+Who made the decisions, pp. 18–19. Senator Merkley asks about Musk and DOGE. Rubio:
+
+- p. 19: "The ones that I signed off on, yes."
+- p. 19: "No, the DOGE team didn’t do anything. I did it. I was the one that made the decisions. I went through contracts, literally spreadsheets line by line."
+
+The Boston University estimate, pp. 19–20. Merkley cites "hundreds of thousands of children". Rubio:
+
+- p. 19: "That’s false. That’s fake. That’s just not true. That’s a study based on if we canceled every one of these programs permanently."
+- p. 19: "It assumes a near total freeze"
+- p. 20: "85 percent of PEPFAR recipients are receiving their care right now."
+- p. 20: "I understand that’s what the school said in the worst case dramatic scenario. And even then, I think it’s exaggerated"
+
+##### `house-foreign-affairs-2025-05-21.pdf`
+
+Representative Sherman holds the floor, p. 20:
+
+- Rubio: "No one has died because of USAID."
+- Sherman: "But the people who have died"
+- Rubio: "That is a lie."
+- Sherman: "as a result of cutting off the oxygen of a woman in Burma and denying HIV/AIDS treatment to those in Africa."
+- Rubio: "That is false."
+
+On care being delivered:
+
+- Rubio, p. 35: "85 percent of recipients under PEPFAR are currently still receiving their assistance."
+- Rubio, p. 65: "today 85 percent of its recipients are still receiving assistance"
+
+To Representative Amo, p. 69:
+
+- Rubio: "No children are dying on my watch."
+
+Written answers to Representative Bera, printed with the hearing. The volume does not date them.
+
+- question 6, p. 132, asks for evidence that all lifesaving programs are back on. Answer: "The Department has previously provided information to the leadership of this committee on the status of ongoing foreign assistance programs" *[eye]*
+- question 15, p. 141, asks how the 85% was reached. Answer: "In my testimony, I referenced an estimated 85 percent of beneficiaries who could be receiving lifesaving HIV treatment and prevention of mother-to-child transmission services, based on the full operational capacity of all active awards as of March 24." *[eye]*
+- question 17, p. 143, asks for the second-quarter PEPFAR data. Answer: "Yes, I will share the Q2 data once it is received by headquarters and is finalized." *[eye]*
+- question 18, p. 144, asks for the correct percentage of patients receiving the medicine. Answer: "As I stated in my previous response, there is an estimated 85 percent of beneficiaries who could be receiving lifesaving HIV treatment" *[eye]*
+
+##### `house-appropriations-2025-05-21.pdf`
+
+- Rubio, p. 172: "85 percent of beneficiaries under PEPFAR are back on and have been."
+- Rubio, p. 176: "85 percent of recipients are now receiving PEPFAR services."
+- Representative Meng, p. 183: "Do you stand behind that testimony, and has there been any assessment conducted by the Department to this point of how"
+- Rubio, p. 184: "I think that question about people dying around the world is unfair one. First of all, the United States is the largest humanitarian provider on the planet."
+
+The rest of that answer, p. 184, concerns China, the United Kingdom and Canada. It does not mention an assessment. Meng then says that time is short and moves on.
+
+##### `house-foreign-affairs-2025-07-15.pdf`
+
+Sherman, p. 16, asks whether the department stands by Rubio's statement that no one had died:
+
+- Deputy Secretary Michael Rigas: "I would stand by Secretary Rubio’s statement, sir, yes."
+
+##### `meeks-october-2025.html`
+
+- on the reply to the June letter: "The Department’s July 9, 2025, response ignored the central questions raised in my June 16 letter."
+
+The July 9 response is not held.
 
 #### [evidence/rubio-acting-administrator/transcript.md]
 
@@ -2461,24 +1792,12 @@ to establish, and which would itself be an engineered-ignorance arrangement unde
 
 - The Fact Checker awarded Rubio **four Pinocchios** — its **most severe** rating — for the
   denial.
-- The escalation the headline captures: Rubio did not merely deny deaths; he characterized the
-  claim that people died as **"a lie."** "Rubio rejected convincing evidence documented in news
+- In the same exchange as the denial, Rubio called the claim that people had died **"a lie."** "Rubio rejected convincing evidence documented in news
   reports and by disease modelers regarding deaths from foreign-aid cuts."
 
-##### Why this is the sharpest single act in the case
+##### Correction, 2026-12-31
 
-The Convention's Art. II(2)(d) names "the systematic rendering inadmissible, pathological, or
-conspiratorial of testimony that names the conduct." There is an **escalation ladder** in the
-denial, and this item is its apex:
-
-1. *"No one has died because of USAID cuts."* — bare verdict (May 21).
-2. *"No children are dying on my watch."* — bare verdict, possessive form.
-3. Of the Boston University modeling: *"false, that's fake."* — branding the foreseeability
-   evidence fake.
-4. **Branding the truthful testimony itself "a lie."** — this is no longer denial; it is the
-   **inversion** that recodes the witnesses (reporters, modelers, the bereaved) as the liars.
-   That is the purest form of the Art. II(2)(d) act: rendering the testimony not merely
-   inadmissible but *dishonest*.
+This section used to describe an "escalation ladder" ending in "a lie" on 28 May 2025. That was wrong. The printed record of the hearing of **21 May** (`../hearing-record-2025/`, p. 20) shows "That is a lie" said seconds after "No one has died because of USAID". 28 May is the date of the fact-check. The remark about the Boston University estimate was made in the Senate on 20 May, with a reason given. The transcript does not show Rubio calling reporters, modelers or families liars.
 
 ##### Independent adjudication (defeats the "credibility dispute" framing)
 
@@ -2500,201 +1819,80 @@ them as exculpatory of the denial.
 
 Falls if the four-Pinocchios rating is withdrawn or materially revised, or if Rubio is shown to
 have engaged the evidence substantively (a factual rebuttal) rather than branding it "a lie."
-Neither is on record as of capture.
+The second happened: see the correction above. The rating has not been withdrawn, as far as is known here.
+
+##### Reading copy
+
+The *Post's* site refuses this environment. The fact-check was read on 2026-12-31 in a full reprint: <https://dianeravitch.net/2025/06/06/glenn-kessler-fact-checks-marco-rubios-claim-that-no-one-died-when-foreign-aid-stopped/>. It reports that Reuters covered the death of Pe Kha Lau on 7 February 2025 and that *The New York Times* covered the death of Evan Anzoo in March. It also says that "it's difficult to come up with a precise death toll that can be tied directly to Trump administration policies".
 
 ## Case 2, Part 2: the writer's answer to the defense
 
 #### [03-adversarial-check.md]
 
-#### 03 — ADVERSARIAL CHECK
+#### ADVERSARIAL CHECK: RUBIO / "NO ONE HAS DIED"
 
-*The Rubio case lives or dies on its first defense. A framework that criminalizes a politician's
-contested statement has become the thing it opposes. This check is therefore written against
-itself first.*
+##### Defense 1: "This is political speech. An official may dispute a death toll."
 
----
+**Right, and v0.1 failed this test.** It said Rubio never engaged the evidence. Rubio did, on 20 May, by giving a reason for rejecting the Boston University figure. Part of that reason was sound. That exchange is protected and is not charged.
 
-##### Defense 1 — "This is protected political speech. Criminalizing a Cabinet officer's contested testimony is exactly the abuse the framework claims to prevent."
+**What remains** is the fact Rubio used in reply. "85 percent of PEPFAR recipients are receiving their care right now" is a statement about patients. The written answer says the number describes programs at full capacity. Asking what an official figure was made from is ordinary oversight, and it does not depend on Rubio's opinions or motives.
 
-*The defining defense. If it is not answered cleanly, the case should not be brought.*
+##### Defense 2: "The written answer corrected it. That is the system working."
 
-**Steel-man.** Officials make contested factual claims under political pressure constantly.
-Foreign-aid mortality is genuinely hard to attribute. Rubio gave testimony, was challenged, and
-a fact-checker disagreed — that is **democracy working**, not a crime. Calling his statement
-"veriticide" weaponizes criminal language against political dissent and chills every future
-official from contesting an advocacy statistic. The Reflexivity Clause itself says honest
-disagreement and factual rebuttal are absolutely protected.
+**It corrected the 85%, and that counts in Rubio's favor.** It did not say it was a correction. It says "In my testimony, I referenced an estimated 85 percent of beneficiaries who could be receiving" care, and the testimony said "are receiving". Asked directly for the share of patients getting the medicine, the answer gave the capacity figure again. The statement about deaths was not corrected, and the deputy secretary stood by it on 15 July.
 
-**Why it fails — and the line the case must hold.** The framework's protected-activity wall
-(Reflexivity Clause; Art. V) immunizes **honest disagreement, factual rebuttal, methodological
-challenge, and exculpatory evidence**. Rubio's conduct is **none of these**, and the
-discriminator is explicit in the Reflexivity Clause: *engagement is protected; evasion by an
-actor with power over the evidentiary field is the named thing.* Apply it:
+##### Defense 3: "Rubio meant that no death had been proved to result from the cuts."
 
-- A **factual rebuttal** engages the evidence ("the Tamlyn cable is being misread, here is why").
-  Rubio did the opposite: he issued a **bare verdict** ("no one has died") and then branded the
-  evidence-bearers **liars** ("a lie"; "false, that's fake"). That is not engagement; it is
-  **disqualification of the testimony** — the precise Art. II(2)(d) act.
-- The protection is strongest for the **powerless** dissenter and weakest for the actor with
-  **power over the evidentiary field**. Rubio was **Secretary of State and Acting Administrator
-  of USAID** — he did not merely hold an opinion about the record; he **controlled the agency
-  that generated it**. The clause is designed to protect the critic of power, not power's
-  suppression of the critic.
-- The honest **residue, stated plainly:** this is the framework's most dangerous application, and
-  the case must therefore carry **all** of: (i) a *closed* record, not a genuinely open factual
-  question; (ii) the actor's *power over the evidentiary field*; (iii) *evasion/inversion* rather
-  than factual engagement. Where any of these is absent — where an official genuinely contests
-  ambiguous data in good faith — the conduct is **protected and outside this offence**, full
-  stop. The case is brought only because all three are present here. If a future reader cannot
-  satisfy all three, they must not bring it. This wall does not narrow away.
+**This is a fair reading, and hard proof is difficult.** The fact-check says that death certificates do not record lost funding. But that is a reason to say "we do not know", or "we are looking". Representative Meng offered that opening the same afternoon by asking whether there had been any assessment.
 
-##### Defense 2 — "The instrument element fails: one official's testimony is not a 'fluent justificatory instrument operating at scale.'"
+##### Defense 4: "Rubio did not personally see the warnings."
 
-**Steel-man.** Art. II(3)(a) requires an instrument generating locally-defensible justifications
-at a scale/speed beyond unaided human agency. A man answering questions at a hearing is unaided
-human agency — the paradigm case of *not* an instrument.
+**Two of them were addressed to Rubio.** For the cable and the memos, the packet shows only that they went to the department and agency Rubio ran. It does not claim Rubio read them.
 
-**Why it fails — but mark it contested.** The instrument is not Rubio's voice; it is the **office
-and its apparatus**: the presumptive credibility of a Secretary of State (a reasonable listener
-defers to a Cabinet officer presumed briefed — that is what makes "no one has died" *locally
-defensible*), the sworn congressional platform, the State Department communications channel, and
-the media amplification that carries the verdict to millions faster than any counter-testimony
-can form. That **is** scale and speed beyond unaided agency — it is the institutional megaphone,
-not the larynx. **Residue conceded (this is the case's genuinely contested beam):** an adversary
-may persuade a tribunal that "instrument" was meant for systems (AI, recommender, savings
-apparatus), not offices. If so, the conduct still falls squarely under **Art. IV(3)** —
-"systematic characterization of pattern evidence as conspiratorial … may itself be considered an
-act under Article II(2)(d)" — which does not require the II(3)(a) instrument framing. The case
-has a fallback that does not depend on winning this beam.
+##### Defense 5: "'I did it' was loyalty, and staff made the real decisions."
 
-##### Defense 3 — "Rubio lacked specific knowledge; he did not personally read the cable or the memos."
+**Possibly.** Enrich describes DOGE staff and other appointees running the cancellations, and that conflicts with what Rubio said. One of the two accounts needs correcting. Either answer is useful: if Rubio went line by line, Rubio can say what was known about patients. If not, the Senate was told something wrong about who decided.
 
-**Steel-man.** Cables and internal memos travel through large bureaucracies; a Secretary cannot
-read everything. Without proof he personally saw the Tamlyn cable, the mental element fails.
+##### Defense 6: "PEPFAR kept running."
 
-**Why it fails — the strongest point in the case.** Rubio was **Acting Administrator of USAID**
-from Feb 3, 2025. The Tamlyn cable was from **his ambassador**; the ProPublica memos were from
-**his agency's senior leadership**; the named deaths and the congressional letters were addressed
-to **him**. Art. II(3)(d) is explicit: where an actor occupies a position arranged so that he
-need not form explicit knowledge of what his own institution is reporting, **engineered ignorance
-is constructive knowledge, imputed to the person who designed or occupied the arrangement.** A
-Cabinet officer who is *also the agency's Acting Administrator* cannot stand outside his own
-agency's warnings. The case does not need to prove he read a specific cable; it proves he
-**occupied the role to which the warnings were directed.**
+**Some of it did.** It had a waiver, and awards were open on 24 March. How many patients got their medicine is the open question, and the department holds the answer.
 
-##### Defense 4 — "These were projections, and he was holding them to a proper evidentiary standard."
+##### Symmetry
 
-**Steel-man.** Rubio may have meant there was no *established causal proof* — a legitimate
-high-bar standard — not that no deaths occurred.
+The same test applies to the case. A model's estimate is not a count of the dead, and this packet does not use one as if it were. The Boston University figure was built on the assumption that all programs ended. Quoting it as deaths that had happened, as was done to Rubio in the Senate, runs together the same two things: what a calculation allows and what took place.
 
-**Why it fails.** Identical to the DOGE packet's answer, and stronger here: the record against
-the denial was **not only projections.** Babagana (Feb 2), Suza Kenyaba (Feb 19), and others were
-**named, reported, individual deaths** before May 21; the Tamlyn cable reported a **measured**
-death differential. "No one has died" — and then "a lie" — is a bare verdict against named
-corpses, not a careful statement about causal standards. A four-Pinocchios finding is the
-independent confirmation.
+##### Where the case is weakest
 
-##### Defense 5 — "A fact-check is just one outlet's opinion; partisan critics rejected it."
-
-**Steel-man.** The WaPo Fact Checker is itself contested; conservative columns called the rating
-biased. The case leans on a disputed adjudicator.
-
-**Why it fails.** The case does **not** rest on the fact-check; it rests on the **documentary
-record** (named deaths, the cable, the internal memos), of which the four-Pinocchios rating is
-*corroboration*, not foundation. The partisan columns (logged in
-`wapo-factchecker-four-pinocchios/transcript.md`) contest the **adjudicator**, not a single item
-of the underlying record. None offers evidence that the deaths did not occur. They are media
-criticism, not exculpation.
-
----
-
-##### Net assessment
-
-The Rubio case is **strong on the act, the role, the knowledge, and the closed record**, and has
-**one genuinely contested beam** — whether a Secretary's office counts as an "instrument" under
-II(3)(a) — for which it carries an explicit **Art. IV(3) fallback**. Its single largest risk is
-**not evidentiary but doctrinal**: the protected-speech wall (Defense 1). The case is only
-legitimate where all three conditions hold — closed record, power over the evidentiary field,
-evasion/inversion rather than engagement — and it is brought because they do. Held to that line,
-the case is the **cleanest available specimen of Tier 4 veriticide**: the actor with the most
-power over the evidence calling the dead a lie. Loosen that line and the framework becomes a
-machine for criminalizing dissent — which is why the line is the case.
+1. A loose briefing line, repeated in good faith, explains the 85%.
+2. Nothing held shows that Rubio knew either statement was wrong.
+3. The department's July reply is not held, and it may answer some of this.
 
 #### [04-falsification-memo.md]
 
-#### 04 — FALSIFICATION MEMO
+#### FALSIFICATION MEMO: RUBIO / "NO ONE HAS DIED"
 
-*The conditions under which the Rubio-denial case is wrong, stated in advance. A Tier 4 case —
-which charges the defeat of discernment — is especially obligated to be falsifiable, since its
-whole subject is the refusal to be tested.*
+**v0.1 met its own conditions for being wrong.** It said the case would fail if Rubio had engaged the evidence on stated grounds, and if the quotations were out of context. Both turned out to be so. The charge was withdrawn and replaced on 31 December 2026.
 
-> Re-run this memo against every revision. An item that cannot be falsified belongs in the
-> cathedral, not the knife.
+##### What would end the present charge
 
----
+1. **Delivery data.** Records from May 2025 showing that about 85% of patients were in fact getting treatment. "Are receiving" would then have been true.
+2. **An assessment.** A record that the department had looked for deaths before 21 May and had grounds to say there were none.
+3. **A correction.** A statement to either committee, at the time, that the 85% was a capacity figure and that deaths had not been assessed.
+4. **The July reply.** If the letter of 9 July 2025 gives the basis for both statements, the demand has been met, and the packet should say so.
 
-##### A. What would falsify the **act** (Art. II(2)(d))
+##### What would narrow it
 
-1. **He engaged the evidence.** Record surfaces showing Rubio offered a genuine **factual
-   rebuttal** — contesting the Tamlyn cable's reading, the memos' methodology, or the named-death
-   attributions on stated grounds — rather than a bare verdict + "a lie." If the denial was
-   actually argued, it is **protected** and this is not the case.
-2. **The quotes are inaccurate.** "No one has died," "no children are dying on my watch,"
-   "false, that's fake," and the "a lie" characterization are shown to be misquoted or materially
-   out of context on original-form capture.
+- A briefing paper that said "receiving". The error would then be the drafter's, and the question would move to who wrote it.
+- Proof that cancellations were decided by others. Rubio's knowledge would then rest on the letters and the office alone.
 
-##### B. What would falsify the **knowledge / role** (Art. II(3)(d))
+##### What would strengthen it
 
-1. **The role was firewalled.** Evidence that Rubio's Acting Administrator role was nominal with
-   a genuine, documented firewall insulating him from USAID's internal reporting — *and* that the
-   firewall was not itself an engineered-ignorance arrangement. (A real firewall would defeat
-   constructive knowledge; a designed one would confirm it.)
-2. **Timeline collapse.** The cable, the memos, the named deaths, or the congressional letters are
-   shown to **post-date** the denial rather than precede it. (They do not — all precede May 21.)
+- A briefing paper that said "could be receiving", given to Rubio before 20 May.
+- A warning to Rubio's staff that the statement on deaths was wrong, before 15 July.
 
-##### C. What would falsify the **closed-record** premise (Art. II(3)(c))
+##### Conditions on this packet
 
-1. **The record was genuinely open.** A showing that, as of May 21, 2025, the death attributions
-   were so contested among neutral experts that "no one has died" was a **reasonable** reading of
-   an open question — not a verdict against a closed record. (The named, reported deaths and the
-   four-Pinocchios finding weigh heavily against this, but it is the condition to watch: if the
-   factual question was genuinely open, Defense 1 wins and the case fails.)
-
-##### D. What would falsify the **instrument** characterization (Art. II(3)(a))
-
-1. A tribunal authoritatively holds that "instrument" under II(3)(a) means a **system**, not an
-   office — defeating the instrument framing. *(Note: this does not falsify the whole case; it
-   shifts it to the Art. IV(3) fallback, which charges the dismissal act without the instrument
-   element. The memo records this as a partial, not total, falsifier.)*
-
-##### E. The CONTROL/NULL condition
-
-No CONTROL/NULL is on record for Rubio. What one would require:
-
-> A documented instance of Rubio **correcting or qualifying** the denial in response to the
-> record — e.g., acknowledging the named deaths as causally related and specifying a corrective
-> action — *or* a contemporaneous **factual engagement** with the Tamlyn cable / the internal
-> memos rather than a bare verdict. The Meeks June and October demands were met with
-> **non-response**; the appearance of a substantive written response that engages the evidence
-> would create the first CONTROL-shaped fact and would require re-characterizing the act.
-
-##### F. The reflexivity condition (the case turning in the hand)
-
-This case charges someone for calling a claim "a lie." If **this packet** itself misrepresents
-Rubio's words, suppresses a genuine rebuttal he made, or brands a good-faith defense of his
-testimony as itself a laundering move in order to avoid engaging it, then the packet falls
-**within its own terms** (Art. V(3)) and the finding must be struck. The protected-activity wall
-protects Rubio's defenders' honest arguments absolutely — and binds this packet to engage them.
-Given the subject matter, this condition is not ornamental here; it is the case's conscience.
-
----
-
-##### Standing instruction
-
-Of all the packets, this one most requires Defense 1's three conditions (closed record · power
-over the evidentiary field · evasion not engagement) to be **re-verified on every use**. If any
-is absent in a given application, the conduct is protected speech and the case must not be
-brought. The falsifiability *is* the legitimacy.
+It must keep three things apart: a program that is open, a patient who is treated, and a death with a known cause. If it runs any two together, it has made the error it charges.
 
 **END OF CASE 2**
 
@@ -2702,7 +1900,7 @@ brought. The falsifiability *is* the legitimacy.
 
 # CASE 3: doge-unconfirmed-authority
 
-**Custody states:** HASHED-PENDING-BACKUP 1, VERIFIED 4
+**Custody states:** HASHED-PENDING-BACKUP 2, VERIFIED 4
 
 ## Case 3, Part 1: the case
 
@@ -2717,7 +1915,7 @@ brought. The falsifiability *is* the legitimacy.
 - **1–3 February 2025.** USAID's website went down on Saturday. On Monday, staff of the Department of Government Efficiency (DOGE) told employees the headquarters was closing that day. Elon Musk posted: "We spent the weekend feeding USAID into the wood chipper."
 - **17 February 2025.** A White House official swore to a court that Musk "has no actual or formal authority to make government decisions himself".
 - **19 February 2025.** The President said: "I signed an order creating the Department of Government Efficiency and put a man named Elon Musk in charge."
-- **25 February 2025.** The White House named Amy Gleason as DOGE's acting administrator. In court, the government could not say who had held the post for the five weeks before. Gleason later swore: "Elon Musk does not work at USDS", the DOGE office. A judge said that "is contradicted by President Trump's and Musk's own statements".
+- **25 February 2025.** The White House named Amy Gleason as DOGE's acting administrator. In court, the government could not say who had held the post for the five weeks before. DOGE's own representative later testified that it had no formal acting administrator from 5 to 18 February, and that Gleason started on 18 February. Who held the post before 5 February is still not shown. Gleason later swore: "Elon Musk does not work at USDS", the DOGE office. A judge said that "is contradicted by President Trump's and Musk's own statements".
 - **18 March 2025.** A federal judge in Maryland had asked for the signed orders behind a list of USAID decisions. The government produced them for most, "but not for these two": closing the headquarters for good, and taking down the website. On that early record, the judge found that Musk had made both.
 - **28 March 2025.** An appeals court suspended that ruling. Two of three judges thought Musk likely an adviser, and noted that Secretary Rubio and Peter Marocco were already running USAID by then.
 - **4 February 2026.** The Maryland judge wrote that the answers were still missing. The government had "effectively acknowledged that these orders were given orally, with no documentary record". The judge allowed Musk to be questioned under oath. A month later the appeals court blocked that, for now.
@@ -2725,11 +1923,11 @@ brought. The falsifiability *is* the legitimacy.
 
 ##### The charge
 
-**Two decisions began the end of USAID: closing its headquarters and taking down its website. Musk said in public that he was shutting the agency down. The government swore that Musk had no power to decide anything. A judge asked who gave the orders, and the government produced none. On the public record held here, it still has not said.**
+**Two decisions began the end of USAID: closing its headquarters and taking down its website. Musk said in public that he was shutting the agency down. The government swore that Musk had no authority to make government decisions himself, and could only pass on the President's. A judge asked who gave the orders, and the government produced none. On the public record held here, it still has not said.**
 
-**Tier 4 (Veriticide), correction-environment form:** the act kept the holder of power from being identified while the power was used. The deaths charged in `cases/doge-usaid-pepfar/` are not charged again here.
+**Tier 4 (Veriticide), correction-environment form:** the holder of power could not be identified while the power was used. The deaths charged in `cases/doge-usaid-pepfar/` are not charged again here.
 
-Not charged: that the Appointments Clause was violated, that the sworn statements were false, or that Musk alone closed USAID.
+Not charged: that the Appointments Clause was violated, that the sworn statements were false, that anyone hid the answer on purpose, or that Musk alone closed USAID.
 
 #### [00-charge-theory.md]
 
@@ -2737,11 +1935,11 @@ Not charged: that the Appointments Clause was violated, that the sworn statement
 
 ##### The charge
 
-**Two decisions began the end of USAID, and nothing on the public record held here says who made them.** The headquarters was closed for good and the website was taken down. Musk said in public that he was shutting the agency down. The government said under oath that Musk had no power to decide anything. When a judge asked for the orders, it produced none for these two.
+**Two decisions began the end of USAID, and nothing on the public record held here says who made them.** The headquarters was closed for good and the website was taken down. Musk said in public that he was shutting the agency down. The government said under oath that Musk had no authority "to make government decisions himself" and could "communicate the President's directives". When a judge asked for the orders, it produced none for these two.
 
 ##### Why these two
 
-The trial judge asked for the "specific orders or other decision documents, signed by the authorizing government official" for a list of decisions. The government gave documents for most of them, "but not for these two". Almost eleven months later the judge wrote that the government had still not supplied them, and had "effectively acknowledged that these orders were given orally, with no documentary record".
+The trial judge asked for the "specific orders or other decision documents, signed by the authorizing government official" for a list of decisions. The government gave documents for most of them, "but not for these two". Almost eleven months later the judge wrote that the government had still not supplied them, and had "effectively acknowledged that these orders were given orally, with no documentary record". The judge reached that by assuming that the government had answered in good faith.
 
 So the question is small and can be answered. There are three possible answers, and each one closes the charge or moves it:
 
@@ -2750,6 +1948,10 @@ So the question is small and can be answered. There are three possible answers, 
 | Secretary Rubio or Marocco | An appointed official decided. The charge ends once that is said under oath |
 | The President, with Musk passing it on | The sworn account fits: Musk could "communicate the President's directives". Then the President is the one to answer for it |
 | Musk | The government's own brief says Musk "lacked the authority to make that decision" |
+
+Each decision had several steps, and one name may not cover them. For each of the two, who **proposed** it, **passed it on**, **authorized** it, **carried it out** and **approved it afterward**?
+
+Rubio has since told the Senate, of the cuts to USAID: "No, the DOGE team didn't do anything. I did it. I was the one that made the decisions" (20 May 2025; `cases/rubio-usaid-denial/evidence/hearing-record-2025/`). That was about contracts, and Rubio did not mention the headquarters or the website. If Rubio meant those too, saying so under oath would end the charge.
 
 ##### What the disconfirming tests removed
 
@@ -2767,11 +1969,11 @@ So the question is small and can be answered. There are three possible answers, 
 
 | # | Act | Move | Source |
 |---|---|---|---|
-| 1 | No order produced for closing the headquarters or taking down the website, after a judge asked for them by name | Concealment of who gave the order | Opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8 [P1] |
-| 2 | Two accounts of one person's role. **To the courts:** "no actual or formal authority to make government decisions himself" (17 February 2025). **To the public, two days later:** the President "put a man named Elon Musk in charge" | Conduct move: denial, in the form of two incompatible accounts | Fisher declaration, ¶ 5 [P1]; joint appendix, p. 67 [S1 for the speech] |
+| 1 | No order produced for closing the headquarters or taking down the website, after a judge asked for them by name | Unresolved attribution of authority | Opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8 [P1] |
+| 2 | Two accounts of one person's role. **To the courts:** "no actual or formal authority to make government decisions himself" (17 February 2025). **To the public, two days later:** the President "put a man named Elon Musk in charge" | Two accounts, one about formal authority and one about who was in charge. They can both be true. Neither says who decided | Fisher declaration, ¶ 5 [P1]; joint appendix, p. 67 [S1 for the speech] |
 | 3 | A sworn statement by DOGE's acting administrator that "Elon Musk does not work at USDS" and that they did not report to each other. A second judge said it "is contradicted by President Trump's and Musk's own statements" | Same | Joint appendix, pp. 145, 164 [P1] |
 | 4 | Musk's own post: "We spent the weekend feeding USAID into the wood chipper" | The public account, in the first person | [P1], held in original form in the USAID packet |
-| 5 | No one named as administrator from 20 January to 25 February 2025, and no answer when a judge asked. The two decisions fall inside those weeks | Concealment of the office-holder | 4th Cir. order, p. 38 [P1] |
+| 5 | No one named in public as administrator from 20 January to 25 February 2025, and no answer when a judge asked. **Partly answered since:** DOGE's representative testified that there was no formal acting administrator from 5 to 18 February, that Steve Davis was the senior political adviser and made decisions that "Gleason later ratified", and that Gleason started on 18 February. The two USAID decisions fall before 5 February, and those days are still unanswered | Unresolved attribution of authority | 4th Cir. order, p. 38 [P1]; `acting-administrator` [S1, P1] |
 | 6 | Assurances to the court about preserving records that did not match what DOGE officials said in public | The same split, again | Case summary, order of 20 Nov 2025 [S1] |
 | 7 | Resistance to deposition | **Protected.** Recorded as fact, not charged | *In re Musk* [P1] |
 
@@ -2784,9 +1986,9 @@ President → an executive order creating DOGE → DOGE staff at agencies → ag
 | Element | Shown? | Basis |
 |---|---|---|
 | (a) Instrument | Yes | DOGE teams placed across agencies |
-| (b) Conscription | Partly | Agency officials signed what another body may have decided |
+| (b) Conscription | No | Officials signing papers for a decision made elsewhere is ordinary government |
 | (c) Legibility | Yes | A decision with no named decider cannot be examined |
-| (d) Mental element | Knowledge that the two accounts differed: supported, since both came from the White House within two days. Knowledge that the orders were missing: strong, since a judge said so in March 2025 and again in February 2026. Purpose is **U** | As cited |
+| (d) Mental element | Knowledge that the two accounts differed: supported, since both came from the White House within two days. Knowledge that the orders were missing: strong, since a judge said so in March 2025 and again in February 2026. Purpose is **U**. The one documented case of an adviser deciding first and an official ratifying later (act 5) shows how the split could work. It does not show who made these two decisions | As cited |
 
 **Protected interest:** the public's ability to know who governs. **Respondents:** the United States, for the missing answer; Elon Musk, for the public account.
 
@@ -2809,13 +2011,15 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | 2 | Asked for the signed orders, the government gave them for most decisions, "but not for these two" | Same, p. 27 | P1 |
 | 3 | The government did not "even … claim" that an appointed USAID officer decided to close the headquarters | Same, p. 28 | P1 |
 | 4 | The trial judge found, on that early record, that Musk made both decisions | Same, pp. 28–29 | P1 (a finding suspended on appeal) |
-| 5 | In February 2026 the answers were still missing, and the judge inferred that the orders "were given orally" | Order of 4 February 2026, p. 8 | P1 for the order; the inference is the judge's |
+| 5 | In February 2026 the answers were still missing, and the judge, assuming the government had answered in good faith, inferred that the orders "were given orally" | Order of 4 February 2026, p. 8 | P1 for the order; the inference is the judge's |
 | 6 | Under penalty of perjury: Musk "has no actual or formal authority to make government decisions himself" | Fisher declaration, 17 Feb 2025, ¶ 5 | P1 |
 | 7 | Two days later the President said he had "put a man named Elon Musk in charge" | Joint appendix, p. 67, quoting C-SPAN; 4th Cir. order, p. 36 | S1 for the speech; the recording is not held |
 | 8 | Sworn: "Elon Musk does not work at USDS" | Gleason declaration, 14 March 2025, ¶ 6 | P1 |
 | 9 | A second judge: that "is contradicted by President Trump's and Musk's own statements" | Joint appendix, p. 164 | P1 |
 | 10 | Musk posted on 3 February 2025 that "we" fed USAID into the wood chipper | The post, captured in original form | P1 |
 | 11 | The government could not say who was acting administrator from 20 January to 25 February 2025 | 4th Cir. order, p. 38 | P1 |
+| 11a | DOGE's representative testified that "there was not a formal acting administrator" from 5 to 18 February 2025, and that Steve Davis made decisions that "Gleason later ratified" | `acting-administrator`, quoting the deposition | S1 |
+| 11b | Gleason became acting administrator on 18 February 2025 | GAO-26-108403, citing a sworn statement | P1 for the report |
 | 12 | The White House said, on the day Gleason was named, that Musk was tasked "to oversee the DOGE effort" | 4th Cir. order, p. 38 | S1 |
 | 13 | A judge noted "discrepancies between counsel's assurances and public statements by DOGE officials" on preserving records | Case summary, 20 Nov 2025 | S1 |
 | 14 | One appeals judge: Musk "acted as an Officer of the United States, in violation of the Appointments Clause" | 4th Cir. stay order (Gregory, J., concurring in the result) | P1 |
@@ -2837,6 +2041,7 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | C9 | The appeals court blocked the depositions for now and did not decide whether the government's answers were adequate | *In re Musk*, pp. 5–6 | P1 |
 | C10 | The government says it produced more than 2,500 pages and answered nearly two dozen written questions | Its petition, p. 2 | P1 for what it says |
 | C11 | It is "an everyday occurrence" for staff to devise policies that appointed officials then adopt | *Andrade*, quoted in Doc. 93, p. 33 | P1 |
+| C11a | Rubio told the Senate that "the DOGE team didn't do anything. I did it", speaking of USAID's contracts | Hearing record, 20 May 2025, p. 19 | P1 |
 | C12 | The Maryland injunction never took lasting effect. Both sides asked in September 2026 to dissolve it | Case summary | S1 |
 
 #### [02-source-bundle.md]
@@ -2851,11 +2056,12 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | [`role-under-oath`](evidence/role-under-oath/) | Fisher's and Gleason's sworn declarations, the judge's answer to Gleason, and the government's Supreme Court brief and docket | P1 |
 | [`does-v-musk`](evidence/does-v-musk/) | Does 1–26 v. Musk: appeals court stay order, and case summary with docket | P1 |
 | [`new-mexico-v-musk`](evidence/new-mexico-v-musk/) | New Mexico v. Musk: opinion on the motion to dismiss, and case summary | P1 |
+| [`acting-administrator`](evidence/acting-administrator/) | A complaint quoting the deposition of DOGE's representative, and a 2026 audit of DOGE's staff | S1; P1 for the audit |
 | [`musk-woodchipper-posts`](../../cases/doge-usaid-pepfar/evidence/musk-woodchipper-posts/) | Musk's own post of 3 February 2025, captured in original form in the USAID packet *(shared store, read in place)* | see its `capture.json` |
 
 **Not relied on.** The CFPB, U.S. Institute of Peace and Treasury rulings in TB-004. They stand in the ledger and are not captured here.
 
-**Owed.** Filings in *Does 1–26* after March 2026, above all any deposition or written answer naming who made the two decisions. The recording of the President's remarks of 19 February 2025. The staff email of 3 February 2025. The current state of *New Mexico v. Musk*.
+**Owed.** The deposition of DOGE's representative itself. Filings in *Does 1–26* after March 2026, above all any deposition or written answer naming who made the two decisions. The recording of the President's remarks of 19 February 2025. The staff email of 3 February 2025. The current state of *New Mexico v. Musk*.
 
 #### [06-timeline.md]
 
@@ -2868,14 +2074,17 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | 30 Jan 2025 | Rubio and Marocco put in charge of USAID | usaid-two-decisions |
 | 1 Feb 2025 | USAID website goes down | usaid-two-decisions |
 | 3 Feb 2025 | DOGE staff announce that the headquarters is closing. Musk's wood-chipper post | usaid-two-decisions; musk-woodchipper-posts (USAID packet) |
+| 5–18 Feb 2025 | No formal acting administrator, by the later testimony of DOGE's representative | acting-administrator |
 | 13 Feb 2025 | *Does 1–26 v. Musk* filed | does-v-musk |
 | 17 Feb 2025 | Sworn: Musk "has no actual or formal authority to make government decisions" | role-under-oath |
+| 18 Feb 2025 | Gleason becomes acting administrator, by a later sworn statement. Not announced | acting-administrator |
 | 19 Feb 2025 | The President: "put a man named Elon Musk in charge" | role-under-oath |
 | 25 Feb 2025 | Amy Gleason named acting administrator; Musk said the same day to "oversee the DOGE effort" | does-v-musk |
 | 14 Mar 2025 | Gleason, sworn: "Elon Musk does not work at USDS" | role-under-oath |
 | 18 Mar 2025 | Judge finds no order for the two decisions, and that Musk made them. Limited injunction | usaid-two-decisions |
 | 19 Mar 2025 | A second judge says Gleason's statement is contradicted by the President's and Musk's own words | role-under-oath |
 | 28 Mar 2025 | Injunction suspended on appeal | does-v-musk |
+| 20 May 2025 | Rubio to the Senate, on USAID's contracts: "the DOGE team didn't do anything. I did it" | hearing-record-2025 (Rubio packet) |
 | 27 May 2025 | *New Mexico v. Musk*: Appointments Clause claim goes forward | new-mexico-v-musk |
 | 20 Nov 2025 | Judge warns the government on preserving evidence | does-v-musk |
 | 4 Feb 2026 | Judge says the two orders were apparently "given orally", and allows depositions | usaid-two-decisions |
@@ -2886,6 +2095,25 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | 2 Mar 2027 | Supreme Court argument | role-under-oath |
 
 ## Case 3, Evidence: passages relied on
+
+#### [evidence/acting-administrator/transcript.md]
+
+#### Who was DOGE's acting administrator: a later deposition and a federal audit
+
+##### `american-oversight-v-doge-complaint.pdf`
+
+A complaint by a group suing DOGE. It quotes the deposition of DOGE's own chosen representative. The deposition itself is not held.
+
+- ¶ 93, on 5 to 18 February 2025: "there was not a formal acting administrator"
+- ¶ 93, on the same days: "Steve Davis was the senior-most political advisor"
+- ¶ 93, so Davis made decisions that: "Gleason later ratified."
+- ¶ 93, on what came after: "DOGE also claimed in this deposition, however, that Davis now reports to Gleason."
+
+##### `gao-26-108403.html`
+
+- on Gleason's start: "Amy Gleason has served as the Acting Administrator of USDS since February 18, 2025, according to a sworn statement from a USDS official."
+
+**What this does not settle.** Who held the post from 20 January to 5 February 2025, which is when USAID's headquarters was closed and its website went down.
 
 #### [evidence/does-v-musk/transcript.md]
 
@@ -3055,10 +2283,10 @@ WebFetch/curl to `x.com` denied by org egress policy (403).
 
 ##### What it establishes
 
-- **Direct authorization (Track B):** the named director of the deploying entity (DOGE)
+- **Public claim of ownership (Track B; corrected 2026-12-31, it was called "direct authorization"):** the named director of the deploying entity (DOGE)
   publicly takes ownership of the USAID destruction in the first person ("*We* spent the
-  weekend feeding USAID into the wood chipper"). This converts the authorization track from
-  inference to the actor's own admission — the highest-leverage item in the packet.
+  weekend feeding USAID into the wood chipper"). It is strong evidence of involvement
+  and of the aim. It does not show who signed or ordered any decision: Rubio told the Senate "the DOGE team didn't do anything. I did it."
 - **Mental element (Art. II(3)(d)):** the celebratory register ("Could gone to some great
   parties. Did that instead.") evidences knowledge of, and indifference to, the agency's
   function — consistent with the Stack Taxonomy's "casualness as evidence of unaccountability,
@@ -3138,7 +2366,7 @@ Who ordered the headquarters closed, and who ordered the website taken down?
 | Same | The President ordered both | The charge falls for Musk, and the answer is known |
 | Same | Musk ordered them | The charge becomes a finding for the court |
 | Written orders for the two decisions, dated at the time | They existed | Act 1 becomes a failure to produce them |
-| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January, and counsel simply did not know | Act 5 falls to a failure to inform the court |
+| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January to 5 February, and counsel simply did not know | Act 5 falls to a failure to inform the court. **Partly tested:** testimony says that no one was from 5 to 18 February |
 
 **CONTROL condition:** the other USAID decisions on the judge's list. The government produced signed documents for most of them. The question can be answered, and for those it was.
 
@@ -3155,7 +2383,8 @@ Who ordered the headquarters closed, and who ordered the website taken down?
 1. Who decided to close USAID's headquarters permanently, and when?
 2. Who decided to take down USAID's website, and when?
 3. Who is the "Agency leadership" at whose direction the staff notice of 3 February 2025 said the headquarters was closed?
-4. Who held the DOGE administrator's post from 20 January to 25 February 2025?
+4. For each decision: who proposed it, who passed it on, who authorized it, who carried it out and who approved it afterward?
+5. Who held the DOGE administrator's post from 20 January to 5 February 2025?
 
 **Preserve** all messages between Musk or DOGE staff and USAID officials from 27 January to 7 February 2025, including messages on personal devices and disappearing-message applications.
 
@@ -3184,14 +2413,14 @@ Who ordered the headquarters closed, and who ordered the website taken down?
 - **15 May 2020.** In the first term, the President removed two inspectors general. Congress got the 30 days' notice the law then required, and one reason: "loss of confidence". Senators of both parties asked for more. "None came." In 2022 Congress changed the law to require "detailed and case-specific reasons".
 - **24 January 2025.** The White House emailed 17 inspectors general that they were removed, effective immediately, "due to changing priorities". Congress was not told first and was given no reasons. Four days later the Republican chair and the ranking Democrat of the Senate Judiciary Committee asked for them "immediately".
 - **25 January 2025.** A reporter asked the President why. The answer: "Because it's a very common thing to do." Of those removed: "I don't know them, but some people thought that some were unfair or some were not doing the job." Of the one the President said was staying, at the Justice Department: "I thought his report on Comey was incredible, actually."
-- **10–11 February 2025.** USAID's inspector general reported that more than $489 million in food aid was at risk of spoiling or being diverted. The next day, two senators wrote, the office's staff were locked out, and that evening the inspector general was fired. No reason was given.
+- **10–11 February 2025.** USAID's inspector general reported that more than $489 million in food aid was at risk of spoiling or being diverted. Two senators wrote that on the next morning their offices "became aware" that its staff had been barred from their office. That evening the inspector general was fired. The senators said that the staff could not then protect "active investigation files, or ongoing whistleblower matters". No reason was given.
 - **24 September 2025.** In *Storch v. Hegseth*, a federal judge wrote: "President Trump violated the IGA. That much is obvious." The judge refused reinstatement.
 - **15 October 2025.** Three weeks later the President fired the inspector general of the Export-Import Bank. Senator Grassley, a Republican, said Congress had not been told, and "thats still the law".
 - **30 November 2026.** After the Supreme Court widened the President's power to remove officials (*Trump v. Slaughter*), the government asked for judgment in *Storch*. Its brief says the President did not "provide to Congress an explanation for the removals".
 
 ##### The charge
 
-**The President removed 17 inspectors general and never gave Congress the reasons the law requires. For the eight who sued, the government now admits this in court. It says the duty is owed to Congress and is for Congress to enforce. The reasons are still owed.**
+**The President removed 17 inspectors general without the advance notice the law requires. For the eight who sued, the government now lists as undisputed that Congress was given no reasons either, and says that the duty is owed to Congress and is for Congress to enforce. For the other nine, this packet has found no later explanation, and each should be checked separately. The reasons are still owed.**
 
 **Tier 4 (Veriticide), correction-environment form:** the act removed the officials whose job is to make harm visible, and withheld why.
 
@@ -3203,7 +2432,7 @@ Not charged: that the President lacked power to remove them, that each removal t
 
 ##### The charge
 
-**The law asks for one thing before a watchdog is removed: tell Congress why. That was not done for 17 of them at once. For the eight who sued, the government now lists the missing notice and the missing reasons as undisputed facts. The explanation is still owed.**
+**The law asks for one thing before a watchdog is removed: tell Congress why. That was not done before 17 of them were removed at once. For the eight who sued, the government now lists the missing notice and the missing reasons as undisputed facts. For the other nine, no later explanation has been found here. The explanation is still owed.**
 
 ##### Why the explanation can still be demanded
 
@@ -3229,10 +2458,41 @@ It also says where the duty can be enforced. The law "creates an obligation to C
 | 1 | Removal of 17 by email without telling Congress, by a President who had given that notice in 2020 | Concealment of reasons from the body owed them | *Storch*, pp. 2, 9; Doc. 66-1, ¶¶ 26, 49 [P1] |
 | 2 | The reason in the emails, "changing priorities" | Move 5: a generic phrase where the statute asks for case-specific reasons | Doc. 66-1, ¶¶ 31–45, undisputed [P1] |
 | 3 | The reason given to the press: "a very common thing to do", and unnamed people thought unnamed inspectors general "were unfair" or "were not doing the job" | An accusation made in public, and never put in the written form that would let Congress test it | Doc. 14-5, p. 3 [P1] |
-| 4 | No reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |
-| 5 | Removal of USAID's inspector general the day after a critical report, with no reason | Discrediting or removing testimony (**candidate**) | The report [P1]; CBS [S1]; senators' letter [P1 for what they wrote] |
+| 4 | For the eight plaintiffs, no reasons supplied since, after a written request on 28 January 2025 from the Senate Judiciary chair and ranking member | Withholding | "To date, crickets." *Storch* [P1], September 2025. Still none identified on 30 November 2026: Doc. 66-1, ¶ 50 [P1] |
+| 5 | Removal of USAID's inspector general the day after a critical report, with no reason. By two senators' account, the office's staff had been barred that morning, so that they could not secure "active investigation files, or ongoing whistleblower matters" | Discrediting or removing testimony (**candidate**) | The report [P1]; CBS [S1]; senators' letter [P1 for what they wrote] |
 | 6 | Removal of the Export-Import Bank's inspector general on 15 October 2025, three weeks after the ruling, without telling Congress | Repetition with notice | Government Executive, quoting Senator Grassley [S1] |
 | 7 | Immediate loss of access, without the finding of a threat that the law requires | Skipping the lawful quick route as well | *Storch*, p. 10 [P1] |
+
+##### Removal by removal
+
+| Office | Inspector general | Told Congress first? | Reasons since? | Successor by 30 November 2026 |
+|---|---|---|---|---|
+| Defense | Robert Storch | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Veterans Affairs | Michael Missal | No, undisputed | None, undisputed | Confirmed, July 2025 |
+| Health and Human Services | Christi Grimm | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| State | Cardell Richardson | No, undisputed | None, undisputed | Nominee pending |
+| Education | Sandra Bruce | No, undisputed | None, undisputed | Nominee pending |
+| Agriculture | Phyllis Fong | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Labor | Larry Turner | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| Small Business | Mike Ware | No, undisputed | None, undisputed | Confirmed, December 2025 |
+| The other nine of 24 January 2025 | Not listed here | No, by the senators' letter of 28 January 2025 | **Not established here** | Not checked |
+| USAID, 11 February 2025 | Paul Martin | No, by two senators' letter | **Not established here** | Not checked |
+| Export-Import Bank, 15 October 2025 | Not named here | No, by Senator Grassley | **Not established here** | Not checked |
+
+Which investigations were open at each office, and what became of them, is not held for any row. That is a gap in this packet and a reason for the demand.
+
+##### How intent is read here
+
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** The events in order:
+
+1. In 2020 the same President gave the notice.
+2. Congress then tightened the rule because of those removals.
+3. In January 2025, 17 were removed with no notice. The chair of the inspectors general's council quoted the rule to the White House that night, and leaders of both parties followed in writing four days later.
+4. In February, USAID's was removed the same way.
+5. In September a judge called the violation "obvious".
+6. In October it was done again.
+
+**Knowing disregard of the notice rule: very strong.** Each step after the first came with the rule in view. **A purpose of stopping scrutiny: a credible question,** strongest for USAID. **One purpose behind all the removals: not shown.** The strongest innocent reading is that the White House believed the rule unconstitutional. It has argued that in court about the 30-day wait. It did not tell Congress so at the time, on the record held here.
 
 ##### Authorization chain
 
@@ -3265,8 +2525,8 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 |---|---|---|---|
 | 1 | The statute requires 30 days' notice and case-specific reasons | 5 U.S.C. § 403(b) | P1 |
 | 2 | 17 were removed by email on 24 January 2025, "due to changing priorities" | Doc. 66-1, ¶¶ 26–45, undisputed by the government for the eight plaintiffs' emails | P1 |
-| 3 | Congress was not notified first | Doc. 66-1, ¶ 49, undisputed | P1 |
-| 4 | No communication giving Congress the reasons has been identified, 22 months later | Doc. 66-1, ¶ 50, undisputed; Doc. 66, p. 5 | P1 |
+| 3 | Congress was not notified first | Doc. 66-1, ¶ 49, undisputed for the eight plaintiffs; for all 17, the letter of 28 January 2025 | P1 |
+| 4 | For the eight plaintiffs, no communication giving Congress the reasons has been identified, 22 months later. For the other nine this is not established | Doc. 66-1, ¶ 50, undisputed; Doc. 66, p. 5 | P1 |
 | 5 | The court found the violation "obvious" | *Storch*, p. 3 | P1 |
 | 6 | The President told the press it was "a very common thing to do", and "I don't know them, but some people thought that some were unfair or some were not doing the job" | White House transcript, Doc. 14-5, p. 3 | P1 |
 | 7 | The President said the Justice Department's inspector general was staying, and praised that official's "incredible" report on James Comey | Same | P1 |
@@ -3274,7 +2534,7 @@ Grades are defined in `02-source-bundle.md`. **U** = undetermined.
 | 9 | The Senate Judiciary chair (Republican) and ranking member (Democrat) asked in writing for the reasons on 28 January 2025 | Their letter; Doc. 66-1, ¶¶ 51–54, undisputed | P1 |
 | 10 | The government says the duty to explain is owed to Congress and is Congress's to enforce, and does not ask the court to strike it down | Doc. 66, pp. 10, 27 | P1 |
 | 11 | USAID's inspector general reported that more than $489 million in food aid was at risk | The report, 10 February 2025, p. 3, citing USAID staff | P1 |
-| 12 | The USAID office's staff were locked out the next day, before the firing that evening | Letter of two Democratic senators, 13 February 2025 | P1 for the letter |
+| 12 | Two senators wrote that their offices "became aware" the next morning that the USAID office's staff had been barred from their space, before the firing that evening, and that investigation files and whistleblower matters could not be secured | Letter of two Democratic senators, 13 February 2025 | P1 for the letter |
 | 13 | The USAID email had two sentences and no reason | CBS News | S1 |
 | 14 | The Export-Import Bank's inspector general was fired on 15 October 2025 without Congress being told | Government Executive, quoting Senator Grassley | S1 |
 | 15 | In 2024 President Biden gave notice and a misconduct reason, and used the quick route | Congressional Research Service | S1 |
@@ -3329,7 +2589,7 @@ Grades: P1 primary record; P2 first-hand account; S1 reputable secondary; S2 wea
 | 25 Jan 2025 | The President tells the press it is "a very common thing to do" | storch-filings |
 | 28 Jan 2025 | Senate Judiciary chair and ranking member ask for notice and reasons "immediately" | storch-ruling |
 | 10 Feb 2025 | USAID inspector general's report | usaid-ig-report |
-| 11 Feb 2025 | USAID inspector general's staff locked out; inspector general removed that evening | usaid-ig-report; removals-press |
+| 11 Feb 2025 | Senators' offices "became aware" that the USAID inspector general's staff had been barred from their office; the inspector general was removed that evening | usaid-ig-report; removals-press |
 | 12 Feb 2025 | Eight sue | storch-ruling |
 | 24 Sep 2025 | Violation found; reinstatement denied | storch-ruling |
 | 15 Oct 2025 | Export-Import Bank inspector general removed | later-record |
@@ -3615,10 +2875,9 @@ Sources:
 The mass firing establishes unlawful removal of the oversight **corps** (per the *Storch* ruling)
 but the stated ground was the generic "changing priorities" — it does **not**, on the public
 record, tie each removal to a specific pending review. The **USAID/Martin** removal is the one case
-where **foreclosure of a specific review** is supported, by **one-day temporal proximity** between
-a published OIG report naming the precise harm (food aid at risk; waiver uncertainty; oversight
-gap) and the IG's termination. That single case additionally implicates foreseeability/knowledge
-(Convention Art. II(3)(c)/(d)), because the review it foreclosed had already named the harm.
+where a link to a specific report is a **live question**: the report naming the harm (food aid at risk; waiver uncertainty; oversight
+gap) was published one day before the IG's termination. The report was not stopped. Whether later work was stopped needs
+separate evidence. *(Corrected 2026-12-31: this paragraph used to say that a review had been foreclosed.)*
 
 ##### Original-form capture queue (to reach VERIFIED)
 
@@ -3673,7 +2932,7 @@ What were the reasons?
 
 | Record | If it shows | Then |
 |---|---|---|
-| A letter to Congress with reasons | It was sent, late | Act 4 falls; act 1 stands |
+| A letter to Congress with reasons | It was sent, late | Act 4 falls for that office; act 1 stands |
 | The personnel file for the USAID removal | The decision predates the report | Act 5 falls |
 | The same file | It cites the report | Act 5 becomes a question for a tribunal |
 | Notice to Congress of the Export-Import Bank removal | It was given in time | Act 6 falls |
@@ -3689,13 +2948,13 @@ What were the reasons?
 
 ##### To the White House Counsel and the Office of Presidential Personnel
 
-**Preserve** every record of the decision to remove each inspector general since January 2025.
+**Preserve** every record of the decision to remove each inspector general since January 2025, and the list of investigations open at each office on the day of removal.
 
-**Disclose** to both Houses of Congress the "substantive rationale, including detailed and case-specific reasons" for each removal that 5 U.S.C. § 403(b) requires. For USAID, include the date the decision was made and why the staff were locked out. For the 17, say who "thought that some were unfair or some were not doing the job", which ones, and why.
+**Disclose** to both Houses of Congress the "substantive rationale, including detailed and case-specific reasons" for each removal that 5 U.S.C. § 403(b) requires. For USAID, include the date the decision was made, why the staff were barred from their office as two senators reported, and what was done to protect open investigation files and whistleblower matters. For the 17, say who "thought that some were unfair or some were not doing the job", which ones, and why.
 
 ##### To the committees of Congress
 
-**Renew** the Senate Judiciary Committee's bipartisan request of 28 January 2025, which has not been answered. On 30 November 2026 the government told a federal court that this duty is "an obligation to Congress that Congress can pursue".
+**Renew** the Senate Judiciary Committee's bipartisan request of 28 January 2025. The government does not dispute that no reasons have been given for the eight who sued. On 30 November 2026 the government told a federal court that this duty is "an obligation to Congress that Congress can pursue".
 
 **Ask** for the reasons before voting on the two of the eight posts that had no confirmed successor on 30 November 2026: State and Education.
 
@@ -5725,6 +4984,10 @@ condition:* further dated instances of the same direction (penalty or standing-a
 engagement, against testimony naming harm), recorded with custody. *Downgrade condition:* dated
 instances of the respondent engaging adverse evidence on its merits. These would be logged as
 CONTROL entries and weighed as a rate, per the standing note on tendencies.
+
+> **Dated note, 2026-12-31.** The downgrade condition has been met once. `cases/rubio-usaid-denial/` was rebuilt after an outside read. On 20 May 2025 Rubio answered the Boston University death
+> estimate with a stated reason, and that exchange is no longer charged. The two packets now charge different things: here, penalties on those who testify; there, a statement about care that the written
+> answer did not match. **The candidate recurrence is withdrawn.**
 
 **END OF CASE 5**
 

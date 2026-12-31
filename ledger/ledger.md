@@ -2663,6 +2663,20 @@ What would convert to stronger evidence: The subject's own posts from the releva
 
 **Cluster note:** 20 records captured. Primary source: doge.gov/savings. Secondary documentation: Cato Institute, PBS, WaPo, CBS, ABC, AP, CREW, NBC Washington, USAFacts. Capture dates: 2025-02-02 through 2025-12-17. Secondary records are witnesses — they document the gap. They are logged as gap documentation supporting the INSTRUMENT entry, not as laundering specimens.
 
+> **DATED NOTE, 2026-12-31.** The two case files cut from this cluster were rebuilt after an outside read (`docs/external-review-2026-12-31-all-cases-round-1-disposition.md`). The text below is kept as
+> written. These points in it are wrong or too strong, and the case files govern:
+> - The preprint is not "peer-reviewed modeling published February 27, 2025". It was first posted on **3 March 2025** and was not peer-reviewed then. The **4.2 million** figure is not its finding. It is UNAIDS's.
+> - "Deleted, not corrected" is too broad. Some savings entries were corrected and some were removed, and the $8 billion entry began as a typo. DOGE does state a method. The Government Accountability Office
+>   found in August 2026 that it was not used for most of the contract savings (`cases/doge-usaid-pepfar/evidence/gao-wall-of-receipts/`).
+> - About 40% is a share of **entries**, not of savings.
+> - The 54 children in Kenya are a hospital's count for 2025. They are not named, and the total is not for spring alone.
+> - Rubio's words were "No one has died because of USAID." The word "cuts" was added. "No children are dying on my watch" was said at the same hearing. "That's fake" was said in the Senate a day earlier, with a
+>   reason given. "That is a lie" was said on 21 May, seconds after the denial. There was no escalation.
+> - The deaths of Babagana Bukar Mohammed and Suza Kenyaba were first reported **after** the testimony. Those of Pe Kha Lau and Evan Anzoo were reported before it.
+> - The June 2025 letter was answered, on 9 July. Meeks says the answer ignored the central questions. "Non-response" and "terminal node" are withdrawn.
+> - The Congolese death figures are not from the ambassador's cable.
+> - Rubio told the Senate of the cuts: "the DOGE team didn't do anything. I did it." Who decided is contested.
+
 **Cold extract:** A narrowed, prosecutable pilot dossier built from this cluster — the "knife" to this cathedral — lives at `cases/doge-usaid-pepfar/`. It reduces this material to one protected population, one instrument, one authorization chain, and one harm pathway, and produces the six cold extracts (charge theory, evidence matrix, source bundle, adversarial check, falsification memo, custody manifest). The extract charges the base offense **without** the conscription element (administrative-withdrawal case, not an AI case) and keeps the genocide / full-convergence analysis in this ledger rather than carrying it into the first packet.
 
 ---
@@ -2814,6 +2828,8 @@ What would convert it from instance to evidence: The evidentiary record is now s
 ---
 
 **SUPPLEMENTARY ENTRY — Rubio Congressional Testimony, May 21, 2025**
+
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
 
 **Cold extract:** This entry is the seed of a narrowed pilot dossier — the Tier 4 sibling to the
 DOGE knife — at `cases/rubio-usaid-denial/`. It charges the Art. II(2)(d) denial act
@@ -9170,6 +9186,8 @@ What would falsify this as a structural claim: a demonstration that the three de
 Multiple independent sources retrieved. The 500,000 figure is conservative and documented. Range: 490,000/year food aid alone (CGD); 4.2M AIDS deaths 2025–2029 (UNAIDS); 14M all-cause by 2030 (Lancet/UCLA). Already-realized mortality as of November 2025: "hundreds of thousands already dead" (Dr. Atul Gawande, Democracy Now, Nov 13 2025). Figure can now be carried as documented-and-conservative. See GENOCIDE SUPPLEMENT primary source block. Remaining gap: direct document fetches were blocked by network policy in this environment; user should verify figures against primary documents at cited URLs.
 
 **PRIORITY 2 — Foreseeable-mortality-knowledge-at-time-of-decision record — CLOSED** *(June 19, 2026; ProPublica supplemental added June 19, 2026)*
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
+
 Peer-reviewed mortality projections published February 27, 2025 (during active dismantlement) established foreseeability. Named decision-maker (Secretary Rubio) received formal written Congressional notification of mortality consequences on February 10, 2025. Named documented deaths occurred before his May 21 Congressional testimony: Babagana (7, Nigeria, February 2), Suza Kenyaba (5, DRC, February 19), at least 54 children in Kenyan hospitals (spring 2025). Rubio's own State Department produced an internal cable (Ambassador Tamlyn, April 21, 2025) warning of HIV resurgence in DRC from "abrupt elimination" of PEPFAR — 30 days before his testimony. ProPublica supplemental (added June 19, 2026): senior USAID career leadership sent internal written memos to Trump political appointees during the dismantlement warning explicitly of hundreds of thousands of deaths — internal to the agency, delivered to the political appointee tier directly executing the closure; establishes awareness at the highest internal level of the decision-making chain. Rubio testified to Congress May 21, 2025: "No one has died because of USAID cuts" / "No children are dying on my watch." This is Move 2 (bare verdict form) applied to a documentary record of named deaths that existed within his own institutional chain of command and in internal memos to his political appointee colleagues. Rep. Meeks formally challenged the testimony in June 2025 and again in October 2025; no response was provided. The gap is closed with a harder evidentiary structure than originally sought: not merely awareness-before-proceeding, but denial-of-documented-deaths-to-Congress while internal memos to political appointees and chain-of-command cables documented the mortality consequences. See Genocide Supplement supplementary entry (Rubio Congressional Testimony).
 
 **PRIORITY 3 — Pattern Registry convergence entry — COMPLETE** *(June 18, 2026)*
@@ -9404,7 +9422,7 @@ Pattern Registry Entry 20 (The Reality-Pricing Engine — Prediction Markets as 
 
 **TB-004: DOGE General Authorization Structure**
 
-> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March. **v0.3:** the case file now rests on two decisions with no order behind them, closing USAID's headquarters and taking down its website (*Does 1–26 v. Musk*, opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8).
+> **DATED NOTE, 2026-12-30.** Case file: `cases/doge-unconfirmed-authority/`. Correction: "five courts confirmed" overstates the record. The rulings concerned different questions, and the Appointments Clause injunction was stayed by the Fourth Circuit. **Later the same day (v0.2):** "named only under litigation pressure" should be read with its date: Gleason was named on 25 February 2025, before the first ruling on 18 March. **v0.3:** the case file now rests on two decisions with no order behind them, closing USAID's headquarters and taking down its website (*Does 1–26 v. Musk*, opinion of 18 March 2025, pp. 27–28; order of 4 February 2026, p. 8). **2026-12-31 (v0.4):** DOGE's representative testified that it had no formal acting administrator from 5 to 18 February 2025 and that Gleason started on 18 February. The missing orders are now described as unresolved attribution, not concealment.
 
 | Field | Content |
 |---|---|
@@ -9717,6 +9735,8 @@ Track C does not require all three types for every entry. A complete entry has a
 **TC-001: USAID / PEPFAR Dismantlement — Mortality Foreseeability**
 
 *Status: Most complete Track C entry in the ledger. Substantially drawn from Cluster 4 Genocide Supplement and P2 Gap Register.*
+
+> **DATED NOTE, 2026-12-31.** Several facts in this passage are corrected in the dated note at the head of Cluster 4: the preprint's date and figure, when each death was first reported, Rubio's exact words, and the July 2025 reply to Congress.
 
 | Field | Content |
 |---|---|
@@ -10198,7 +10218,7 @@ The foreseeability structure here is distinct from TC-001 (where Rubio's denial 
 
 **TD-007: DOGE bypass of accountability mechanisms (courts, IGs, GAO) as encoded dismissal**
 
-> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`. The first packet narrows this entry. The offices kept working, so the corps was not "removed". The January removals are not tied to particular reviews. The packet now holds the *Storch* opinion, the USAID report, and the government's filing of 30 November 2026, which lists the missing notice and reasons as undisputed. It also adds the Export-Import Bank removal of 15 October 2025.
+> **DATED NOTE, 2026-12-30.** Case files: `cases/inspector-general-removals/` and `cases/doge-unconfirmed-authority/`. The first packet narrows this entry. The offices kept working, so the corps was not "removed". The January removals are not tied to particular reviews. The packet now holds the *Storch* opinion, the USAID report, and the government's filing of 30 November 2026, which lists the missing notice and reasons as undisputed. It also adds the Export-Import Bank removal of 15 October 2025. **2026-12-31 (v0.4):** that filing covers the eight who sued, and the packet no longer says that reasons were "never" given for all 17.
 
 | Field | Content |
 |---|---|

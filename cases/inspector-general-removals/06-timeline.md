@@ -8,7 +8,7 @@
 | 25 Jan 2025 | The President tells the press it is "a very common thing to do" | storch-filings |
 | 28 Jan 2025 | Senate Judiciary chair and ranking member ask for notice and reasons "immediately" | storch-ruling |
 | 10 Feb 2025 | USAID inspector general's report | usaid-ig-report |
-| 11 Feb 2025 | USAID inspector general's staff locked out; inspector general removed that evening | usaid-ig-report; removals-press |
+| 11 Feb 2025 | Senators' offices "became aware" that the USAID inspector general's staff had been barred from their office; the inspector general was removed that evening | usaid-ig-report; removals-press |
 | 12 Feb 2025 | Eight sue | storch-ruling |
 | 24 Sep 2025 | Violation found; reinstatement denied | storch-ruling |
 | 15 Oct 2025 | Export-Import Bank inspector general removed | later-record |

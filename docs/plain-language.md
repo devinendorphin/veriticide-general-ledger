@@ -76,7 +76,7 @@ Most cases here sit in the middle rungs, where the proof is strongest. The top r
 
 This is not theory. Here are real cases in the record:
 
-- **PEPFAR and USAID cuts.** Life-saving AIDS medicine and emergency food for children were cut off. The cuts were sold to the public as fighting "waste and fraud." A savings website listed the "receipts" but could not be checked, and contested entries were deleted instead of fixed. Peer-reviewed models predicted mass death. Named children died — some as young as four. The case charges the tool that made those deaths hard to see, not a claim that any one person pulled a trigger.
+- **PEPFAR and USAID cuts.** Life-saving AIDS medicine and emergency food for children were cut off. The cuts were sold to the public as fighting "waste and fraud." Officials had warned in writing that people would die. By the account of the person in charge, DOGE turned off the payment system and told health staff to stop checking what was about to be cancelled. A savings website listed the "receipts", and in 2026 the government's own auditor could not trace most of them. The case asks for the payment records. It does not claim that any one person pulled a trigger.
 
 - **Redistricting.** Voting maps drawn to quietly cancel out the power of certain voters, with the intent hidden behind a claim of not knowing.
 

@@ -19,6 +19,18 @@ Each file argues that an institution made a real harm harder to see, name, prove
 
 The operator asked for these cases to be made. That is all you are told about the operator's view. Do not guess the rest, and do not write toward it.
 
+## How to weigh intent
+
+The operator gave this standard on 31 December 2026, while Round 1 was being read. It governs every round:
+
+> Intent can be inferred through one's actions. Cross-reference with circumstantial evidence.
+
+It is ordinary court practice. Apply it to every respondent alike. Take each possible purpose separately, give the strongest innocent explanation of the whole pattern, and do not use it to repair a wrong date or a cut quotation.
+
+## Cases 1–4 have changed
+
+An outside reader finished Round 1 on 31 December 2026, and Cases 1–4 were corrected or rebuilt the same day. They are no longer the versions that reader saw. **For Round 8, use the versions in this file,** and say whether the changes meet the criticism or only absorb its words. In Case 5, one dated note was added. Cases 6–28 have not changed.
+
 ## How to work
 
 Go in rounds of four cases, in the order below. **Do one round per reply, then stop.** The operator will say "next". Do not summarize a case that you have not read in full. If you can open only part of this file, say which part.
@@ -55,7 +67,7 @@ Then give these eight things, in about 300 words:
 2. **One standard?** Compare the same kind of conduct across respondents: AI companies with each other, the government with companies, Anthropic with everyone. Quote the wording that shows any double standard, and say which way it leans.
 3. **Habits.** What does the writer do again and again, good or bad? Look for repeated hedges, repeated overreach, "no answer was found" used as if it were an admission, and charges about missing explanations that could be made against almost anyone.
 4. **Does the framework earn its place?** Name the cases where the project's own terms (tiers, moves, "veriticide") show you something plain words would miss, and the cases where they get in the way.
-5. **Old and new.** Cases 1, 2, 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
+5. **Old and new.** Cases 5–7, 9, 11–13 and 16 were written before December 2026, in a denser style, and some may be out of date. Say which need rework first.
 6. **What is not here.** Which case should exist, given what these files show, and does not?
 7. **Bottom line,** in no more than 200 words.
 

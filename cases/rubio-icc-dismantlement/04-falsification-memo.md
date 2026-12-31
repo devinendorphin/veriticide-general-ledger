@@ -89,3 +89,7 @@ condition:* further dated instances of the same direction (penalty or standing-a
 engagement, against testimony naming harm), recorded with custody. *Downgrade condition:* dated
 instances of the respondent engaging adverse evidence on its merits. These would be logged as
 CONTROL entries and weighed as a rate, per the standing note on tendencies.
+
+> **Dated note, 2026-12-31.** The downgrade condition has been met once. `cases/rubio-usaid-denial/` was rebuilt after an outside read. On 20 May 2025 Rubio answered the Boston University death
+> estimate with a stated reason, and that exchange is no longer charged. The two packets now charge different things: here, penalties on those who testify; there, a statement about care that the written
+> answer did not match. **The candidate recurrence is withdrawn.**

@@ -34,7 +34,7 @@ Rubio told the Senate on 20 May 2025: "No, the DOGE team didn't do anything. I d
 
 ## How intent is read here
 
-Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** Courts work the same way. Circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and "the specific sequence of events" can show purpose (*Arlington Heights*, 1977). Each possible purpose is taken separately:
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** Courts work the same way. Circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and "the specific sequence of events" before a decision can shed light on its purpose (*Arlington Heights*, 1977). *Holland* also says that such evidence can sometimes point to a wrong result, as testimony can. That is why the innocent reading is set out below. Each possible purpose is taken separately:
 
 | Purpose or knowledge | What the conduct supports |
 |---|---|

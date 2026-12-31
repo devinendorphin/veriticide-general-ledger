@@ -2,7 +2,7 @@
 
 | Record | If it shows | Then |
 |---|---|---|
-| A letter to Congress with reasons | It was sent, late | Act 4 falls; act 1 stands |
+| A letter to Congress with reasons | It was sent, late | Act 4 falls for that office; act 1 stands |
 | The personnel file for the USAID removal | The decision predates the report | Act 5 falls |
 | The same file | It cites the report | Act 5 becomes a question for a tribunal |
 | Notice to Congress of the Export-Import Bank removal | It was given in time | Act 6 falls |

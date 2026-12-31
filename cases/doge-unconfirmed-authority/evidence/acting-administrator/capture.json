@@ -1,0 +1,14 @@
+{
+  "item_id": "acting-administrator",
+  "title": "Who was DOGE's acting administrator: a later deposition and a federal audit",
+  "grade": "S1 (the deposition is quoted, not held); P1 for the audit",
+  "track": "B",
+  "custody_state": "HASHED-PENDING-BACKUP",
+  "captured_at": "2026-12-31",
+  "source_url": [
+    "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/159475.pdf",
+    "https://files.gao.gov/reports/GAO-26-108403/index.html"
+  ],
+  "sha256_transcript": "1bc8d556c718727f94f6f067b85f3e769cd1ace02df34ca4dde6c6eda63364a5",
+  "note": "Originals hashed in original/manifest.json. Bytes are kept out of the public repo."
+}

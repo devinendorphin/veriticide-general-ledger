@@ -6,7 +6,7 @@
 | Same | The President ordered both | The charge falls for Musk, and the answer is known |
 | Same | Musk ordered them | The charge becomes a finding for the court |
 | Written orders for the two decisions, dated at the time | They existed | Act 1 becomes a failure to produce them |
-| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January, and counsel simply did not know | Act 5 falls to a failure to inform the court |
+| Personnel records for the DOGE administrator post | Someone was formally acting from 20 January to 5 February, and counsel simply did not know | Act 5 falls to a failure to inform the court. **Partly tested:** testimony says that no one was from 5 to 18 February |
 
 **CONTROL condition:** the other USAID decisions on the judge's list. The government produced signed documents for most of them. The question can be answered, and for those it was.
 

@@ -19,7 +19,7 @@ Rubio told the Senate: "No, the DOGE team didn't do anything. I did it. I was th
 
 ## How intent is read here
 
-Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** It follows ordinary court practice. The Supreme Court has said that circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954). Each thing a person might have intended is taken separately:
+Endorphin set the standard on 31 December 2026: **"Intent can be inferred through one's actions. Cross-reference with circumstantial evidence."** It follows ordinary court practice. The Supreme Court has said that circumstantial evidence "is intrinsically no different from testimonial evidence" (*Holland v. United States*, 1954), and that either kind can mislead. Each thing a person might have intended is taken separately:
 
 | Did Rubio… | What the conduct supports |
 |---|---|
