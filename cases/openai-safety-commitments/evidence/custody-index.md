@@ -3,7 +3,7 @@
 *Derived from each item's `capture.json` by `build-custody-index.py`. Do not hand-edit; regenerate.*
 *This index governs over any custody mark elsewhere in the packet.*
 
-**Generated:** 2026-12-31 · **Items:** 13 · **States:** HASHED-PENDING-BACKUP 1, VERIFIED 12
+**Generated:** 2026-12-31 · **Items:** 13 · **States:** VERIFIED 13
 
 | Item | Held | Grade | Custody |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 | [`openai-on-law-2026`](openai-on-law-2026/) | this packet | P1 for OpenAI; S1 for Transformer and Reuters | VERIFIED |
 | [`pledge-afterwards`](pledge-afterwards/) | this packet | P1 for OpenAI's pages; S1 for the New Yorker | VERIFIED |
 | [`preparedness-framework`](preparedness-framework/) | this packet | P1 | VERIFIED |
-| [`preparedness-recruiting-2026`](preparedness-recruiting-2026/) | this packet | P1 | HASHED-PENDING-BACKUP |
+| [`preparedness-recruiting-2026`](preparedness-recruiting-2026/) | this packet | P1 | VERIFIED |
 | [`preparedness-team`](preparedness-team/) | this packet | P1 for OpenAI; S1 for The Next Web, relaying the *Financial Times* | VERIFIED |
 | [`regulation-record`](regulation-record/) | this packet | P1 | VERIFIED |
 | [`superalignment-pledge`](superalignment-pledge/) | this packet | P1 | VERIFIED |

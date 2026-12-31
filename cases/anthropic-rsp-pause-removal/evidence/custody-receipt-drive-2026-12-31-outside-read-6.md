@@ -12,4 +12,4 @@ This covers `share-sale-filing-2026`: Anthropic's final share-sale prospectus.
 
 Match files by hash to `original/manifest.json`. The archive also holds one original each for two other cases of this round.
 
-**State:** `HASHED-PENDING-BACKUP` until Endorphin decides. `VERIFIED` would cover the saved copy. It would not say that the content is true.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Yes please, mark them verified"). The mark covers the saved copy. It does not say that the content is true.

@@ -12,4 +12,4 @@ This covers `later-reading-2025-11`: the public post of 18 November 2025 and its
 
 Match files by hash to `original/manifest.json`. The archive also holds one original each for two other cases of this round.
 
-**State:** `HASHED-PENDING-BACKUP` until Endorphin decides. `VERIFIED` would cover the saved copy. It would not say that the content is true.
+**Promoted to `VERIFIED`** on 2026-12-31 by Endorphin's decision ("Yes please, mark them verified"). The mark covers the saved copy. It does not say that the content is true.

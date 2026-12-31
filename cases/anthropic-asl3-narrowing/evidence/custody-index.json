@@ -2,8 +2,7 @@
   "generated": "2026-12-31",
   "item_count": 6,
   "custody_states": {
-    "VERIFIED": 5,
-    "HASHED-PENDING-BACKUP": 1
+    "VERIFIED": 6
   },
   "items": [
     {
@@ -46,7 +45,7 @@
       "path": "later-reading-2025-11",
       "held": "this packet",
       "grade": "P2",
-      "custody_state": "HASHED-PENDING-BACKUP"
+      "custody_state": "VERIFIED"
     }
   ]
 }

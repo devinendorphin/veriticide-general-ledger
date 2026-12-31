@@ -73,6 +73,7 @@ No. The clearest double standard was in Anthropic's favor.
 - **Case 23: OpenAI's newer safety framework, of May 2026, promises a public log of important changes to itself.** No such promise was found in the framework at issue.
 - **Case 23: OpenAI's recruiting page still describes the Preparedness team.** This supports OpenAI's denial that the team was disbanded.
 - **Case 21: the share-sale filing is now held as a primary record.**
+- **Two of the new evidence sets left out a passage that helps Anthropic,** found on rereading them before they were marked verified. The filing says that Anthropic "may delay or pause a stage when we are not confident in our safety measures". The staff member gave a reason for treating insiders apart. Both are added.
 
 ## 7. Not settled
 
